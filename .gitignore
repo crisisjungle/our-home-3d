@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.blend1
+.DS_Store
+
+# 本地成品与预览通过 Releases 分发，不进入版本历史。
+/我们的家.html
+/server.cjs
+/预览/
+*.blend
+*.glb
+*.zip
+*.mp4
+*.mov
+*.log
+.env
+.env.*

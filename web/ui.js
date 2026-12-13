@@ -1,0 +1,89 @@
+const path={
+ home:'M3 10 12 3 21 10V20H15V14H9V20H3Z M7 4V7',
+ nav:'M9 20 3 17V4L9 7 15 4 21 7V20L15 17Z M9 7V20 M15 4V17',
+ down:'M6 9 12 15 18 9',
+ first:'M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M9 12a3 3 0 1 1 6 0a3 3 0 1 1-6 0',
+ third:'M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M9 10a3 3 0 1 1 6 0a3 3 0 0 1-6 0M7 18C7 12 17 12 17 18',
+ face:'M19 11V15C19 23 5 23 5 15V9C5 5 8 3 12 3M5 11C8 11 10 9 11 7L14 10M9 13V14M15 13V14M10 17Q12 18 14 17M18 2Q18 6 22 6Q18 6 18 10Q18 6 14 6Q18 6 18 2Z',
+ invite:'M3 20C3 12 15 12 15 20M5 8a4 4 0 1 1 8 0a4 4 0 1 1-8 0M19 8V14M16 11H22',
+ reset:'M4 5V11H10M4 11A8 8 0 1 1 6 18',
+ box:'M12 2 21 7 21 17 12 22 3 17 3 7ZM3 7 12 12 21 7M12 12V22M7 4.8 16 9.8',
+ help:'M3 12a9 9 0 1 1 18 0a9 9 0 1 1-18 0M9 9C9 5 16 5 15 9S12 11 12 14M12 17V17.2',
+ mute:'M3 9H7L12 4V20L7 15H3ZM16 10 21 15M16 15 21 10',
+ sound:'M3 9H7L12 4V20L7 15H3ZM15 9Q18 12 15 15M18 5Q24 12 18 19'
+}
+export const $=id=>document.getElementById(id)
+export const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path[k]+'"/></svg>'
+export const labels=(id,ic,label)=>$(id).innerHTML=icon(ic)+'<span class="caption">'+label+'</span>'
+$('logo').innerHTML=$('boot').querySelector('span').innerHTML=icon('home')
+for(const key of ['help','reset','sound'])$(key).innerHTML=icon(key)
+$('things').innerHTML=icon('box')
+labels('dress','face','捏脸')
+labels('invite','invite','邀请朋友')
+const modal=$('modal'),section=modal.querySelector('section')
+export function dialog(title,html){
+ modal.querySelector('h2').textContent=title;section.innerHTML=html
+ if(!modal.open)modal.showModal();modal.scrollTop=0
+ return section
+}
+export const close=()=>modal.close()
+$('close').onclick=close
+modal.addEventListener('click',e=>{if(e.target===modal){const b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)close()}})
+let to
+export function toast(t){
+ $('note').textContent=t;$('note').hidden=false;clearTimeout(to);to=setTimeout(()=>$('note').hidden=true,3100)
+}
+export const rooms=[
+ ['客厅',2.17,.781,4.252,2.41,.999],
+ ['工作区',2.191,.618,.511,2.184,1.113],
+ ['卧室',2.429,-.367,4.155,-2.08,.982],
+ ['休闲阳台',3.422,-3.244,3.623,-4.624,.936],
+ ['厨房',1.264,-.826,.39,-2.495,1.05],
+ ['生活阳台',1.369,-3.93,.65,-4.8,.977],
+ ['玄关',1.538,3.435,1.12,5.635,1.116],
+ ['卫生间',2.289,4.537,3.911,4.903,1.19],
+ ['冰箱',1.526,.477,.327,.343,1.112],
+ ['唱片角',3.428,1.139,3.734,.219,.743]
+]
+export function showRooms(go){
+ const s=dialog('去哪里？','<div class="grid"></div>')
+ rooms.forEach(([name],i)=>{
+    const btn=document.createElement('button');btn.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b>'+name
+    btn.onclick=()=>{close();go(i)};s.firstChild.append(btn)
+ })
+}
+export function showList(objects,find,reset){
+ const s=dialog('家里的物件','<input id="search" placeholder="搜索房间或物品，比如小黄鸭" autocomplete="off"><div id="found"></div>')
+ const input=$('search')
+ function search(){
+   const found=objects.filter(o=>o.visible&&o.position.y>-.15&&!['decor','outside','wall','floor'].includes(o.userData.role)&&(o.name+o.userData.zone).includes(input.value.trim()))
+   $('found').replaceChildren()
+   for(const o of found){
+      const line=document.createElement('div');line.className='line'
+      const b=document.createElement('button');b.textContent=o.name;b.title='定位 · '+o.userData.zone
+      b.onclick=()=>{close();find(o)};b.style.whiteSpace='normal';b.style.textAlign='left';line.append(b)
+      if(o.userData.kg){
+        const r=document.createElement('button');r.textContent='归位';r.onclick=()=>{reset(o);close()};line.append(r)
+      }
+      $('found').append(line)
+   }
+   if(!found.length)$('found').textContent='没有找到匹配的物件'
+ }
+ search();input.oninput=search;input.focus()
+}
+export function invitation(url,count,name,rename){
+ dialog('邀请朋友来家里','<label>我的昵称<input id="nickname" maxlength="14"></label>'+(url?
+ '<p>房间里有 '+count+' 人。把这个临时链接发给同一局域网里的朋友，打开就能一起玩。</p><input id="link" readonly><button class="main" id="copy">复制邀请链接</button><p>链接持有人可以看到家里和角色形象，也能移动物品。仅分享给信任的人。关掉房主的终端窗口即可结束。</p>':
+ '<h3>当前为单人模式</h3><p>双击同一文件夹里的 <strong>联机启动.command</strong>，在自动打开的新窗口中点「邀请朋友」复制链接。</p><p>朋友需要连在同一个 Wi-Fi。每次开房从初始布置开始，不会带入单人进度。</p>'))
+ $('nickname').value=name;$('nickname').oninput=()=>rename($('nickname').value.trim()||'朋友')
+ if(!url)return
+ $('link').value=url
+ $('copy').onclick=async()=>{
+    $('link').select()
+    try{await navigator.clipboard.writeText(url);$('copy').textContent='链接已复制'}catch{$('copy').textContent=document.execCommand('copy')?'链接已复制':'长按链接或按 ⌘C 复制'}
+ }
+}
+export function help(quality){
+ dialog('在家怎么玩','<h3>走走看看</h3><p>拖动画面转头，WASD 或方向键行走，按住 Shift 快跑。手机用左下摇杆。V 切换人称，M 选房间，B 找物件。滚轮调节远近。</p><h3>动手试试</h3><p>单击物品选中，双击或 E 使用。选「细看」可旋转查看模型。F 拿起或松手。点击地面或桌面再选「摆在这里」可精准放置。Q 旋转，滚轮调节手臂距离，右键或空格抛出。按 R 让选中物归位，Esc 取消选择或起身。</p><h3>今天吃什么</h3><p>去冰箱开门，选中食材并拿起。到厨房点炒锅或汤锅，选择下锅、点火，熟后装盘。也可以试试坐在工作椅上旋转，或去唱片角听一曲。</p><p>场景采用估算尺寸。单机刷新后重置，联机期间的变化由房主电脑临时保留。照片捏脸在浏览器内运行。</p><button id="quality" class="main">切换画质</button>')
+ $('quality').onclick=()=>{$('quality').textContent=quality()?'精细光影已打开':'已切换到流畅画质'}
+}

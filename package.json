@@ -1,0 +1,17 @@
+{
+  "name": "home3d",
+  "private": true,
+  "scripts": {
+    "scene": "blender -b -t 8 --factory-startup --python-exit-code 1 -P model/build.py",
+    "build": "node bundle.cjs",
+    "start": "node server.cjs --open",
+    "test": "node tests/home.cjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.12.0",
+    "esbuild": "^0.28.1",
+    "playwright-core": "^1.66.0",
+    "three": "^0.183.2",
+    "ws": "^8.23.2"
+  }
+}
