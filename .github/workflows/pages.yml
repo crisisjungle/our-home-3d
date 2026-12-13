@@ -29,10 +29,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ inputs.tag }}
         run: |
-          mkdir site
-          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern Our-Home-Play.zip --pattern living-room.png
+          mkdir -p site/video
+          gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern Our-Home-Play.zip --pattern living-room.png --pattern Our-Home-Web.mp4
           python3 -c "import zipfile; open('site/index.html','wb').write(zipfile.ZipFile('Our-Home-Play.zip').read('我们的家.html'))"
           mv living-room.png site/
+          mv Our-Home-Web.mp4 site/video/home.mp4
+          cp web/tour.html site/video/index.html
           node scripts/pages.cjs site "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -16,6 +16,12 @@ const meta = `<meta name="description" content="走进我们的 3D 小家，去�
 <meta name="referrer" content="no-referrer"> `
 const share = `<script>
 (() => {
+  const video = document.createElement('button')
+  video.title = '观看实拍视频'
+  video.setAttribute('aria-label', video.title)
+  video.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="M16 10 22 6V18L16 14Z"/></svg><span class="caption">实拍</span>'
+  video.addEventListener('click', () => window.open('./video/', '_blank', 'noopener,noreferrer'))
+  document.getElementById('dock').prepend(video)
   const btn = document.getElementById('invite')
   const setCaption = () => {
     const t = btn.querySelector('.caption')

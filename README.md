@@ -1,6 +1,6 @@
 # 我们的家
 
-[**点这里，回家看看**](https://crisisjungle.github.io/our-home-3d/)
+[**进入 3D 小家**](https://crisisjungle.github.io/our-home-3d/) · [**看实拍视频**](https://crisisjungle.github.io/our-home-3d/video/) · [下载原片](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home-Original.mp4)
 
 先去卧室找床尾的小黄鸭，把它搬到客厅的沙发上。也可以去电视柜放一张黑胶，坐在窗边听一会儿。
 
@@ -20,7 +20,7 @@
 
 ## 场景与源码
 
-用 Blender 和 Python 构建场景，Three.js 渲染，Rapier 处理刚体物理。房间比例根据一段室内视频估算，窗外、柜子内部与冰箱食材等做了补充设计。这里公开的是重建场景，原视频与私人照片未随项目发布。
+用 Blender 和 Python 构建场景，Three.js 渲染，Rapier 处理刚体物理。房间比例根据一段室内视频估算，窗外、柜子内部与冰箱食材等做了补充设计。点击网页里的摄像机按钮，可以打开约 41 秒的实拍视频，对照原景和模型。原片和浏览器播放版都收录在 Releases 中。原片已去掉微信标识和创建时间，画面和声音均未重新编码。
 
 - [下载 Blender 可编辑模型](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home.blend) · [GLB 模型](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home.glb) · [七张渲染图](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home-Previews.zip)
 - [完整玩法](先读我.md) · [物件清单](物件清单.csv) · [交互清单](交互清单.csv) · [开发说明](开发说明.md)
