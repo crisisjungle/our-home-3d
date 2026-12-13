@@ -13,7 +13,11 @@ const meta = `<meta name="description" content="走进我们的 3D 小家，去�
 <meta property="og:image" content="${new URL('living-room.png',url).href}">
 <meta property="og:url" content="${url.href}">
 <meta name="robots" content="noindex,nofollow">
-<meta name="referrer" content="no-referrer"> `
+<meta name="referrer" content="no-referrer">
+<style>
+@media(max-width:384px){#dock .caption{display:none}}
+@media(max-width:349px){#dock button{padding-inline:6px}}
+</style> `
 const share = `<script>
 (() => {
   const video = document.createElement('button')
