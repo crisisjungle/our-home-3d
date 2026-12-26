@@ -90,11 +90,12 @@ function joint(api,obj,key,poseAt,duration){
   return {toggle,tick};
 }
 
-function mirrorUnit(scene,cabinet,camera,self){
+function mirrorUnit(scene,cabinet,door,camera,self){
   const lamp=new THREE.PointLight(0xfff0dc,0,1.9,1.65);
-  lamp.position.copy(point(3.66,4.126,1.953));
+  lamp.position.copy(point(3.773,4.126,1.953));
   scene.add(lamp);
   let mirror,glow;
+  const at=new THREE.Vector3();
   cabinet?.traverse(o=>{
     if(o.material?.name==='glow'){
       o.material=o.material.clone();
@@ -106,7 +107,7 @@ function mirrorUnit(scene,cabinet,camera,self){
     if(!mirror)return;
     const v=camera?.position;
     const nearby=!v||(v.x>2.19 && v.x<4.48 && v.z< -3.99 && v.z> -5.988 && v.y<2.53
-      && v.distanceToSquared(mirror.position)<3.4225);
+      && v.distanceToSquared(mirror.getWorldPosition(at))<3.4225);
     mirror.visible=enabled&&nearby&&cabinet?.visible!==false;
   };
   const update=state=>{
@@ -114,9 +115,12 @@ function mirrorUnit(scene,cabinet,camera,self){
     lamp.intensity=lit ? .72 : 0;
     if(glow)glow.emissiveIntensity=lit?2.4:.03;
     if(!mirror&&state.bathMirror){
-      mirror=new Reflector(new THREE.PlaneGeometry(.916,.731),{
-        color:0x828486,textureWidth:512,textureHeight:416,clipBias:.003,multisample:0,
+      // The panel is only 2 mm behind the reflection. A positive clip bias
+      // admits the backing into the virtual camera at oblique or wider views.
+      mirror=new Reflector(new THREE.PlaneGeometry(.833,.754),{
+        color:0x828486,textureWidth:512,textureHeight:416,clipBias:0,multisample:0,
       });
+      mirror.camera.layers.enable(1);
       mirror.getRenderTarget().texture.type=THREE.UnsignedByteType;
       mirror.raycast=()=>{};
       // 第一人称只在镜像相机的这一次渲染中显示自己。
@@ -129,8 +133,8 @@ function mirrorUnit(scene,cabinet,camera,self){
         finally{me.visible=false;}
       };
       mirror.rotation.y=Math.PI;
-      mirror.position.copy(point(3.66,3.957,1.553));
-      scene.add(mirror);
+      mirror.position.copy(point(3.773,3.936,1.553)).sub(door.initial);
+      door.children[0].add(mirror);
     }
     enabled=!!state.bathMirror;
     cull();
@@ -226,7 +230,7 @@ function water(scene){
 export function setupBath(api){
   const find=name=>api.objects.find(o=>o?.userData.label===name);
   const audio=sounds(),simulate=water(api.scene);
-  const showMirror=mirrorUnit(api.scene,find('浴室镜柜'),api.camera,()=>api.self?.());
+  const showMirror=mirrorUnit(api.scene,find('浴室镜柜'),find('浴室镜门'),api.camera,()=>api.self?.());
   const door=joint(api,find('浴室移门'),'bathClosed',(t,p,q)=>{
     const v=p.clone();v.z+=.891*t;return [v,q];
   },.47);
@@ -266,6 +270,7 @@ export function setupBath(api){
       case '马桶盖':
         add(s.bathLid?'盖上马桶盖':'掀开马桶盖',()=>{lid.toggle();audio.flow('lid',true,432,.056,.13)});
         add('冲水',()=>{api.set({bathFlush:Date.now()});api.toast('正在冲水')});break;
+      case '浴室镜门':
       case '浴室镜柜':
         switcher('bathMirror','照镜子','关掉镜面反射');
         switcher('bathLamp','开镜前灯','关镜前灯');break;

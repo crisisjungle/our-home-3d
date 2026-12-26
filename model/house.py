@@ -12,6 +12,9 @@ def item(name,mass=0,kind="fixed"):
     obj=dict(name=name,room=area,mass=mass,kind=kind,parts=[],hit=[],auto=[])
     items.append(obj)
     return obj
+def grip(kind, **points):
+    # Export the actual handle, post or strap relative to the model's centre.
+    obj['grip']={'kind':kind, **points}
 def hit(pos,size,rot=zero):
     obj["hit"].append((pos,size,rot))
 def mesh(verts,faces,c,smooth=True):
@@ -125,3 +128,19 @@ def floor(name,xmin,xmax,ymin,ymax):
             color=rng.choice(['#d9aa81','#dfb088','#c79772','#d3a27a','#d6a67d','#e0b389','#cf9d73','#cb9970'])
             box((xmin+(i+.5)*width,(a+b)*.5,-.009),(width-.0007,b-a-.0005,.018),color+':wood')
             a=b
+
+def panel(name,owner,hinge=None,angle=0,slide=None,interlock=None,kind='fixed'):
+    """独立柜门。铰点和开合方向与柜体一起导出，网页不再重复测量。"""
+    data=item(name,kind=kind)
+    data['joint']=dict(owner=owner,hinge=hinge,angle=angle,slide=slide,interlock=interlock)
+
+def book(name,x,y,z,w,h,depth,color):
+    item(name,.32)
+    block='#faf0d8'
+    box((x,y,z+h/2),(depth-.008,w-.004,h-.008),block,.002)
+    for s in [-1,1]:
+        box((x,y+s*(w/2-.001),z+h/2),(depth,.002,h),color,.001)
+    box((x-depth/2,y,z+h/2),(.009,w,h),color,.004)
+    for t in [.11,.8,.85]:
+        box((x-depth/2-.005,y,z+t*h),(.001,w*.84,.003),'#e5c18a:metal')
+    box((x-depth/2-.005,y,z+h*.54),(.001,w*.38,h*.28),block)

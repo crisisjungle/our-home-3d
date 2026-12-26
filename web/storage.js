@@ -44,10 +44,25 @@ export function storage({objects,state,move,set,toast,held,release}){
     }
     return list
  }
+ // Search follows the moved shoe cabinet. Open the leaf covering the item
+ // and its paired leaf when the target spans their central seam.
+ function reveal(o){
+   if(!o.userData.kg||o===shoe)return
+   const local=o.position.clone().sub(shoe.position).applyQuaternion(shoe.quaternion.clone().invert()).add(shoe.initial)
+   if(local.x<.033||local.x>.482||local.y<1.637||local.y>2.49||local.z< -5.69||local.z> -3.959)return
+   const patch={}
+   for(const [leaf,d] of entries){
+     if(!leaf.name.startsWith('玄关顶柜门 ')||state[d.key]||Math.abs(leaf.initial.z-local.z)>.218+o.extent.z*.5)continue
+     move(leaf,...d.end(true))
+     patch[d.key]=true
+   }
+   if(Object.keys(patch).length)set(patch)
+   return shoe
+ }
  function restore(o){
    const patch={}
    for(const [m,d] of entries)if(m===o||d.root===o){patch[d.key]=false;if(d.root===o)move(m,m.initial,m.original)}
    if(Object.keys(patch).length)set(patch)
  }
- return {family,actions,restore}
+ return {family,actions,restore,reveal}
 }

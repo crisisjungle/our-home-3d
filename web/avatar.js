@@ -322,7 +322,10 @@ export function createAvatar(config=defaultAvatar){
   }
   for(const s of [-1,1]){
     const arm=group(chest,s*.185*b*w,.397,0), fore=group(arm,0,-.237,0)
-    rig.arms.push({s,arm,fore})
+    const hand=group(fore,0,-.252,0)
+    hand.name=s<0?'左手':'右手'
+    const relaxed=group(hand),closed=group(hand)
+    rig.arms.push({s,arm,fore,hand,relaxed,closed})
     bulb(arm,shirt,0,-.015,0,.073,.076,.069)
     tailor(arm,shirt,tee?[
       [-.175,.064,.065],[-.144,.068,.07],[-.079,.07,.07],[-.009,.072,.069],[.023,.059,.058]
@@ -340,9 +343,22 @@ export function createAvatar(config=defaultAvatar){
       tailor(fore,shirt,[[-.199,.046,.041],[-.178,.057,.058],[-.109,.062,.061],[-.042,.065,.063],[.016,.057,.057]],16,.0025)
       tailor(fore,hem,[[-.219,.045,.045],[-.181,.05,.049]],16)
     }
-    bulb(fore,skin,0,-.252,-.006,.042,.061,.04)
-    bulb(fore,skin,-s*.025,-.24,-.035,.023,.029,.02,12)
+    bulb(fore,skin,0,-.218,0,.033,.036,.032)
+    bulb(relaxed,skin,0,0,-.006,.04,.058,.038)
+    bulb(relaxed,skin,-s*.025,.012,-.035,.021,.028,.018,12)
+    // In a grip the wrist turns independently of the elbow. Fingertips curl
+    // around the near edge and the thumb opposes them on the other side.
+    bulb(closed,skin,.009*s,0,0,.029,.043,.034)
+    for(let i=0;i<4;i++){
+      const y=.0255-.0168*i,x=s*(-.044+.002*i)
+      const line=[[.022*s,y,-.004],[.006*s,y,-.026],[-.013*s,y,-.039],[x*.8,y,-.043],[x,y-.002,-.036]]
+      stitch(closed,skin,.0092,line,9)
+      bulb(closed,skin,...line[4],.0092,.0092,.0092,10)
+    }
+    stitch(closed,skin,.013,[[.01*s,.013,.022],[-.015*s,.025,.029],[-.039*s,.023,.02]],10)
+    bulb(closed,skin,-.039*s,.023,.02,.013,.013,.013,10)
     const thigh=group(body,s*.087*w,0,0), shin=group(thigh,0,-.351,0), foot=group(shin,0,-.349,0)
+    thigh.name=s<0?'左腿':'右腿'
     rig.legs.push({s,thigh,shin,foot})
     bulb(thigh,pants,0,-.022,0,.083*w,.093,.097)
     tailor(thigh,pants,[[-.363,.064,.066],[-.316,.071,.072],[-.278,.075,.078],[-.174,.079*w,.084],[-.086,.087*w,.094],[.014,.079*w,.091]],18,.0022)
@@ -362,17 +378,30 @@ export function createAvatar(config=defaultAvatar){
   return o
 }
 
-export function animateAvatar(o,pose='idle',seconds=0){
+// The resident's body stays available to both mirrors. Only the forearms
+// remain on the normal camera layer when looking out through their eyes.
+export function separateArms(o){
+  o.traverse(m=>{if(m.isMesh)m.layers.set(1)})
+  for(const {fore} of skeleton.get(o).arms)fore.traverse(m=>m.layers.set(0))
+}
+
+export function animateAvatar(o,pose='idle',seconds=0,grip=null){
   const r=skeleton.get(o)
   if(!r)return
   const {body,chest,head,c}=r
-  const run=pose==='run',walk=pose==='walk'||run,sit=pose==='sit',lie=pose==='lie',hold=pose==='carry'
+  const run=pose==='run',walk=pose==='walk'||run,sit=pose==='sit',lie=pose==='lie',hold=pose==='carry'||!!grip
+  const crouch=pose==='crouch'
+  const careful=!!(grip?.[0]&&grip?.[1])
   const t=seconds*(run?10.2:7.15), breathe=sin(seconds*2.2)
   const swing=walk?sin(t):0
-  body.position.set(0,lie?0:sit?.096:.795,0)
-  body.rotation.set(lie?PI/2:0,swing*.072,walk?.03*swing:0)
-  chest.rotation.set(lie?.035:sit?-.085:run?-.196:walk?-.046:.009*breathe,walk?-.17*swing:.012*breathe,0)
-  head.rotation.set(lie?-.083:sit?-.015:run?.125:walk?.035:.017*breathe,.062*sin(seconds*.97),.014*sin(seconds*1.43))
+  const squatAngle=1.394,ankle=-1.282
+  const squatHip=.094+.351*cos(squatAngle)+.349*cos(ankle)
+  body.position.set(0,lie?0:sit?.096:crouch?squatHip:.795,crouch?.218:0)
+  body.rotation.set(lie?PI/2:0,swing*(hold?.026:.072),walk?.03*swing:0)
+  const shift=grip?.[0]&&grip?.[1]?(grip[0][0]+grip[1][0])*.5:0
+  const twist=Number.isFinite(shift)&&Math.abs(shift)>.08?clamp(-shift*2.44,-.62,.62):0
+  chest.rotation.set(hold?-.035:lie?.035:crouch?-.475:sit?-.085:run?-.196:walk?-.046:.009*breathe,walk&&!hold?-.17*swing:twist+.012*breathe,0)
+  head.rotation.set(lie?-.083:crouch?.345:sit?-.015:run?.125:walk?.035:.017*breathe,.062*sin(seconds*.97)-twist,.014*sin(seconds*1.43))
   for(let i=0;i<2;i++){
     const blink=abs(((seconds+.4)%3.88)-.87)
     r.eyes[i].scale.y=(lie||c.expression==='wink'&&!i)?.065:clamp(blink/.088,.065,1)
@@ -381,11 +410,11 @@ export function animateAvatar(o,pose='idle',seconds=0){
   if(walk)body.updateMatrix()
   for(const {s,thigh,shin,foot} of r.legs){
     const cycle=s*swing, lift=walk?max(0,cos(t)*s):0
-    const a=sit?1.52:lie?.011:walk?(run?.87:.51)*cycle+.073+(run?.26:.083)*lift:.026
-    const k=sit?-1.416:lie?-.068:-.054-lift*(run?1.17:.718)
+    const a=crouch?squatAngle:sit?1.52:lie?.011:walk&&careful?(run?.371:.313)*cycle+.05+.071*lift:walk?(run?.87:.51)*cycle+.073+(run?.26:.083)*lift:.026
+    const k=crouch?ankle-squatAngle:sit?-1.416:lie?-.068:-.054-lift*(careful?.517:run?1.17:.718)
     thigh.rotation.set(a,0,s*(sit?.081:lie?.036:.013))
     shin.rotation.x=k
-    foot.rotation.set(lie?-.31:-(a+k)*.72-lift*(run?.46:.25),-s*.071,0)
+    foot.rotation.set(crouch?-ankle:lie?-.31:-(a+k)*.72-lift*(run?.46:.25),-s*.071,0)
     if(walk){
       thigh.updateMatrix();shin.updateMatrix();foot.updateMatrix()
       const m=r.toSole.copy(body.matrix).multiply(thigh.matrix).multiply(shin.matrix).multiply(foot.matrix).elements
@@ -393,12 +422,31 @@ export function animateAvatar(o,pose='idle',seconds=0){
       floorY=min(floorY,m[13]-.094*m[5]-.05*m[9]-Math.hypot(.061*m[1],.113*m[9]))
     }
   }
-  if(walk)body.position.y-=floorY-(run?.128*Math.pow(swing,4):0)
-  for(const {s,arm,fore} of r.arms){
+  if(walk)body.position.y-=floorY-(run&&!careful?.128*Math.pow(swing,4):0)
+  if(grip){body.updateMatrix();chest.updateMatrix()}
+  for(const {s,arm,fore,hand:palm,relaxed,closed} of r.arms){
+    const hand=grip?.[s<0?0:1]
+    if(Array.isArray(hand)&&hand.length===3&&hand.every(Number.isFinite)){
+      relaxed.visible=false;closed.visible=true
+      // Two-link reach in chest space. The elbow bends down and away from the torso.
+      const wrist=vector(...hand).applyMatrix4(body.matrix.clone().multiply(chest.matrix).invert()).sub(arm.position)
+      const d=clamp(wrist.length(),.055,.487),axis=wrist.normalize()
+      const along=(.237**2-.252**2+d*d)/(2*d),bend=vector(.48*s,-1,.08)
+      bend.addScaledVector(axis,-axis.dot(bend)).normalize()
+      const elbow=axis.clone().multiplyScalar(along).addScaledVector(bend,sqrt(max(0,.237**2-along**2)))
+      const foreDir=axis.multiplyScalar(d).sub(elbow).normalize()
+      arm.quaternion.setFromUnitVectors(vector(0,-1,0),elbow.normalize())
+      fore.quaternion.setFromUnitVectors(vector(0,-1,0),foreDir.applyQuaternion(arm.quaternion.clone().invert()))
+      palm.quaternion.copy(body.quaternion).multiply(chest.quaternion).multiply(arm.quaternion).multiply(fore.quaternion).invert()
+      if(twist)palm.rotateY(twist)
+      continue
+    }
+    relaxed.visible=true;closed.visible=false;palm.quaternion.identity()
+    const holding=hold&&!grip
     const idle=.127+.05*(c.build-1)
-    const a=hold?1.304:sit?.29:lie?.02:walk?-.12-s*swing*(run?.76:.49):-.094+.023*breathe
-    arm.rotation.set(a,hold?s*.102-.183:0,s*(sit?.058:lie?.147:hold?.088:idle))
-    fore.rotation.set(hold?.443:sit?.876:lie?.049:run?1.089:walk?.348:.176,0,sit?-s*.338:hold?-s*.244:-s*.057)
+    const a=holding?1.304:crouch?1.01:sit?.29:lie?.02:walk?-.12-s*swing*(run?.76:.49):-.094+.023*breathe
+    arm.rotation.set(a,holding?s*.102-.183:0,s*(sit?.058:lie?.147:holding?.088:idle))
+    fore.rotation.set(holding?.443:crouch?.551:sit?.876:lie?.049:run?1.089:walk?.348:.176,0,sit?-s*.338:holding?-s*.244:-s*.057)
   }
 }
 

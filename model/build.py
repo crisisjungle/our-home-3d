@@ -55,7 +55,7 @@ def linear(c):
 mats={}
 def mat(style):
     if style in mats:return mats[style]
-    rough,met,alpha={'metal':(.26,.82,1),'gloss':(.21,.06,1),'fabric':(.92,0,1),'wood':(.37,.02,1),'glass':(.13,.05,.16),'mirror':(.065,.95,1),'screen':(.19,.15,1),'tile':(.31,.03,1)}.get(style,(.62,0,1))
+    rough,met,alpha={'metal':(.26,.82,1),'gloss':(.21,.06,1),'fabric':(.92,0,1),'wood':(.37,.02,1),'glass':(.13,.05,.16),'frost':(.59,.04,.62),'mirror':(.065,.95,1),'screen':(.19,.15,1),'tile':(.31,.03,1)}.get(style,(.62,0,1))
     m=bpy.data.materials.new(style);m.use_nodes=True
     nt=m.node_tree;nodes=nt.nodes;link=nt.links.new
     bs=nodes.get('Principled BSDF');bs.inputs["Roughness"].default_value=rough;bs.inputs["Metallic"].default_value=met
@@ -78,6 +78,7 @@ def mat(style):
     if style in ('glow','screen','city'):
         link(color,bs.inputs['Emission Color']);bs.inputs['Emission Strength'].default_value={'glow':3.0,'screen':.5,'city':.8}[style]
     if style=='fabric':bs.inputs['Sheen Weight'].default_value=.09
+    if style=='frost':bs.inputs['Alpha'].default_value=.62
     if style=='glass':bs.inputs['Alpha'].default_value=.12;m.diffuse_color=(.75,.9,1,.12)
     gl=dict(name=style,pbrMetallicRoughness=dict(roughnessFactor=rough,metallicFactor=met,baseColorFactor=[1,1,1,alpha]),doubleSided=True)
     if alpha<1:gl['alphaMode']='BLEND'
@@ -148,6 +149,10 @@ def one(obj):
         q=Euler(rot,'XYZ').to_quaternion()
         shapes.append([up(np.array(p)-center).tolist(),np.abs(up(size)).tolist(),[q.x,q.z,-q.y,q.w]])
     props=dict(id=len(doc['nodes']),label=name,zone=obj['room'],kg=obj['mass'],role=obj['kind'],shapes=shapes)
+    if 'outline' in obj:props['outline']=obj['outline']
+    if 'joint' in obj:props['joint']=obj['joint']
+    if 'grip' in obj:
+        props['grip']={k:v if k=='kind' else up(np.array(v)-center).tolist() for k,v in obj['grip'].items()}
     doc['scenes'][0]['nodes'].append(len(doc['nodes']))
     doc['nodes'].append(dict(name=name,translation=up(center).tolist(),extras=props,mesh=len(doc['meshes'])))
     doc['meshes'].append(dict(name=name,primitives=prim))

@@ -1,6 +1,7 @@
 import * as T from 'three'
 import R from '@dimforge/rapier3d-compat'
-import {p,Y} from './studio.js'
+import {Y} from './studio.js'
+import {carryPose,simplePose,suspension} from './grasp.js'
 const V=T.Vector3,Q=T.Quaternion,clamp=T.MathUtils.clamp
 const zero=new V()
 export async function makeWorld(objects,send,shadow){
@@ -15,14 +16,20 @@ export async function makeWorld(objects,send,shadow){
    const b=world.createRigidBody(R.RigidBodyDesc.fixed().setTranslation(...o.position.toArray()).setLinearDamping(.27).setAngularDamping(1.38))
    o.body=b;b.userData=o
    bodies.push(o)
-   for(const [pos,sz,rot] of d.shapes){
+   colliders(o,d.shapes)
+ }
+ function colliders(o,shapes){
+   const d=o.userData,b=o.body
+   while(b.numColliders())world.removeCollider(b.collider(0),false)
+   for(const [pos,sz,rot] of shapes){
       const [x,y,z]=sz.map(v=>Math.max(.0027,v*.5))
       let c=R.ColliderDesc.cuboid(x,y,z)
       if(/^(橙子|番茄|鸡蛋 |薰衣草圆枕)/.test(o.name))c=R.ColliderDesc.ball(Math.min(x,y,z))
-      if(d.kg)c.setMass(Math.max(.02,d.kg)/d.shapes.length)
+      if(d.kg)c.setMass(Math.max(.02,d.kg)/shapes.length)
       c.setTranslation(...pos).setRotation(new Q(...rot)).setFriction(.72).setRestitution(d.kg<1?.31:.1)
       world.createCollider(c,b)
    }
+   dirty=true
  }
  world.step()
  const sync=(o)=>send({['o'+o.userData.id]:[...o.position.toArray(),...o.quaternion.toArray()].map(x=>Math.round(x*100000)/100000)})
@@ -42,30 +49,67 @@ export async function makeWorld(objects,send,shadow){
    if(!remote)sync(o)
  }
  function movable(o){return !!o?.userData.kg&&o.body}
+ // Infer support from contact in the support's local frame. A cup set on a
+ // moved box stays with it, without a permanent parent or a network-only ID.
+ function supportedBy(o){
+   if(!o?.userData.kg||o.draped||/地毯|地垫|帘|被|毯|纸篓|垃圾桶/.test(o.name))return []
+   const ext=o.extent,inv=o.quaternion.clone().invert()
+   if(Math.min(ext.x,ext.z)<.092||Y.clone().applyQuaternion(inv).y<.995)return []
+   const top=o.position.y+ext.y/2
+   return objects.filter(k=>{
+     if(k===o||!k.visible||!k.userData.kg||k.userData.kg>2.6||k.position.y<top||active.has(k))return false
+     if(Math.abs(k.position.y-k.extent.y/2-top)>.005)return false
+     const at=k.position.clone().sub(o.position).applyQuaternion(inv)
+     return Math.abs(at.x)<ext.x*.49&&Math.abs(at.z)<ext.z*.49
+   })
+ }
  function grasp(o,other,yaw){
    if(!movable(o))return false
    if(carried)release()
-   const all=[...new Set([o,...other.filter(movable)])]
-   carried={o,depth:clamp(.61+o.extent.length()*.51,.68,1.9),yaw,
+   const all=[...new Set([o,...other.filter(k=>k.body)])]
+   carried={o,depth:0,yaw,grasp:suspension(o),spin:0,
      unsent:true,pieces:all.map(m=>{
        stop(m);m.body.setEnabled(false)
-       return {m,rel:m.position.clone().sub(o.position),rot:m.quaternion.clone()}
+       return {m,rel:m.position.clone().sub(o.position),rot:m.draped?new Q():m.quaternion.clone()}
      })}
    return true
  }
- function rotate(a){if(carried)carried.yaw-=a}
- function offset(d){if(carried)carried.depth=clamp(carried.depth+d,.38,3.4)}
- function follow(head,dir,yaw,time){
+ function rotate(a){
+   if(!carried)return
+   if(carried.grasp)carried.spin+=a
+   else carried.yaw-=a
+ }
+ function sweep(){
+   if(carried?.grasp?.kind!=='pole')return
+   carried.sweepStart=performance.now()*.001
+   return carried.grasp.low.clone().applyQuaternion(carried.o.quaternion).add(carried.o.position)
+ }
+ function offset(d){if(carried)carried.depth=clamp(carried.depth+d,-.055,.045)}
+ function halfSize(o,q){
+   const v=o.extent.clone().multiplyScalar(.5)
+   const e=new T.Matrix4().makeRotationFromQuaternion(q).elements
+   return new V(...[0,1,2].map(i=>Math.abs(e[i])*v.x+Math.abs(e[i+4])*v.y+Math.abs(e[i+8])*v.z))
+ }
+ function follow(head,yaw,time,scale){
    if(!carried)return
    const {o,pieces,depth}=carried
-   const r=new Q().setFromAxisAngle(Y,yaw-carried.yaw)
-   const aim=head.clone().addScaledVector(dir,depth)
-   aim.add(new V(.17,-.18,0).applyAxisAngle(Y,yaw))
-   aim.y=clamp(aim.y,o.extent.y*.5+.024,2.54-o.extent.y*.47)
-   // 防止手中物穿越建筑轮廓，门洞仍能搬运。
-   const delta=aim.clone().sub(head),length=delta.length()
-   const wall=world.castRay(new R.Ray(head,delta.normalize()),length,true,undefined,undefined,undefined,undefined,c=>c.parent()?.userData?.userData.role==='wall')
-   if(wall)aim.copy(head).addScaledVector(delta,Math.max(.19,wall.toi-.45*Math.min(o.extent.x,o.extent.z)-.04))
+   let r=new Q().setFromAxisAngle(Y,yaw-carried.yaw)
+   let pose
+   if(carried.grasp){
+     pose=carryPose(carried,yaw,scale,time)
+     r=pose.q.multiply(pieces[0].rot.clone().invert())
+   }else{
+     const local=new Q().setFromAxisAngle(Y,-carried.yaw)
+     let back=0
+     for(const {m,rel,rot} of pieces){
+       back=Math.max(back,rel.clone().applyQuaternion(local).z+halfSize(m,local.clone().multiply(rot)).z)
+     }
+     const size=halfSize(o,local.clone().multiply(pieces[0].rot))
+     pose=simplePose(o,size,back,depth,scale)
+   }
+   const aim=pose.aim.applyAxisAngle(Y,yaw)
+   aim.x+=head.x;aim.z+=head.z
+   carried.grip=pose.grip
    const net=time>sendAt
    for(const {m,rel,rot} of pieces){
       const pt=rel.clone().applyQuaternion(r).add(aim)
@@ -93,19 +137,40 @@ export async function makeWorld(objects,send,shadow){
    const v=dir?dir.clone().multiplyScalar(8.65/(1+.175*Math.sqrt(o.userData.kg))).add(new V(0,1.58,0)):zero
    for(const {m} of pieces)wake(m,v,dir?new V(3,4,-2):zero)
  }
+ function restingRotation(m){
+   return carried?.o===m&&carried.dropQ?carried.dropQ:m.quaternion
+ }
+ function canPlace(point){
+   if(!carried||Math.hypot(point.x-carried.o.position.x,point.z-carried.o.position.z)>2.3)return false
+   const shift=placementShift(point)
+   for(const {m} of carried.pieces){
+     const half=(m.restExtent||m.extent).clone().multiplyScalar(.475)
+     const q=restingRotation(m)
+     const at=m.position.clone().add(shift)
+     at.y+=.004
+     const shape=new R.Cuboid(...half.toArray())
+     if(world.intersectionWithShape(at,q,shape,undefined,undefined,undefined,undefined,c=>{
+       const other=c.parent()?.userData
+       return other?.visible&&!carried.pieces.some(k=>k.m===other)
+     }))return false
+   }
+   return true
+ }
+ function placementShift(point){
+   const bottom=Math.min(...carried.pieces.map(({m})=>
+     m.position.y-(m.restExtent?m.restExtent.y/2:halfSize(m,restingRotation(m)).y)))
+   const shift=point.clone().sub(carried.o.position)
+   if(carried.grasp?.kind==='pole'){
+     const base=carried.grasp.low.clone().applyQuaternion(restingRotation(carried.o))
+     shift.x-=base.x;shift.z-=base.z
+   }
+   shift.y=point.y-bottom+.001
+   return shift
+ }
  function place(point){
     if(!carried)return
-    const base=carried.o
-    const low=Math.min(...carried.pieces.map(({m})=>{
-       const ext=m.extent.clone().multiplyScalar(.5)
-       let y=Infinity
-       for(const x of [-1,1])for(const h of [-1,1])for(const z of [-1,1]){
-          const corner=new V(x*ext.x,h*ext.y,z*ext.z).applyQuaternion(m.quaternion)
-          y=Math.min(y,m.position.y+corner.y)
-       }
-       return y
-    }))
-    const shift=point.clone().sub(base.position);shift.y=point.y-low+.001
+    const shift=placementShift(point)
+    if(carried.dropQ)carried.o.quaternion.copy(carried.dropQ)
     const all=carried.pieces;carried=null
     for(const {m} of all){m.body.setEnabled(true);move(m,m.position.clone().add(shift),m.quaternion)}
  }
@@ -148,16 +213,34 @@ export async function makeWorld(objects,send,shadow){
  }
  // Capsule query against the same furniture and wall colliders.
  const capsule=new R.Capsule(.47,.134),upright=new Q()
- function walk(pos,dx,dz){
-   const pt=new V(pos.x,.927,pos.z)
-   const blocked=(x,z)=>{
-      pt.x=x;pt.z=z
-      return x<.13||z>4.94||x>5.31||z< -5.87||!!world.intersectionWithShape(pt,upright,capsule,undefined,undefined,undefined,undefined,c=>{
+ const walkPoint=new V(0,.927,0)
+ function canStand(x,z){
+   const pt=walkPoint.set(x,.927,z)
+   return x>=.13&&z<=4.94&&x<=5.31&&z>=-5.87&&!world.intersectionWithShape(pt,upright,capsule,undefined,undefined,undefined,undefined,c=>{
          const o=c.parent()?.userData
          if(!o||o.userData.role==='decor'||(o.userData.kg>0&&o.userData.kg<2.7&&!/纱门/.test(o.name)))return false
          if(/玻璃门|帘轨/.test(o.name)&&!o.userData.kg&&o.userData.role!=='wall')return false
          return true
       })
+ }
+ function walk(pos,dx,dz){
+   const load=carried?.o
+   const margin=load?.extent.clone().multiplyScalar(.456)
+   const box=load?new R.Cuboid(...margin.toArray()):null
+   const blocked=(x,z)=>{
+      if(load){
+        const at=load.position.clone().add(new V(x-pos.x,0,z-pos.z))
+        const hit=world.intersectionWithShape(at,load.quaternion,box,undefined,undefined,undefined,undefined,c=>{
+          const obstacle=c.parent()?.userData
+          return obstacle?.userData.role==='wall'&&obstacle.visible&&!carried.pieces.some(k=>k.m===obstacle)
+        })
+        if(hit){
+          const contact=hit.contactShape(box,load.position,load.quaternion,0)
+          // A turn close to the wall must not prevent backing out.
+          if(!contact||hit.contactShape(box,at,load.quaternion,0)?.distance<contact.distance-1e-5)return true
+        }
+      }
+      return !canStand(x,z)
    }
    if(blocked(pos.x,pos.z)){
      // 从外部同步移动来的家具或切换站点进入狭小缝隙时，解除重叠。
@@ -170,6 +253,6 @@ export async function makeWorld(objects,send,shadow){
    if(!blocked(pos.x+dx,pos.z))pos.x+=dx
    if(!blocked(pos.x,pos.z+dz))pos.z+=dz
  }
- return {move,grasp,place,release,rotate,offset,walk,tick,follow,remote,held:()=>carried?.o,carrying:o=>carried?.pieces.some(k=>k.m===o),world,
+ return {move,grasp,sweep,place,canPlace,restingRotation,supportedBy,colliders,grip:()=>carried?.grip,release,rotate,offset,walk,canStand,tick,follow,remote,held:()=>carried?.o,carrying:o=>carried?.pieces.some(k=>k.m===o),world,
  reset(){release(null,true);for(const o of bodies)move(o,o.initial,o.original,true);world.step()}}
 }

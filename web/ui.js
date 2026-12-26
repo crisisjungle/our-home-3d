@@ -42,8 +42,10 @@ export const rooms=[
  ['生活阳台',1.369,-3.93,.65,-4.8,.977],
  ['玄关',1.538,3.435,1.12,5.635,1.116],
  ['卫生间',2.289,4.537,3.911,4.903,1.19],
- ['冰箱',1.526,.477,.327,.343,1.112],
- ['唱片角',3.428,1.139,3.734,.219,.743]
+ ['冰箱',1.847,.245,.483,.313,1.031],
+ ['唱片角',3.554,-3.565,4.477,-3.795,.609],
+ ['阳台衣柜',4.02,-3.527,2.42,-4.117,1.321],
+ ['洗衣机',1.485,-4.254,.687,-4.46,.535]
 ]
 export function showRooms(go){
  const s=dialog('去哪里？','<div class="grid"></div>')
@@ -56,7 +58,7 @@ export function showList(objects,find,reset){
  const s=dialog('家里的物件','<input id="search" placeholder="搜索房间或物品，比如小黄鸭" autocomplete="off"><div id="found"></div>')
  const input=$('search')
  function search(){
-   const found=objects.filter(o=>o.visible&&o.position.y>-.15&&!['decor','outside','wall','floor'].includes(o.userData.role)&&(o.name+o.userData.zone).includes(input.value.trim()))
+   const found=objects.filter(o=>o.visible&&o.position.y>-.15&&(!['decor','outside','wall','floor'].includes(o.userData.role)||/移门|纱门|玻璃门|灯|开关|入户门|晾衣横杆/.test(o.name))&&(o.name+o.userData.zone).includes(input.value.trim()))
    $('found').replaceChildren()
    for(const o of found){
       const line=document.createElement('div');line.className='line'
@@ -84,6 +86,6 @@ export function invitation(url,count,name,rename){
  }
 }
 export function help(quality){
- dialog('在家怎么玩','<h3>走走看看</h3><p>拖动画面转头，WASD 或方向键行走，按住 Shift 快跑。手机用左下摇杆。V 切换人称，M 选房间，B 找物件。滚轮调节远近。</p><h3>动手试试</h3><p>单击物品选中，双击或 E 使用。选「细看」可旋转查看模型。F 拿起或松手。点击地面或桌面再选「摆在这里」可精准放置。Q 旋转，滚轮调节手臂距离，右键或空格抛出。按 R 让选中物归位，Esc 取消选择或起身。</p><h3>今天吃什么</h3><p>去冰箱开门，选中食材并拿起。到厨房点炒锅或汤锅，选择下锅、点火，熟后装盘。也可以试试坐在工作椅上旋转，或去唱片角听一曲。</p><p>场景采用估算尺寸。单机刷新后重置，联机期间的变化由房主电脑临时保留。照片捏脸在浏览器内运行。</p><button id="quality" class="main">切换画质</button>')
+ dialog('在家怎么玩','<h3>走走看看</h3><p>移动鼠标转头，L 锁定或释放鼠标，按住 Alt 或单击选中后暂停转头，Esc 取消选择，手机拖动画面，WASD 或方向键行走，按住 Shift 快跑。空手按 C 蹲下看低柜，再按 C 或走动站起。手机用左下摇杆。V 切换人称，M 选房间，B 找物件，选柜内用品时会打开相应的柜门。N 切换昼夜。滚轮调节远近。</p><h3>动手试试</h3><p>单击物品选中，双击或 E 使用。选「细看」可旋转查看模型。准星对准物件按空格拿起，再对准空位按空格放下。绿色圈是落点，橙色圈表示需要靠近或换个位置。洗衣机开门后，空格可放入手中衣物或取出一件。拿着衣服对准阳台晾衣架按空格就能挂好。F 也可以拿放。点击地面或桌面再选「摆在这里」可精准放置。Q 旋转，滚轮调节手臂距离，右键抛出。按 R 让选中物归位，Esc 取消选择或起身。</p><h3>整理和收纳</h3><p>选中床铺叠被，或打开阳台衣柜叠衣、试穿。点衣筐或飘窗提篮选「翻找」，可以拿出单件，对准原来的筐按空格放回。拿着收纳匣选柜门可放进柜子。浴室镜门可以打开，里面能拿洗漱用品。去生活阳台开洗衣机门，拿衣服放入，关门开始洗衣，26 秒后开门取出。点灯具单独开关，客厅吊灯还可以控制全屋。</p><h3>今天吃什么</h3><p>去冰箱开门，选中食材并拿起。对准开着的冰箱按空格，可以把食材放回原位。鸡蛋可以单拿，也能连托一起搬。到厨房点炒锅或汤锅，选择下锅、点火，熟后装盘。对准冰箱上方的微波炉门按 E 开关，空格取放早餐小碟或盛好饭菜的碗盘，关门后选「开始加热」。加热约 10 秒。手机可以模拟点餐，约 5 秒后去玄关取餐。还可以去飘窗种香草、用扫把打扫、去卧室阳台听黑胶。</p><p>场景采用估算尺寸。单机刷新后重置，联机期间的变化由房主电脑临时保留。照片捏脸在浏览器内运行。</p><button id="quality" class="main">切换画质</button>')
  $('quality').onclick=()=>{$('quality').textContent=quality()?'精细光影已打开':'已切换到流畅画质'}
 }

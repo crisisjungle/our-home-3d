@@ -14,6 +14,17 @@ ring(pos,r,wire,c,rot=(0,0,0),n=28) # 水平圆环
 mesh(verts,faces,c,smooth=True) # 世界坐标，面三角或四边形，逆时针法向朝外
 hit(pos,size,rot=(0,0,0)) # 手动盒碰撞体，可多次调用，提供后替代自动碰撞。对桌子、柜子等空隙有物体的建议用，别的默认每item一个包围盒，墙地等kind="wall"/"floor"/"fixed"默认每box独立碰撞。
 floor(name,xmin,xmax,ymin,ymax) # 新物体木纹地板
+panel(name,owner,hinge=None,angle=0,slide=None,interlock=None,kind='fixed') # 新建一扇独立的门、盖或抽屉
 ```
 
 颜色 c 用 '#rrggbb' 或 '#rrggbb:metal'，材质后缀任选 :metal :fabric :glass(低透明玻璃) :wood :glow(灯) :gloss :mirror :screen :tile，默认普通哑光。墙面 #e1d4c9，线脚 #faf6ef。
+
+
+## 活动部件与握持点
+
+`panel` 的 `owner` 填柜体名，`hinge` 是建模坐标系内的铰点，`angle` 用弧度，`slide` 是平移向量。指定 `interlock` 后，打开该扇门会先关闭对应门扇。默认绕竖轴转动，水平翻盖可以设置 `items[-1]['joint']['axis']`。生成的关节由 `web/fixtures.js` 读取。
+
+`grip` 作用于当前物件。握持点使用与网格一致的世界坐标，导出时自动转换成相对物件中心的网页坐标。
+
+- `grip('pole', low=底端, high=杆顶)` 用在扫把、拖把和直杆灯上。折臂灯额外传入 `shade=灯罩中心`，让灯臂朝外。
+- `grip('sling', hook=提带最高点, left=左连接点, right=右连接点, front=正面参考点, base=包底)` 用在挂包上。提带材质后缀用 `:strap`，放下时网页会替换为垂落的带子。

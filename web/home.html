@@ -2,7 +2,7 @@
 <style>
 :root{font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",system-ui,sans-serif;color:#27332f;--pine:#17685a;--sun:#ffeaba;--glass:rgba(254,253,248,.93);--ink:rgba(25,34,31,.8);--fade:0 4px 24px #2f221d20;--gap:clamp(12px,2.4vw,32px)}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overscroll-behavior:none;overflow:hidden}body{background:#e9ded1}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:transparent;border-radius:12px;transition:background .17s,transform .15s;white-space:nowrap;padding:10px 13px;font-weight:550}button:hover{background:#897d681c}button:active{transform:scale(.96)}button:focus-visible{outline:2px solid #71ad9d}svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-[hidden]{display:none!important}#view{display:block;position:fixed;inset:0;touch-action:none;width:100%;height:100%;cursor:grab}#view:active{cursor:grabbing}#bar,#dock,#tools,#actions,#tip,#stick,#dot,#note{position:fixed;z-index:3;user-select:none;-webkit-user-select:none}
+[hidden]{display:none!important}#view{display:block;position:fixed;inset:0;touch-action:none;width:100%;height:100%;cursor:crosshair}#view:active{cursor:grabbing}#bar,#dock,#tools,#actions,#tip,#stick,#dot,#note{position:fixed;z-index:3;user-select:none;-webkit-user-select:none}
 #bar,#tools,#dock{display:flex;align-items:center;gap:4px;background:var(--glass);border:1px solid #ffffff9e;backdrop-filter:blur(16px);border-radius:19px;padding:5px;box-shadow:var(--fade)}
 #bar{left:var(--gap);top:var(--gap);height:55px}#logo{background:var(--pine);border-radius:13px;color:#fff9e4;width:40px;height:40px;display:grid;place-items:center;margin:2px}#logo svg{width:25px;height:25px}#bar strong{font-size:17px;letter-spacing:.04em;font-weight:650;padding:0 12px 0 5px}#bar i,#tools i{width:1px;height:20px;background:#38473426}#place{font-weight:500;color:#535951}#place svg:last-child{width:15px}
 #tools{right:var(--gap);top:var(--gap);height:55px}#invite{background:var(--pine);color:#fff;padding:10px 16px}#invite:hover,.main:hover{background:#11584b}#dock{right:var(--gap);bottom:var(--gap);gap:0;padding:4px}#dock button{padding:11px}
@@ -19,12 +19,20 @@
 @media(pointer:coarse){#tip{display:none}#stick{display:block}#actions{bottom:146px}#act kbd{display:none}}
 @media(max-width:550px){#bar strong,#bar i,#tools i,#tools .caption,#tip{display:none}#tools,#bar{height:49px;padding:4px;gap:0}#logo{width:34px;height:34px}#tools button{padding:9px}#place{gap:4px}#dock button{padding:9px}#place svg:first-child{display:none}}
 @media(max-height:520px){#actions{bottom:12px}#tip{display:none}#act{max-width:57vw}#dock{flex-direction:column}}
+#target{position:fixed;z-index:2;left:50%;top:calc(50% + 16px);transform:translateX(-50%);pointer-events:none;color:white;background:#17342bbb;font-size:13px;padding:5px 11px;border-radius:14px;white-space:nowrap}
+@media(pointer:coarse){#target{display:none}}
+#modal .basket-item{display:flex;align-items:center;gap:13px;width:100%;padding:6px 8px;min-height:54px;border-radius:12px;background:transparent;text-align:left}
+#modal .basket-item canvas{width:44px;height:44px;border-radius:10px;flex-shrink:0}
+#modal .basket-item span{flex:1;white-space:normal}
+#modal .basket-item b{font-size:13px;background:#e2ede4;color:#275a48;border-radius:14px;padding:5px 11px;font-weight:500}
+#modal .basket-item:hover,#modal .basket-item:focus-visible{background:#eef1e8}
+#modal .basket-item:hover b,#modal .basket-item:focus-visible b{background:var(--pine);color:white}
 </style></head><body>
 <canvas id="view"></canvas>
 <div id="bar"><div id="logo"></div><strong>我们的家</strong><i></i><button id="place" title="前往房间 · M"></button></div>
 <nav id="tools"><button id="person" title="切换第一、第三人称 · V"></button><i></i><button id="dress" title="形象与 AI 捏脸"></button><button id="invite"></button></nav>
-<div id="dot"></div><div id="note" hidden></div><div id="actions" hidden><div id="actionname"></div><div id="act"></div></div>
-<div id="tip"><span><kbd>WASD</kbd> 移动</span><span>拖动看四周</span><span>点击选物</span><span><kbd>E</kbd> 互动</span><span><kbd>F</kbd> 拿取</span></div>
+<div id="dot"></div><div id="target" hidden></div><div id="note" hidden></div><div id="actions" hidden><div id="actionname"></div><div id="act"></div></div>
+<div id="tip"><span><kbd>WASD</kbd> 移动</span><span>移动鼠标转头</span><span><kbd>L</kbd> 锁定鼠标</span><span><kbd>E</kbd> 互动</span><span><kbd>空格</kbd> 拿放</span></div>
 <div id="stick"><b></b></div>
 <div id="dock"><button id="sound" title="声音"></button><button id="things" title="物件清单 · B"></button><button id="reset" title="还原布置"></button><button id="help" title="怎么玩 · H"></button></div>
 <dialog id="modal"><header><h2></h2><button id="close" aria-label="关闭">✕</button></header><section></section></dialog>

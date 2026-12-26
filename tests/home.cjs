@@ -35,13 +35,18 @@ async function run(){
     action('床头柜 · 上抽屉','拉开')
     action('吊柜门 3','打开')
     action('电视遥控器','开启')
+    action('客厅 · 六臂卷草铜吊灯','切换夜晚')
+    action('电视边柜抽屉 1','拉开')
+    action('团起的奶茶色棉被','叠好被子')
     action('冰箱冷藏门','开冰箱')
     action('番茄 1','拿起')
     home.go(4)
     action('木柄深炒锅','放入')
     action('木柄深炒锅','点火')
   })
-  await b.waitForFunction(()=>home.api.state.fridgeOpen&&home.api.state.tv&&home.api.state.wok?.foods?.length===1)
+  await b.waitForFunction(()=>home.api.state.fridgeOpen&&home.api.state.tv&&home.api.state.wok?.foods?.length===1&&home.api.state.night&&
+    home.api.objects.find(o=>o.name==='团起的奶茶色棉被').extent.y<.15&&
+    home.api.objects.find(o=>o.name==='电视柜 · 充电线收纳盘').position.z<-.5)
   await a.evaluate(()=>{
     home.go(2);home.select(home.api.objects.find(o=>o.name.includes('小黄鸭')))
     home.run(home.actions.find(a=>a.label==='拿起'));home.go(0)

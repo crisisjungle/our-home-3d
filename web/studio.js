@@ -21,13 +21,37 @@ export async function readHome(scene){
       m.receiveShadow=d.role!=='outside'
       if(!['outside','decor'].includes(d.role))rayTargets.push(m)
    })
+   if(o.name==='双门冰箱')mesh.traverse(m=>{
+      if(m.material?.name!=='glass')return
+      m.material=m.material.clone()
+      Object.assign(m.material,{opacity:.48,transparent:true,roughness:.33,depthWrite:false,forceSinglePass:true})
+   })
+   if(/玻璃水杯|透明水杯/.test(o.name))mesh.traverse(m=>{
+      if(m.material?.name!=='glass')return
+      m.material=m.material.clone()
+      Object.assign(m.material,{opacity:.33,roughness:.16,transparent:true,depthWrite:false,forceSinglePass:true})
+   })
    o.extent=new T.Box3().setFromObject(o).getSize(new T.Vector3())
  }
  for(const m of mats){
    const style=m.name
    if(style==='glass'){m.depthWrite=false;m.opacity=.118;m.forceSinglePass=true}
    if(style==='metal'||style==='mirror'){m.metalness=style==='mirror'?.34:.49;m.roughness=.32}
-   if(style==='city'){m.emissive.setRGB(.43,.55,.64)}
+   if(style==='city'){
+     m.emissive.setRGB(.43,.55,.64)
+     m.onBeforeCompile=shader=>{
+       shader.vertexShader='varying vec3 facade;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n facade=(modelMatrix*vec4(position,1.)).xyz;')
+       shader.fragmentShader='varying vec3 facade;\n'+shader.fragmentShader.replace('#include <emissivemap_fragment>',`
+       #include <emissivemap_fragment>
+       if(emissive.b<.08){
+         vec2 q=vec2(facade.x+facade.z,facade.y+.537)/vec2(1.05,1.18);
+         vec2 pane=abs(fract(q)-.5);
+         float lit=fract(sin(dot(floor(q),vec2(5.689,2.257)))*1243.01);
+         if(pane.x<.142&&pane.y<.173&&lit>.79)
+            totalEmissiveRadiance=vec3(.52,.412,.271)*lit;
+       }`)
+     }
+   }
    if(style==='screen')m.emissive.setRGB(.01,.015,.027)
    if(style==='wood'||style==='fabric'||style==='tile'){
      m.customProgramCacheKey=()=>style
@@ -60,7 +84,7 @@ export function studio(canvas){
  key.castShadow=true;key.shadow.mapSize.set(2048,2048)
  Object.assign(key.shadow.camera,{left:-5.7,right:5.7,bottom:-7,top:7,near:2,far:24})
  key.shadow.normalBias=.012;key.shadow.bias=-.00034;key.shadow.radius=3.4
- const fills=[[5.54,1.91,1.96,5.8,0xd6edff],[3.76,-4.79,1.83,5.3,0xf4fcff],[3.5,1.94,2.33,2.65,0xffdbab],[1.23,2.05,2.49,2.64,0xffebd6],[1,-2.07,2.39,2.43,0xfff2d7],[3.88,-1.54,2.36,2.9,0xffdeb8],[3.33,4.91,2.26,2.7,0xeaffff],[1.5,4.79,2.15,1.64,0xffdeb5]]
+ const fills=[[5.54,1.91,1.96,4.5,0xd6edff],[3.76,-4.79,1.83,4.2,0xf4fcff]]
  const lights=fills.map(([x,y,z,i,c])=>{let l=new T.PointLight(c,i,4.7,1.65);l.position.copy(p(x,y,z));scene.add(l);return l})
  // Depth-aware local contact shading, evaluated on the current frame including moved props.
  const rt=new T.WebGLRenderTarget(1,1,{depthBuffer:true,depthTexture:new T.DepthTexture(1,1),type:T.HalfFloatType})
@@ -104,9 +128,26 @@ export function studio(canvas){
    rt.setSize(Math.floor(w*dpr),Math.floor(h*dpr));shade.uniforms.sz.value.set(rt.width,rt.height)
  }
  size();addEventListener('resize',size)
+ let twilight
+ const city=new Set()
  let full=!!renderer.extensions.has('EXT_color_buffer_float')
  return {camera,renderer,scene,
- setLight(s){lights[2].intensity=s.dark?0:2.65;lights[5].intensity=s.bedLamp?5.6:2.9;lights[3].intensity=s.workLight?4:2.64;hemi.intensity=s.dark?1.01:1.72},
+ setLight(fraction,night=false){
+   if(twilight!==night){
+     twilight=night
+     scene.background.set(night?0x14243e:0xc5ddec)
+     if(!city.size)scene.traverse(m=>{if(m.material?.name==='city')city.add(m.material)})
+     for(const m of city){
+       m.color.setScalar(night?.062:1)
+       if(night)m.emissive.setRGB(.009,.017,.041)
+       else m.emissive.setRGB(.43,.55,.64)
+     }
+     key.color.set(night?0xb4ceff:0xfff5e1)
+   }
+   hemi.intensity=night?.05+.67*fraction:.22+1.22*fraction
+   key.intensity=night?.074:.27+1.15*fraction
+   lights.forEach((light,i)=>{light.intensity=fills[i][3]*(night?.036:.23+.77*fraction)})
+ },
  shadow(){renderer.shadowMap.needsUpdate=true},
  draw(){if(full){renderer.setRenderTarget(rt);renderer.render(scene,camera);renderer.setRenderTarget(null);renderer.render(fs,fc)}else renderer.render(scene,camera)},
  quality(){full=!full;return full}}

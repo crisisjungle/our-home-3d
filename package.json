@@ -5,7 +5,19 @@
     "scene": "blender -b -t 8 --factory-startup --python-exit-code 1 -P model/build.py",
     "build": "node bundle.cjs",
     "start": "node server.cjs --open",
-    "test": "node tests/home.cjs"
+    "test": "node tests/home.cjs",
+    "test:daily": "node tests/daily.cjs",
+    "test:inventory": "node tests/inventory.cjs",
+    "test:reference": "node tests/reference.cjs",
+    "test:touch": "node tests/touch.cjs",
+    "test:laundry": "node tests/laundry.cjs",
+    "test:carry": "node tests/carry.cjs",
+    "test:placement": "node tests/placement.cjs",
+    "test:find": "node tests/find.cjs",
+    "test:offline": "node tests/offline.cjs",
+    "test:microwave": "node tests/microwave.cjs",
+    "test:baskets": "node tests/baskets.cjs",
+    "test:all": "npm run test:reference && npm run test:inventory && npm run test:daily && npm run test:touch && npm test && npm run test:laundry && npm run test:carry && npm run test:placement && npm run test:find && npm run test:offline && npm run test:microwave && npm run test:baskets"
   },
   "dependencies": {
     "@dimforge/rapier3d-compat": "^0.12.0",

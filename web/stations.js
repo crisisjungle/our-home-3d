@@ -1,5 +1,8 @@
 // 双人工作区、冰箱和厨房。模型采用右手 Z 向上，Three.js 场景 Y 向上。
 import * as THREE from 'three';
+import {shelfContact} from './chilled.js';
+import {laundry} from './drying.js';
+import {setupMicrowave,microwaveTime} from './microwave.js';
 
 const vec = (x,y,z) => new THREE.Vector3(x,z,-y);
 const nameOf = o => o?.userData?.label || '';
@@ -102,6 +105,7 @@ function steam(parent,map){
 
 // 食材切块、受热变色、翻炒、盛盘使用共享几何体。每口锅只增加两类实例。
 const palette={
+  '小葱':[0x8cc561,0x508542],
   '番茄':[0xf24425,0x9e3122],
   '鸡蛋':[0xffedb1,0xffb738],
   '小白菜':[0x92c753,0x437c2d],
@@ -183,7 +187,7 @@ function tapFlow(scene){
 }
 
 
-// 菜谱只供游戏。冰箱里的食材为本片未拍摄的可交互补充。
+// 菜谱只供游戏。食材和烹饪时长为互动设计。
 const burners=[
   {key:'wok',label:'木柄深炒锅',title:'炒锅',side:'左灶',center:vec(.306,-2.744,1.012),r:.113,sec:6},
   {key:'soup',label:'奶白色小汤锅',title:'汤锅',side:'右灶',center:vec(.306,-2.298,1.027),r:.09,sec:7}
@@ -197,18 +201,17 @@ const spice=/^(白糖罐|辣椒面罐|盐罐|胡椒罐|黄盖调料瓶|棕色酱
 const edible=/^(番茄|橙子|纸盒牛奶)/;
 const cutlery=/^(餐筷|竹筷|瓷汤匙|木饭勺)/;
 const cookware=/^(锅铲|长柄漏勺|橘柄小勺|木饭勺|透明锅盖)/;
-const drink=/^(白色马克杯|粉色渐变吸管杯|透明水杯|薄荷绿随手杯|纯净水瓶|陶杯与茶水)/;
-const laundry=/^(深灰长袖|蓝灰薄衫|晾晒的毛巾|粉杏色睡衣|米色长衫|浅色薄衫|驼色毛衣|奶油色外衫|粉色抹布|洗衣机边的挂布|搁架上的折叠布|小花绒毯|咖啡色绒毯|折叠白巾)$/;
+const drink=/^(门架 · |玻璃水杯|床头柜 · 玻璃水杯|白色马克杯|粉色渐变吸管杯|透明水杯|薄荷绿随手杯|纯净水瓶|梯架 · 透明玻璃杯|陶杯与茶水)/;
 const washerName='滚筒洗衣机';
 const magnets=/磁贴/;
 const temps=[
   {key:'rice',label:'白色电饭煲',sec:9,center:vec(.209,-1.448,1.039),title:'煮饭'},
   {key:'kettle',label:'透明电水壶',sec:7,center:vec(.209,.847,1.065),title:'烧水'},
-  {key:'wave',label:'奶油白微波炉',sec:10,center:vec(.606,.237,1.805),title:'加热'},
+  {key:'wave',label:'奶油白微波炉',sec:microwaveTime,center:vec(.606,.237,1.805),title:'加热'},
   {key:'wash',label:'滚筒洗衣机',sec:26,center:vec(.732,-4.466,.435),title:'洗衣'}
 ];
 const monitors=['银色笔记本电脑','深蓝笔记本电脑','扩展显示器 · 内侧','扩展显示器 · 斜角'];
-const chairs={'白色工作转椅':'小花绒毯','奶油色宽扶手转椅':'咖啡色绒毯'};
+const chairs={'白色工作转椅':'小花绒毯','奶油色宽扶手转椅':'咖啡色外套'};
 function recipe(items,key){
   const kinds=[...new Set(items.map(foodType))];
   const name=kinds.length===2&&kinds.includes('鸡蛋')&&kinds.includes('番茄')
@@ -227,11 +230,14 @@ export function setupStations(api){
   const initial=o=>homes.get(o);
   const inObject=(o,pt)=>pt.clone().sub(initial(o)).applyQuaternion(o.quaternion).add(o.position);
   const foodObjects=objects.filter(o=>ingredient(nameOf(o)));
-  const garments=objects.filter(o=>laundry.test(nameOf(o)));
+  const garments=objects.filter(o=>o.userData.kg&&laundry.test(nameOf(o)));
   const load=()=>garments.filter(o=>state['load'+o.userData.id]);
-  const door=by(cooling), body=by(fridge), hinge=vec(.635,.056,1.09);
-  const stickers=objects.filter(o=>magnets.test(nameOf(o)));
-  const angle=new THREE.Quaternion().setFromAxisAngle(yAxis,-Math.PI/2);
+  const door=by(cooling), body=by(fridge), hinge=vec(.627,.59,1.09);
+  const tray=by('鸡蛋托'),freezer=by('冰箱冷冻门');
+  const eggs=foodObjects.filter(o=>nameOf(o).startsWith('鸡蛋 '));
+  const contacts=shelfContact(body,[tray,...foodObjects.filter(o=>!eggs.includes(o))]);
+  const stickers=objects.filter(o=>magnets.test(nameOf(o))||nameOf(o).startsWith('门架 · '));
+  const angle=new THREE.Quaternion().setFromAxisAngle(yAxis,Math.PI/2);
   const faucet=tapFlow(scene);
   let state=api.state||{}, latestOpen=!!state.fridgeOpen, flip=null;
   const key=f=>'used'+f.userData.id;
@@ -243,17 +249,23 @@ export function setupStations(api){
   function attached(o,source,tolerance=.07){
     return !!o&&!!source&&o.position.distanceTo(inObject(source,initial(o)))<tolerance;
   }
+  const frozen=o=>/^冷冻食品袋 /.test(nameOf(o))&&attached(o,body,.084);
+  const insideFridge=o=>(foodObjects.includes(o)||o===by('鸡蛋托'))&&attached(o,body,.084)||
+    nameOf(o).startsWith('门架 · ')&&attached(o,door,.018);
   function family(o){
     const s=nameOf(o);
     if(Object.hasOwn(chairs,s)){
       const blanket=by(chairs[s]);
       return attached(blanket,o,.22)?[blanket]:[];
     }
+    if(o===tray)return eggs.filter(egg=>egg.visible&&attached(egg,tray,.012));
+    if(o===microwave.oven)return microwave.family();
     if(!body||!door)return [];
     if(o===body||o===door){
       const inside=foodObjects.filter(f=>!state[key(f)]&&attached(f,body,.082));
-      return [o===door?body:door,...stickers.filter(m=>attached(m,door,.018)),...inside,
-        ...['侧门圆吸钩','薄荷绿开瓶器','鸡蛋托'].map(by).filter(q=>attached(q,body))];
+      const stack=attached(microwave.oven,body)?microwave.family():[];
+      return [o===door?body:door,...stack,...stickers.filter(m=>attached(m,door,.018)),...inside,
+        ...['侧门圆吸钩','薄荷绿开瓶器','鸡蛋托','冷冻食品袋 1','冷冻食品袋 2','冷冻食品袋 3','冷冻食品袋 4','奶油白微波炉'].map(by).filter(q=>attached(q,body))];
     }
     return [];
   }
@@ -262,8 +274,32 @@ export function setupStations(api){
     const p=initial(o).clone().sub(hinge).applyQuaternion(rotation).add(hinge);
     return [inObject(body,p),body.quaternion.clone().multiply(rotation)];
   }
+  function returnCold(o,h){
+    if(!o||!h||o===h)return;
+    const bag=/^冷冻食品袋 /.test(nameOf(h));
+    const drink=nameOf(h).startsWith('门架 · ');
+    const egg=eggs.includes(h);
+    if(!bag&&!drink&&h!==tray&&!foodObjects.includes(h))return;
+    const onTray=egg&&tray.visible&&(o===tray||eggs.includes(o)&&attached(o,tray,.012));
+    if(!onTray&&o!==body&&o!==door&&o!==freezer&&!insideFridge(o)&&!frozen(o))return;
+    const patch=api.fixtures.panels.get(freezer);
+    const closed=bag?!state[patch.key]:!state.fridgeOpen&&!(onTray&&!insideFridge(tray));
+    const label=bag?'放回冷冻室':drink?'放回门架':egg?'放回蛋托':'放回冷藏室';
+    if(closed)return {label:bag?'先开冷冻门':'先开冷藏门',space:true,run:()=>toast('先打开相应的冰箱门')};
+    if(egg&&!onTray&&!attached(tray,body,.014))return {label:'请对准蛋托',space:true,run:()=>toast('蛋托不在冰箱里，先找到蛋托')};
+    return {label,space:true,run:()=>{
+      if(api.held()!==h)return;
+      if(flip)swingFrame(.42);
+      const riders=h===tray?family(tray):[];
+      api.release();
+      restore(h);
+      for(const k of riders)restore(k);
+      toast(h.name+' 已'+label);
+    }};
+  }
   function swing(){
-    if(!body||!door||flip)return;
+    if(!body||!door)return;
+    if(flip)swingFrame(.42);
     const open=!state.fridgeOpen;
     const next=open?angle:new THREE.Quaternion();
     const group=[door,...stickers.filter(o=>attached(o,door,.018))];
@@ -278,7 +314,7 @@ export function setupStations(api){
     if(!flip)return;
     flip.t=Math.min(1,flip.t+dt/.42);
     const f=flip.t*flip.t*(3-2*flip.t);
-    const rot=new THREE.Quaternion().setFromAxisAngle(yAxis,-Math.PI/2*(latestOpen?f:1-f));
+    const rot=new THREE.Quaternion().setFromAxisAngle(yAxis,Math.PI/2*(latestOpen?f:1-f));
     for(const o of flip.group){
       if(o===api.held())continue;
       const [p,q]=doorPose(o,rot);
@@ -299,21 +335,45 @@ export function setupStations(api){
     return {enabled,sync};
   });
   const powerPC=glow(scene,vec(.572,3.448,.404),0x7fd9ff,.007);
-  const oven=initAt('奶油白微波炉',vec(.606,.237,1.805));
-  const glass=shape(oven,new THREE.CircleGeometry(.105,32),0xff9745,null,true);
-  glass.rotation.y=Math.PI/2;
-  glass.scale.x=1.28;
-  glass.material.transparent=true;glass.material.opacity=.45;
-  const washer=initAt('滚筒洗衣机',vec(.734,-4.466,.435));
-  for(let j=0;j<3;j++){
-    const t=j*TAU/3;
-    const piece=shape(washer,new THREE.SphereGeometry(1,14,8),[0x68829b,0xa9b3b4,0x9a8182][j],
-      new THREE.Vector3(0,Math.cos(t)*.071,Math.sin(t)*.071));
-    piece.scale.set(.006,.059,.083);piece.rotation.x=t;
-    piece.material.transparent=true;piece.material.opacity=.39;
+  const microwave=setupMicrowave(api,{by,fx,shape,initAt,steam,mist,servings});
+  const washer=initAt('滚筒洗衣机',vec(.498,-4.466,.435));
+  const loads=[];
+  for(let j=0;j<5;j++){
+    const geo=new THREE.SphereGeometry(1,24,16);
+    const attr=geo.attributes.position;
+    for(let i=0;i<attr.count;i++){
+      const x=attr.getX(i),y=attr.getY(i),z=attr.getZ(i);
+      const ripples=1+.122*Math.sin(x*8+j)*Math.sin(y*6+z*4)+.066*Math.cos(z*10+x*3);
+      attr.setXYZ(i,x*ripples,y*ripples,z*ripples);
+    }
+    geo.computeVertexNormals();
+    const piece=shape(washer,geo,0xf4ede4);
+    piece.material.roughness=.93;
+    piece.scale.set(.111,.063,.07);
+    piece.visible=false;
+    loads.push(piece);
+  }
+  const suds=new THREE.InstancedMesh(new THREE.SphereGeometry(.008,8,6),
+    new THREE.MeshStandardMaterial({color:0xe4f7ff,transparent:true,opacity:.7,depthWrite:false}),26);
+  const bubble=new THREE.Object3D();
+  fx(washer,suds);
+  const laundryLight=fx(washer,new THREE.PointLight(0xe2ebf2,0,.44,1.6),new THREE.Vector3(.116,.081,0));
+  function updateDrum(){
+    const contents=load();
+    for(const [i,g] of loads.entries()){
+      const item=contents[i];
+      g.visible=!!item;
+      if(!item)continue;
+      const color=api.linen.color(item);
+      if(color)g.material.color.copy(color);
+      const a=(i-(contents.length-1)*.5)*1.15;
+      g.position.set(.022*Math.sin(i*3.8),-.112*Math.cos(a),.112*Math.sin(a));
+      g.rotation.set(-a,.063*Math.sin(i),.142*Math.cos(i));
+    }
+    laundryLight.intensity=state.washerOpen?.051:contents.length?.028:0;
   }
   const led=glow(initAt('滚筒洗衣机',vec(.697,-4.623,.791)),new THREE.Vector3(),0x72fedb);
-  const drinks=['透明水杯 1','透明水杯 2'].map(label=>{
+  const drinks=['透明水杯 1','透明水杯 2','玻璃水杯'].map(label=>{
     const o=by(label);
     if(!o)return null;
     const water=shape(o,new THREE.CylinderGeometry(.036,.031,.106,24),0x99d9f0);
@@ -401,7 +461,7 @@ export function setupStations(api){
       const busy=[...burners,...servings].some(s=>foods(state[s.key]).includes(nameOf(f)));
       if(busy)continue;
       Object.assign(patch,{[key(f)]:false});
-      move(f,inObject(body,initial(f)),body.quaternion.clone());
+      restore(f);
     }
     api.set(patch);
     toast(Object.keys(patch).length?'吃完的食材已补进冷藏室':'食材还在锅里或餐盘里');
@@ -411,10 +471,12 @@ export function setupStations(api){
   // 动作根据准星和手中物件实时生成。拿着食材时，优先显示下锅而不误触点火。
   function actions(o,held){
     const out=[];
-    const add=(label,run)=>out.push({label,run:()=>{sound.activate();run();}});
+    const add=(label,run,space=false)=>out.push({label,space,run:()=>{sound.activate();run();}});
     const name=nameOf(o),hand=nameOf(held);
     const food=ingredient(hand)?held:ingredient(name)?o:null;
-    const s=name||hand;
+    const atOven=microwave.target(o);
+    const s=name==='洗衣机舱门'?washerName:atOven?'奶油白微波炉':name||hand;
+    microwave.actions(o,held,add);
     const toggle=(k,yes,no)=>add(state[k]?no:yes,()=>{
       sound.tone(state[k]?197:495,.105);api.set({[k]:!state[k]});
     });
@@ -422,6 +484,8 @@ export function setupStations(api){
       add(state.fridgeOpen?'关冰箱':'开冰箱',swing);
       if(state.fridgeOpen&&foodObjects.some(f=>state[key(f)]))add('补充食材',refill);
     }
+    const back=returnCold(o,held);
+    if(back)add(back.label,back.run,true);
     const pc=monitors.findIndex(n=>s===n||s===n+'·亮屏');
     if(pc>=0||s==='电脑主机'||s==='无线鼠标'){
       const i=pc<0?2:pc;
@@ -437,19 +501,32 @@ export function setupStations(api){
     if(s===washerName){
       const inside=load();
       const cycling=state.wash&&timer(state.wash,26)<1;
-      if(!cycling&&laundry.test(hand)&&inside.length<5)add('放入'+hand,()=>{
-        api.release();
+      if(!cycling&&state.washerOpen&&laundry.test(hand)&&inside.length<5)add('放入'+hand,()=>{
+        api.release();api.linen.restore(held);
         move(held,new THREE.Vector3(0,-37-held.userData.id*.003,0));
         api.set({['load'+held.userData.id]:true,wash:0});
-        toast('已放入 '+(inside.length+1)+' 件，可以开始洗衣');
-      });
-      if(!cycling&&inside.length)add('取出并挂回原位',()=>{
+        toast('已放入 '+(inside.length+1)+' 件，关门后可开始洗衣');
+      },true);
+      if(!cycling&&state.washerOpen&&laundry.test(hand)&&inside.length>=5)
+        add('洗衣机已满',()=>toast('一次能洗五件，请先取出一件'),true);
+      if(!cycling&&state.washerOpen&&!held)for(const garment of inside){
+        add('取出 · '+garment.name,()=>{
+          if(!state['load'+garment.userData.id]||api.held())return;
+          api.set({['load'+garment.userData.id]:false,...(inside.length===1?{wash:0}:{})});
+          api.take(garment);
+          toast('对准晾衣横杆或空衣架，按空格挂好');
+        },true);
+      }
+      if(!cycling&&state.washerOpen&&inside.length)add('取出并放回原位',()=>{
         const patch={wash:0};
         for(const garment of inside){
           patch['load'+garment.userData.id]=false;
           move(garment,initial(garment).clone(),new THREE.Quaternion());
+          api.fixtures.restoreHanging(garment);
         }
-        api.set(patch);toast('已放回 '+inside.length+' 件衣物');
+        api.set(patch);
+        for(const garment of inside)api.baskets.restore(garment);
+        toast('已放回 '+inside.length+' 件衣物');
       });
     }
     if(s==='不锈钢油烟机')toggle('hoodFan','开启油烟机','关闭油烟机');
@@ -487,7 +564,7 @@ export function setupStations(api){
         const onHob=atBurner(b);
         if(!onHob&&!ready) add('把'+b.title+'放回'+b.side,()=>putBack(b));
         if(ready){
-          const free=servings.filter(d=>!foods(state[d.key]).length)
+          const free=servings.filter(d=>!foods(state[d.key]).length&&!microwave.inside(by(d.label)))
             .sort((a,c)=>(c===serving)-(a===serving));
           for(const d of free)add('盛到'+d.title,()=>serve(b,d));
           if(!free.length)add('餐具已盛满',()=>toast('先吃完一份，再来盛菜'));
@@ -515,7 +592,7 @@ export function setupStations(api){
         }
       }
     }
-    if(serving){
+    if(serving&&!atOven&&!microwave.inside(by(serving.label))){
       const meal=state[serving.key]||{};
       if(foods(meal).length){
         const title=foods(meal).includes('白米')?'米饭':recipe(foods(meal),meal.method);
@@ -526,15 +603,15 @@ export function setupStations(api){
         for(const b of burners)if(cooking(b).ready)add('盛'+b.title+'里的菜',()=>serve(b,serving));
       }
     }
-    if(food&&edible.test(nameOf(food))&&!pot&&!hob&&!sink&&(food===held||!held)){
+    if(food&&(!insideFridge(food)||state.fridgeOpen)&&edible.test(nameOf(food))&&!pot&&!hob&&!sink&&(food===held||!held)){
       const beverage=foodType(nameOf(food))==='纸盒牛奶';
       add((beverage?'喝牛奶':'吃'+foodType(nameOf(food))),()=>{
         api.set(consume(food));sound.tone(694,.1);
       });
     }
-    if(!food&&!pot&&!hob&&!sink&&drink.test(s)){
+    if(!food&&!pot&&!hob&&!sink&&drink.test(s)&&(!insideFridge(o||held)||state.fridgeOpen)){
       const cup=o||held, k='fill'+cup.userData.id;
-      if(!s.startsWith('透明水杯')||state[k]){
+      if(!/^(透明水杯|玻璃水杯)/.test(s)||state[k]){
         add('喝一口',()=>{
           sound.tone(274,.13);sound.tone(227,.12,.114);
           api.set({[k]:0});toast('补充水分');
@@ -550,10 +627,14 @@ export function setupStations(api){
     }
     for(const a of temps){
       if(a.label!==s)continue;
+      if(a.key==='wash'&&(state.washerOpen||!load().length))continue;
+      if(a.key==='wave'&&(microwave.open()||!microwave.load()||!microwave.hasFood(microwave.load())||
+        o===microwave.door&&!microwave.busy()&&!state.waveQueued||api.held()===microwave.oven))continue;
       const since=+state[a.key]||0;
       const ready=!!since&&timer(since,a.sec)>=1;
+      if(a.key==='wash'&&ready)continue;
       if(a.key==='rice'&&ready){
-        const spare=servings.filter(d=>!foods(state[d.key]).length).reverse();
+        const spare=servings.filter(d=>!foods(state[d.key]).length&&!microwave.inside(by(d.label))).reverse();
         for(const d of spare)add('盛饭到'+d.title,()=>{
           api.set({rice:0,[d.key]:{foods:['白米'],at:Date.now()}});
           sound.tone(835,.14);toast('热米饭盛好了');
@@ -563,7 +644,14 @@ export function setupStations(api){
       }
       const on=since&&!ready;
       add((on?'停止':'开始')+a.title,()=>{
-        api.set({[a.key]:on?0:Date.now()});sound.tone(on?328:592);
+        const patch={[a.key]:on?0:Date.now()};
+        if(a.key==='wave'){
+          const dish=microwave.load();
+          if(!on&&(microwave.open()||!dish||!microwave.hasFood(dish)))return;
+          patch.waveQueued=false;
+          patch.heatedDish=on?null:dish.userData.id;
+        }
+        api.set(patch);sound.tone(on?328:592);
         toast(on?'已停止':a.title+'中，约 '+a.sec+' 秒完成');
       });
     }
@@ -574,7 +662,8 @@ export function setupStations(api){
   function update(next){
     state=next||api.state||{};
     const open=!!state.fridgeOpen;
-    if(!first&&latestOpen!==open&&door&&body){
+    if(state.fridgeOpen==null)flip=null;
+    else if(!first&&latestOpen!==open&&door&&body){
       // 只在已收到门的终态后加过渡，初始化和回档不会反复改写状态。
       const q=open?angle:new THREE.Quaternion();
       const group=[door,...stickers].filter(o=>o.position.distanceTo(doorPose(o,q)[0])<.023);
@@ -584,6 +673,7 @@ export function setupStations(api){
     first=false;
     for(const f of foodObjects)f.visible=!state[key(f)];
     for(const o of garments)o.visible=!state['load'+o.userData.id];
+    updateDrum();
     phoneShade.visible=!!state.phoneOff;
     for(const screen of screens)screen?.sync();
     for(const [i,b] of burners.entries()){
@@ -597,6 +687,7 @@ export function setupStations(api){
   const running={};
   function tick(dt,time){
     swingFrame(dt);
+    contacts(!!state.fridgeOpen);
     for(const sc of screens)sc?.sync();
     powerPC.visible=!!(screens[2]?.enabled()||screens[3]?.enabled());
     if(powerPC.visible&&by('电脑主机'))powerPC.position.copy(inObject(by('电脑主机'),vec(.572,3.448,.404)));
@@ -651,18 +742,39 @@ export function setupStations(api){
         riceDish(since?['白米']:[],progress,false,time);
       }
       if(a.key==='kettle')steamKettle(time,on?progress:0);
-      if(a.key==='wave'){
-        glass.visible=on;
-        if(on)glass.material.opacity=.37+.046*Math.sin(time*7);
-      }
+      if(a.key==='wave')microwave.tick(time);
       if(a.key==='wash'){
-        washer.visible=on||load().length>0;led.visible=on;
-        if(on)washer.rotation.x=time*2.4;
+        led.visible=on;
+        washer.rotation.x=on?Math.sin(progress*Math.PI*6)*4.45:0;
+        suds.visible=on;
+        if(on){
+          for(let j=0;j<suds.count;j++){
+            const a=j*2.4+time*.9,r=.047+.079*(j%7)/7;
+            bubble.position.set(.125+.008*Math.sin(j*3),Math.cos(a)*r,Math.sin(a)*r);
+            bubble.scale.setScalar(.52+.66*Math.abs(Math.sin(j+time*2.1)));
+            bubble.updateMatrix();suds.setMatrixAt(j,bubble.matrix);
+          }
+          suds.instanceMatrix.needsUpdate=true;
+        }
       }
     }
     sound.loop('spin',!!running.wash||!!running.wave,119,.033);
   }
   update(state);
   tick(0,0);
-  return {actions,tick,update,family,mute:sound.mute,activate:sound.activate};
+  function restore(o){
+    if(stickers.includes(o)){
+      if(flip)swingFrame(.42);
+      move(o,...doorPose(o,state.fridgeOpen?angle:new THREE.Quaternion()));
+    }else if(eggs.includes(o)){
+      move(o,inObject(tray,initial(o)),tray.quaternion);
+    }else if(foodObjects.includes(o)||/^鸡蛋托|^冷冻食品袋 /.test(nameOf(o))){
+      move(o,inObject(body,initial(o)),body.quaternion);
+    }
+  }
+  function openFridge(){
+    if(!state.fridgeOpen)swing();
+    if(flip)swingFrame(.42);
+  }
+  return {actions,tick,update,family,insideFridge,frozen,openFridge,returnCold,microwave,restore,mute:sound.mute,activate:sound.activate};
 }
