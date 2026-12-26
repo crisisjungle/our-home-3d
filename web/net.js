@@ -92,6 +92,7 @@ export function connect({onPeer=()=>{}, onLeave=()=>{}, onPatch=()=>{}, onStatus
     dial();
   });
   return {
+    multiplayer:active,
     sendPose(pose) {
       if (closed || !active) return;
       lastPose = pose;

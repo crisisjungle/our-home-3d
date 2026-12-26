@@ -471,7 +471,7 @@ export function setupStations(api){
   // 动作根据准星和手中物件实时生成。拿着食材时，优先显示下锅而不误触点火。
   function actions(o,held){
     const out=[];
-    const add=(label,run,space=false)=>out.push({label,space,run:()=>{sound.activate();run();}});
+    const add=(label,run,space=false,door=false)=>out.push({label,space,door,run:()=>{sound.activate();run();}});
     const name=nameOf(o),hand=nameOf(held);
     const food=ingredient(hand)?held:ingredient(name)?o:null;
     const atOven=microwave.target(o);
@@ -481,7 +481,7 @@ export function setupStations(api){
       sound.tone(state[k]?197:495,.105);api.set({[k]:!state[k]});
     });
     if([fridge,cooling].includes(s)||magnets.test(s)&&attached(o||held,door,.02)){
-      add(state.fridgeOpen?'关冰箱':'开冰箱',swing);
+      add(state.fridgeOpen?'关冰箱':'开冰箱',swing,false,true);
       if(state.fridgeOpen&&foodObjects.some(f=>state[key(f)]))add('补充食材',refill);
     }
     const back=returnCold(o,held);
@@ -586,7 +586,7 @@ export function setupStations(api){
           if(onHob||flame)add(b.side+(flame?'关火':'点火'),()=>heat(b));
           if(!ingredients.length&&!food&&state.fridgeOpen){
             // 即使手上没有食材，开着的冰箱也能提供一份快速备菜。
-            const sample=foodObjects.find(f=>!state[key(f)]&&/^番茄|鸡蛋/.test(nameOf(f))&&attached(f,body,.08));
+            const sample=foodObjects.find(f=>f.visible&&!state[key(f)]&&/^番茄|鸡蛋/.test(nameOf(f))&&attached(f,body,.08));
             if(sample)add('取'+foodType(nameOf(sample))+'下锅',()=>addFood(sample,b));
           }
         }
@@ -671,8 +671,8 @@ export function setupStations(api){
     }
     latestOpen=open;
     first=false;
-    for(const f of foodObjects)f.visible=!state[key(f)];
-    for(const o of garments)o.visible=!state['load'+o.userData.id];
+    for(const f of foodObjects)f.visible=!f.removed&&!state[key(f)];
+    for(const o of garments)o.visible=!o.removed&&!state['load'+o.userData.id];
     updateDrum();
     phoneShade.visible=!!state.phoneOff;
     for(const screen of screens)screen?.sync();

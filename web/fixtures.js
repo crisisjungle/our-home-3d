@@ -192,7 +192,11 @@ export function setupFixtures(api){
     const d=panels.get(o),body=d?.body||o
     if(!cases.has(body)||held===body||o.name==='黑胶唱机')return list
     if(held&&slots[body.name])list.push({label:'放进柜子',space:!!d,run:()=>stow(body,held)})
-    for(const unit of d?[d]:cases.get(body)){
+    // Stacked sliding doors occlude each other. Double-clicking the visible
+    // leaf must close the hidden one first. Keep the other direction available.
+    const pair=d&&o.userData.joint.interlock&&panels.get(by(o.userData.joint.interlock))
+    const units=d?(pair&&state[pair.key]?[pair,d]:[d]):cases.get(body)
+    for(const unit of units){
       const open=!state[unit.key]
       if(unit.key==='microwaveOpen'&&state.wave&&Date.now()-state.wave<10000)continue
       if(unit.key==='washerOpen'&&state.wash&&Date.now()-state.wash<26000)continue
@@ -203,7 +207,7 @@ export function setupFixtures(api){
         unit.o.name==='厨房玻璃门'?(open?'关上厨房玻璃门':'打开厨房玻璃门'):
         unit.key==='washerOpen'?(open?'开门':'关门'):
         (drawer?(open?'拉开':'推回'):(open?'打开':'关上'))+unit.o.name
-      list.push({label,run:()=>{
+      list.push({label,door:true,run:()=>{
         const patch={}
         unit.change(open,patch)
 

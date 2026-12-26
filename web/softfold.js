@@ -3,8 +3,7 @@ import * as T from 'three'
 // A single return fold is rounded on the inside, with a looser top layer
 // and a stitched edge. The bottom stays flat so folded pieces can be stacked.
 export function foldShape(o,add,mat,trim,cover,spread){
-  const w=spread?1.05:cover?.522:.31
-  const d=spread?.75:cover?.37:.257
+  const [w,d]=o.foldSize||(spread?[1.05,.75]:cover?[.522,.37]:[.31,.257])
   const h=spread?.043:cover?.132:.074
   const layers=spread?1:cover?2:3
   const phase=o.userData.id*2.39

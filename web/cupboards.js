@@ -50,7 +50,7 @@ export function setupCupboards(api){
           const delta=v.x-o.position.x,offset=unit.amount(api.state)*travel;
           const h=source.y;
           for(const other of api.objects){
-            if(!other?.userData.kg||other===api.held?.())continue;
+            if(!other?.userData.kg||!other.visible||other===api.held?.())continue;
             const pos=other.position;
             if(pos.x-offset<.088||pos.x-offset>.552||Math.abs(pos.z-1.285)>.17 ||
                pos.y<h-.08||pos.y>h+.112)continue;
@@ -85,7 +85,7 @@ export function setupCupboards(api){
     let label=(open?(unit.door?'打开':'拉开'):(unit.door?'关上':'推回'))+unit.name;
     if(closeOther)label='关邻门并开柜';
     if(shiftBin)label='移开桶并开柜';
-    return {label,run:()=>{
+    return {label,door:true,run:()=>{
       if(shiftBin)api.move(bin,p(1.477,-.323,.149),bin.original);
       if(closeOther)other.commit(false);
       unit.commit(open);

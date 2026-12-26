@@ -205,7 +205,7 @@ export function setupLife(api){
        set({playing:!state.playing})
      })
    }
-   if(/客厅电视|电视遥控器/.test(s))toggle('tv','电视')
+   if(o===tv||o===lights.remote||api.held()===lights.remote)toggle('tv','电视')
    if(s==='可视门铃'||s==='胡桃木入户门')add('邀请朋友',()=>document.getElementById('invite').click())
    if(s.includes('纸灯笼'))toggle('lantern','纸灯笼','打开纸灯笼','熄灭纸灯笼')
    if(/毛绒玩具|搁板玩偶|小摆件|沙发小熊|抱枕/.test(s))add('捏一捏',()=>{set({['squeeze'+o.userData.id]:Date.now()});music.chirp(s.includes('小黄鸭'))})

@@ -1,4 +1,8 @@
 const path={
+ lights:'M9 18H15M10 21H14M9 15C9 13 5 12 5 8.7a7 7 0 0 1 14 0c0 3.3-4 4.3-4 6.3Z',
+ settings:'M10 3L10.6 2H13.4L14 4L16 5L18 4L20 6L19 8L20 10L22 11V13L20 14L19 16L20 18L18 20L16 19L14 20L13.4 22H10.6L10 20L8 19L6 20L4 18L5 16L4 14L2 13V11L4 10L5 8L4 6L6 4L8 5L10 4Z M8.5 12A3.5 3.5 0 1 1 15.5 12A3.5 3.5 0 1 1 8.5 12',
+ trash:'M3 6H21M9 6V3H15V6M5 6L6 21H18L19 6M10 10V17M14 10V17',
+ star:'M12 2 15 8.5 22 9.5 17 14.5 18.2 21.6 12 18.2 5.8 21.6 7 14.5 2 9.5 9 8.5Z',
  home:'M3 10 12 3 21 10V20H15V14H9V20H3Z M7 4V7',
  nav:'M9 20 3 17V4L9 7 15 4 21 7V20L15 17Z M9 7V20 M15 4V17',
  down:'M6 9 12 15 18 9',
@@ -16,7 +20,7 @@ export const $=id=>document.getElementById(id)
 export const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path[k]+'"/></svg>'
 export const labels=(id,ic,label)=>$(id).innerHTML=icon(ic)+'<span class="caption">'+label+'</span>'
 $('logo').innerHTML=$('boot').querySelector('span').innerHTML=icon('home')
-for(const key of ['help','reset','sound'])$(key).innerHTML=icon(key)
+for(const key of ['help','reset','sound','settings','lights'])$(key).innerHTML=icon(key)
 $('things').innerHTML=icon('box')
 labels('dress','face','捏脸')
 labels('invite','invite','邀请朋友')
@@ -57,8 +61,9 @@ export function showRooms(go){
 export function showList(objects,find,reset){
  const s=dialog('家里的物件','<input id="search" placeholder="搜索房间或物品，比如小黄鸭" autocomplete="off"><div id="found"></div>')
  const input=$('search')
+ const aliases={'飘窗 · 星星吊饰':'星星灯 窗帘灯','电视遥控器':'星星灯遥控器 茶几','奶白色小圆坐垫':'白色坐垫 小圆垫'}
  function search(){
-   const found=objects.filter(o=>o.visible&&o.position.y>-.15&&(!['decor','outside','wall','floor'].includes(o.userData.role)||/移门|纱门|玻璃门|灯|开关|入户门|晾衣横杆/.test(o.name))&&(o.name+o.userData.zone).includes(input.value.trim()))
+   const found=objects.filter(o=>o.visible&&o.position.y>-.15&&(!['decor','outside','wall','floor'].includes(o.userData.role)||/移门|纱门|玻璃门|灯|开关|入户门|晾衣横杆/.test(o.name))&&(o.name+o.userData.zone+(aliases[o.name]||'')).includes(input.value.trim()))
    $('found').replaceChildren()
    for(const o of found){
       const line=document.createElement('div');line.className='line'
@@ -86,6 +91,6 @@ export function invitation(url,count,name,rename){
  }
 }
 export function help(quality){
- dialog('在家怎么玩','<h3>走走看看</h3><p>移动鼠标转头，L 锁定或释放鼠标，按住 Alt 或单击选中后暂停转头，Esc 取消选择，手机拖动画面，WASD 或方向键行走，按住 Shift 快跑。空手按 C 蹲下看低柜，再按 C 或走动站起。手机用左下摇杆。V 切换人称，M 选房间，B 找物件，选柜内用品时会打开相应的柜门。N 切换昼夜。滚轮调节远近。</p><h3>动手试试</h3><p>单击物品选中，双击或 E 使用。选「细看」可旋转查看模型。准星对准物件按空格拿起，再对准空位按空格放下。绿色圈是落点，橙色圈表示需要靠近或换个位置。洗衣机开门后，空格可放入手中衣物或取出一件。拿着衣服对准阳台晾衣架按空格就能挂好。F 也可以拿放。点击地面或桌面再选「摆在这里」可精准放置。Q 旋转，滚轮调节手臂距离，右键抛出。按 R 让选中物归位，Esc 取消选择或起身。</p><h3>整理和收纳</h3><p>选中床铺叠被，或打开阳台衣柜叠衣、试穿。点衣筐或飘窗提篮选「翻找」，可以拿出单件，对准原来的筐按空格放回。拿着收纳匣选柜门可放进柜子。浴室镜门可以打开，里面能拿洗漱用品。去生活阳台开洗衣机门，拿衣服放入，关门开始洗衣，26 秒后开门取出。点灯具单独开关，客厅吊灯还可以控制全屋。</p><h3>今天吃什么</h3><p>去冰箱开门，选中食材并拿起。对准开着的冰箱按空格，可以把食材放回原位。鸡蛋可以单拿，也能连托一起搬。到厨房点炒锅或汤锅，选择下锅、点火，熟后装盘。对准冰箱上方的微波炉门按 E 开关，空格取放早餐小碟或盛好饭菜的碗盘，关门后选「开始加热」。加热约 10 秒。手机可以模拟点餐，约 5 秒后去玄关取餐。还可以去飘窗种香草、用扫把打扫、去卧室阳台听黑胶。</p><p>场景采用估算尺寸。单机刷新后重置，联机期间的变化由房主电脑临时保留。照片捏脸在浏览器内运行。</p><button id="quality" class="main">切换画质</button>')
+ dialog('在家怎么玩','<h3>走走看看</h3><p>移动鼠标转头，点右下角齿轮调灵敏度。L 锁定或释放鼠标，按住 Alt 或单击选中后暂停转头，Esc 取消选择，手机拖动画面，WASD 或方向键行走，按住 Shift 快跑。空手按 C 蹲下看低柜，再按 C 或走动站起。手机用左下摇杆。V 切换人称，M 选房间，B 找物件，选柜内用品时会打开相应的柜门。N 切换昼夜。滚轮调节远近。</p><h3>动手试试</h3><p>双击门板开关门，抽屉也一样。单击物品选中，双击或按 E 使用。点「删除」可移走独立物件，齿轮设置中能连续点选删除，也能逐件恢复。选「细看」可旋转查看模型。准星对准物件按空格拿起，再对准空位按空格放下。绿色圈是落点，橙色圈表示需要靠近或换个位置。洗衣机开门后，空格可放入手中衣物或取出一件。拿着衣服对准阳台晾衣架按空格就能挂好。F 也可以拿放。点击地面或桌面再选「摆在这里」可精准放置。Q 旋转，滚轮调节手臂距离，右键抛出。按 R 让选中物归位，Esc 取消选择或起身。</p><h3>整理和收纳</h3><p>选中床铺叠被，或打开阳台衣柜叠衣、试穿。点衣筐或飘窗提篮选「翻找」，可以拿出单件，对准原来的筐按空格放回。拿着收纳匣选柜门可放进柜子。浴室镜门可以打开，里面能拿洗漱用品。去生活阳台开洗衣机门，拿衣服放入，关门开始洗衣，26 秒后开门取出。单击灯具开关灯，右下角的灯泡可分房间或全屋开关。拿起客厅小圆茶几上的电视遥控器，点「打开星星灯」，看看窗帘上的星星。</p><h3>今天吃什么</h3><p>去冰箱开门，选中食材并拿起。对准开着的冰箱按空格，可以把食材放回原位。鸡蛋可以单拿，也能连托一起搬。到厨房点炒锅或汤锅，选择下锅、点火，熟后装盘。双击冰箱上方的微波炉门开关，空格取放早餐小碟或盛好饭菜的碗盘，关门后选「开始加热」。加热约 10 秒。手机可以模拟点餐，约 5 秒后去玄关取餐。还可以去飘窗种香草、用扫把打扫、去卧室阳台听黑胶。</p><p>场景采用估算尺寸。单机刷新会保留设置和删除记录，其余布置重置。联机期间的变化由房主电脑临时保留。照片捏脸在浏览器内运行。</p><button id="quality" class="main">切换画质</button>')
  $('quality').onclick=()=>{$('quality').textContent=quality()?'精细光影已打开':'已切换到流畅画质'}
 }

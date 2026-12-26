@@ -175,7 +175,7 @@ export function setupLinen(api){
     }
   }
   function pickup(o){
-    settlePile(o)
+    if(!api.baskets.inside(o))settlePile(o)
     bags.pickup(o)
     setCoatAside(o)
     if(o===cloth&&tucked)set({tuckCloth:false})
@@ -275,6 +275,11 @@ export function setupLinen(api){
       const cover=covers.test(o.name)
       if(d.mode!=='fold')list.push({label:cover?'叠好'+(/被/.test(o.name)?'被子':'毯子'):'叠好衣物',run:()=>{
         const patch={}
+        if(o.foldSize&&api.baskets.inside(o)){
+          set({[d.key]:'fold'})
+          api.baskets.restore(o)
+          return
+        }
         const at=o.position.clone().addScaledVector(Y,-o.extent.y*.5)
         if(o.userData.zone==='卧室'&&at.x>3.25&&at.z>.85&&at.z<2.65)at.y=Math.max(.516,at.y)
         if(o.name==='沙发 · 灰黑外套'&&setCoatAside(by('沙发 · 羊羔绒毯')))return
@@ -317,7 +322,11 @@ export function setupLinen(api){
       if(d.mode!=='rest'&&o.name.startsWith('衣柜 · ')&&!o.name.includes('折叠')){
         list.push({label:'挂回衣柜',run:()=>{restore(o);move(o,o.initial,o.original)}})
       }
-      if(d.mode!=='rest')list.push({label:'恢复原样',run:()=>{restore(o);move(o,o.initial,o.original);api.fixtures.restoreHanging(o)}})
+      if(d.mode!=='rest')list.push({label:'恢复原样',run:()=>{
+        restore(o)
+        if(o.foldSize)api.baskets.restore(o)
+        else{move(o,o.initial,o.original);api.fixtures.restoreHanging(o)}
+      }})
     }
     if(o&&/双人床|床垫|睡枕|棉被|绒里被|折毯/.test(o.name))list.push({label:'整理床铺',run:tidyBed})
     return list

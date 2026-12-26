@@ -29,7 +29,7 @@ export function storage({objects,state,move,set,toast,held,release}){
        const value=!!state[d.key]
        const label=o===m?(d.drawer?(value?'推回抽屉':'拉开抽屉'):(value?'关柜门':'开柜门')):(value?'关':'开')+m.name.split(' · ').pop()
        if(o===shoe&&m.name.includes('顶柜'))continue
-       list.push({label,run:()=>{
+       list.push({label,door:true,run:()=>{
          if(held()===m||held()===d.root)release()
          const was=m.position.clone(),[v,r]=d.end(!value)
          if(d.drawer){

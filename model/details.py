@@ -8,6 +8,44 @@ def drawer(name,case,x,y,z,w,d,h,c=W):
     for s in [-1,1]:box((x+s*(w*.5-.024),y-d*.5,z),(.015,d-.018,h*.81),W,.002)
     box((x,y-d+.016,z),(w-.04,.014,h*.8),W,.003)
 
+def star_outline(radius):
+    return [(r*sin(i*pi/6),r*cos(i*pi/6)) for i in range(12)
+            for r in [radius if i%2==0 else radius*.386]]
+
+def remote(x,y,z):
+    item('电视遥控器',.147)
+    box((x,y,z+.012),(.054,.152,.024),K,.01)
+    box((x,y,z+.023),(.047,.141,.004),'#373640',.002)
+    # The amber key carries the same six-pointed silhouette as the shade.
+    cyl((x+.009,y-.05,z+.026),.012,.004,'#f2ac3c')
+    points=[(x+.009+dx,y-.05+dy,z+.0282) for dx,dy in star_outline(.0098)]
+    mesh([(x+.009,y-.05,z+.0282)]+points,[(0,(i+1)%12+1,i+1) for i in range(12)],'#fffae6:glow',False)
+    cyl((x-.013,y-.05,z+.026),.006,.004,'#db655a')
+    ring((x,y-.013,z+.026),.014,.0035,'#807e81')
+    cyl((x,y-.013,z+.026),.009,.004,steel)
+    for i in range(3):
+        for j in [-1,0,1]:
+            box((x+.014*j,y+.018+.014*i,z+.026),(.01,.006,.003),'#b6b5b1',.0014)
+    hit((x,y,z+.013),(.052,.15,.026))
+
+def hanging_star(x,y,z):
+    item('飘窗 · 星星吊饰',.105)
+    top=z+.179
+    cyl((x,y,2.599),.021,.014,brass)
+    rod((x,y,2.596),(x,y,top),.0018,W)
+    cyl((x,y,top),.006,.017,brass,rt=.004)
+    # Folded paper on both sides has an alternating light and honey-coloured face.
+    edge=[(x,y+dy,z+dz) for dy,dz in star_outline(.179)]
+    for s in [-1,1]:
+        center=(x+s*.062,y,z)
+        for i,a in enumerate(edge):
+            b=edge[(i+1)%12]
+            mesh([center,a,b],[(0,1,2) if s<0 else (0,2,1)],
+                 ['#ffebc9:glow','#ffcd8c:glow'][i%2],False)
+            if i%2==0:rod(center,a,.0012,'#e3af66')
+    tube(edge+edge[:1],.0014,brass)
+    hit((x,y,z),(.118,.294,.33))
+
 def media_wall():
     item('电视旁四斗柜',16)
     x=4.689
@@ -73,10 +111,7 @@ def media_wall():
     hit((x,.263,1.192),(.778,.055,.453))
     hit((x,.224,.556),(.053,.053,1.053))
     hit((x,.244,.036),(.402,.402,.07))
-    item('电视遥控器',.147)
-    box((4.247,1.364,.339),(.052,.151,.026),K,.011)
-    for i in range(6):
-        for j in range(3):ball((4.231+.016*j,1.319+.016*i,.354),(.009,.01,.005),steel,n=8)
+    remote(4.247,1.364,.321)
     # 镜片、圆润的浅蓝框和网页反射面共用一条波浪轮廓。
     mirror=item('波浪边穿衣镜',7.5)
     outline=[]
@@ -112,11 +147,7 @@ def lounge():
     for i in range(19):
         ring((4.38,2.114,.133-.018*(i/19)**4),.006+.0103*i,.006,['#c7a16c','#d4b37c'][i%2],n=40)
     for j in range(7):ring((4.38,2.114,.028+.014*j),.199,.008,'#b88e53',n=44)
-    item('飘窗 · 星星吊饰',.105)
-    rod((5.155,1.772,2.719),(5.155,1.772,2.46),.002,W)
-    pts=[(5.155,1.772+r*sin(i*pi/6),2.286+r*cos(i*pi/6)) for i in range(12) for r in [.179 if i%2==0 else .064]]
-    for s in [-1,1]:
-        mesh([(5.155+s*.062,1.772,2.286)]+pts,[(0,i+1,(i+1)%12+1) for i in range(12)],'#fff5dd',False)
+    hanging_star(5.155,1.772,2.286)
     item('奶黄兔耳抱枕',.42)
     fur='#fff0cf:fabric'
     ball((3.138,3.307,.884),(.273,.221,.264),fur,n=24)

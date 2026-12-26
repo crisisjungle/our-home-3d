@@ -79,7 +79,7 @@ export function setupMicrowave(api,{by,fx,shape,initAt,steam,mist,servings}){
     }
     if(!target(o))return
     if(!open()){
-      if(h&&dishes.includes(h))add('请先开门',()=>toast('加热停止后，按 E 打开微波炉门'),true)
+      if(h&&dishes.includes(h))add('请先开门',()=>toast('加热停止后，双击打开微波炉门'),true)
       return
     }
     const current=load()

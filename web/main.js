@@ -4,6 +4,7 @@ import {makeWorld} from './physics.js'
 import {findView} from './sight.js'
 import {makePlacement} from './placement.js'
 import {createAvatar,separateArms,animateAvatar,disposeAvatar,defaultAvatar,editAvatar} from './avatar.js'
+import {controls} from './controls.js'
 import {connect} from './net.js'
 import {setupStations} from './stations.js'
 import {setupBath} from './plumbing.js'
@@ -58,7 +59,13 @@ async function main(){
  const api={self:()=>me,look:()=>config,wear,studio,objects,state,scene,camera,set,toast,move:sim.move,held:sim.held,release:()=>sim.release(null,true),sim,root,rayTargets,take,readBook}
  const linen=setupLinen(api),fixtures=setupFixtures(api),baskets=setupBaskets(api),daily=setupHousehold(api)
  const life=setupLife(api),stations=setupStations(api),bath=setupBath(api),store=storage(api),cup=setupCupboards(api)
- function refresh(){life.update(state);stations.update(state);bath.update(state);cup.update(state);linen.update();daily.update();studio.shadow()}
+ function refresh(){
+   nextHint=0
+   prefs.update()
+   if(focus?.removed)select(null)
+   if(seat?.root.removed)stand()
+   life.update(state);stations.update(state);bath.update(state);cup.update(state);linen.update();baskets.update();daily.update();studio.shadow()
+ }
  function patch(data){
    if(data.$clear&&data.$clear!==state.$clear){resetHome(false);state.$clear=data.$clear}
    let changed=false
@@ -87,6 +94,7 @@ async function main(){
  net=connect({onPeer:posePeer,onLeave:dropPeer,onPatch:patch,onStatus:({online:isOn,count})=>{
    online=count;labels('invite','invite',isOn?'邀请 · '+count+' 人':'邀请朋友')
  }})
+ const prefs=controls({api,lights:life.lights,net,select,zone,family,ready:()=>!seat&&!sim.held()})
  progress(78,'调好光线…')
  function zone(){
    let {x,z}=root,y=-z
@@ -121,6 +129,8 @@ async function main(){
  const height=()=>clamp(Number(config.height)||165,130,192)*.01
  function eyeHeight(){return seat?(seat.pose==='lie'?.146:height()*.439):height()*(crouched?.535:.912)}
  function pointAt(o){
+   if(o.removed)return
+   if(prefs.deleting)prefs.mode(false)
    if(seat)stand()
    if(sim.carrying(o)){toast('这件物品已经拿在手里');return}
    const cabinet=fixtures.reveal(o)||store.reveal(o)
@@ -204,6 +214,7 @@ async function main(){
  const marker=new T.Box3Helper(new T.Box3(),0xffdf8c)
  marker.material.transparent=true;marker.material.opacity=.58;marker.material.depthWrite=false;marker.visible=false;scene.add(marker)
  function select(o,point=null){
+   if(o?.removed)o=null
    nextHint=0;placement.show(null)
    landing=point;focus=o;marker.visible=!!o&&!!o.userData.kg&&!sim.held()
    if(marker.visible)marker.box.setFromCenterAndSize(o.position,o.extent).expandByScalar(.004)
@@ -241,6 +252,7 @@ async function main(){
     select(null);toast(o.name+' 已归位')
  }
  function resetHome(sendReset=true){
+    if(prefs.deleting)prefs.mode(false)
     if(seat)stand()
     sim.reset();focus=null;marker.visible=false
     let data={}
@@ -253,6 +265,7 @@ async function main(){
  }
  function sit(info){
    if(!info)return
+   if(prefs.deleting)prefs.mode(false)
    crouched=false
    if(sim.held())release()
    if(sim.held())return
@@ -296,6 +309,7 @@ async function main(){
  }
  function take(o){
    if(!o?.userData.kg||!o.visible)return
+   if(prefs.deleting)prefs.mode(false)
    if(stations.microwave.inside(o)&&!state.microwaveOpen){
      toast(stations.microwave.busy()?'正在加热，完成后再开门':'先打开微波炉门');return
    }
@@ -385,7 +399,7 @@ async function main(){
    if(h)return stations.returnCold(o,h)||fixtures.actions(o,h).find(a=>a.space)||linen.actions(o,h).find(a=>a.space)||daily.actions(o,h).find(a=>a.space)
  }
  function space(){
-   if(seat)return
+   if(seat||prefs.deleting)return
    const o=focus||center(),h=sim.held()
    const action=spaceAction(o,h)
    if(action){run(action);select(null)}
@@ -394,7 +408,7 @@ async function main(){
  }
  let key='',actions=[],lastActions=0
  function choices(o){
-   let h=sim.held(),a=[],add=(label,run,k)=>a.push({label,run,k})
+   let h=sim.held(),a=[],add=(label,run,k,door=false)=>a.push({label,run,k,door})
    if(seat){
       add('起身',stand,'E')
       if(seat.root.name.includes('转椅')){
@@ -422,14 +436,25 @@ async function main(){
       const door=special.findIndex(b=>b.label==='关门'||b.label==='关上微波炉门')
       if(door>0)special.unshift(...special.splice(door,1))
    }
+   // Double-click is attached to a mechanism, independent of the current
+   // inventory, a mirror's reflection action, or the order of these buttons.
+   const door=special.find(b=>b.door)
    const spaceTarget=special.find(b=>b.space)
-   for(let b of special)add(b.label,b.run,b===spaceTarget?'空格':a.length===0?'E':'')
+   for(let b of special)add(b.label,b.run,b===door?'双击':b===spaceTarget?'空格':a.length===0?'E':'',b.door)
    if(h){
+      if(h===life.lights.remote&&zone()==='客厅'){
+        add('看向星星灯',()=>{
+          const star=life.lights.star.o
+          look(star.position.clone().add(new V(0,-.18,0)))
+          select(star)
+        })
+      }
       if(landing)add('摆在这里',()=>release(false,landing),a.length===0?'E':'')
       add('放下',()=>release(false,landing),spaceTarget?'':'空格');add('旋转',()=>sim.rotate(Math.PI/4),'Q');add('扔出去',()=>release(true),'右键');add('归位',()=>original(h),'R')
    }else if(!seat&&o?.userData.kg){
       add('拿起',()=>take(o),spaceTarget?'':'空格');add('细看',()=>examine(o))
       if(o.position.distanceTo(o.initial)>.025||Math.abs(o.quaternion.w)<.999)add('归位',()=>original(o),'R')
+      if(prefs.canRemove(o))add('删除',()=>prefs.remove(o))
    }
    return a
  }
@@ -447,13 +472,14 @@ async function main(){
    $('actionname').textContent=title
    $('act').replaceChildren(...actions.map((b,i)=>{
       const btn=document.createElement('button')
+      if(b.label==='删除'){btn.className='remove';btn.innerHTML=icon('trash')}
       if(b.k){const k=document.createElement('kbd');k.textContent=b.k;btn.append(k)}
       btn.append(b.label);btn.onclick=()=>run(actions[i])
       return btn
    }))
  }
  function confirmReset(){
-   dialog('恢复初始布置？','<p>物品归位，炉灶、音乐和其他互动恢复到刚进门时的状态。'+(online>1?'房间里的朋友也会一起重置。':'')+'</p><button class="main" id="yes">全部还原</button>')
+   dialog('恢复初始布置？','<p>已删除的物品也会恢复。物品归位，炉灶、音乐和其他互动恢复到刚进门时的状态。'+(online>1?'房间里的朋友也会一起重置。':'')+'</p><button class="main" id="yes">全部还原</button>')
    $('yes').onclick=()=>{close();resetHome()}
  }
  function mute(){muted=!muted;$('sound').innerHTML=icon(muted?'mute':'sound');life.mute(muted);stations.mute(muted);bath.mute(muted);toast(muted?'声音已关闭':'声音已打开')}
@@ -467,6 +493,8 @@ async function main(){
  $('sound').onclick=mute;$('help').onclick=()=>help(studio.quality)
  $('things').onclick=()=>showList(objects,pointAt,original)
  $('reset').onclick=confirmReset
+ $('lights').onclick=prefs.lighting
+ $('settings').onclick=prefs.settings
  const ctrl=e=>e.ctrlKey||e.metaKey||e.altKey
  window.addEventListener('keydown',e=>{
    if(modal.open||editor||ctrl(e))return
@@ -487,11 +515,12 @@ async function main(){
       }
       break
     case 'KeyV':toggle();break
-    case 'Escape':if(seat)stand();else if(focus||landing)select(null);else if(sim.held())release();break
+    case 'Escape':if(prefs.deleting)prefs.mode(false);else if(seat)stand();else if(focus||landing)select(null);else if(sim.held())release();break
     case 'KeyL':if(locked())unlock();else canvas.requestPointerLock?.()?.catch(()=>toast('可直接移动鼠标转头'));break
     case 'Space':
     case 'KeyF':space();break
     case 'KeyE':{
+      if(prefs.deleting)break
       const aimed=!focus&&!seat
       if(aimed){const o=center();select(o,sim.held()?lastSurface:null)}
       run(actions[0])
@@ -506,12 +535,13 @@ async function main(){
  })
  window.addEventListener('keyup',e=>keys.delete(e.code))
  let touch,lastTap={t:0},stickId
+ document.addEventListener('pointerdown',e=>{if(e.target!==canvas)lastTap={t:0}})
  const locked=()=>document.pointerLockElement===canvas
  function unlock(){if(locked())document.exitPointerLock()}
  let mouse=null
- function turn(dx,dy){
+ function turn(dx,dy,gain=prefs.gain){
    if(sim.held())nextHint=0
-   yaw-=dx*.0048;pitch=clamp(pitch-dy*.0043,-1.46,1.43)
+   yaw-=dx*.0048*gain;pitch=clamp(pitch-dy*.0043*gain,-1.46,1.43)
    if(focus||landing)select(null)
  }
  canvas.onpointerenter=e=>{mouse=e}
@@ -533,28 +563,52 @@ async function main(){
    if(e.pointerType==='mouse'&&!touch){
      // Selecting something pauses free look so the action buttons remain reachable.
      if(locked())turn(e.movementX,e.movementY)
-     else if(prev&&!focus&&!landing&&!e.altKey&&!e.buttons)turn(e.clientX-prev.clientX,e.clientY-prev.clientY)
+     else if(prev&&!prefs.deleting&&!focus&&!landing&&!e.altKey&&!e.buttons)turn(e.clientX-prev.clientX,e.clientY-prev.clientY)
      return
    }
    if(!touch||e.pointerId!==touch.id)return
    let dx=e.clientX-touch.x,dy=e.clientY-touch.y
    touch.x=e.clientX;touch.y=e.clientY;touch.travel+=Math.abs(dx)+Math.abs(dy)
    if(touch.travel<4)return
-   turn(dx,dy)
+   turn(dx,dy,e.pointerType==='mouse'?prefs.gain:1)
+ }
+ function directLight(o){
+   // A cabinet, extractor hood or remote has other functions of its own.
+   if(!o||/浴室镜柜|油烟机/.test(o.name))return
+   if(/开关/.test(o.name))return life.lights.actions(o)[0]
+   const lamp=life.lights.switches.get(o)
+   if(lamp)return {label:(lamp.on()?'关掉':'打开')+lamp.label,run:lamp.toggle}
+ }
+ function machineBusy(o){
+   if(stations.microwave.target(o)&&stations.microwave.busy())return '加热中，请先停止加热'
+   if(/^(洗衣机舱门|滚筒洗衣机)$/.test(o.name)&&state.wash&&Date.now()-state.wash<26000)return '洗衣中，请先停止洗衣'
  }
  canvas.onpointerup=e=>{
    if(!touch||touch.id!==e.pointerId)return
-   if(touch.travel<5){
-     const o=locked()?hitXY(innerWidth/2,innerHeight/2):hitXY(e.clientX,e.clientY)
-     unlock()
-     if(usable(o)||sim.held()&&lastSurface){
-       select(o,sim.held()?lastSurface:null)
-       if(o===lastTap.o&&performance.now()-lastTap.t<370)run(actions[0])
-       else if(!actions.length)toast(o.name+' · 固定设施')
-       lastTap={o,t:performance.now()}
-     }else select(null)
-   }
+   const tapped=touch.travel<5
    touch=null
+   if(!tapped){lastTap={t:0};return}
+   const x=locked()?innerWidth/2:e.clientX,y=locked()?innerHeight/2:e.clientY
+   const o=hitXY(x,y)
+   unlock()
+   const now=performance.now(),near=now-lastTap.t<420&&Math.hypot(x-lastTap.x,y-lastTap.y)<18
+   // In delete mode the first tap can expose a second object right behind it.
+   const twice=near&&(prefs.deleting||o&&o===lastTap.o)
+   lastTap=twice?{t:0}:{o,t:now,x,y}
+   if(prefs.deleting){
+     if(!twice)prefs.remove(o)
+     return
+   }
+   if(!usable(o)&&!(sim.held()&&lastSurface)){select(null);return}
+   select(o,sim.held()?lastSurface:null)
+   const light=directLight(o)
+   if(light){
+     if(!twice)run(light)
+   }else if(twice){
+     const busy=machineBusy(o)
+     if(busy){toast(busy);return}
+     run(actions.find(a=>a.door)||actions[0])
+   }else if(!actions.length)toast(o.name+' · 固定设施')
  }
  canvas.onpointercancel=()=>touch=null
  canvas.addEventListener('wheel',e=>{
@@ -638,6 +692,14 @@ async function main(){
    nextHint=t+.095
    const hint=$('target')
    placement.show(null)
+   if(prefs.deleting){
+     hint.hidden=true
+     const hover=!modal.open&&!touch&&mouse?.pointerType==='mouse'&&hitXY(mouse.clientX,mouse.clientY)
+     marker.visible=!!prefs.canRemove(hover)
+     if(marker.visible)marker.box.setFromCenterAndSize(new V(),hover.extent).applyMatrix4(hover.matrixWorld)
+     $('deleteBar').firstChild.textContent=marker.visible?'单击删除 · '+hover.name:'单击删除 · 拖动转头'
+     return
+   }
    if(seat||modal.open){hint.hidden=true;return}
    const o=focus||center()
    const h=sim.held()
@@ -645,14 +707,16 @@ async function main(){
    const where=h&&!action?placement.resolve(focus?landing:lastSurface,yaw):null
    if(where)placement.show(where)
    if(focus){hint.hidden=true;return}
+   const offered=o?choices(o):[]
+   const door=offered.find(a=>a.door)
+   const light=directLight(o)
+   const label=offered[0]?.label
+   const use=door?' · 双击'+door.label:light?' · 单击'+light.label:label&&!['放下','摆在这里','拿起'].includes(label)?' · E '+label:''
    if(action){
-     const use=choices(o).find(a=>a.k==='E')
-     hint.textContent=o.name+' · 空格'+action.label+(use?' · E '+use.label:'')
+     hint.textContent=o.name+' · 空格'+action.label+(door?use:'')
      hint.hidden=false
      return
    }
-   const label=o?choices(o)[0]?.label:null
-   const use=label&&!['放下','摆在这里','拿起'].includes(label)?' · E '+label:''
    const pickup=o?.userData.kg&&!h?' · 空格拿起':''
    const put=where&&!where.lower?(where.beside?'空格放在旁边':where.valid?'空格摆放':where.reason):''
    hint.textContent=[(o?.name||'')+use+pickup,put].filter(Boolean).join(' · ')

@@ -38,7 +38,7 @@ const path=require('node:path')
     assert.equal(await pg.evaluate(()=>home.sim.held()?.name),'玻璃水杯')
     const before=await pg.evaluate(()=>[home.root.toArray(),home.yaw])
     await pg.keyboard.down('s')
-    await pg.mouse.move(487,365,{steps:5})
+    await pg.mouse.move(540,394,{steps:5})
     await frame()
     await pg.keyboard.up('s')
     const after=await pg.evaluate(()=>{
@@ -52,9 +52,9 @@ const path=require('node:path')
     const target=await pg.evaluate(()=>{
       const v=home.root.clone().set(2.46,1.048,-3.342).sub(home.api.camera.position).normalize()
       const turn=Math.atan2(-v.x,-v.z)
-      const dx=Math.atan2(Math.sin(home.yaw-turn),Math.cos(home.yaw-turn))/.0048
-      const dy=(home.api.camera.rotation.x-Math.asin(v.y))/.0043
-      return [487+dx,365+dy]
+      const dx=Math.atan2(Math.sin(home.yaw-turn),Math.cos(home.yaw-turn))/(.0048*.55)
+      const dy=(home.api.camera.rotation.x-Math.asin(v.y))/(.0043*.55)
+      return [540+dx,394+dy]
     })
     await pg.mouse.move(...target,{steps:5})
     await frame()

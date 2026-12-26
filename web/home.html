@@ -10,7 +10,7 @@
 #tip span{display:flex;gap:7px;align-items:center}kbd{font:500 12px/1.55 ui-monospace,monospace;display:inline-flex;min-width:19px;justify-content:center;border-radius:5px;border:1px solid currentColor;padding:0 4px;opacity:.86}#dot{left:50%;top:50%;width:7px;height:7px;background:#ffffffde;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 1px #162e2866,0 0 6px #191c1959;pointer-events:none}
 #actions{bottom:calc(var(--gap) + 66px);left:50%;transform:translateX(-50%);text-align:center;max-width:94vw;min-width:max-content;pointer-events:none;color:white}
 #actionname{font-weight:600;font-size:16px;display:inline-block;letter-spacing:.04em;background:#162824c9;padding:6px 16px;border-radius:24px;margin-bottom:7px;backdrop-filter:blur(12px)}
-#act{pointer-events:auto;display:flex;justify-content:center;gap:5px;max-width:min(820px,95vw);flex-wrap:wrap;margin:auto}#act button{background:var(--ink);backdrop-filter:blur(10px);padding:10px 14px;font-size:14px}#act button:first-child{color:#143831;background:#fffcf4}#act button:hover{background:var(--pine);color:white}
+#act{pointer-events:auto;display:flex;justify-content:center;gap:5px;max-width:min(820px,95vw);flex-wrap:wrap;margin:auto}#act button{background:var(--ink);backdrop-filter:blur(10px);padding:10px 14px;font-size:14px}#act button:first-child{color:#143831;background:#fffcf4}#act button:hover{background:var(--pine);color:white;transition:none}
 #note{top:calc(var(--gap) + 78px);left:50%;transform:translateX(-50%);background:var(--ink);color:white;max-width:88vw;padding:10px 18px;border-radius:15px;box-shadow:var(--fade);text-align:center;pointer-events:none}
 #stick{touch-action:none;bottom:26px;left:23px;background:#fff5;border:1px solid #fffd;border-radius:50%;width:104px;height:104px;display:none}#stick b{position:absolute;top:30px;left:30px;border-radius:50%;width:42px;height:42px;background:#fff;box-shadow:0 2px 12px #3333}
 #modal{border:none;background:#fcfaf4;border-radius:24px;box-shadow:0 14px 92px #17181533;padding:24px;width:min(450px,94vw);max-height:85dvh;color:inherit}#modal::backdrop{background:#17261f66;backdrop-filter:blur(6px)}#modal header{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}#modal h2{font-size:21px;margin:0;font-weight:650;letter-spacing:.04em}#modal h3{font-size:15px;margin:16px 0 6px}#modal p{color:#585d55;margin:9px 0 14px}#modal .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}#modal .grid button{background:#ebeae0;justify-content:flex-start;gap:14px;padding:14px}#modal .grid button:hover{background:#dfe8e0}#modal .grid b{color:var(--pine);font-size:12px;font-weight:500}#modal input{width:100%;min-height:42px;border:1px solid #ddd9cf;border-radius:10px;background:white;padding:8px 10px;outline-color:var(--pine);margin-bottom:12px}#modal .main{background:var(--pine);color:#fff;width:100%;min-height:46px}#modal .line{padding:10px 2px;border-bottom:1px solid #d8dacf;display:flex;align-items:center;justify-content:space-between}#modal .line button{padding:7px}
@@ -27,14 +27,55 @@
 #modal .basket-item b{font-size:13px;background:#e2ede4;color:#275a48;border-radius:14px;padding:5px 11px;font-weight:500}
 #modal .basket-item:hover,#modal .basket-item:focus-visible{background:#eef1e8}
 #modal .basket-item:hover b,#modal .basket-item:focus-visible b{background:var(--pine);color:white}
+#dock i{height:19px;width:1px;background:#38473426;margin:0 3px}
+#lights{color:#916416}
+#act .remove{color:#ffd7ca}
+#act .remove:hover{background:#934735}
+#act .remove svg{width:16px;height:16px}
+#deleteBar,#undo{position:fixed;z-index:4;left:50%;transform:translateX(-50%);border-radius:16px;max-width:92vw;background:var(--ink);box-shadow:var(--fade);color:white;display:flex;align-items:center;gap:12px;padding:5px 6px 5px 16px;font-size:14px;white-space:nowrap}
+#deleteBar span{overflow:hidden;text-overflow:ellipsis}
+#view.deleting ~ #note{top:calc(var(--gap) + 121px)}
+#deleteBar{top:calc(var(--gap) + 68px);background:#71392ee8}
+#undo{bottom:calc(var(--gap) + 72px)}
+#actions:not([hidden]) ~ #undo{bottom:auto;top:calc(var(--gap) + 68px)}
+#undo span{overflow:hidden;text-overflow:ellipsis}
+#deleteBar button,#undo button{background:#fff4e1;color:#4e3528;padding:7px 14px}
+#view.deleting{cursor:pointer}
+#modal .pref,#modal .marks,#modal .bulk{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#modal .pref{font-weight:600;margin:16px 0 4px}
+#modal .pref h3{margin:0}
+#modal output,#defaultSpeed,#deleted button{color:var(--pine)}
+#modal #sensitivity{padding:0;margin:0;display:block;accent-color:var(--pine);cursor:ew-resize;background:transparent}
+#modal .marks{font-size:13px;color:#6c7067}
+#defaultSpeed{padding:4px 8px}
+#modal .bulk button,#modal .soft{padding:10px 12px;background:#e7ede4;color:var(--pine)}
+#modal .bulk button{flex:1;padding:11px 4px}
+#modal .bulk #onAll{background:#ffebba;color:#6b451b}
+#modal .bulk #offAll{background:#293f39;color:white}
+#modal .roomSelect{display:flex;align-items:center;gap:8px}
+#modal #roomLight{display:block;width:100%;font:inherit;border-radius:11px;padding:10px 12px;background:white;color:inherit;border:1px solid #ddd9cf;margin:10px 0}
+#switches{max-height:min(42dvh,335px);overflow:auto}
+#switches button{width:100%;padding:12px 8px;color:#595e58;gap:12px}
+#switches i{margin-left:auto;width:39px;height:23px;border-radius:14px;background:#a9aea7;padding:3px}
+#switches i:after{content:'';display:block;width:17px;height:17px;background:white;box-shadow:0 1px 4px #0002;border-radius:50%;transition:transform .14s}
+#switches [aria-checked=true]{color:var(--pine)}
+#switches [aria-checked=true] i{background:var(--pine)}
+#switches [aria-checked=true] i:after{transform:translateX(16px)}
+#switches [aria-checked=true] svg{color:#aa741a;fill:#ffe7a7}
+@media(max-width:940px){#tip span:nth-child(n+4){display:none}}
+@media(max-width:670px){#tip{display:none}}
+@media(pointer:coarse) and (max-width:560px){#dock{bottom:12px;right:10px}#dock button{padding:8px}#dock i{display:none}#stick{bottom:78px;left:14px}#actions{bottom:196px}#undo{bottom:188px}}
+@media(max-height:520px){#dock{flex-direction:row;bottom:8px;right:10px}#dock button{padding:8px}#actions{bottom:56px}#undo{bottom:62px}}
 </style></head><body>
 <canvas id="view"></canvas>
 <div id="bar"><div id="logo"></div><strong>我们的家</strong><i></i><button id="place" title="前往房间 · M"></button></div>
 <nav id="tools"><button id="person" title="切换第一、第三人称 · V"></button><i></i><button id="dress" title="形象与 AI 捏脸"></button><button id="invite"></button></nav>
 <div id="dot"></div><div id="target" hidden></div><div id="note" hidden></div><div id="actions" hidden><div id="actionname"></div><div id="act"></div></div>
-<div id="tip"><span><kbd>WASD</kbd> 移动</span><span>移动鼠标转头</span><span><kbd>L</kbd> 锁定鼠标</span><span><kbd>E</kbd> 互动</span><span><kbd>空格</kbd> 拿放</span></div>
+<div id="tip"><span><kbd>WASD</kbd> 移动</span><span>移动鼠标转头</span><span><kbd>L</kbd> 锁定鼠标</span><span>双击开关门</span><span><kbd>空格</kbd> 拿放</span></div>
 <div id="stick"><b></b></div>
-<div id="dock"><button id="sound" title="声音"></button><button id="things" title="物件清单 · B"></button><button id="reset" title="还原布置"></button><button id="help" title="怎么玩 · H"></button></div>
+<div id="deleteBar" hidden><span>单击删除 · 拖动转头</span><button id="finishDelete">完成</button></div>
+<div id="undo" hidden><span></span><button>撤销</button></div>
+<div id="dock"><button id="lights" title="灯光" aria-label="灯光"></button><button id="settings" title="设置" aria-label="设置"></button><i></i><button id="sound" title="声音"></button><button id="things" title="物件清单 · B"></button><button id="reset" title="还原布置"></button><button id="help" title="怎么玩 · H"></button></div>
 <dialog id="modal"><header><h2></h2><button id="close" aria-label="关闭">✕</button></header><section></section></dialog>
 <div id="boot"><span></span><b>我们的家</b><div><i></i></div><small>正在整理房间…</small></div>
 <script>window.onerror=(msg,src,line)=>{let b=document.querySelector('#boot small');if(b)b.textContent=msg+' ('+line+')'};</script>

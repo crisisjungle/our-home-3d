@@ -1,7 +1,7 @@
 """服饰、浴巾和带五金件的组合衣柜，长度单位为米。"""
 from house import *
 
-def jacket(x,y,z,length,color,angle=0,quilt=False,robe=False,short=False,lace=False,plain=False):
+def jacket(x,y,z,length,color,angle=0,quilt=False,robe=False,short=False,lace=False,plain=False,packed=False):
     f=transform((x,y,z),(0,0,angle))
     piping='#494543:fabric' if quilt else '#aa9782:fabric' if not robe else '#9baaba:fabric'
     fine=quilt and color.startswith('#e4c397')
@@ -10,7 +10,9 @@ def jacket(x,y,z,length,color,angle=0,quilt=False,robe=False,short=False,lace=Fa
         width=.178+.025*t+.015*cos(t*6)
         if t<.12:width=.056+(width-.056)*t/.12
         puff=(.01 if fine else .019)*abs(sin((t-.12)*pi/step))**.7 if quilt else .003*sin(16*t+2*a)
-        return f(((width+puff)*cos(a),((.055 if quilt else .041)+puff+.007*sin(9*a+3*t))*sin(a),
+        depth=(.055 if quilt else .041)+puff+.007*sin(9*a+3*t)
+        if packed and quilt:depth*=.8
+        return f(((width+puff)*cos(a),depth*sin(a),
                   -length*t+.011*sin(a*5)*t+(.012*cos(24*a)*t**9 if lace else 0)))
     rings=[[body(i/50,j*pi/20) for j in range(40)] for i in range(51)]
     loft(rings[::-1],color)
@@ -26,8 +28,14 @@ def jacket(x,y,z,length,color,angle=0,quilt=False,robe=False,short=False,lace=Fa
             # Raise the sleeve cap at the shoulder and let the forearm bend towards the front.
             r=(.06+(.009 if fine else .016)*abs(sin(t*(9 if fine else 6)*pi)) if quilt else .067-.014*t if short else .054-.015*t)
             r=(r+.003*sin(20*t)-.01*t**10)*min(1,.2+t*6)
-            sx=s*(.152+.079*sin(t*2.43)+(.014 if short else 0)*t)
-            sy=.013+.052*t**2+.008*s*sin(6*t)
+            if packed:
+                # 柜内袖管沿身侧收拢，袖口向前折，给内轨与背板留出空隙。
+                sx=s*(.146+.041*sin(t*2.3)+.004*t)
+                sy=.003+.011*t**2+.003*s*sin(6*t)
+                r*=.69 if quilt else .77 if short else .85
+            else:
+                sx=s*(.152+.079*sin(t*2.43)+(.014 if short else 0)*t)
+                sy=.013+.052*t**2+.008*s*sin(6*t)
             z=-.057-(.211 if short else min(.615,length*.82))*t
             sleeve.append([f((sx+r*cos(a),sy+r*(.97 if quilt else .75)*sin(a),
                               z-.012*s*cos(a)-.003*sin(3*a))) for a in (j*pi/10 for j in range(20))])
@@ -38,8 +46,9 @@ def jacket(x,y,z,length,color,angle=0,quilt=False,robe=False,short=False,lace=Fa
         if quilt:
             for row in sleeve[6::(4 if fine else 5)]:tube(row+[row[0]],.0022,color)
         if quilt and not fine and s>0:
-            cyl(f((.274,.016,-.237)),.027,.006,'#33333a',(0,pi/2,angle))
-            ring(f((.278,.016,-.237)),.019,.002,'#b1a99b',(0,pi/2,angle))
+            badge,offset=(.22,.005) if packed else (.274,.016)
+            cyl(f((badge,offset,-.237)),.027,.006,'#33333a',(0,pi/2,angle))
+            ring(f((badge+.004,offset,-.237)),.019,.002,'#b1a99b',(0,pi/2,angle))
         if plain or short or lace:continue
         # 翻领及嵌线口袋。
         points=[f((s*u,v,-h)) for u,v,h in [(.049,.004,-.016),(.107,.046,.071),(.072,.056,.089),(.092,.058,.109),(0,.057,.242)]]
@@ -102,7 +111,8 @@ def wardrobe():
     for z in [.079,1.09,2.17,2.64]:
         box((2.257,-4.14,z),(.524,1.132,.03),cream,.005)
     box((2.235,-4.14,.043),(.461,1.068,.086),oak)
-    for z in [1.032,2.087]:rod((2.268,-3.581,z),(2.268,-4.7,z),.012,steel)
+    rail_x=2.273  # 背板内沿 2.018，内侧推拉门背面 2.5275
+    for z in [1.032,2.087]:rod((rail_x,-3.581,z),(rail_x,-4.7,z),.012,steel)
     for z in [.091,2.158]:
         for i in range(2):box((2.54+i*.038,-4.14,z),(.034,1.136,.016),steel,.003)
     def front(x,y,z,w,h):
@@ -127,19 +137,19 @@ def wardrobe():
     colors=['#c5a28b','#7b9893','#eee6db','#565561','#b1795f','#7388a0','#f1d6ab','#353749']
     for row,z in enumerate([1.032,2.087]):
         for i,color in enumerate(colors):
-            yy=-3.665-.135*i+.013*sin(i*3.2+row*2.1)
+            yy=-3.664-.136*i+.002*sin(i*3.2+row*2.1)
             tone=(['#d8ada1','#e7cda9','#e1d1bb','#52444a','#75564a','#513f39','#d2b780','#292736'],
                   ['#494248','#f5e4d7','#e4c4b4','#37333e','#e9dfd5','#bca59a','#454651','#343844'])[row][i]
             label=(['藕粉','浅杏','米白','深咖','棕色','胡桃色','奶黄','藏青'],
                    ['灰紫','云白','粉杏','墨黑','米白','燕麦','深灰','藏青'])[row][i]
             item('衣柜 · '+label+['外套','上衣'][row],.56 if not row else .32)
-            tube([(2.268+.024*cos(j*pi/10),yy,z+.024*sin(j*pi/10)) for j in range(16)]+[(2.268,yy,z-.089)],.003,steel)
-            tube([(2.084,yy,z-.176),(2.268,yy,z-.087),(2.452,yy,z-.176)],.007,oak)
-            length=([.68,.766,.704,.795,.754,.813,.76,.78],[.59,.676,.657,.632,.603,.642,.702,.673])[row][i]
-            jacket(2.268,yy,z-.088,length,tone+':fabric',quilt=not row and i in [0,2,6],short=bool(row and i in (1,4)),plain=bool(row and i%3))
+            tube([(rail_x+.024*cos(j*pi/10),yy,z-.009+.024*sin(j*pi/10)) for j in range(16)]+[(rail_x,yy,z-.096)],.003,steel)
+            tube([(rail_x-.168,yy,z-.199),(rail_x,yy,z-.095),(rail_x+.168,yy,z-.199)],.007,oak)
+            length=([.68,.766,.704,.795,.754,.813,.76,.78],[.59,.616,.617,.632,.603,.618,.622,.613])[row][i]
+            jacket(rail_x,yy,z-.088,length,tone+':fabric',quilt=not row and i in [0,2,6],short=bool(row and i in (1,4)),plain=bool(row and i%3),packed=True)
     for i in range(6):
         item('衣柜 · 折叠上衣 '+str(i+1),.29)
-        folded(2.363,-3.807-.37*(i//2),2.186+.086*(i%2),colors[i]+':fabric',-pi/2)
+        folded(2.363,-3.78-.36*(i//2),2.186+.086*(i%2),colors[i]+':fabric',-pi/2)
     for i in range(2):
         item('亚麻收纳箱 '+str(i+1),1.26)
         x,y=2.276,-3.778-i*.36

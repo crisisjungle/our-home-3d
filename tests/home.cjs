@@ -35,6 +35,8 @@ async function run(){
     action('床头柜 · 上抽屉','拉开')
     action('吊柜门 3','打开')
     action('电视遥控器','开启')
+    action('电视遥控器','打开星星灯')
+    action('奶白色小圆坐垫','删除')
     action('客厅 · 六臂卷草铜吊灯','切换夜晚')
     action('电视边柜抽屉 1','拉开')
     action('团起的奶茶色棉被','叠好被子')
@@ -44,6 +46,7 @@ async function run(){
     action('木柄深炒锅','放入')
     action('木柄深炒锅','点火')
   })
+  await b.waitForFunction(()=>home.life.lights.star.on()&&home.api.objects.find(o=>o.name==='奶白色小圆坐垫').removed)
   await b.waitForFunction(()=>home.api.state.fridgeOpen&&home.api.state.tv&&home.api.state.wok?.foods?.length===1&&home.api.state.night&&
     home.api.objects.find(o=>o.name==='团起的奶茶色棉被').extent.y<.15&&
     home.api.objects.find(o=>o.name==='电视柜 · 充电线收纳盘').position.z<-.5)
@@ -55,7 +58,7 @@ async function run(){
   await a.evaluate(()=>home.release(true))
   await b.waitForFunction(()=>home.api.objects.find(o=>o.name.includes('小黄鸭')).position.x>3.27)
   await a.evaluate(()=>home.resetHome())
-  await b.waitForFunction(()=>!home.api.state.tv&&!home.api.state.fridgeOpen)
+  await b.waitForFunction(()=>!home.api.state.tv&&!home.api.state.fridgeOpen&&!home.life.lights.star.on()&&home.api.objects.find(o=>o.name==='奶白色小圆坐垫').visible)
   await b.evaluate(()=>home.go(7))
   await b.click('#dress')
   await b.locator('home-avatar-editor .save').click()

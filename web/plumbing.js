@@ -255,12 +255,12 @@ export function setupBath(api){
   }
   function actions(o){
     const list=[],s=api.state;
-    const add=(label,f)=>list.push({label,run:()=>{audio.unlock();f();}});
+    const add=(label,f,door=false)=>list.push({label,door,run:()=>{audio.unlock();f();}});
     const switcher=(key,on,off)=>add(s[key]?off:on,()=>api.set({[key]:!api.state[key]}));
     switch(o?.userData.label){
       case '浴室移门':
       case '浴室移门轨道':
-        add(s.bathClosed?'拉开移门':'合上移门',()=>{door.toggle();audio.flow('door',true,923,.035,.445)});break;
+        add(s.bathClosed?'拉开移门':'合上移门',()=>{door.toggle();audio.flow('door',true,923,.035,.445)},true);break;
       case '淋浴花洒':
         switcher('bathShower','打开花洒','关掉花洒');break;
       case '面盆龙头':

@@ -647,9 +647,10 @@ def wing():
         yy=[-1.872,-2.078,-2.227,-2.34,-2.49,-2.656][i]
         item('衣架 · 弯钩 '+str(i+1),.085)
         col=black if i%2==0 else metal
-        tube([(x-.031*cos(j*.38),yy,1.616+.031*sin(j*.38)) for j in range(12)]+[(x,yy,1.53)],.0034,metal)
-        tube([(x,yy,1.53),(x+.149,yy,1.467),(x+.197,yy,1.439),(x+.189,yy,1.416),(x-.189,yy,1.416),(x-.197,yy,1.439),(x-.149,yy,1.467),(x,yy,1.53)],.007,col)
-        hit((x,yy,1.48),(.383,.015,.125))
+        # 弯钩落在杆面，衣架沿领口内侧下斜，肩端应收在布料里。
+        tube([(x-.031*cos(j*pi/8),yy,1.604+.031*sin(j*pi/8)) for j in range(13)]+[(x,yy,1.525)],.0034,metal)
+        tube([(x,yy,1.525),(x+.133,yy,1.438),(x+.169,yy,1.402),(x+.161,yy,1.381),(x-.161,yy,1.381),(x-.169,yy,1.402),(x-.133,yy,1.438),(x,yy,1.525)],.007,col)
+        hit((x,yy,1.453),(.348,.015,.159))
     for i,(yy,length,col,label) in enumerate([
         (-1.872,.807,'#424044:fabric','石墨色绗线羽绒服'),
         (-2.078,.818,'#c8cb9a:fabric','浅绿外套'),
@@ -688,41 +689,129 @@ def wing():
     item('箱顶棉衫',.14)
     bundle(x+.031,y,.838,.26,.212,.082,'#f3e9d4:fabric',.8)
 
-def baskets():
-    # Folded tubular laundry stand and a separate blush drawstring bag.
-    for i,(x,y,z,w,d,c) in enumerate([
-        (2.217,-1.29,.515,.179,.238,'#f0f0ed:fabric'),
-        (2.644,-1.302,.408,.156,.17,'#d6b4b9:fabric')]):
-        item('粉色提手脏衣筐' if i else '白色折叠洗衣篮',1.06)
-        def bag(u,v):
-            t=u*2*pi
-            p=.844+.15*v+.038*sin(17*t+2*v)
-            return (x+w*sp(cos(t),.65 if i else .35)*p,
-                    y+d*sp(sin(t),.65 if i else .35)*p,
-                    .057+(z-.061)*v+.012*sin(7*t+.6)*v)
-        mesh(*grid(48,11,bag),c)
-        mesh(*grid(48,11,lambda u,v: tuple(p if k==2 else center+(p-center)*.983 for k,(p,center) in enumerate(zip(bag(1-u,v),(x,y,0))))),c)
-        box((x,y,.057),(1.46*w,1.46*d,.015),c,.007)
-        tube([bag(j/48,1) for j in range(49)],.006,c)
-        hit((x,y,.032),(1.77*w,1.77*d,.062))
-        for s in (-1,1):
-            if not i:
-                rod((x-w-.023,y+d*s,z),(x+w+.023,y+d*s,z),.009,ivory)
-                for t in (-1,1):
-                    rod((x+(w+.013*s)*t,y-d*s,.008),(x+(w+.013*s)*t,y+d*s,z),.008,ivory)
-                ball((x+(w+.024)*s,y,z/2),.031,metal,n=10)
+def basket_lining(x,y,w,d,base,rim,pink):
+    # 同一圈点沿外侧上行，翻过包边，沿内侧下行，再收到底面。
+    n=96
+    cloth='#d6aeb3:fabric' if pink else '#f1eee6:fabric'
+    edge='#bc888f:fabric' if pink else '#d9d4c7:fabric'
+    lining='#e7c6c4:fabric' if pink else '#f7f3ea:fabric'
+    def wall(a,t,inset=0):
+        u,v=cos(a),sin(a)
+        power=3.5 if pink else 6
+        radius=(abs(u)**power+abs(v)**power)**(-1/power)
+        pleats=.012*sin(13*a+t)+.008*cos(19*a-2*t)+.012*sin(6*a+3*t)
+        width=(.92+.077*t+pleats if pink else .91+.081*t+.61*pleats)
+        sag=.008*sin(5*a+.4)+.004*cos(8*a) if pink else -.019*u*u+.002*sin(9*a)
+        return (x+(w*width-inset)*radius*u,y+(d*width-inset)*radius*v,
+                base+(rim-base)*t+sag*t*t)
+    angles=[2*pi*j/n for j in range(n)]
+    levels=[(j/16,0) for j in range(17)]+[(j/16,.004) for j in range(16,0,-1)]+[(.009/(rim-base),.004)]
+    rows=[[wall(a,t,inset) for a in angles] for t,inset in levels]
+    loft(rows,cloth)
+    verts,faces,_,_=items[-1]['parts'][-1]
+    # 将底板的内外两面与侧墙焊接，避免四个角出现缝隙。
+    for row,h,reverse in [(0,base,True),(len(rows)-1,base+.009,False)]:
+        center=len(verts)
+        verts.append((x,y,h))
+        for j in range(n):
+            tri=(center,row*n+j,row*n+(j+1)%n)
+            faces.append(tri[::-1] if reverse else tri)
+    for t,r,col in [(1,.004,lining),(.952,.0012,edge),(.028,.0016,edge)]:
+        tube([wall(a,t) for a in angles+[0]],r,col)
+    for side in [-1,1]:
+        for a in [side*pi/4,pi+side*pi/4]:
+            tube([wall(a,j/16) for j in range(17)],.0013,edge)
+    if pink:
+        # 宽织带沿筐外缘缝住，两端均落在袋壁上。
+        for s in [-1,1]:
+            def strap(a,u):
+                return (x+s*(w+.004-.024*sin(a)),y+(.093+u)*cos(a),rim+.109*sin(a)+u*sin(a))
+            for side in [-1,1]:
+                a=side*.56 if s>0 else pi-side*.56
+                def patch(u,v):
+                    offset=(u-.5)*.022
+                    if v==1:return strap(0 if side>0 else pi,offset)
+                    xx,yy,zz=wall(a,.81+.19*v*7/6,-.003)
+                    return xx,yy+side*offset,zz
+                mesh(*grid(4,7,patch),lining)
+                for u in [0,1]:tube([patch(u,j/7) for j in range(8)],.003,edge)
+            rows=[]
+            for j in range(33):
+                a=j*pi/32
+                rows.append([(xx+s*dx,yy,zz) for u,dx in [(-.011,-.002),(.011,-.002),(.011,.002),(-.011,.002)] for xx,yy,zz in [strap(a,u)]])
+            loft(rows,'#e9babe:fabric')
+            for u in [-.011,.011]:tube([strap(j*pi/32,u) for j in range(33)],.0026,edge)
+    else:
+        # 交叉的两根杆分处布袋外侧的不同平面，中心用横轴穿接。
+        for s in [-1,1]:
+            rod((x-.211,y+.234*s,rim),(x+.211,y+.234*s,rim),.009,ivory)
+            for t in [-1,1]:
+                xx=x+(.194+.009*s)*t
+                rod((xx,y-.228*s,.01),(xx,y+.234*s,rim),.008,ivory)
+                ball((xx,y-.228*s,.011),(.024,.031,.022),'#b0aaa1')
+                ball((xx,y+.234*s,rim),.022,ivory)
+                xx=x+.106*t
+                rod((xx-.027,y+.234*s,rim),(xx+.027,y+.234*s,rim),.012,cloth)
+                box((xx,y+.222*s,rim-.021),(.053,.022,.047),cloth,.005)
+            rod((x+s*.176,y+.003,(rim+.01)/2),(x+s*.214,y+.003,(rim+.01)/2),.008,metal)
+            cyl((x+s*.214,y+.003,(rim+.01)/2),.016,.006,metal,(0,pi/2,0))
+    # 与布底和侧壁齐平，搬动时筐里的衣服跟随筐体。
+    hit((x,y,(base+.009)/2),(1.82*w,1.82*d,base+.009))
+    for s in [-1,1]:
+        hit((x+.94*w*s,y,rim/2),(.014,1.88*d,rim))
+        hit((x,y+.94*d*s,rim/2),(1.88*w,.014,rim))
+
+def basket_clothes(x,y,w,d,bottom,step,pink):
+    # 任意一件都可能落到最下层。按筐底净空收圆衣角，所有格位共用层高。
+    colors=['#675256','#978584','#625b5a'] if pink else ['#b1a4a0','#f4efe2','#e9d3c9']
+    for j,name in enumerate(['长裤','家居衣','条纹上衣']):
+        garment=item(('粉筐' if pink else '白筐')+' · '+name,.37)
+        color=colors[j]+':fabric'
+        base=bottom+j*step
+        phase=2*j+pink+.7
+        def shape(u,v,side):
+            # 方形参数网格映射到与内衬相似的圆角截面，凹凸起伏限于层内。
+            power=2.9 if pink else 4.6
+            scale=max(abs(u),abs(v))/max(1e-9,(abs(u)**power+abs(v)**power)**(1/power))
+            edge=max(abs(u),abs(v))
+            a,b=fold(u,v,phase),fold(v,u,phase+2)
+            r=(.82+.011*b)*scale
+            rise=.5+.5*tanh(1.1*a+.65*b)
+            if side==1:
+                height=(.76+.24*rise)-(.32+.06*b)*edge**6
             else:
-                tube([(x+.112*s,y+.094*cos(j*pi/14),z+.108*sin(j*pi/14)) for j in range(15)],.01,'#e4baba:fabric')
-            hit((x+.943*w*s,y,.5*z),(.014,2*d,z))
-            hit((x,y+.938*d*s,.5*z),(1.88*w,.015,z))
-        for j in range(3):
-            item(('粉筐' if i else '白筐')+' · '+['长裤','家居衣','条纹上衣'][j],.37)
-            c=(['#675256','#92817f','#5f5557'] if i else ['#b1a4a0','#f4efe2','#e6ccc8'])[j]+':fabric'
-            h=.127 if i else .182
-            bundle(x,y,.038+j*h,w*1.76,d*1.77,h*1.17,c,i+2*j)
-            if j==2 and not i:
-                for k in range(10):
-                    tube([(x-.109+.023*k,y-.17+.017*a,.568+.033*sin(a*.23)+.008*cos(k)) for a in range(21)],.0025,'#ba9091:fabric')
+                height=(.25+.04*a)*edge**6
+            return x+w*u*r,y+d*v*r,base+step*height
+        mesh(*sewn(32,36,shape),color)
+        seam='#51494d:fabric' if pink else '#ba8880:fabric'
+        for sign in [-1,1]:
+            tube([shape(i/16-1,.94*sign,1) for i in range(33)],.0019,color)
+        if j==2:
+            # 条纹贴着衣料的同一张网格走，褶皱处也没有独立的悬空线头。
+            for k in range(-13,14,2):
+                strip=[]
+                for m in range(37):
+                    v=m/18-1
+                    a=shape(k/16,v,1)
+                    b=shape((k+1)/16,v,1)
+                    for t in (0,.21):
+                        strip.append(tuple(c+(e-c)*t+(.00065 if i==2 else 0) for i,(c,e) in enumerate(zip(a,b))))
+                mesh(strip,[(i,i+1,i+3,i+2) for i in range(0,72,2)],seam)
+        # 连同包边一起校准层高，让抽取、折叠和放回共用同一叠放基准。
+        peak=max(z for verts,*_ in garment['parts'] for _,_,z in verts)
+        factor=step/(peak-base)
+        for verts,*_ in garment['parts']:
+            verts[:]=[(xx,yy,base+(zz-base)*factor) for xx,yy,zz in verts]
+        hit((x,y,base+step*.5),(1.49*w,1.48*d,step*.98))
+
+def baskets():
+    for pink,(x,y,w,d,base,rim) in enumerate([
+        (2.217,-1.29,.169,.223,.045,.509),
+        (2.644,-1.302,.156,.17,.001,.401)]):
+        item('粉色提手脏衣筐' if pink else '白色折叠洗衣篮',1.06)
+        basket_lining(x,y,w,d,base,rim,pink)
+        bottom=base+.01
+        basket_clothes(x,y,w,d,bottom,(rim-.026-bottom)/3,pink)
 
 def build():
     shell()

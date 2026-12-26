@@ -7,14 +7,19 @@ export function setupBaskets(api){
   const {objects,held,move,sim,toast}=api
   const by=n=>objects.find(o=>o.name===n)
   const bins=new Map(),owners=new Map()
-  function add(name,pattern,label,stack=false){
+  function add(name,pattern,label,stack=false,foldSize=null){
     const bin=by(name)
     const items=objects.filter(o=>pattern.test(o.name))
-    bins.set(bin,{items,label,stack})
-    for(const o of items)owners.set(o,bin)
+    const bottom=foldSize?items[0].initial.y-items[0].extent.y/2:null
+    bins.set(bin,{items,label,stack,bottom})
+    for(const o of items){
+      owners.set(o,bin)
+      if(foldSize)o.foldSize=foldSize
+    }
   }
-  add('白色折叠洗衣篮',/^白筐 · /,'翻找衣物',true)
-  add('粉色提手脏衣筐',/^粉筐 · /,'翻找衣物',true)
+  // Allow for the rounded corners of the cloth liner at its narrowest point.
+  add('白色折叠洗衣篮',/^白筐 · /,'翻找衣物',true,[.234,.293])
+  add('粉色提手脏衣筐',/^粉筐 · /,'翻找衣物',true,[.192,.211])
   add('角落晾衣笼',/^待洗彩色衣物 |^搭在筐上的白浴巾$/,'翻找衣物',true)
   add('面盆旁的不锈钢收纳篮',/^牙刷 |^牙膏$/,'翻找洗漱用品')
   add('搁架 · 透明小盒',/^搁架 · 蜜桃软包$/,'查看盒内')
@@ -28,24 +33,34 @@ export function setupBaskets(api){
 
   const stacked=o=>!o.name.includes('白浴巾')
   const home=(bin,slot)=>slot.initial.clone().sub(bin.initial).applyQuaternion(bin.quaternion).add(bin.position)
-  function inside(o){
+  function inside(o,includeHidden=false){
     const bin=owners.get(o)
-    if(!bin||!o.visible||sim.carrying(o)&&!sim.carrying(bin))return
-    const {items,stack}=bins.get(bin)
+    if(!bin||(!includeHidden&&!o.visible)||sim.carrying(o)&&!sim.carrying(bin))return
+    const {items,stack,bottom}=bins.get(bin)
     const local=o.position.clone().sub(bin.position).applyQuaternion(bin.quaternion.clone().invert()).add(bin.initial)
+    if(o.foldSize){
+      // Folded and loose layers have different heights, including after a pickup.
+      if(!o.draped&&Math.hypot(local.x-o.initial.x,local.z-o.initial.z)<.008&&
+        local.y>bottom&&local.y<items.at(-1).initial.y+.02)return bin
+      return
+    }
     if(stack&&stacked(o)){
       if(items.some(k=>stacked(k)&&local.distanceTo(k.initial)<.018))return bin
     }else if(local.distanceTo(o.initial)<.023)return bin
   }
   const contents=bin=>bins.get(bin)?.items.filter(o=>inside(o)===bin)||[]
   function stackClothes(bin,skip,put){
-    const {items,stack}=bins.get(bin)
+    const {items,stack,bottom}=bins.get(bin)
     if(!stack)return
-    let index=0
+    let index=0,level=bottom
     for(const o of items){
       if(o===skip||!stacked(o)||o!==put&&inside(o)!==bin)continue
-      const at=home(bin,items[index++])
-      if(o===put||o.position.distanceToSquared(at)>.000001)move(o,at,bin.quaternion)
+      let at
+      if(o.foldSize){
+        at=o.initial.clone().setY(level+o.extent.y/2).sub(bin.initial).applyQuaternion(bin.quaternion).add(bin.position)
+        level+=o.extent.y
+      }else at=home(bin,items[index++])
+      if(o===put||o.position.distanceToSquared(at)>1e-9)move(o,at,bin.quaternion)
     }
   }
   function pickup(o){
@@ -55,9 +70,25 @@ export function setupBaskets(api){
   function restore(o){
     const bin=owners.get(o)
     if(bin){
-      move(o,home(bin,o),bin.quaternion)
+      if(!o.foldSize)move(o,home(bin,o),bin.quaternion)
       stackClothes(bin,null,o)
     }else if(bins.has(o))stackClothes(o)
+  }
+  // Deletion can hide a lower layer without a pickup. Undo must follow the
+  // basket if it moved, but leave clothes deleted elsewhere where they were.
+  const deleted=new Map()
+  function update(){
+    for(const [o,bin] of owners){
+      if(!o.foldSize)continue
+      if(o.removed&&!deleted.has(o)){
+        const packed=inside(o,true)===bin
+        deleted.set(o,packed)
+        if(packed)stackClothes(bin)
+      }else if(!o.removed&&deleted.has(o)){
+        if(deleted.get(o))restore(o)
+        deleted.delete(o)
+      }
+    }
   }
   function browse(bin){
     const items=contents(bin).reverse()
@@ -89,10 +120,10 @@ export function setupBaskets(api){
     if(h&&owners.get(h)===bin)return {label:'放回'+bin.name,space:true,run:()=>{
       if(held()!==h)return
       api.release()
-      api.linen.restore(h)
+      if(!h.foldSize||!api.linen.folded(h))api.linen.restore(h)
       restore(h)
       toast(h.name+' 已放回')
     }}
   }
-  return api.baskets={inside,contents,pickup,restore,action}
+  return api.baskets={inside,contents,pickup,restore,action,update}
 }

@@ -63,6 +63,76 @@ const assert=require('node:assert/strict')
        for(const k of bin.contents(by(name)))check(k.position.distanceTo(k.initial)<.001,'没有复原 '+k.name)
      },[name,item])
    }
+   // Check the exported fabric, including seams and generated fold variants.
+   // The liner is a rounded rectangle, so an axis-aligned box misses corners.
+   await page.evaluate(()=>{
+     for(const [name,x,z,base,rim,w,d,power] of [
+       ['白色折叠洗衣篮',2.217,1.29,.045,.509,.169,.223,6],
+       ['粉色提手脏衣筐',2.644,1.302,.001,.401,.156,.170,3.5]
+     ]){
+       home.resetHome()
+       const basket=by(name),clothes=bin.contents(basket)
+       const rx=w*.888-.005,rz=d*.888-.005
+       function inspect(count){
+         const layers=bin.contents(basket),inv=basket.quaternion.clone().invert()
+         check(layers.length===count,name+' 件数错误 '+layers.length)
+         let floor=base+.01
+         for(const o of layers){
+           o.updateWorldMatrix(true,true)
+           const pt=home.root.clone()
+           let bottom=Infinity,top=-Infinity,radius=0
+           o.traverseVisible(m=>{
+             if(!m.isMesh)return
+             const pos=m.geometry.attributes.position
+             for(let i=0;i<pos.count;i++){
+               pt.fromBufferAttribute(pos,i).applyMatrix4(m.matrixWorld)
+                 .sub(basket.position).applyQuaternion(inv).add(basket.initial)
+               radius=Math.max(radius,Math.abs((pt.x-x)/rx)**power+Math.abs((pt.z-z)/rz)**power)
+               bottom=Math.min(bottom,pt.y)
+               top=Math.max(top,pt.y)
+             }
+           })
+           check(radius<1,o.name+' 穿过筐壁 '+radius)
+           check(Math.abs(bottom-floor)<.0005,o.name+' 穿底、悬空或重叠 '+(bottom-floor))
+           check(top<rim-.021,o.name+' 超出筐口 '+top)
+           floor=top
+         }
+       }
+       inspect(3)
+       for(const o of clothes){
+         act(o.name,/^拿起$/)
+         check(home.sim.held()===o,'未能取出 '+o.name)
+         inspect(2)
+         act(name,/^放回/)
+         inspect(3)
+         act(o.name,/^叠好衣物$/)
+         inspect(3)
+       }
+       act(clothes[0].name,/^删除$/)
+       inspect(2)
+       act(name,/^拿起$/)
+       home.sim.rotate(Math.PI/2)
+       home.player(.016,1)
+       inspect(2)
+       home.release(false,home.root.clone().set(2.58,0,-1.68))
+       check(!home.sim.held()&&basket.position.distanceTo(basket.initial)>1,name+' 没搬动')
+       inspect(2)
+       document.querySelector('#undo button').click()
+       inspect(3)
+       act(clothes[0].name,/^拿起$/)
+       inspect(2)
+       act(name,/^放回/)
+       inspect(3)
+       for(const o of clothes){
+         act(o.name,/^恢复原样$/)
+         inspect(3)
+       }
+       act(name,/^归位$/)
+       inspect(3)
+       check(clothes.every(o=>o.position.distanceTo(o.initial)<.001),name+' 归位错误')
+     }
+   })
+   console.log('卧室两个衣筐六件衣物逐顶点检查通过，覆盖单取、放回、折叠、旋转搬动和归位')
    await page.evaluate(()=>{
      const basket=by('角落晾衣笼')
      const item=by('待洗彩色衣物 3')

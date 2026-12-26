@@ -48,7 +48,16 @@ export async function makeWorld(objects,send,shadow){
    dirty=true;shadow()
    if(!remote)sync(o)
  }
- function movable(o){return !!o?.userData.kg&&o.body}
+ function setRemoved(o,removed){
+   if(carried?.pieces.some(k=>k.m===o))release(null,true)
+   stop(o)
+   o.removed=removed
+   o.visible=!removed
+   o.body?.setEnabled(!removed)
+   dirty=true
+   shadow()
+ }
+ function movable(o){return !!o?.userData.kg&&o.body&&!o.removed}
  // Infer support from contact in the support's local frame. A cup set on a
  // moved box stays with it, without a permanent parent or a network-only ID.
  function supportedBy(o){
@@ -253,6 +262,6 @@ export async function makeWorld(objects,send,shadow){
    if(!blocked(pos.x+dx,pos.z))pos.x+=dx
    if(!blocked(pos.x,pos.z+dz))pos.z+=dz
  }
- return {move,grasp,sweep,place,canPlace,restingRotation,supportedBy,colliders,grip:()=>carried?.grip,release,rotate,offset,walk,canStand,tick,follow,remote,held:()=>carried?.o,carrying:o=>carried?.pieces.some(k=>k.m===o),world,
+ return {move,grasp,setRemoved,sweep,place,canPlace,restingRotation,supportedBy,colliders,grip:()=>carried?.grip,release,rotate,offset,walk,canStand,tick,follow,remote,held:()=>carried?.o,carrying:o=>carried?.pieces.some(k=>k.m===o),world,
  reset(){release(null,true);for(const o of bodies)move(o,o.initial,o.original,true);world.step()}}
 }
