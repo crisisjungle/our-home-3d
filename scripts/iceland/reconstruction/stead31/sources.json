@@ -1,0 +1,172 @@
+{
+  "id": "Kirkjufell · HNITNUM 10081916",
+  "footprint": {
+    "author": "© OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/way/792217631",
+    "data": "https://api.openstreetmap.org/api/0.6/way/792217631/full.json",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "use": "Six vertices defining a rectified L on the existing anchor."
+  },
+  "images": [
+    {
+      "id": 168,
+      "author": "Sergei Gussev",
+      "title": "Iceland (19390338584).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19390338584).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "taken": "2015:06:28 13:32:03",
+      "use": "Hand-picked seaside gable, joint and wing, fit along with 170, 172, 178."
+    },
+    {
+      "id": 170,
+      "author": "Sergei Gussev",
+      "title": "Iceland (20012980985).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(20012980985).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "taken": "2015:06:28 13:35:26",
+      "use": "Seaward silhouette fitting and material appearance."
+    },
+    {
+      "id": 172,
+      "author": "Sergei Gussev",
+      "title": "Iceland (19825057230).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19825057230).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "taken": "2015:06:28 13:36:35",
+      "use": "Seaward silhouette fitting and material appearance."
+    },
+    {
+      "id": 178,
+      "title": "Iceland (19986871296).jpg",
+      "author": "Sergei Gussev",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19986871296).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "taken": "2015:06:28 13:37:57",
+      "use": "Seaward silhouette fitting, separate from its earlier sky and gravel checks."
+    },
+    {
+      "id": "0806",
+      "author": "Grundarfjarðarbær, individual photographer unknown",
+      "title": "DJI_20260109111334_0806_D.JPG",
+      "source": "https://www.grundarfjordur.is/is/stjornsysla/baejarstjorn/fundargerdir/allar-fundargerdir/skipulags-og-umhverfisnefnd/724#2610005",
+      "license": "未见开放许可，作测量或外观参照",
+      "license_url": null,
+      "attachment": "https://grundarfjordur.oneportal.is/meetingsearch/displaydocument.aspx?itemid=Lf_EZbEV20OGpzzhIC64zw&meetingid=kaxYTBWPBk6ZAiY7YVsIvQ1&filename=DJI_20260109111334_0806_D.JPG&cc=Document",
+      "use": "Long-wall silhouette fitting from a local January 2026 municipal view. No texture samples or image included."
+    },
+    {
+      "id": 97,
+      "author": "Joe deSousa",
+      "title": "Grundarfjörður, Iceland (42541650734).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42541650734).jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Withheld profile check and visual weathering reference only. No roof measurement fitted to this view."
+    },
+    {
+      "id": 166,
+      "author": "Sergei Gussev",
+      "title": "Iceland (19826263149).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19826263149).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "taken": "2015:06:28 13:31:36",
+      "use": "Context only. Not used for dimensions or material samples."
+    },
+    {
+      "id": "n5632",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "title": "1957-06-07 Li2-24_5632.tif",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1957/01_img_original/Li2-24_5632.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    },
+    {
+      "id": "n3638",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "title": "1959-08-07 DMA23-03638.tif",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1959/01_img_original/DMA23-03638.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    },
+    {
+      "id": "n3639",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "title": "1959-08-07 DMA23-03639.tif",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1959/01_img_original/DMA23-03639.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    },
+    {
+      "id": "n7717",
+      "title": "1975-09-04, D_7717",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7717.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    },
+    {
+      "id": "n7725",
+      "title": "1975-09-04, D_7725",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7725.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    },
+    {
+      "id": "n7726",
+      "title": "1975-09-04, D_7726",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7726.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    },
+    {
+      "id": "n7654",
+      "title": "1991-07-22, L_7654",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7654.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    },
+    {
+      "id": "n7655",
+      "title": "1991-07-22, L_7655",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7655.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    },
+    {
+      "id": "n7656",
+      "title": "1991-07-22, L_7656",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7656.tif",
+      "use": "Historical comparison only. Older building volumes were not added."
+    }
+  ]
+}

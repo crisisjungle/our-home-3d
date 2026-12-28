@@ -1,0 +1,50 @@
+米兰主教座堂 · 北横厅西侧阿尔钦托家族礼拜堂
+
+V30 四联窗和石花格
+Darafsh，Interior of the Duomo (67)，2016 年 6 月 27 日。
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(67).jpg
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+siena.webp 经透视复位、裁边和亮度调整，按原许可共享。原片的高光损失仍可见。
+
+哥特式祭坛，中央彩绘木像，两侧石像，右墙小圣体龛和深色门
+Giovanni Dall'Orto，Cappella Archinto，2007 年 1 月 29 日。
+https://commons.wikimedia.org/wiki/File:DSC03090_-_Duomo_di_Milano_-_Cappella_Archinto_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg
+https://commons.wikimedia.org/wiki/File:DSC03091_-_Duomo_di_Milano_-_Cappella_Archinto_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg
+Giovanni Dall'Orto，Altare di S. Caterina，2007 年 12 月 6 日。
+https://commons.wikimedia.org/wiki/File:3356_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:3357_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:3472_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:3473_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:3474_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg
+Attribution · 摄影者允许保留署名后使用、改编和再分发。sienaRelief.webp、sienaRelief.bin 和 regions.json 用于分段投影、曝光匹配、裁切、分区和近似浅浮雕。拍摄不到的背面为素材，龛内被木像挡住的底色从相邻区域延续。
+
+朱塞佩·阿尔钦托枢机墓铭和盾徽
+Giovanni Dall'Orto，Tomba del card. Giuseppe Archinto，2007 年 1 月 29 日。
+https://commons.wikimedia.org/wiki/File:DSC03101_-_Duomo_di_Milano_-_Tomba_del_card._Giuseppe_Archinto_%2B_1712_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg
+https://commons.wikimedia.org/wiki/File:DSC03102_-_Duomo_di_Milano_-_Tomba_del_card._Giuseppe_Archinto_%2B_1712_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg
+Attribution · 保留原作者署名。archinto.webp 经透视校正、阴影补偿与盾徽中心拼接。原片以外的窄石边取邻近花纹，铭文保留原始拼写。周围地面沿用中殿地材，按 3472 实拍花心校正拼缝和方向。
+
+定位与文献
+Vallardi，Il duomo di Milano，1871。正文第 18 页、图版平面 PDF 第 58–59 页，Getty Research Institute，公有领域。
+https://commons.wikimedia.org/wiki/File:Il_duomo_di_Milano_rappresentato_in_sessantaquattro_tavole_illustrate_da_cenni_storici_ed_istruttivi_%28IA_gri_33125015575281%29.pdf
+Corpus Vitrearum Italia，Milano Duomo 25，n XI 彩窗尺寸、年代与各层题材。
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/25cat_siena.htm
+MilanoFotografo，北横厅两壁和中央木雕的记述。
+https://www.milanofotografo.it/SvagoCulturaDettagliBellezzeMilano.aspx?ID=135
+Nuovi Annali del Duomo，2010，PDF 第 49 页图 4，小龛的独立照片。
+https://re.public.polimi.it/retrieve/e0c31c08-fbb1-4599-e053-1705fe0aef77/2011_annaliduomo_completo.pdf#page=49
+
+V31 西壁使徒三联窗 · 已核三组双层画格
+Corrado de Mochis，1567。VFD，Nuovi Annali del Duomo di Milano，2010，Stefania Buganza，San Carlo e l’antico Duomo: il cantiere vetrario，PDF 第 164 页图 3、4。图版题注将画稿归于 Giovanni da Monte，目录则署 Carlo Urbini da Crema。两者都记载 Mochis 和年份。仅据图版复原 2c–3c 圣保禄、4b–5b 圣犹达、4c–5c 圣玛弟亚，后两组人像仅有黑白资料。apostoli.webp、apostoli.json 为铅条测位、玻璃分段透视复位、局部明暗与色阶采样。未加入图版之外的色彩。© 2010 Veneranda Fabbrica del Duomo di Milano。图像来源总注为 Fototeca e Archivio Disegni della Veneranda Fabbrica del Duomo，异主图由撰稿人提供。第 164 页图 3、4 未见另列共用许可，仅作本机研究。公开发行前应核实图版权利。
+https://re.public.polimi.it/retrieve/e0c31c08-fbb1-4599-e053-1705fe0aef77/2011_annaliduomo_completo.pdf#page=164
+Laura Monciardini，Corpus Vitrearum Italia，Milano Duomo 31，n XII，1998 年 3 月。三联窗全高 20.86 米，宽 3.10 米。矩形窗格 117 × 81 厘米。座次依目录，顶端花饰和窗底距地沿用原有估值。
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/31apostoli.htm
+
+西墙的菲利波·阿尔钦托纪念碑与前景烛台
+Giovanni Dall'Orto，Tomba di Filippo Archinto，2007 年 1 月 29 日。
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_-_Tomba_di_Filippo_Archinto_%2B_1558_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg
+Attribution · 保留摄影者署名。filippo.webp 经曝光、径向畸变和局部透视校正，按部件取色。烛台遮挡下的石色取自相邻区域，未补刻被挡住的文字。柱径和轮廓按照片校准，侧背、烛台前后位置与相片以外的基座均为估计。烛台以该日实拍为准，其后是否一直保留未查明。
+同一摄影者 DSC03093 的文字标注用于核对铭文次序。下块碑的字迹没有足够实拍，暂存素面。
+https://commons.wikimedia.org/wiki/File:DSC03093_-_Duomo_di_Milano_-_Tomba_di_Filippo_Archinto_%2B_1558_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg
+米兰大教堂建筑图档案 191 号题名和归属有异议，图中是四柱方案，不套用图中两块侧碑。
+https://www.disegniduomomilano.it/disegni/detail/191/

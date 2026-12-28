@@ -1,0 +1,138 @@
+[
+  {
+    "key": "catherineLow",
+    "title": "亚历山大里亚的圣加大肋纳 · 底部十二幅",
+    "read": "看最低一排的埋葬、殉道与天使。把这三排四列的内容和摄影原件逐块对齐，再看窗下的斜面。原图的吊杆阴影落在玻璃上。",
+    "photo": "milan/aisle/ca4.jpg",
+    "credit": {
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(214).jpg"
+    },
+    "frame": [
+      960,
+      636
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          112.419335,
+          1.341063,
+          33.251942
+        ],
+        "target": [
+          111.979283,
+          7.078025,
+          39.371878
+        ]
+      },
+      "fov": 20.719469,
+      "roll": -0.03627463,
+      "hShift": 0.00958514,
+      "shift": -0.0143869,
+      "stat": "按 640 × 424 画面中的 32 个格角拟合，均方根偏差 2.53 像素。透视校正保留了玻璃实拍，场景相机略去了镜头畸变。"
+    }
+  },
+  {
+    "key": "catherineAngle",
+    "title": "从南横厅侧门仰看窗台",
+    "read": "沿内墙后退几步，五道浅色石板斜向玻璃。窗宽 3.93 米，高 22.54 米。高处花心被石框挡住大半，现有照片只能核对石圈和局部颜色。",
+    "photo": "milan/aisle/ca3.jpg",
+    "credit": {
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(213).jpg"
+    },
+    "frame": [
+      720,
+      1087
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          112.403417,
+          1.565308,
+          32.959716
+        ],
+        "target": [
+          112.399742,
+          8.385379,
+          37.86345
+        ]
+      },
+      "fov": 55.662189,
+      "roll": 0.03956944,
+      "hShift": 0.01388846,
+      "shift": -0.00362693,
+      "stat": "640 × 966 画面中，34 个窗格点拟合的均方根偏差 1.89 像素。窗台标高、玻璃进深分别估计约 5.96 和 1.11 米。"
+    }
+  },
+  {
+    "key": "southEntrance",
+    "title": "从圣若望博诺堂侧看南门",
+    "read": "左边是圣母进殿祭坛，右边是圣若望博诺堂。两者之间能看见侧门的木格和疏散标志。照片中两侧门扇开启，模型按较晚的步行影片呈现闭合状态。",
+    "photo": "milan/southdoor/ch15.jpg",
+    "credit": {
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_15.jpg"
+    },
+    "frame": [
+      756,
+      1008
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          87.62964,
+          1.652267,
+          23.93131
+        ],
+        "target": [
+          94.193099,
+          4.727649,
+          28.176664
+        ]
+      },
+      "fov": 68.903684,
+      "roll": -0.00431344,
+      "hShift": -0.00408926,
+      "shift": 0.00525888,
+      "stat": "按 1008 × 1344 画幅拟合，26 个玻璃点、7 个门上标记和 12 个相邻祭坛点的均方根偏差分别为 1.37、2.46 和 4.51 像素。其余柱和高处雕饰没有纳入误差计算。"
+    }
+  },
+  {
+    "key": "mitre",
+    "title": "南门西侧 · 柱间持书石像",
+    "read": "石像在圣若望博诺堂和侧门之间，左手持书，右手摊开。仰头能看到多层托座底下的小花。两位摄影者的题注都没有说明人物身份。",
+    "photo": "milan/southdoor/ch7-960.jpg",
+    "credit": {
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_7.jpg"
+    },
+    "frame": [
+      810,
+      1080
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          102.790102,
+          1.623865,
+          31.976093
+        ],
+        "target": [
+          103.682956,
+          7.091365,
+          38.290303
+        ]
+      },
+      "fov": 21.560269,
+      "roll": 0.05564893,
+      "hShift": -0.0008066,
+      "shift": -0.00038651,
+      "stat": "在两张照片中对照 24 个部位，以正面近景反投影，斜拍原图中同名点的均方根偏差为 4.60 像素。像高和墙距均为推算，背后衣褶未拍到。"
+    }
+  }
+]

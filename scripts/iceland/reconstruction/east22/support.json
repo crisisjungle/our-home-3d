@@ -1,0 +1,71 @@
+{
+ "scene_splats": 239074,
+ "rock": {
+  "grid": 2423,
+  "splat": 914,
+  "high_confidence_stereo": 100,
+  "arctic_support": 3,
+  "arctic_nodes": 146
+ },
+ "turf": {
+  "grid": 2117,
+  "splat": 144,
+  "high_confidence_stereo": 42,
+  "arctic_support": 17,
+  "arctic_nodes": 133
+ },
+ "anchors": {
+  "near": 3750,
+  "changed": 1705,
+  "largest_vertical_shift_m": 1.1690673828125,
+  "largest_normal_change_deg": 9.065618515014648,
+  "p95_normal_change_deg": 2.2782647609710693
+ },
+ "outline": {
+  "bay97": {
+   "actual": 388,
+   "recorded": 388,
+   "matches": true
+  },
+  "bay168": {
+   "actual": 302,
+   "recorded": 302,
+   "matches": true
+  },
+  "bay170": {
+   "actual": 212,
+   "recorded": 212,
+   "matches": true
+  },
+  "bay166": {
+   "actual": 300,
+   "recorded": 300,
+   "matches": true
+  },
+  "bay172": {
+   "actual": 210,
+   "recorded": 210,
+   "matches": true
+  },
+  "south98": {
+   "actual": 0,
+   "recorded": 0,
+   "matches": true
+  },
+  "south99": {
+   "actual": 92,
+   "recorded": 92,
+   "matches": true
+  },
+  "south82": {
+   "actual": 0,
+   "recorded": 0,
+   "matches": true
+  },
+  "caio2_001": {
+   "actual": 48,
+   "recorded": 48,
+   "matches": true
+  }
+ }
+}

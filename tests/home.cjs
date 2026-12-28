@@ -19,6 +19,20 @@ async function run(){
   }
   const a=await enter(),b=await enter()
   await a.waitForFunction(()=>home.peers.size===1)
+  await b.setViewportSize({width:320,height:568})
+  assert.deepEqual(await b.evaluate(()=>['invite','dress','things','home-menu'].filter(id=>{
+    const el=document.getElementById(id),r=el.getBoundingClientRect()
+    return !r.width||!el.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))
+  })),[])
+  assert.equal(await b.locator('#market:visible,#drill:visible,#recycle:visible').count(),0)
+  await b.click('#invite')
+  assert.equal(await b.textContent('#modal-title'),'本机房间')
+  assert.match(await b.textContent('#room-status'),/2 人。当前仅限本机连接/)
+  assert.equal(await b.locator('#link,#copy').count(),0)
+  await b.fill('#nickname','窗边旅人')
+  await a.waitForFunction(()=>[...home.peers.values()].some(peer=>peer.pkt.name==='窗边旅人'))
+  await b.click('#close')
+  await b.setViewportSize({width:750,height:490})
   const count=await a.evaluate(()=>home.api.objects.filter(o=>o.userData.kg>0).length)
   assert.ok(count>=425)
   await a.evaluate(()=>{

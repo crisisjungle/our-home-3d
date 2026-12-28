@@ -1,0 +1,224 @@
+Duomo di Milano · South transept and ambulatory
+Marco d’Agrate, San Bartolomeo · Cristoforo Solari, Cristo alla colonna
+Antonio Mondragone tablet · Monument to Cardinal Marino Caracciolo
+
+The following addresses are source records. The offline interior does
+not fetch these images. Photo revisions, dimensions, image addresses and
+SHA-256 checksums are in scripts/europe/bart/sources.json.
+
+apostle.bin · apostle.webp · surround.bin · surround.webp
+The photo-derived assets in this list are available under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+Changes include outline tracing, cropping, camera and depth estimation,
+geometry reconstruction, projection into surface coordinates, colour and
+exposure correction, merging overlaps, diffuse fills for unseen stone,
+manual adjustment of support shapes, UV packing and compression. The
+back and the front were photographed independently. Source photographs
+retain their original terms, listed below. No photographer endorses this
+reconstruction.
+
+Photographs by Giovanni Dall’Orto are explicitly credited under that
+name. For the four Attribution-only records, the photographer permits use
+and modification with attribution. Each file page carries the notice.
+The other terms below are reproduced from the individual file pages.
+
+Sculpture · surface samples and shape
+
+ba44.jpg · Azurfrog · 14 June 2025 · CC BY-SA 4.0
+San Bartolomeo écorché, par Marco d'Agrate en 1562.jpg
+https://commons.wikimedia.org/wiki/File:San_Bartolomeo_%C3%A9corch%C3%A9,_par_Marco_d%27Agrate_en_1562.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ba46.jpg · Julian Lupyan · 4 June 2025 · CC0
+St. Bartholomew Flayed by Marco d'Agrate from Behind, Milan Cathedral.jpg
+https://commons.wikimedia.org/wiki/File:St._Bartholomew_Flayed_by_Marco_d%27Agrate_from_Behind,_Milan_Cathedral.jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+ba40.jpg · Beppelalieno · 31 January 2010 · CC BY-SA 3.0
+San Bartolomeo - retro.JPG
+https://commons.wikimedia.org/wiki/File:San_Bartolomeo_-_retro.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+ba18.jpg · Darafsh · 27 June 2016 · CC BY-SA 3.0
+Interior of the Duomo (215).jpg
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(215).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ba30.jpg · Ibex73 · 27 May 2022 · CC BY-SA 4.0
+Saint Bartholomew by Marco d'Agrate, 2022 (1).jpg
+https://commons.wikimedia.org/wiki/File:Saint_Bartholomew_by_Marco_d%27Agrate,_2022_(1).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ba32.jpg · Ibex73 · 27 May 2022 · CC BY-SA 4.0
+Saint Bartholomew by Marco d'Agrate, 2022 (3).jpg
+https://commons.wikimedia.org/wiki/File:Saint_Bartholomew_by_Marco_d%27Agrate,_2022_(3).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ba33.jpg · Ibex73 · 27 May 2022 · CC BY-SA 4.0
+Saint Bartholomew by Marco d'Agrate, 2022 (4).jpg
+https://commons.wikimedia.org/wiki/File:Saint_Bartholomew_by_Marco_d%27Agrate,_2022_(4).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ba34.jpg · Ibex73 · 27 May 2022 · CC BY-SA 4.0
+Saint Bartholomew by Marco d'Agrate, 2022 (5).jpg
+https://commons.wikimedia.org/wiki/File:Saint_Bartholomew_by_Marco_d%27Agrate,_2022_(5).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ba36.jpg · Ibex73 · 27 May 2022 · CC BY-SA 4.0
+Saint Bartholomew by Marco d'Agrate, 2022 (7).jpg
+https://commons.wikimedia.org/wiki/File:Saint_Bartholomew_by_Marco_d%27Agrate,_2022_(7).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ba37.jpg · Ibex73 · 27 May 2022 · CC BY-SA 4.0
+Saint Bartholomew by Marco d'Agrate, 2022 (8).jpg
+https://commons.wikimedia.org/wiki/File:Saint_Bartholomew_by_Marco_d%27Agrate,_2022_(8).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Pedestal at the earlier station · texture and proportions
+
+ba23.jpg · DamianoMartinoPhoto · 30 September 2024 · CC BY-SA 4.0
+Milano - Duomo di Milano - Statua di San Bartolomeo - 2024-09-30 00-59-38 001.jpg
+https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_Statua_di_San_Bartolomeo_-_2024-09-30_00-59-38_001.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Ambulatory · carved plaques, figures and stonework
+
+da179.jpg · Giovanni Dall’Orto · 14 July 2007 · Attribution
+3417 - Milano, Duomo - Deambulatorio - Lapide Antonio Mondragone (+1518) - Foto Giovanni Dall'Orto - 14-July-2007.jpg
+https://commons.wikimedia.org/wiki/File:3417_-_Milano,_Duomo_-_Deambulatorio_-_Lapide_Antonio_Mondragone_(%2B1518)_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg
+
+da180.jpg · Giovanni Dall’Orto · 6 December 2007 · Attribution
+3420 - Milano, Duomo - Deambulatorio - Bambaia, Monumento Marino Caracciolo (+1538) - Foto Giovanni Dall'Orto - 6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:3420_-_Milano,_Duomo_-_Deambulatorio_-_Bambaia,_Monumento_Marino_Caracciolo_(%2B1538)_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg
+
+da181.jpg · Giovanni Dall’Orto · 6 December 2007 · Attribution
+3421 - Milano, Duomo - Deambulatorio - Bambaia, Monumento Marino Caracciolo (+1538) - Foto Giovanni Dall'Orto - 6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:3421_-_Milano,_Duomo_-_Deambulatorio_-_Bambaia,_Monumento_Marino_Caracciolo_(%2B1538)_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg
+
+da182.jpg · Giovanni Dall’Orto · 6 December 2007 · Attribution
+3422 - Milano, Duomo - Deambulatorio - Bambaia, Monumento Marino Caracciolo (+1538) - Foto Giovanni Dall'Orto - 6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:3422_-_Milano,_Duomo_-_Deambulatorio_-_Bambaia,_Monumento_Marino_Caracciolo_(%2B1538)_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg
+
+Sculpture · silhouette, calibration and depth references
+
+ba5.jpg · Jacek Tysarczyk · 11 July 2008 · CC BY-SA 3.0
+Bartlomiej.jpg
+https://commons.wikimedia.org/wiki/File:Bartlomiej.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ba8.jpg · Alicembasli · 13 April 2022 · CC BY-SA 4.0
+CategoryInterior of the Duomo (Milan) - 20220413145638.jpg
+https://commons.wikimedia.org/wiki/File:CategoryInterior_of_the_Duomo_(Milan)_-_20220413145638.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+ba10.jpg · Gary Ullah from UK · 17 June 2016 · CC BY 2.0
+Duomo di Milano (27713063501).jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(27713063501).jpg
+https://creativecommons.org/licenses/by/2.0
+
+ba12.jpg · Spens03 · 25 August 2012 · CC BY-SA 3.0
+Duomo In S10.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_In_S10.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ba13.jpg · Giovanni Dall’Orto · 13 January 2007 · CC BY-SA 2.5 it
+IMG 3726 - Milano - Duomo - San Bartolomeo - Foto di Giovanni Dall'Orto - 13-jan-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3726_-_Milano_-_Duomo_-_San_Bartolomeo_-_Foto_di_Giovanni_Dall%27Orto_-_13-jan-2007.jpg
+https://creativecommons.org/licenses/by-sa/2.5/it/deed.en
+
+ba14.jpg · Giovanni Dall’Orto · 13 January 2007 · CC BY-SA 2.5 it
+IMG 3727 - Milano - Duomo - San Bartolomeo - Foto di Giovanni Dall'Orto - 13-jan-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3727_-_Milano_-_Duomo_-_San_Bartolomeo_-_Foto_di_Giovanni_Dall%27Orto_-_13-jan-2007.jpg
+https://creativecommons.org/licenses/by-sa/2.5/it/deed.en
+
+ba15.jpg · Giovanni Dall’Orto · 13 January 2007 · CC BY-SA 2.5 it
+IMG 3728 - Milano - Duomo - San Bartolomeo - Foto di Giovanni Dall'Orto - 13-jan-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3728_-_Milano_-_Duomo_-_San_Bartolomeo_-_Foto_di_Giovanni_Dall%27Orto_-_13-jan-2007.jpg
+https://creativecommons.org/licenses/by-sa/2.5/it/deed.en
+
+ba16.jpg · Giovanni Dall’Orto · 13 January 2007 · CC BY-SA 2.5 it
+IMG 4573 Milano - Duomo - San Bartolomeo - Foto di Giovanni Dall'Orto - 28-jan-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_4573_Milano_-_Duomo_-_San_Bartolomeo_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg
+https://creativecommons.org/licenses/by-sa/2.5/it/deed.en
+
+ba17.jpg · Giovanni Dall’Orto · 28 January 2007 · CC BY-SA 2.5 it
+IMG 4574 Milano - Duomo - San Bartolomeo - Foto di Giovanni Dall'Orto - 28-jan-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_4574_Milano_-_Duomo_-_San_Bartolomeo_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg
+https://creativecommons.org/licenses/by-sa/2.5/it/deed.en
+
+ba19.jpg · Darafsh · 27 June 2016 · CC BY-SA 3.0
+Interior of the Duomo (221).jpg
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(221).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ba21.jpg · Yair Haklai · 3 April 2015 · CC BY-SA 3.0
+Marco d'Agrate-Saint Bartholomew- Duomo di Milano.jpg
+https://commons.wikimedia.org/wiki/File:Marco_d%27Agrate-Saint_Bartholomew-_Duomo_di_Milano.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+ba39.jpg · Beppelalieno · 31 January 2010 · CC BY-SA 3.0
+San Bartolomeo - fronte.JPG
+https://commons.wikimedia.org/wiki/File:San_Bartolomeo_-_fronte.JPG
+https://creativecommons.org/licenses/by-sa/3.0
+
+ba41.jpg · Frank Schulenburg · 22 April 2013 · CC BY-SA 3.0
+San Bartolomeo Flayed, Duomo, Milano (1562).jpg
+https://commons.wikimedia.org/wiki/File:San_Bartolomeo_Flayed,_Duomo,_Milano_(1562).jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+solari.bin · solari.webp
+Original volumetric modelling and drawn incisions based on three measured
+views of Solari’s public-domain marble. The grain, open letters and cover
+shading were generated separately. Only the legible headings on the two
+modern displays were typeset. The signed base is the relief on the stone
+and not the lower exhibition plinth. Neither the official studio images
+nor any video frame is copied into these files.
+
+Documentary material for proportions, chronology and position
+The following records are cited for research only. Images and recordings
+from these pages are not included in the playable interior.
+
+Veneranda Fabbrica del Duomo di Milano
+Il restauro della statua di San Bartolomeo · 22 December 2024
+https://www.duomomilano.it/il-restauro-della-statua-di-san-bartolomeo/
+Capolavori di scultura in Duomo · 14 April 2025
+https://www.duomomilano.it/capolavori-di-scultura-in-duomo-san-bartolomeo-e-cristo-alla-colonna/
+Restoration report · interior · December 2025 · page 2, figures 4 and 5
+https://www.duomomilano.it/wp-content/uploads/2025/12/I-restauri-in-corso-Duomo-di-Milano.pdf#page=2
+
+Duomo Milano TV · 12 June 2025 · illustrated narration
+Dare anima alla pietra · capolavori di scultura in Duomo
+https://www.youtube.com/watch?v=HChY98UtBVI&t=122s
+https://www.youtube.com/watch?v=HChY98UtBVI&t=144s
+https://www.youtube.com/watch?v=HChY98UtBVI&t=162s
+https://www.youtube.com/watch?v=HChY98UtBVI&t=216s
+
+Virtual Tours TV · published 28 March 2026 · walking footage
+Milan Cathedral · Complete Walking Tour in Italy’s Largest Gothic Cathedral
+The exhibition plinth, orientation and two signs are model estimates from
+the views below. The date of photography is not established.
+https://www.youtube.com/watch?v=cOk9BnCo3ls&t=1998s
+https://www.youtube.com/watch?v=cOk9BnCo3ls&t=2018s
+https://www.youtube.com/watch?v=cOk9BnCo3ls&t=2133s
+https://www.youtube.com/watch?v=cOk9BnCo3ls&t=2158s
+
+Giuseppe Vallardi, Milan, 1871 · Il duomo di Milano · plate V
+Getty Research Institute copy · Internet Archive
+https://upload.wikimedia.org/wikipedia/commons/5/54/Il_duomo_di_Milano_rappresentato_in_sessantaquattro_tavole_illustrate_da_cenni_storici_ed_istruttivi_%28IA_gri_33125015575281%29.pdf#page=58
+
+Two additional viewpoints used to estimate the present corner
+Mike and Jan · posted 8 October 2025
+https://whereintheworldaremikeandjan.com/2025/10/08/day-2806-of-traveling-the-world-milano-italy-october-8-2025/
+Dana Mladin · posted February 2026
+https://www.danamladin.com/en/2026/02/milano-ghid-rapid-ca-si-vizitele-mele-aici/
+
+Milanofotografo · walking order
+https://www.milanofotografo.it/SvagoCulturaDettagliBellezzeMilano.aspx?ID=135
+Historia Arte · estimated height for San Bartolomeo
+https://historia-arte.com/obras/san-bartolome-desollado
+Provence de Sienne · object size, front view and inscription catalogue
+https://provincedesienne.com/2025/11/11/cristoforo-solari-cristo-alla-colonna/
+Finestre sull’Arte · exhibition checklist
+https://www.finestresullarte.info/mostre/mostra-il-corpo-e-l-anima-da-donatello-a-michelangelo-milano-castello-sforzesco
+Regione Lombardia · historic photograph, Osvaldo Lissoni, southern sacristy
+https://www.lombardiabeniculturali.it/fotografie/schede-complete/IMM-3a230-0001633/#page=1

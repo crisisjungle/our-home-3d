@@ -1,0 +1,95 @@
+{
+ "pgc": "4d497a1fa3acf0102cb3b081e4c0ac5c18a07d4ab2eacf5e3cb0103d4ef7c5c7",
+ "rock_field": "edb22b5c1a65ba37c97b82e3800e711d751972ecba8c47dd4b55cf3ef0838da8",
+ "terrain": "ca5531d4509811f6b869f06c692b3ef0899f69f2490a84fc6aded20714c1c090",
+ "base_details": [
+  {
+   "kind": "native",
+   "offsets": "79dcc86d53573f4f44210ad70abb8588507c70ef26d80aef9878b8b891e2dd91"
+  },
+  {
+   "kind": "peak",
+   "offsets": "8e61a308d8624fb3e829b3696864df3d6d92b9dddb24c62b7e8ab9af435b71b4"
+  },
+  {
+   "kind": "bank",
+   "offsets": "b1291098b4ca0f17162eaf09b3e8b065c82224230411d4e196d45aa50c0f4714"
+  },
+  {
+   "kind": "estuary",
+   "offsets": "bda65cbdf624565c3a10ab454865cc6f2912a2a520f11416846b0ebca2464499"
+  },
+  {
+   "kind": "rim",
+   "offsets": "326640a92583d439df7b58a50dc07014d4fea04390a22930d636bf59179c275e"
+  },
+  {
+   "kind": "north",
+   "offsets": "14ca7d39e1ea15256b5c304b4abaec8205b4b102312e0029571ae67285c012c7"
+  },
+  {
+   "kind": "scour",
+   "offsets": "790042c18e0d93d4e2d576fb3c18f44d8e380a8db2c1c42ce60b6663ea96e2d9"
+  },
+  {
+   "kind": "banks",
+   "offsets": "efc1bc0595f4611a773eca3d9d1799a3244d3c86032d617cf2fce6e5de5c1396"
+  },
+  {
+   "kind": "spit",
+   "offsets": "105b05fe6325ef2188fefb7ff2013526d0da8706847790f4a4e0d160f7377251"
+  },
+  {
+   "kind": "inlet",
+   "offsets": "950da7b2f706869adab9036796e596006875eb090e3925c367a21da9fe49c511"
+  },
+  {
+   "kind": "escarpment",
+   "offsets": "aa18d54b9351419427e654f8421282f703f798e6f9d513d02c889b2da548181d"
+  },
+  {
+   "kind": "crown",
+   "offsets": "a70c3a83c07d016c1c0c783d18b663301b596f1fd1970b7523d623c9a8d900a7"
+  },
+  {
+   "kind": "foothills",
+   "offsets": "eda198a004a6da69c49de79447e0b28b5182fd99ada49a50286999329721983f"
+  },
+  {
+   "kind": "myrarhyrna",
+   "offsets": "dfd22990490163d541e78c4ef1c5f09d3afb0cb30a7bc94d1aefdffbc0506127"
+  },
+  {
+   "kind": "gate",
+   "offsets": "df693a7d4b7c0e79bcc0b532ba0dabc9782e016a65d1caee16fc9e2f1a1e9ff8"
+  },
+  {
+   "kind": "tread",
+   "offsets": "8ceecdb56c3d4fa74ea74f89632602df94d3a78121b2896e1b23f522c1a6bf0c"
+  },
+  {
+   "kind": "western-gullies",
+   "offsets": "fefcfc346492d0b7392747bf7c7e4684d1dff2b326b16481e6bed05801b6763e"
+  },
+  {
+   "kind": "western-runout",
+   "offsets": "e1bcff6804e2fc82b1c7cd29804502ea421ebe0eba2a271422dcf2995f1c5fdd"
+  },
+  {
+   "kind": "northern-shingle",
+   "offsets": "6c45fdb12cd5950c6fe827e86a86fcf9e7bb23d1c5e11fa1c844bd557f8fb716"
+  },
+  {
+   "kind": "northern-cape",
+   "offsets": "ed9dffa62a6f646c8d88c177cb830f03a5907fe81062c11b836fa9254a834e9c"
+  },
+  {
+   "kind": "south-shoulder",
+   "offsets": "3614b270d1e1d1fc6df0ec73cd78d13ef821d38ee398b089424718130a758aed"
+  }
+ ],
+ "relief_sha256": "7011975ac4f7bfab120b5a269637db9d38c5df4c0fbeae63006d0a04c00a7907",
+ "chart_sha256": "b3d5b7162ee7ac93ff7e48f6e1bbd116f93d9d7b5c0b8d8579debd5a2f0fdcf6",
+ "chart_rgba_sha256": "362103c5443d598c412928c6ed1d8008acfde58eacd9eb2c34922889c50f0c7f",
+ "archive_sha256": "ac7ffa978f14d1d91850e56b8b4e788829cae3728b9a150d759214d7de9f23b2"
+}

@@ -1,0 +1,147 @@
+{
+  "g0": {
+    "w": 960,
+    "h": 798,
+    "n": 20,
+    "rms": 3.21,
+    "eye": [
+      49.951103,
+      1.76356085,
+      0.2335316
+    ],
+    "target": [
+      3.96570696,
+      1.57215728,
+      -0.90958506
+    ],
+    "up": [
+      -0.00407125,
+      0.99998502,
+      -0.00365898
+    ],
+    "shift": -0.74621699,
+    "fov": 75.45549697,
+    "photo": {
+      "file": "refs/windows/g3_6-960.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_92-94_HDR.jpg",
+      "author": "Diego Delso, delso.photo",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "o7": {
+    "w": 600,
+    "h": 778,
+    "n": 20,
+    "rms": 2.22,
+    "eye": [
+      52.39207836,
+      1.6644728,
+      0.73107038
+    ],
+    "target": [
+      6.47354444,
+      4.31710971,
+      0.05893945
+    ],
+    "up": [
+      0.05764311,
+      0.99833528,
+      0.00198475
+    ],
+    "shift": -0.83954105,
+    "fov": 38.11885523,
+    "photo": {
+      "file": "vri/src/o7-1920.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Prag,_Veitsdom,_Grenzing-Orgel_(3).jpg",
+      "author": "Cmcmcm1",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "n7": {
+    "w": 600,
+    "h": 801,
+    "n": 30,
+    "rms": 2.88,
+    "eye": [
+      55.01795747,
+      1.64808774,
+      25.02396855
+    ],
+    "target": [
+      56.2134897,
+      11.39901046,
+      -2.26137933
+    ],
+    "up": [
+      -0.00111203,
+      0.94168946,
+      0.33648139
+    ],
+    "shift": 0.00063433,
+    "fov": 57.5952827,
+    "photo": {
+      "file": "vri/src/n7-960.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791569378).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0"
+    }
+  },
+  "n10": {
+    "w": 600,
+    "h": 450,
+    "n": 24,
+    "rms": 2.78,
+    "eye": [
+      56.95990185,
+      1.63046223,
+      9.76130063
+    ],
+    "target": [
+      56.95676012,
+      18.33936344,
+      -13.94128595
+    ],
+    "up": [
+      0.00474874,
+      0.81732166,
+      0.57616209
+    ],
+    "shift": -0.00209106,
+    "fov": 46.74384475,
+    "photo": {
+      "file": "vri/src/n10-960.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791584913).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0"
+    }
+  },
+  "n12": {
+    "w": 600,
+    "h": 450,
+    "n": 15,
+    "rms": 4.71,
+    "eye": [
+      56.75468587,
+      1.70051672,
+      -0.29491165
+    ],
+    "target": [
+      55.37199397,
+      8.93638853,
+      -28.34362503
+    ],
+    "up": [
+      0.02994965,
+      0.96822,
+      0.24830033
+    ],
+    "shift": -0.03335565,
+    "fov": 44.21470093,
+    "photo": {
+      "file": "vri/src/n12-1280.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791998706).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0"
+    }
+  }
+}

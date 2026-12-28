@@ -1,0 +1,122 @@
+{
+  "7": {
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_MS_bok.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kostel_sv._Mikul%C3%A1%C5%A1e_MS_bok.JPG/960px-Kostel_sv._Mikul%C3%A1%C5%A1e_MS_bok.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1280
+    ],
+    "sha256": "296b757cdf8a79893cab4a6d8a811cae33d9b134a50a7e0296fc22a6b9d02c02",
+    "license": "CC BY-SA 4.0",
+    "use": "surface"
+  },
+  "10": {
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_Mikul%C3%A1%C5%A1_1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_Mikul%C3%A1%C5%A1_1.jpg/1280px-Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_Mikul%C3%A1%C5%A1_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1280,
+      569
+    ],
+    "sha256": "1c22f285d155792031850c2cd4f066798fb6bcff1bd72ec9c5de2ccb6e34d631",
+    "license": "CC BY-SA 4.0",
+    "use": "validation"
+  },
+  "24": {
+    "source": "https://commons.wikimedia.org/wiki/File:Praha,_Malostranske_namesti_-_chram_sv_Mikulase_(bocni_vchod).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Praha%2C_Malostranske_namesti_-_chram_sv_Mikulase_%28bocni_vchod%29.jpg/960px-Praha%2C_Malostranske_namesti_-_chram_sv_Mikulase_%28bocni_vchod%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "author": "Matěj Baťha",
+    "license": "CC BY-SA 2.0",
+    "size": [
+      960,
+      1280
+    ],
+    "sha256": "6735ac1e0cbee29c5fbdc7e00968d706804c6abfd21a231579f37bd7fb114479",
+    "use": "surface"
+  },
+  "25": {
+    "author": "Matěj Baťha",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha,_Malostranske_namesti_-_chram_sv_Mikulase_(detail_vyzdoby).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Praha%2C_Malostranske_namesti_-_chram_sv_Mikulase_%28detail_vyzdoby%29.jpg/960px-Praha%2C_Malostranske_namesti_-_chram_sv_Mikulase_%28detail_vyzdoby%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1440
+    ],
+    "sha256": "7beb527e4ab32c073740c71ddb58aed3c1051539388845cf6993780189e6bbbe",
+    "license": "CC BY-SA 2.0",
+    "use": "surface"
+  },
+  "31": {
+    "author": "Matěj Orlický",
+    "source": "https://commons.wikimedia.org/wiki/File:South_facade_of_Saint_Nicholas_in_Mal%C3%A1_Strana.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/South_facade_of_Saint_Nicholas_in_Mal%C3%A1_Strana.jpg/500px-South_facade_of_Saint_Nicholas_in_Mal%C3%A1_Strana.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150503100245",
+    "size": [
+      500,
+      667
+    ],
+    "sha256": "eb4615a720a4724efd734011fd0f12a3875a7f87e1645588fb501d199c221f3d",
+    "license": "CC BY-SA 3.0",
+    "use": "surface"
+  },
+  "72": {
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_MS_v%C4%9B%C5%BE.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kostel_sv._Mikul%C3%A1%C5%A1e_MS_v%C4%9B%C5%BE.JPG/960px-Kostel_sv._Mikul%C3%A1%C5%A1e_MS_v%C4%9B%C5%BE.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1280
+    ],
+    "sha256": "bb8f207af2f7b99ecb147ca6db26b01926342db9dce2e2ff07139ce25189e3a1",
+    "license": "CC BY-SA 4.0",
+    "use": "surface"
+  },
+  "90": {
+    "author": "Dezidor",
+    "source": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_93.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mal%C3%A1_Strana_93.jpg/1920px-Mal%C3%A1_Strana_93.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2560
+    ],
+    "sha256": "b68b8151f08af079d5a4413c463d0aa91fd26ee19c18ce0fc58fadf2dfc0211b",
+    "license": "CC BY 3.0",
+    "use": "validation"
+  },
+  "72original": {
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_MS_v%C4%9B%C5%BE.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Kostel_sv._Mikul%C3%A1%C5%A1e_MS_v%C4%9B%C5%BE.JPG",
+    "size": [
+      1920,
+      2560
+    ],
+    "sha256": "d40cf2e96c8d60bccf103625bb3bc59928732204d50c02ed85d86f51e2446c75",
+    "license": "CC BY-SA 4.0",
+    "use": "surface"
+  },
+  "31original": {
+    "author": "Matěj Orlický",
+    "source": "https://commons.wikimedia.org/wiki/File:South_facade_of_Saint_Nicholas_in_Mal%C3%A1_Strana.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/South_facade_of_Saint_Nicholas_in_Mal%C3%A1_Strana.jpg",
+    "size": [
+      960,
+      1280
+    ],
+    "sha256": "6f3d0d89c143afe1323999a58746fc5c2f383a0bb231024283bd2bfba0733123",
+    "license": "CC BY-SA 3.0",
+    "use": "validation"
+  },
+  "w57original": {
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_kosciol_sw_Mikolaja_1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Praha_kosciol_sw_Mikolaja_1.jpg",
+    "author": "Andrzej Otrębski",
+    "size": [
+      1600,
+      1200
+    ],
+    "sha256": "47237a7241e3e0c9ce774b6cdf50aa9c78a78125d153e5a8031c445e5abc8f8f",
+    "license": "CC BY-SA 4.0",
+    "use": "surface"
+  }
+}

@@ -1,0 +1,43 @@
+佛罗伦萨 · 圣母百花主教座堂西北坡、白色石肋和灯亭
+
+northwest.webp · CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+西北坡以九个气孔定位，沿 69 条可见横缝展平，再按曲面宽度逐排映射。顶端受遮挡、视角过窄，沿用同一坡面下方可见的瓦纹，以钟楼所见的背阴面颜色和水迹校正。未能逐瓦确认，压低的明暗为日景近似值。
+Zairon · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Cupola_2.jpg
+https://creativecommons.org/licenses/by/4.0/
+Dudva · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:The_dome_of_Florence_Cathedral.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+costole.webp、costole.json · CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+将石肋两端、折角基座、砖底、灯亭顶的石面、弧龛、金球及十字架分区裁切、透视校正、调色并投影到独立曲面。西北侧白肋、基座与砖底另取自上列 Zairon 的作品。各块石材的铆接、连续铁箍、线脚断面、导线与避雷针尺寸由照片估算。未摄到的侧面采用相邻部位的材质。金箔明暗保留拍摄时的反光。
+Rhododendrites · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Duomo_Firenze_terrace_%2861451p%292.jpg
+Maksim Sokolov (maxergon.com) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tip_of_Brunelleschi%E2%80%99s_dome.jpg
+
+另据下列实拍检查街面透视、铁箍与侧廊。原片不在本目录内。
+Jebulon · CC0
+https://commons.wikimedia.org/wiki/File:Duomo_cot%C3%A9_droit_cath%C3%A9drale.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+Zairon · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Cupola_1.jpg
+
+Opera di Santa Maria del Fiore · 穹顶结构、灯亭模型和约 2.5 米直径的鎏金铜球
+https://duomo.firenze.it/en/discover/dome
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-della-cupola/9224/modello-della-lanterna
+https://duomo.firenze.it/en/opera-magazine/post/9712/verrocchio-s-golden-ball
+
+佛罗伦萨 · 圣母百花主教座堂第二跨地面与西墙北侧两格透光门扇
+seams.webp · Txllxt TxllxT · 2010-04-20 · CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Cattedrale_Santa_Maria_del_Fiore_-_View_on_one_of_the_3D_Floor_Patterns_in_Multi-Coloured_Marble_in_the_Central_Nave_IV.jpg
+由本地 c0_2 对照照片裁切。石面按地坪平面作透视校正，画外部分按同石对称或相邻石料延展，东南角的字石只用一次。门上两格按原片四角采样，沿用模型原门框。衍生贴图按原许可共享。
+
+tamburo.webp、tamburo.json · 西南鼓座、石托和圆窗两侧的折角壁柱
+Jebulon · 2011-06-02 · CC0
+https://commons.wikimedia.org/wiki/File:Duomo_cot%C3%A9_droit_cath%C3%A9drale.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+从 m5_4-raw 拆出石墙、槽口、绿白石壁柱、檐线、托石端部和红瓦。凹口和托石以几何重建。为免重影，原片托石及其日影背后的墙面借用同墙未遮挡的相邻石料。只有这张原片的像素进入新贴图。Rhododendrites 的露台原片用于观察侧面和落位，Dudva 的钟楼照片用于核对上表面和回投，Zairon 的西南面照片用于留出检验，三者的作者与网址见本文件前文。

@@ -1,0 +1,183 @@
+Malostranské náměstí · Praha 1, Malá Strana
+
+checker.webp, pale.webp, setts.webp · The platform mosaic, light stone band and between-rail setts are perspective-rectified samples of the actual stop. Cropped, tone-adjusted and repeated along the measured alignment. Adaptations licensed under CC BY-SA 4.0.
+Tiia Monto · Tram stop Malostranské náměstí · 2014-07-28 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tram_stop_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+staff.webp · The front plates of the two street signs are cropped and rectified from the Tiia Monto and Marie Čcheidzeová photographs above and below. Dates and route sheets describe each historic photograph and do not indicate current service. Adaptations licensed under CC BY-SA 4.0.
+
+North curve, stop marker, tower silhouettes and curb checks
+Marie Čcheidzeová · Malostranské náměstí 2023 · 2023-05-06 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_2023.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Southern crossing, footway edges and stone paving
+Paul Korecky · 2018-08-17 CZ Praha 01, Malostranské náměstí · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_(50252102461).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+The adjacent Mostecká kerb sample is reused. The edge texture is representative.
+Jorge Láscar from Australia · Praha, Mostecká · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Praha,_Mosteck%C3%A1_-_Lascar.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+marks.webp · White road markings isolated from the summer orthophoto. Two obscured stripes reconstructed using surrounding stripes and the 2023 survey. Static features only.
+Surface boundaries and original terrain · Praha 1 ZPS OPL and KR, Sada 2/3, 2026-11-30, and city ground triangles. Both platforms are mapped as Chodník with no specified surface. The individual mosaic courses are confirmed by photographs, not coded in ZPS. Rail offsets measured on the summer orthophoto, with parts in shadow estimated between controls. The 2023 photogrammetric mesh gives an additional check.
+data base © IPR Praha · CC BY 4.0
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+https://creativecommons.org/licenses/by/4.0/
+
+Tram centreline controls, 1435 mm gauge, stop and platform records · © OpenStreetMap contributors. The selected database in scripts/europe/prague/mala_railways.json is available under ODbL 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The visible groove, rail head and lip use the published NT1 reference section, not a site-specific certificate of the installed rail type.
+https://zakazky.pmdp.cz/document_4292/f4e0ad9201c0ba327e7d99c12dc89601-priloha-c-2-kolejnice-nt1-r10-pdf
+
+Malostranská beseda and U Flavínů · Photos have been cropped, perspective-corrected, aligned to surveyed geometry and colour-adjusted. Adaptations of share-alike photographs are licensed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+35/21 · lane.webp, beseda.webp, hallParts.webp · Perspective-rectified east road setts, upper façades, glazing and tower profile.
+Tilman2007 · 2017-08-09 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_35-21_20170809_001.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+35/21 · beseda.webp · Northern control for upper façade, window reveals, crests and towers.
+Jan Polák · 2014-09-03 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Malostransk%C3%A1_beseda_(1).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+35/21 · passage.webp · Cropped view of shop window beneath the arcade. Rear openings extrapolated from one photograph.
+ŠJů (cs:ŠJů) · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_podloub%C3%AD.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+36/22 · koruna.webp · Close detail of Korunování Panny Marie, cropped, aligned and colour-adjusted. CC BY 4.0.
+J.Broukal · 2025-02-03 · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Freska_Korunov%C3%A1n%C3%AD_Panny_Marie_na_dom%C4%9B_U_Flav%C3%ADn%C5%AF.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+36/22 · flavin.webp, hallParts.webp · Upper façade, roof and dormer isolated by perspective projection.
+Tilman2007 · 2017-08-09 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_36-22_20170809_001.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Historical checks on the restoration of the towers
+https://www.praha1.cz/mestska-cast/uzemni-rozvoj-a-investice/program-regenerace/vysledky-pr-objekty-a-stavby/
+https://www.malostranska-beseda.cz/other/history
+
+Malostranské náměstí · Letenská · Tomášská
+以下分别为建筑图集、装饰细部、路面采样和比对照片。局部透视校正、去除挡住建筑的架空线、裁剪、色调校正与遮挡补配。未拍到的进深、侧面及背面、清晨和入夜的受光为估计。照片按原许可署名。重制的照片图集按 CC BY-SA 4.0 提供。
+https://creativecommons.org/licenses/by-sa/4.0/
+
+518/20 · Velíkovský dům · velikovsky.webp
+vel1 · Richard Mortel from Riyadh, Saudi Arabia · 12 March 2016 · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Little_Quarter,_Prague_(31)_(26210444166).jpg
+https://creativecommons.org/licenses/by/2.0/
+
+vel3 · Michal Kmínek · 16 September 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._20,_Mal%C3%A1_Strana.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+vel5 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_7_748.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+vel6 · Tomáš Páv · 2 January 2009 · Public domain
+https://commons.wikimedia.org/wiki/File:Velikovsky_1.JPG
+
+vel8 · Václav Jansa (1859–1913) · 1938 · Public domain
+https://commons.wikimedia.org/wiki/File:V%C3%A1clav_Jansa_-_Ark%C3%BD%C5%99_na_rohu_ulice_Tom%C3%A1%C5%A1sk%C3%A9_(Star%C3%A1_Praha,_1938).jpg
+
+Šternberský palác · sternberg.webp、stern-portal.webp、拱廊下石材和铺地
+stern0 · Michal Kmínek · 16 September 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_%C5%A0ternbersk%C3%BD_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._19,_Mal%C3%A1_Strana.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+stern2 · JiriMatejicek · 3 September 2014 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Malostranske_nam_19_portal.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+stern3 · Matěj Baťha · 14 October 2008 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Malostranske_namesti_19,_Sternbersky_palac_(erb).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+stern4 · Matěj Baťha · 14 October 2008 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Malostranske_namesti_19,_Sternbersky_palac_(klepadlo).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+stern7 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_7_747.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+stern8 · Aktron / Wikimedia Commons · 9 September 2012 · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana,_%C5%A0ternbersk%C3%BD_pal%C3%A1c,_podloub%C3%AD.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+stern10 · Tomáš Páv · 1 January 2009 · Public domain
+https://commons.wikimedia.org/wiki/File:Sternbersky_palac_obraz.jpg
+
+stern14 · VitVit · 23 August 2015 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:%C5%A0ternbersk%C3%BD_pal%C3%A1c_a_d%C5%AFm.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+
+stern16 · VitVit · 24 July 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:%C5%A0ternbersk%C3%BD_pal%C3%A1c,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_01.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+U Schnellů · schnell.webp
+schnell0 · J.Broukal · 26 January 2025 · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Hotel_U_Schnellu.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+schnell1 · Gerd Eichmann · 26 May 2008 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Prag-6640-Letenska-U_Schnell%C5%AF-2008-gje.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+schnell2 · Palickap · 19 September 2013 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_d%C5%AFm_U_Schnell%C5%AF.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+schnell3 · Marie Čcheidzeová · 6 May 2023 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1sk%C3%A1_ulice_Praha_2023_(2).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+schnell4 · Marie Čcheidzeová · 6 May 2023 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1sk%C3%A1_ulice_Praha_2023_(3).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Tomášská · tomas.webp、thomas.webp · 双扇门、街角与钟塔。北侧详见 tomasskaNorth/CREDITS.txt，教堂门面详见 thomasFront/CREDITS.txt。
+tom4 · Kychot · 5 June 2010 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Augustiniani-svTomas-vez_kostela-pohled_z_Malostranskeho_namesti.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+tom5 · MikeTheBear1997 · 19 July 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Bell_tower_of_Saint_Thomas%27_Church.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+tomas11 · Tilman2007 · 9 August 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Tom%C3%A1%C5%A1sk%C3%A1_518-1_20170809_001.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+tomas7 · ŠJů · 13 January 2010 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_Tom%C3%A1%C5%A1sk%C3%A1.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+tomas0 · Ray Swi-hymn from Sijhih-Taipei, Taiwan · 4 February 2019 · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:20190204_LittleTown_4077_(33592789428).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+仅用于眺望角度对照，未用于建筑贴图
+tom43 · A.Savin · 21 July 2016 · Free Art License 1.3
+https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img4.jpg
+https://artlibre.org/licence/lal/en/
+
+沿革、建筑编号与历史照片
+https://www.psp.cz/sqw/hp.sqw?k=1561
+https://www.praha1.cz/klaster-a-kostel-sv-tomase-na-male-strane/
+https://virtualni.praha.eu/veze/kostel-sv-tomase
+https://www.uschnellu.cz/o-nas

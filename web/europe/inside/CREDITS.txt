@@ -1,0 +1,54 @@
+米兰大教堂 · 内堂
+
+柱网、各跨尺寸、起拱点及穹顶基于 D. Coronelli 等的论文平面及剖面。图中未提供的装饰细部用实拍及同类构件估算。
+https://re.public.polimi.it/retrieve/e0c31c0e-510a-4599-e053-1705fe0aef77/Cathedral%20of%20Milan-Structural%20History%20of%20the%20Load-Bearing%20System_11311-739413_Coronelli.pdf
+Paolo Cesa Bianchi · 大理石铺地测绘
+https://www.lombardiabeniculturali.it/opere-arte/schede/4y010-23709/
+圣嘉禄节期间展出《圣嘉禄生平》组画，场景中为节选
+https://www.duomomilano.it/liturgical/solennita-san-carlo-borromeo-2025/
+后殿三扇彩窗 · 与外观共用 milan/apse-* 的独立测校照片，署名与许可详见米兰外观资料。
+中央《启示录》尺寸与三组四联窗 · Corpus Vitrearum Medii Aevi
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/1_apocalisse.htm
+主祭台 · 台面 3.40 × 2.60 米，十根半八角短柱。1980 年代整修后的礼仪空间参考教堂管理方资料。
+https://artsandculture.google.com/story/GAUR_IwjxcrtKA?hl=it
+主祭台后的八柱圣幕、四位天使与讲坛
+https://artsandculture.google.com/story/pellegrino-pellegrini-detto-il-tibaldi-veneranda-fabbrica-del-duomo-di-milano/GAUR1JvjYtSXJw?hl=it
+管风琴木箱和画门 · Veneranda Fabbrica del Duomo di Milano
+https://www.duomomilano.it/en/art-and-culture/duomo-milano-organ/
+唱诗席与祭台周边的摆位、浮雕、管风琴画门、讲坛和雕像的可见轮廓取自 Zairon 的唱诗席组照。choir.webp 是裁剪、弧面展开、透视矫正与配色后的衍生图，沿用 CC BY-SA 4.0。背面、深度和遮挡区按同构件估计，讲坛复用可见浮雕片段，管风琴呈现外侧可见管列。
+https://creativecommons.org/licenses/by-sa/4.0/
+视频 349049514、349049517 仅用于几何测量与相机运动比对，不含源画面或音轨。
+
+西墙与中殿
+Veneranda Fabbrica del Duomo di Milano · 《圣母升天》与《圣嘉禄》记录给出的整窗尺寸为 3.43 × 7.69 米及 2.46 × 6.20 米。二楼三扇窗与海纳尔的设计依教堂档案。
+https://artsandculture.google.com/asset/maria-assunta-in-cielo-giovanni-battista-bertini/OwHPf5gpb4Zw5g?hl=it
+https://artsandculture.google.com/asset/san-carlo-borromeo-vende-il-principato-d-oria-giuseppe-bertini/7gHvbhb7HvvN5g?hl=it
+https://artsandculture.google.com/story/giovanni-hajnal-veneranda-fabbrica-del-duomo-di-milano/DwWRO34lHZa5LA?hl=it
+西墙各窗按 port1 平面简图及内外照片定位。glassWest.webp 汇编 sg14L、sg23L、sg49L、sg66L、sg68L、sg69L、im132L 与 im186L 的透视校正片段。北端圣特克拉窗只保留室外夜景的反向透射效果，过曝细节缺失。北上窗下沿受檐口遮挡，采用 mat’s eye 夜景 im186L 的 74 × 62 像素分区 northFoot，左右反转、降低亮度。过曝处只能辨认宽泛色光，未补绘人物。
+im186L · mat's eye · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Milano,_Gennaio_2011_(5364879392).jpg
+https://creativecommons.org/licenses/by/2.0/
+西墙三处高窗的石花孔由 milan/west-apertures.js 与外立面共用。Wrose、Wwheel、sg23L、im132L、sg68L 与其各自的衍生分区和原许可见 ../milan/CREDITS.txt。室内石花倒角的透光边缘取自相同图块。
+mn77L · Zairon · CC BY-SA 4.0 · 仅校验纵向投影及内侧窗台高程
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_West_1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+im64L · Dimitris Kamaras from Athens, Greece · CC BY 2.0 · 校验内侧轮廓、浮起的三根窗梃与下部尖拱
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30783573066).jpg
+https://creativecommons.org/licenses/by/2.0/
+西门门廊、题铭与肖像来自 im56L、im64L、sg23L、sg69L。porch.webp 的图块沿用各自原图许可，遮挡处、侧门和部分小雕像复用了相同构件。门扇按闭合状态展示。
+束柱花叶、人物与华盖来自 mn53L、mn65、ccs12L、ccs13L，柱身表面来自 im149L 与 im146L。capitals.webp、shaft.webp 均为透视校正和亮度处理后的衍生纹理，CC BY-SA 4.0。各柱头采用分区抽样复用，人物背面、环周构件的顺序和构造深度为估计。
+https://creativecommons.org/licenses/by-sa/4.0/
+Vallardi · 历史图册第 XXVI 至 XXVIII 图版，柱截面与柱头。Angjeliu 等 · 图 3.2、3.4，纵剖面与拉杆。西门相机比对使用 349049523 的 1.08 秒，玻璃遮挡、铁拉杆高度与挑台深度均依照片约束推算。
+https://commons.wikimedia.org/wiki/File:Il_duomo_di_Milano_rappresentato_in_sessantaquattro_tavole_illustrate_da_cenni_storici_ed_istruttivi_(IA_gri_33125015575281).pdf
+https://euler.unipv.it/attach/FBFA5D9FEBE21FDF/file/EngStruct_206_109690.pdf#page=5
+
+南北横厅 · 特里武尔齐奥七枝烛台、树下圣母和圣若望礼拜堂
+特里武尔齐奥七枝烛台的比例参考 Georg Humann 线图和 Vallardi 图版 XXXI。按传世高度约 5.3 米、宽约 4 米的资料调整两向尺度，台座高度及方向由照片推算。兽足、托盘与枝条的摄影素材见 can56L 至 can64L。四翼兽、人物与宝石的未见面和浮雕深度用近似造型。现代围栏参考 Veneranda Fabbrica 影片第 65–69 秒。
+https://commons.wikimedia.org/wiki/File:Georg_Humann_-_leuchter_02.jpg
+https://www.lombardiabeniculturali.it/fotografie/schede-complete/IMM-3a010-0005126/
+https://it.wikipedia.org/wiki/Candelabro_Trivulzio
+https://www.youtube.com/watch?v=RF5JGgTAccY&t=65s
+两厅的平面与南面立面参考 Vallardi 图册、米兰理工平剖和 Touring Club 编号图，按 9.6 米柱距校准。拱顶、肋架和祭坛标高参考 Zairon、Aconcagua、Tango7174 及 Dall'Orto 等的照片。tr0 与 tr16 虽标在北侧或北侧类别下，所摄主教冠、牧杖和题铭实际与南侧圣若望像吻合。上窗与北侧礼拜堂三面下窗的影像内外共用。南侧下窗室内改用 tr53 重新分列校正，祭坛背后不可见部分不补绘。南侧新图集、五层叙事雕刻与祭坛群像详见 bono/CREDITS.txt。立像轮廓取自原作各独立照片。深度按轮廓和明暗估算，背后以石色补齐。统一分图、重新投影、调色与切出轮廓所用作品见 tr 系列归属。
+https://commons.wikimedia.org/wiki/File:Plan_of_the_Duomo_of_Milan_2005_-_Touring_Club_Italiano_GR_Milano%400155.tif
+https://commons.wikimedia.org/wiki/Category:Duomo_di_Milano_-_Left_transept
+https://commons.wikimedia.org/wiki/Category:Duomo_di_Milano_-_San_Giovanni_Bono_chapel

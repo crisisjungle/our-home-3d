@@ -1,0 +1,317 @@
+布拉格 · 泰恩圣母教堂
+Kostel Matky Boží před Týnem
+
+堂区公开平面、艺术品索引、历史沿革及管风琴
+http://tyn.cz/cz/index.php?modul=virtualni-prohlidka
+http://www.tyn.cz/cz/index.php?stranka=historie-20100201
+http://www.tyn.cz/cz/index.php?stranka=tnsk-varhany
+http://www.tyn.cz/moduly/virtualni_prohlidka/img/pudorys_bily.jpg
+
+Jana Peroutková · 查理大学，2012。北门图像学研究，采用第 83 页图 2、3 交叉核对平面与门位。
+https://dspace.cuni.cz/bitstream/handle/20.500.11956/40268/BPTX_2010_2__0_286546_0_109689.pdf?isAllowed=y&sequence=1#page=84
+Historische Baudenkmale Böhmens · 1856 年历史资料，核对柱列与多边形后殿。
+https://upload.wikimedia.org/wikipedia/commons/b/b3/MZK_001_Nr_10_pag_189_Charakteristik_der_Baudenkmale_B%C3%B6hmens.pdf
+Prague City Tourism · 教堂历史与尺寸
+https://prague.eu/cs/objevujte/chram-matky-bozi-pred-tynem/
+Hotel Páv · 步行手册第 3 页。核对学校门牌、骑楼及中殿净高。
+https://hotel-pav.cz/files/PDF/prague-castle-walk.pdf#page=3
+
+下列实拍影片仅供核对，未嵌入画面、声音或视频文件。
+Česká televize · Toulavá kamera，2021 年 3 月 7 日。03:53 洗礼池，04:08 至 04:28 受难祭坛，04:43 路加祭坛，04:53 拱顶，05:03 至 05:33 第谷纪念碑，05:38 至 05:43 西廊管风琴。
+https://www.ceskatelevize.cz/porady/1126666764-toulava-kamera/221562221500010/
+Storyblocks · 西立面 00:00.64、00:04.00、00:07.20 及老城广场 00:01.55、00:09.70、00:17.46。
+https://www.storyblocks.com/video/stock/prague-czech-republic-czechia-12-mar-2023-close-up-shot-of-the-iconic-church-of-our-lady-before-tyn-located-in-the-old-town-square-of-prague-352561498
+https://www.storyblocks.com/video/stock/prague-czech-republic-czechia-10-mar-2023-prague-old-town-square-staromestske-namesti-in-prague-featuring-a-traditional-market-and-the-imposing-church-of-our-lady-before-tyn-352561350
+
+Přes Bariéry · 入口与门槛尺寸、无障碍通行及西门前实景
+https://presbariery.cz/cz/kultura/kostely/item/9370-kostel-matky-bozi-pred-tynem
+
+外墙位置与地面高程，基于 data base © IPR Praha，CC BY 4.0。依据入口测绘在场景中的学校墙面开洞。
+https://geoportalpraha.cz/
+https://creativecommons.org/licenses/by/4.0/
+
+© OpenStreetMap contributors · ODbL 1.0。将骑楼、院落和巷口转换至城市场景坐标。
+https://www.openstreetmap.org/copyright
+https://www.openstreetmap.org/way/30825032
+https://www.openstreetmap.org/way/379512802
+https://www.openstreetmap.org/way/1178281348
+https://www.openstreetmap.org/way/28703289
+https://www.openstreetmap.org/way/28703290
+https://www.openstreetmap.org/node/315528563
+
+几何形体按米手工重建。根据不同年代的照片估算廊道拱顶、拱肋曲率、柱头剖面及陈设纵深。未测量的尺寸与装饰细节有简化。
+
+Wikimedia Commons 实景衍生纹理
+每块照片经局部取样、透视校正、重采样与网格分割。各块沿用对应原作的下列许可，图集只作存储容器。
+
+Kostel Matky Boží před Týnem - západní portál - barokní dveře z roku 1677.JPG
+Ladislav Bartoš · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Kostel_Matky_Bo%C5%BE%C3%AD_p%C5%99ed_T%C3%BDnem_-_z%C3%A1padn%C3%AD_port%C3%A1l_-_barokn%C3%AD_dve%C5%99e_z_roku_1677.JPG
+[oakDoor, lowerJamb, hinge, glazing, jambFoot]
+
+Praga - Igrexa de Nosa Señora en frente do Týn - Iglesia de Nuestra Señora en frente del Týn - Church of Our Lady in front of Týn - 02.jpg
+Xosema · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praga_-_Igrexa_de_Nosa_Se%C3%B1ora_en_frente_do_T%C3%BDn_-_Iglesia_de_Nuestra_Se%C3%B1ora_en_frente_del_T%C3%BDn_-_Church_of_Our_Lady_in_front_of_T%C3%BDn_-_02.jpg
+[paving, notice, jamb, viaMusica, pavingClean, castGrate, leaf, leafRight, pot, board, switchPlate]
+
+Praga - panoramio (244).jpg
+antigerme · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Praga_-_panoramio_(244).jpg
+[shop, wallFrieze, courtFloor, ironLamp, oakShop, ironArch, shopNotice]
+
+Prague 16.07.2017 Týnská škola (35983183184).jpg
+Björn S... · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Prague_16.07.2017_T%C3%BDnsk%C3%A1_%C5%A1kola_(35983183184).jpg
+[schoolFace, schoolWindow, schoolLoft]
+
+Týnská škola-Old Town Square (Prague).jpg
+Yair Haklai · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:T%C3%BDnsk%C3%A1_%C5%A1kola-Old_Town_Square_(Prague).jpg
+[canopy, lettering]
+
+SN Týn 4.jpg
+VitVit · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:SN_T%C3%BDn_4.jpg
+[shadeLeft, cafeLeft, tulips, balconySign]
+
+SN Týn 5.jpg
+VitVit · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:SN_T%C3%BDn_5.jpg
+[menuBoard, bloom, planter, streetNo, coffee, weather, buxus, buxusLight, shadeRoll, shadeRight, cafeRight, flowerbox, wallTint, archStone]
+
+Praha-Staré Město, Staroměstské náměstí čp. 604, Týnská škola, detail.JPG
+Jiří Novák · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Praha-Star%C3%A9_M%C4%9Bsto,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_%C4%8Dp._604,_T%C3%BDnsk%C3%A1_%C5%A1kola,_detail.JPG
+[schoolMural]
+
+Kostel Panny Marie před Týnem, západní okno hlavní lodi (20221208).jpg
+Jan Sommer · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Kostel_Panny_Marie_p%C5%99ed_T%C3%BDnem,_z%C3%A1padn%C3%AD_okno_hlavn%C3%AD_lodi_(20221208).jpg
+[westWindow, hexagon]
+
+Praha, průčelí týnského chrámu.JPG
+PatrikPaprika · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Praha,_pr%C5%AF%C4%8Del%C3%AD_t%C3%BDnsk%C3%A9ho_chr%C3%A1mu.JPG
+[ashlar]
+
+Teynkirche Prag Hochaltar 1 retouched.jpg
+Photograph: Ricardalovesmonuments Derivative work: TeKaBe · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_Hochaltar_1_retouched.jpg
+[highAltar, archangel, frieze, trinity, baroqueLeft, baroqueRight, eastQuarry]
+
+Teynkirche Prag Hochaltar 3.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_Hochaltar_3.jpg
+[assumption]
+
+Praha Týn Church Interior 01.jpg
+Uoaei1 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_T%C3%BDn_Church_Interior_01.jpg
+[imperial, saintLeft, saintRight, eastRose]
+
+Praha Týn Church Interior 02.jpg
+Uoaei1 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_T%C3%BDn_Church_Interior_02.jpg
+[pierStone, bench, bookshelf, endPilaster, benchEnd, grille, slate]
+
+Koncert v Chrámu Matky Boží před Týnem, Praha 1 (2025).jpg
+MrsMusic · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Koncert_v_Chr%C3%A1mu_Matky_Bo%C5%BE%C3%AD_p%C5%99ed_T%C3%BDnem,_Praha_1_(2025).jpg
+[sanctuary, redCarpet, apseRail]
+
+Tycho Brahe (127892124).jpg
+Unknown author Unknown author · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Tycho_Brahe_(127892124).jpg
+[memorial]
+
+Tycho Brahe's Tomb.jpg
+Arpasevan · CC0 · https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Tycho_Brahe%27s_Tomb.jpg
+[tychoTop, tychoPlinth, floorGrain]
+
+Tycho Brahe Grave DSCN2900.jpg
+Robert Scarth · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Tycho_Brahe_Grave_DSCN2900.jpg
+[tycho]
+
+Teynkirche Prag Orgel.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_Orgel.jpg
+[organ]
+
+Prague (52445578883).jpg
+Kent Wang from Barcelona, Spain · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Prague_(52445578883).jpg
+[statueOrgan, angelOrgan, muralCorner]
+
+Baldachýn.png
+Andrej Šumbera · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Baldach%C3%BDn.png
+[canopyFrieze]
+
+Hvězdicová klenba.jpg
+Andrej Šumbera · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Hv%C4%9Bzdicov%C3%A1_klenba.jpg
+[canopyVault]
+
+Teynkirche Prag linker Seitenaltar 4.1.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_4.1.jpg
+[luke]
+
+Teynkirche Prag linker Seitenaltar 4.2.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_4.2.jpg
+[lukePanel]
+
+Teynkirche Prag linker Seitenaltar 4.3.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_4.3.jpg
+[lukeUpper]
+
+Teynkirche Prag Kanzel 1.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_Kanzel_1.jpg
+[stairSaints]
+
+Teynkirche Prag Kanzel 2.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_Kanzel_2.jpg
+[pulpit, smallChrist, ciborium, brownSaint, carvedGold, preacherWood]
+
+Praha, Týnský chrám, kazatelna 01.jpg
+Francesco Gasparetti · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:Praha,_T%C3%BDnsk%C3%BD_chr%C3%A1m,_kazatelna_01.jpg
+[stationXIII]
+
+Teynkirche Prag rechter Seitenaltar 4.1.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_4.1.jpg
+[john]
+
+Teynkirche Prag rechter 4.2.jpg
+Monogrammist IP (1490–) Alternative names Master  IP Description sculptor and wood sculptor Date of birth/death 1490 16 th century date QS:P,+1550-00-00T00:00:00Z/7 Work period 1520 –1540 Work location Passau Authority file : Q1668776 VIAF : 47675411 ISNI : 000000044887273X LCCN : no2007153354 GND : 123668824 NKC : jn20030819027 WorldCat artist QS:P170,Q1668776 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_4.2.jpg
+[triptych]
+
+Teynkirche Prag linker Seitenaltar 1.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_1.jpg
+[adalbert]
+
+Teynkirche Prag linker Seitenaltar 2.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_2.jpg
+[ourLady]
+
+Teynkirche Prag linker Seitenaltar 3.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_3.jpg
+[crispin]
+
+Teynkirche Prag linker Seitenaltar 5.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_5.jpg
+[joseph]
+
+Teynkirche Prag linker Seitenaltar 6.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_6.jpg
+[expedite]
+
+Teynkirche Prag linker Seitenaltar 9.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_9.jpg
+[annunciation]
+
+Teynkirche Prag Kreuzwegbilder 1.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_Kreuzwegbilder_1.jpg
+[stationXII, stationXI]
+
+Teynkirche Prag rechter Seitenaltar 1.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_1.jpg
+[wenceslas]
+
+Teynkirche Prag rechter Seitenaltar 2.1.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_2.1.jpg
+[jesse]
+
+Teynkirche Prag rechter Seitenaltar 3.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_3.jpg
+[passau]
+
+Teynkirche Prag rechter Seitenaltar 5.1.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_5.1.jpg
+[garden]
+
+Teynkirche Prag rechter Seitenaltar 5.2.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_5.2.jpg
+[gardenSide]
+
+Teynkirche Prag rechter Seitenaltar 7.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_7.jpg
+[barbara]
+
+Teynkirche Prag rechter Seitenaltar 6.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_6.jpg
+[sorrow]
+
+Teynkirche Prag Kreuzwegbilder 2.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_Kreuzwegbilder_2.jpg
+[stationIII, stationII]
+
+Kostel Panny Marie před Týnem, okno v jižní stěně hlavní lodi, v 1. poli od východu (20221107).jpg
+Jan Sommer · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Kostel_Panny_Marie_p%C5%99ed_T%C3%BDnem,_okno_v_ji%C5%BEn%C3%AD_st%C4%9Bn%C4%9B_hlavn%C3%AD_lodi,_v_1._poli_od_v%C3%BDchodu_(20221107).jpg
+[archSouth]
+
+Kostel Panny Marie před Týnem, severní stěna hlavní lodi, okno s kružbou. 01 (20211103).jpg
+MONUDET · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Kostel_Panny_Marie_p%C5%99ed_T%C3%BDnem,_severn%C3%AD_st%C4%9Bna_hlavn%C3%AD_lodi,_okno_s_kru%C5%BEbou._01_(20211103).jpg
+[archNorth]
+
+064 Església de la Mare de Déu de Týn, púlpit.jpg
+Enfo · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:064_Esgl%C3%A9sia_de_la_Mare_de_D%C3%A9u_de_T%C3%BDn,_p%C3%BAlpit.jpg
+[sideGlass, sideSalmon, sideLobes, sideRose, smallOrgan]
+
+Teynkirche Prag rechter Seitenaltar 4.3.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_4.3.jpg
+[baptism, cradle]
+
+Teynkirche Prag rechter Seitenaltar 4.4.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_rechter_Seitenaltar_4.4.jpg
+[baptistPediment]
+
+Prag Teynkirche Orgel.jpg
+PetrusSilesius · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Prag_Teynkirche_Orgel.jpg
+[portalNorth, portalSouth]
+
+Prag Teynkirche 1.jpg
+Edelmauswaldgeist · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Prag_Teynkirche_1.jpg
+[glory]
+
+Teynkirche Prag Kanzel 3.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_Kanzel_3.jpg
+[stationXIV]
+
+Teynkirche Prag linker Seitenaltar 8.jpg
+Ricardalovesmonuments · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Teynkirche_Prag_linker_Seitenaltar_8.jpg
+[calvary]
+
+604 号圣母画保留 Jiří Novák 近照的笔触，用 Björn S... 的 2017 年正面照片测量各通道的中值和对比度，修正两次拍摄的色差。

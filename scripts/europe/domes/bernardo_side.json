@@ -1,0 +1,70 @@
+{
+  "page": "https://www.annasromguide.dk/sevaerdigheder/forumdalbygninger/forumdalfotos/ssnomedimariafotos.html",
+  "credit": "Leif og Anne-Birgitte Larsson, Annas Rom Guide",
+  "use": "numeric reference only",
+  "size": [
+    333,
+    500
+  ],
+  "side": {
+    "source": "https://www.annasromguide.dk/fotosalfabet/fotoss/ssnomedimaria/ssnmmidtvside073148.jpg",
+    "marks": 28,
+    "rmsPx": 7.6327,
+    "altarRmsPx": 2.0631,
+    "outerRmsPx": 13.9018,
+    "cameraParameters": [
+      -15.12,
+      1.41818,
+      -0.50685,
+      0.03737,
+      0.24652,
+      395.87357,
+      -0.00565,
+      -63.55198
+    ],
+    "diskRadius": 1.5141
+  },
+  "axial": {
+    "source": "https://www.annasromguide.dk/fotosalfabet/fotoss/ssnomedimaria/ssnmhoejalterc073149.jpg",
+    "marks": 21,
+    "rmsPx": 6.9238,
+    "cameraParameters": [
+      2.83037,
+      1.58336,
+      -0.24777,
+      0.03857,
+      0.25738,
+      431.79487,
+      -0.01297,
+      -61.9391
+    ],
+    "diskRadius": 1.449
+  },
+  "confessionalTops": [
+    2.21,
+    2.57
+  ],
+  "upperReference": [
+    9.95,
+    9.03,
+    8.34,
+    7.82,
+    7.46
+  ],
+  "pavementLimits": [
+    2.09,
+    3.86
+  ],
+  "diskRadius": 1.48,
+  "thresholdCheck": {
+    "station": "nomein_0",
+    "samples": 31,
+    "frame": [
+      1704,
+      2272
+    ],
+    "maxRaise": 0.344,
+    "pixelMovementRms": 2.7489,
+    "maxPixelMovement": 11.0466
+  }
+}

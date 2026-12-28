@@ -1,0 +1,86 @@
+{
+  "s23": {
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m._6-18_20170810_001.jpg",
+    "author": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "date": "10 August 2017",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Praha_1%2C_Malostransk%C3%A9_n%C3%A1m._6-18_20170810_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "size": [
+      6016,
+      4016
+    ],
+    "sha256": "0ba73738e743c90de857a2599714ea6d00b6070257c7c31b0531a7d2cdbfe767"
+  },
+  "s26": {
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_18-6_20170809_004.jpg",
+    "author": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "date": "9 August 2017",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Praha_1%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_18-6_20170809_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "size": [
+      5462,
+      3646
+    ],
+    "sha256": "6ab87a84268f92fce07590260668ed5d27dbbc1fab2afb8430274c58a71b4a4e"
+  },
+  "s12": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_Smi%C5%99ick%C3%BDch,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_04.JPG",
+    "author": "VitVit",
+    "license": "CC BY-SA 3.0",
+    "date": "24 July 2012",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Pal%C3%A1c_Smi%C5%99ick%C3%BDch%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "size": [
+      2560,
+      1920
+    ],
+    "sha256": "1a47c1d01022b0165843ebae07fb1c343fdf2a010b85f1744ae30a872282238d"
+  },
+  "s29": {
+    "source": "https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Malostranske_namesti_18,_palac_Smirickych_(podloubi).jpg",
+    "author": "Matěj Baťha",
+    "license": "CC BY-SA 3.0",
+    "date": "14 October 2008",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Praha%2C_Mala_Strana_-_Malostranske_namesti_18%2C_palac_Smirickych_%28podloubi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "size": [
+      2334,
+      3112
+    ],
+    "sha256": "28c896657833e4b398997a5f9d5fd9c7da4aa53768d6dccb7da91dc72ab6872c"
+  },
+  "b0": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_%C5%A0ternbersk%C3%BD_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._19,_Mal%C3%A1_Strana.JPG",
+    "author": "Michal Kmínek",
+    "license": "CC BY-SA 3.0",
+    "date": "16 September 2012, 17:34:43",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Pal%C3%A1c_%C5%A0ternbersk%C3%BD_%28Mal%C3%A1_Strana%29%2C_Praha_1%2C_Malostransk%C3%A9_n%C3%A1m._19%2C_Mal%C3%A1_Strana.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "size": [
+      2692,
+      2112
+    ],
+    "sha256": "ea86c0c97bd52677b4b0d3f1e3214b644e4588c4b724b082adc3e62489a2fd2e"
+  },
+  "b16": {
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%A0ternbersk%C3%BD_pal%C3%A1c,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_01.JPG",
+    "author": "VitVit",
+    "license": "CC BY-SA 3.0",
+    "date": "24 July 2012",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%C5%A0ternbersk%C3%BD_pal%C3%A1c%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "size": [
+      2560,
+      1920
+    ],
+    "sha256": "39d1f7441dbe1ac2b0c18dadf907bf21fb9732f7a72c398935ef545d1dd7e456"
+  },
+  "b14": {
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%A0ternbersk%C3%BD_pal%C3%A1c_a_d%C5%AFm.JPG",
+    "author": "VitVit",
+    "license": "CC BY-SA 4.0",
+    "date": "23 August 2015",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/%C5%A0ternbersk%C3%BD_pal%C3%A1c_a_d%C5%AFm.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "size": [
+      2048,
+      1319
+    ],
+    "sha256": "660cfb29c08cc8ff7a823c2f3caa7d672d2fe4b68388c17b65fa5db215e14dd8"
+  }
+}

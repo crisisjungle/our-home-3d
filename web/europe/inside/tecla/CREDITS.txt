@@ -1,0 +1,48 @@
+Duomo di Milano · transetto settentrionale, parete orientale
+Santa Tecla, Santa Prassede, V24 and V25
+
+All asset names below refer to this directory. The unmodified source
+files are not needed for playback. Filenames, full URLs, sizes, notices and
+source checksums are recorded in scripts/europe/tecla/sources.json.
+
+Giovanni Dall’Orto · 6 December 2007 · Attribution
+The photographer permits use and modification with attribution. See the
+licence on each Commons file page. The light and shade of the stone and
+glass have been balanced for the interior. The photographs were cropped,
+projected separately onto the measured faces, and resampled.
+
+3388 and 3389 · Altare di Santa Tecla · tecla.webp, vein.webp, beretta.bin
+https://commons.wikimedia.org/wiki/File:3388_-_Milano_-_Duomo_-_Transetto_sin_-_Altare_di_S._Tecla_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:3389_-_Milano_-_Duomo_-_Transetto_sin_-_Altare_di_S._Tecla_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg
+
+3360 · Above the fourteenth Quadro of San Carlo · diamonds.webp
+https://commons.wikimedia.org/wiki/File:3360_-_Milano,_Duomo_-_Tele_di_San_Carlo,_14,_transetto_sin_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg
+
+3367 · Above the fifteenth Quadro of San Carlo · damasceno.webp
+https://commons.wikimedia.org/wiki/File:3367_-_Milano,_Duomo_-_Tele_di_San_Carlo,_15,_transetto_sin_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg
+
+V25 · damasceno.webp · CC BY-SA 3.0
+HiMeTop contributors · Università Campus Bio-Medico di Roma
+Six Physicians Portraits, Duomo, Milan, photographs 01, 02 and 03
+Embedded camera copyright notice © 2006. Photographer not named on page.
+https://himetop.wikidot.com/six-physicians-portraits
+https://himetop.unicampus.it/list-of-countries/italy/milan-and-its-province/six-physicians-portraits/
+https://creativecommons.org/licenses/by-sa/3.0/
+Separate rectifications of the longer view, three lights and six doctors.
+Corrected colour and exposure, removed foreground obstructions, registered
+the stonework and bars, added the Dall’Orto crown above. Areas lost to
+clipping or the pediment remain coarse patches. This adapted image remains
+available under the same CC BY-SA 3.0 licence.
+
+Giuseppe Vallardi, Milan, 1871 · public domain
+Il duomo di Milano rappresentato in sessantaquattro tavole
+Plate XXX · Santa Prassede · prassede.webp, prestinari.bin
+Getty Research Institute copy, digitized by Internet Archive
+https://archive.org/details/gri_33125015575281/page/n128/mode/1up
+The engraved profiles of the figures and relief have been registered
+against the scale bar. White marble and depth are estimates. The reddish
+marble grain of the shafts is borrowed from the adjacent Santa Tecla.
+
+Additional evidence used for measurements and iconography is catalogued
+in scripts/europe/tecla/README.md. Neither the yearbook photographs nor
+images from the Veneranda Fabbrica exhibitions are reproduced here.

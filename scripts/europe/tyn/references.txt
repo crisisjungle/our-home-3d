@@ -1,0 +1,42 @@
+布拉格 · 泰恩圣母教堂
+Kostel Matky Boží před Týnem
+
+堂区公开平面、艺术品索引、历史沿革及管风琴
+http://tyn.cz/cz/index.php?modul=virtualni-prohlidka
+http://www.tyn.cz/cz/index.php?stranka=historie-20100201
+http://www.tyn.cz/cz/index.php?stranka=tnsk-varhany
+http://www.tyn.cz/moduly/virtualni_prohlidka/img/pudorys_bily.jpg
+
+Jana Peroutková · 查理大学，2012。北门图像学研究，采用第 83 页图 2、3 交叉核对平面与门位。
+https://dspace.cuni.cz/bitstream/handle/20.500.11956/40268/BPTX_2010_2__0_286546_0_109689.pdf?isAllowed=y&sequence=1#page=84
+Historische Baudenkmale Böhmens · 1856 年历史资料，核对柱列与多边形后殿。
+https://upload.wikimedia.org/wikipedia/commons/b/b3/MZK_001_Nr_10_pag_189_Charakteristik_der_Baudenkmale_B%C3%B6hmens.pdf
+Prague City Tourism · 教堂历史与尺寸
+https://prague.eu/cs/objevujte/chram-matky-bozi-pred-tynem/
+Hotel Páv · 步行手册第 3 页。核对学校门牌、骑楼及中殿净高。
+https://hotel-pav.cz/files/PDF/prague-castle-walk.pdf#page=3
+
+下列实拍影片仅供核对，未嵌入画面、声音或视频文件。
+Česká televize · Toulavá kamera，2021 年 3 月 7 日。03:53 洗礼池，04:08 至 04:28 受难祭坛，04:43 路加祭坛，04:53 拱顶，05:03 至 05:33 第谷纪念碑，05:38 至 05:43 西廊管风琴。
+https://www.ceskatelevize.cz/porady/1126666764-toulava-kamera/221562221500010/
+Storyblocks · 西立面 00:00.64、00:04.00、00:07.20 及老城广场 00:01.55、00:09.70、00:17.46。
+https://www.storyblocks.com/video/stock/prague-czech-republic-czechia-12-mar-2023-close-up-shot-of-the-iconic-church-of-our-lady-before-tyn-located-in-the-old-town-square-of-prague-352561498
+https://www.storyblocks.com/video/stock/prague-czech-republic-czechia-10-mar-2023-prague-old-town-square-staromestske-namesti-in-prague-featuring-a-traditional-market-and-the-imposing-church-of-our-lady-before-tyn-352561350
+
+Přes Bariéry · 入口与门槛尺寸、无障碍通行及西门前实景
+https://presbariery.cz/cz/kultura/kostely/item/9370-kostel-matky-bozi-pred-tynem
+
+外墙位置与地面高程，基于 data base © IPR Praha，CC BY 4.0。依据入口测绘在场景中的学校墙面开洞。
+https://geoportalpraha.cz/
+https://creativecommons.org/licenses/by/4.0/
+
+© OpenStreetMap contributors · ODbL 1.0。将骑楼、院落和巷口转换至城市场景坐标。
+https://www.openstreetmap.org/copyright
+https://www.openstreetmap.org/way/30825032
+https://www.openstreetmap.org/way/379512802
+https://www.openstreetmap.org/way/1178281348
+https://www.openstreetmap.org/way/28703289
+https://www.openstreetmap.org/way/28703290
+https://www.openstreetmap.org/node/315528563
+
+几何形体按米手工重建。根据不同年代的照片估算廊道拱顶、拱肋曲率、柱头剖面及陈设纵深。未测量的尺寸与装饰细节有简化。

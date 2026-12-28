@@ -1,0 +1,72 @@
+{
+  "ca3.jpg": {
+    "file": "ca3.jpg",
+    "photo": "milan/aisle/ca3.jpg",
+    "author": "Darafsh",
+    "date": "2016-06-27",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(213).jpg",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Interior_of_the_Duomo_%28213%29.jpg/1920px-Interior_of_the_Duomo_%28213%29.jpg",
+    "size": [
+      1920,
+      2899
+    ],
+    "sha256": "541ce79948e6d93721fbccc0f3c6c33af0e113389fb8170b3fe54bdd3530cd55"
+  },
+  "ca4.jpg": {
+    "file": "ca4.jpg",
+    "photo": "milan/aisle/ca4.jpg",
+    "author": "Darafsh",
+    "date": "2016-06-27",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(214).jpg",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Interior_of_the_Duomo_%28214%29.jpg/1280px-Interior_of_the_Duomo_%28214%29.jpg",
+    "size": [
+      1280,
+      848
+    ],
+    "sha256": "3016abc10ffbb8c9c558dc86f79ec35d87acfaabe1e49e03cb6d1d159d28fed4"
+  },
+  "ca5.jpg": {
+    "file": "ca5.jpg",
+    "photo": "milan/aisle/ca5.jpg",
+    "author": "Chabe01",
+    "date": "2022-09-03",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_37.jpg",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_37.jpg/500px-Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_37.jpg",
+    "size": [
+      500,
+      667
+    ],
+    "sha256": "36664c83e9d8d6c8db2d531b869f207bfb8f84ebe18cd6e4d20dd87c86702d58"
+  },
+  "ch15.jpg": {
+    "file": "ch15.jpg",
+    "photo": "milan/southdoor/ch15.jpg",
+    "author": "Chabe01",
+    "date": "2022-09-03",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_15.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_15.jpg",
+    "size": [
+      3024,
+      4032
+    ],
+    "sha256": "dba54f2f314cf24e9c4159affd1d9d230de191ceaae6962903097969cb88ca9c"
+  },
+  "ch7-960.jpg": {
+    "file": "ch7-960.jpg",
+    "photo": "milan/southdoor/ch7-960.jpg",
+    "author": "Chabe01",
+    "date": "2022-09-03",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_7.jpg",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_7.jpg/960px-Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_7.jpg",
+    "size": [
+      960,
+      1280
+    ],
+    "sha256": "7f07b7716a935db17f1e961df3f7d5a018cc847d3740aa7cc93fb182368d1077"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "e18": {
+    "w": 960,
+    "h": 1280,
+    "n": 21,
+    "rms": 10.95,
+    "eye": [
+      -602.43088507,
+      70.34407087,
+      -525.72468558
+    ],
+    "target": [
+      -612.90529351,
+      74.87299606,
+      -529.43623572
+    ],
+    "up": [
+      0.36350249,
+      0.92578939,
+      0.10382652
+    ],
+    "shift": -0.09439365,
+    "fov": 54.09958076,
+    "photo": {
+      "file": "vri/monastic/src/e18-960.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:BazilikaJiriZaver.jpg",
+      "author": "Martin Vavřík",
+      "license": "Public domain"
+    },
+    "walk": {
+      "eye": [
+        -603.18,
+        70.050407,
+        -526.32
+      ],
+      "target": [
+        -615.392,
+        76.28,
+        -530.388
+      ],
+      "fov": 60.1
+    }
+  }
+}

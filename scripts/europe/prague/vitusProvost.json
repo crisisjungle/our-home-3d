@@ -1,0 +1,118 @@
+{
+  "m11": {
+    "w": 1200,
+    "h": 1200,
+    "n": 11,
+    "rms": 10.91,
+    "eye": [
+      -844.2725942,
+      74.9079198,
+      -427.1020616
+    ],
+    "target": [
+      -827.726287,
+      75.1076368,
+      -434.1858339
+    ],
+    "up": [
+      -0.00891854,
+      0.99993314,
+      0.00735974
+    ],
+    "shift": -0.71454489,
+    "fov": 83.4960328,
+    "photo": {
+      "file": "vri/src/m11-3840.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Pra%C5%BEsk%C3%BD_hrad,_Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta,_V%C3%A1clava_a_Vojt%C4%9Bcha_(50271070891).jpg",
+      "author": "Paul Korecky",
+      "license": "CC BY-SA 2.0"
+    }
+  },
+  "m72": {
+    "w": 1920,
+    "h": 1277,
+    "n": 13,
+    "rms": 4.52,
+    "eye": [
+      -794.1284124,
+      128.422944,
+      -454.1287802
+    ],
+    "target": [
+      -802.2359113,
+      112.6859195,
+      -450.8707866
+    ],
+    "up": [
+      -0.84690366,
+      0.48255649,
+      0.22336838
+    ],
+    "shift": -0.01617442,
+    "fov": 39.3797008,
+    "photo": {
+      "file": "vri/src/m72-1920.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD,_shora_01.jpg",
+      "author": "Francesco Gasparetti",
+      "license": "CC BY 2.0"
+    }
+  },
+  "m0": {
+    "w": 1200,
+    "h": 900,
+    "n": 17,
+    "rms": 14.08,
+    "eye": [
+      -829.7544773,
+      74.8409693,
+      -393.7194805
+    ],
+    "target": [
+      -827.006437,
+      74.8640859,
+      -411.5084586
+    ],
+    "up": [
+      0.02358415,
+      0.99970964,
+      0.00494239
+    ],
+    "shift": -0.50826641,
+    "fov": 42.0674807,
+    "photo": {
+      "file": "vri/src/m0-1920.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha,_Hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD_2.jpg",
+      "author": "Daniel Baránek",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "m56": {
+    "w": 1920,
+    "h": 1282,
+    "n": 30,
+    "rms": 12.76,
+    "eye": [
+      -838.2080862,
+      75.2502209,
+      -433.8775099
+    ],
+    "target": [
+      -820.6012474,
+      75.6238702,
+      -437.6003602
+    ],
+    "up": [
+      -0.01443712,
+      0.99938277,
+      0.03202561
+    ],
+    "shift": 0.03451458,
+    "fov": 51.9484274,
+    "photo": {
+      "file": "vri/src/m56-1920.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Pra%C5%BEsk%C3%BD_hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD_(Hrad_III._n%C3%A1dvo%C5%99%C3%AD_48-2)_20170807_002.jpg",
+      "author": "Tilman2007",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

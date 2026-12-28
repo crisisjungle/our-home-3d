@@ -1,0 +1,84 @@
+[
+  {
+    "id": "agnese",
+    "key": "npNic_11",
+    "inside": false,
+    "source": "npNic_11-full",
+    "camera": [
+      45.1556915,
+      1.7675422,
+      115.4689211,
+      26.9007605,
+      7.7939916,
+      120.9861126,
+      52.9422025,
+      0.0,
+      0.289443,
+      0.9535165,
+      -0.0838393
+    ],
+    "size": [
+      500,
+      750
+    ],
+    "marks": 19,
+    "rmsPx": 5.7957,
+    "file": "domes/photos/npNic_11-full.jpg",
+    "originalSize": [
+      1000,
+      1500
+    ],
+    "imageSize": [
+      1920,
+      2880
+    ],
+    "sha256": "e6bc041676d17dbad55aaa760808917a5bcecdfd0100461aff7d71db4908b3a2",
+    "credit": {
+      "title": "Sant Nicola dei Lorenesi Rome.jpg",
+      "author": "Jensens",
+      "license": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Sant_Nicola_dei_Lorenesi_Rome.jpg"
+    }
+  },
+  {
+    "id": "agnese",
+    "key": "npNic_12",
+    "inside": false,
+    "source": "npNic_12-full",
+    "camera": [
+      39.4792799,
+      1.8559071,
+      116.1743037,
+      22.7153437,
+      9.6223434,
+      123.8328224,
+      64.4575159,
+      0.0,
+      0.3373801,
+      0.9208759,
+      -0.1953518
+    ],
+    "size": [
+      750,
+      1000
+    ],
+    "marks": 19,
+    "rmsPx": 6.8919,
+    "file": "domes/photos/npNic_12-full.jpg",
+    "originalSize": [
+      2736,
+      3648
+    ],
+    "imageSize": [
+      1920,
+      2560
+    ],
+    "sha256": "7ecdb6d68dd4b60ad434c0f4ced76de0be522250a2224cc44170ebcc2568ee8e",
+    "credit": {
+      "title": "St. Nicolas - panoramio.jpg",
+      "author": "Mujaddara",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:St._Nicolas_-_panoramio.jpg"
+    }
+  }
+]

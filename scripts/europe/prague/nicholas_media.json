@@ -1,0 +1,1355 @@
+{
+ "photographs": {
+  "i92": {
+   "file": "refs/nic/photos/i92-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Prag-6500-Kleinseitner_Niklaskirche-Baenke_von_oben-2008-gje.jpg/1920px-Prag-6500-Kleinseitner_Niklaskirche-Baenke_von_oben-2008-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220929141557",
+   "size": [
+    1920,
+    1280
+   ],
+   "author": "Gerd Eichmann",
+   "source": "https://commons.wikimedia.org/wiki/File:Prag-6500-Kleinseitner_Niklaskirche-Baenke_von_oben-2008-gje.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i132": {
+   "file": "refs/nic/photos/i132-3840.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/St._Nikolaus_auf_der_Kleinseite_Kuppel.jpg/3840px-St._Nikolaus_auf_der_Kleinseite_Kuppel.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    3840,
+    3704
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Kuppel.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i46": {
+   "file": "refs/nic/photos/i46-3840.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kostel_sv._Mikul%C3%A1%C5%A1e_na_Mal%C3%A9_stran%C4%9B_%E2%80%93_Noc_kostel%C5%AF_2024_02.jpg/3840px-Kostel_sv._Mikul%C3%A1%C5%A1e_na_Mal%C3%A9_stran%C4%9B_%E2%80%93_Noc_kostel%C5%AF_2024_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    3840,
+    2560
+   ],
+   "author": "Skot",
+   "source": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_na_Mal%C3%A9_stran%C4%9B_%E2%80%93_Noc_kostel%C5%AF_2024_02.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "v6": {
+   "file": "refs/nic/photos/v6-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Esgl%C3%A9sia_de_Sant_Nicolau_%28Mal%C3%A1_Strana%29_-_Interior.jpg/1920px-Esgl%C3%A9sia_de_Sant_Nicolau_%28Mal%C3%A1_Strana%29_-_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240930155735",
+   "size": [
+    1920,
+    1440
+   ],
+   "author": "Josep Renalias Lohen11",
+   "source": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Nicolau_(Mal%C3%A1_Strana)_-_Interior.jpg",
+   "license": "CC BY 4.0"
+  },
+  "i133": {
+   "file": "refs/nic/photos/i133-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/St._Nikolaus_auf_der_Kleinseite_Langhausfresko.jpg/1920px-St._Nikolaus_auf_der_Kleinseite_Langhausfresko.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1920,
+    2560
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Langhausfresko.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i129": {
+   "file": "refs/nic/photos/i129-3840.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/St._Nikolaus_auf_der_Kleinseite_Innenraum_1.jpg/3840px-St._Nikolaus_auf_der_Kleinseite_Innenraum_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    3840,
+    2880
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Innenraum_1.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i91": {
+   "file": "refs/nic/photos/i91-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Prag-6490-Kleinseitner_Niklaskirche-Baenke_von_oben-2008-gje.jpg/1920px-Prag-6490-Kleinseitner_Niklaskirche-Baenke_von_oben-2008-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220929141556",
+   "size": [
+    1920,
+    1280
+   ],
+   "author": "Gerd Eichmann",
+   "source": "https://commons.wikimedia.org/wiki/File:Prag-6490-Kleinseitner_Niklaskirche-Baenke_von_oben-2008-gje.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i134": {
+   "file": "refs/nic/photos/i134-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/St._Nikolaus_auf_der_Kleinseite_Querhausaltar_1.jpg/1920px-St._Nikolaus_auf_der_Kleinseite_Querhausaltar_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1920,
+    2889
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Querhausaltar_1.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i135": {
+   "file": "refs/nic/photos/i135-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/St._Nikolaus_auf_der_Kleinseite_Querhausaltar_2.jpg/1920px-St._Nikolaus_auf_der_Kleinseite_Querhausaltar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1920,
+    2999
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Querhausaltar_2.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i114": {
+   "file": "refs/nic/photos/i114-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk.jpg/1920px-Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140519100006",
+   "size": [
+    1920,
+    1280
+   ],
+   "author": "Øyvind Holmstad",
+   "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  "i128": {
+   "file": "refs/nic/photos/i128-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/St._Nikolaus_auf_der_Kleinseite_Hochaltar.jpg/1920px-St._Nikolaus_auf_der_Kleinseite_Hochaltar.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1920,
+    2865
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Hochaltar.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i85": {
+   "file": "refs/nic/photos/i85-1280.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Prag%2C_Kleinseite_%E2%80%93_Innenaufnahme_der_St.-Nikolaus-Kirche_-_Praha%2C_Mal%C3%A1_Strana_-_Interi%C3%A9r_sn%C3%ADmek_kostela_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_-_panoramio.jpg/1280px-Prag%2C_Kleinseite_%E2%80%93_Innenaufnahme_der_St.-Nikolaus-Kirche_-_Praha%2C_Mal%C3%A1_Strana_-_Interi%C3%A9r_sn%C3%ADmek_kostela_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1280,
+    960
+   ],
+   "author": "giggel",
+   "source": "https://commons.wikimedia.org/wiki/File:Prag,_Kleinseite_%E2%80%93_Innenaufnahme_der_St.-Nikolaus-Kirche_-_Praha,_Mal%C3%A1_Strana_-_Interi%C3%A9r_sn%C3%ADmek_kostela_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_-_panoramio.jpg",
+   "license": "CC BY 3.0"
+  },
+  "i123": {
+   "file": "refs/nic/photos/i123-1280.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/St_Nicholas_Church%2C_Prague_-_7821.jpg/1280px-St_Nicholas_Church%2C_Prague_-_7821.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1280,
+    853
+   ],
+   "author": "Jorge Royan",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Nicholas_Church,_Prague_-_7821.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  "i131": {
+   "file": "refs/nic/photos/i131-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/St._Nikolaus_auf_der_Kleinseite_Kanzel.jpg/960px-St._Nikolaus_auf_der_Kleinseite_Kanzel.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1972
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Kanzel.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i74": {
+   "file": "refs/nic/photos/i74-1280.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Lascar_St_Nicholas_Cathedral_%284501479027%29.jpg/1280px-Lascar_St_Nicholas_Cathedral_%284501479027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1280,
+    850
+   ],
+   "author": "Jorge Láscar from Australia",
+   "source": "https://commons.wikimedia.org/wiki/File:Lascar_St_Nicholas_Cathedral_(4501479027).jpg",
+   "license": "CC BY 2.0"
+  },
+  "i145": {
+   "file": "refs/nic/photos/i145-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/St._Nikolaus_Kleinseite_Prag_11.jpg/960px-St._Nikolaus_Kleinseite_Prag_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1440
+   ],
+   "author": "Edelmauswaldgeist",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_Kleinseite_Prag_11.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i111": {
+   "file": "refs/nic/photos/i111-1280.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_sculpture.jpg/1280px-Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_sculpture.jpg",
+   "size": [
+    1280,
+    1920
+   ],
+   "author": "Øyvind Holmstad",
+   "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_sculpture.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  "i72": {
+   "file": "refs/nic/photos/i72-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/K%C3%BDros_II._Velik%C3%BD.jpg/960px-K%C3%BDros_II._Velik%C3%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1280
+   ],
+   "author": "Dobroš",
+   "source": "https://commons.wikimedia.org/wiki/File:K%C3%BDros_II._Velik%C3%BD.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i36": {
+   "file": "refs/nic/photos/i36-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/C%C3%ADsa%C5%99_Konstantin_I._Velik%C3%BD.jpg/960px-C%C3%ADsa%C5%99_Konstantin_I._Velik%C3%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1280
+   ],
+   "author": "Dobroš",
+   "source": "https://commons.wikimedia.org/wiki/File:C%C3%ADsa%C5%99_Konstantin_I._Velik%C3%BD.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i112": {
+   "file": "refs/nic/photos/i112-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_skulptur_flott.jpg/960px-Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_skulptur_flott.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1440
+   ],
+   "author": "Øyvind Holmstad",
+   "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_skulptur_flott.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  "i113": {
+   "file": "refs/nic/photos/i113-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_skulptur.jpg/960px-Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_skulptur.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1440
+   ],
+   "author": "Øyvind Holmstad",
+   "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_skulptur.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  "i108": {
+   "file": "refs/nic/photos/i108-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_kirkefader_church_father.jpg/960px-Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_kirkefader_church_father.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1440
+   ],
+   "author": "Øyvind Holmstad",
+   "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_kirkefader_church_father.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  "i109": {
+   "file": "refs/nic/photos/i109-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_kirkefar_church_father_2.jpg/960px-Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_kirkefar_church_father_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1440
+   ],
+   "author": "Øyvind Holmstad",
+   "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_kirkefar_church_father_2.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  "i127": {
+   "file": "refs/nic/photos/i127-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/St._Nikolaus_auf_der_Kleinseite_3.jpg/960px-St._Nikolaus_auf_der_Kleinseite_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1280
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_3.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i126": {
+   "file": "refs/nic/photos/i126-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/St._Nikolaus_auf_der_Kleinseite_2.jpg/960px-St._Nikolaus_auf_der_Kleinseite_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1280
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_2.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i137": {
+   "file": "refs/nic/photos/i137-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/St._Nikolaus_auf_der_Kleinseite_Seitenaltar_2.jpg/960px-St._Nikolaus_auf_der_Kleinseite_Seitenaltar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1655
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_2.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i139": {
+   "file": "refs/nic/photos/i139-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/St._Nikolaus_auf_der_Kleinseite_Seitenaltar_4.jpg/960px-St._Nikolaus_auf_der_Kleinseite_Seitenaltar_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1707
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_4.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i138": {
+   "file": "refs/nic/photos/i138-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/St._Nikolaus_auf_der_Kleinseite_Seitenaltar_3.jpg/960px-St._Nikolaus_auf_der_Kleinseite_Seitenaltar_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1632
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_3.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i142": {
+   "file": "refs/nic/photos/i142-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/St._Nikolaus_auf_der_Kleinseite_Seitenaltar_7.jpg/960px-St._Nikolaus_auf_der_Kleinseite_Seitenaltar_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1662
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_7.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i141": {
+   "file": "refs/nic/photos/i141-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/St._Nikolaus_auf_der_Kleinseite_Seitenaltar_6.jpg/960px-St._Nikolaus_auf_der_Kleinseite_Seitenaltar_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1737
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_6.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i140": {
+   "file": "refs/nic/photos/i140-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/St._Nikolaus_auf_der_Kleinseite_Seitenaltar_5.jpg/960px-St._Nikolaus_auf_der_Kleinseite_Seitenaltar_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1653
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_5.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i11": {
+   "file": "refs/nic/photos/i11-1280.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Chram_sv_Mikulase_interier_vstup-varhany.jpg/1280px-Chram_sv_Mikulase_interier_vstup-varhany.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1280,
+    1515
+   ],
+   "author": "Ludek",
+   "source": "https://commons.wikimedia.org/wiki/File:Chram_sv_Mikulase_interier_vstup-varhany.jpg",
+   "license": "CC BY-SA 3.0"
+  },
+  "i130": {
+   "file": "refs/nic/photos/i130-1920.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/St._Nikolaus_auf_der_Kleinseite_Innenraum_2.jpg/1920px-St._Nikolaus_auf_der_Kleinseite_Innenraum_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1920,
+    2560
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Innenraum_2.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "i78": {
+   "file": "refs/nic/photos/i78-1280.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lascar_St._Nicolas_Cathedral_%284504593312%29.jpg/1280px-Lascar_St._Nicolas_Cathedral_%284504593312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1280,
+    850
+   ],
+   "author": "Jorge Láscar from Australia",
+   "source": "https://commons.wikimedia.org/wiki/File:Lascar_St._Nicolas_Cathedral_(4504593312).jpg",
+   "license": "CC BY 2.0"
+  },
+  "i136": {
+   "file": "refs/nic/photos/i136-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/St._Nikolaus_auf_der_Kleinseite_Seitenaltar_1.jpg/960px-St._Nikolaus_auf_der_Kleinseite_Seitenaltar_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1587
+   ],
+   "author": "Ricardalovesmonuments",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_1.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "b4": {
+   "file": "refs/nic/photos/b4-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/St._Nikolaus_Kleinseite_Prag_13.jpg/960px-St._Nikolaus_Kleinseite_Prag_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1440
+   ],
+   "author": "Edelmauswaldgeist",
+   "source": "https://commons.wikimedia.org/wiki/File:St._Nikolaus_Kleinseite_Prag_13.jpg",
+   "license": "CC BY-SA 4.0"
+  },
+  "b0": {
+   "file": "refs/nic/photos/b0-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chram_sv_Mikulase_interier_oltar_kaple_sv_Barbary.jpg/960px-Chram_sv_Mikulase_interier_oltar_kaple_sv_Barbary.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1280
+   ],
+   "author": "Ludek",
+   "source": "https://commons.wikimedia.org/wiki/File:Chram_sv_Mikulase_interier_oltar_kaple_sv_Barbary.jpg",
+   "license": "CC BY-SA 2.5"
+  },
+  "b1": {
+   "file": "refs/nic/photos/b1-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Chram_sv_Mikulase_interier_strop_kaple_sv_Barbary.jpg/960px-Chram_sv_Mikulase_interier_strop_kaple_sv_Barbary.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20070106140927",
+   "size": [
+    960,
+    735
+   ],
+   "author": "Ludek",
+   "source": "https://commons.wikimedia.org/wiki/File:Chram_sv_Mikulase_interier_strop_kaple_sv_Barbary.jpg",
+   "license": "CC BY-SA 2.5"
+  },
+  "i77": {
+   "file": "refs/nic/photos/i77-1280.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Lascar_St._Nicholas_Cathedral_frescos_%284503963955%29.jpg/1280px-Lascar_St._Nicholas_Cathedral_frescos_%284503963955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    1280,
+    850
+   ],
+   "author": "Jorge Láscar from Australia",
+   "source": "https://commons.wikimedia.org/wiki/File:Lascar_St._Nicholas_Cathedral_frescos_(4503963955).jpg",
+   "license": "CC BY 2.0"
+  },
+  "i102": {
+   "file": "refs/nic/photos/i102-960.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_altar_2.jpg/960px-Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_altar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+   "size": [
+    960,
+    1440
+   ],
+   "author": "Øyvind Holmstad",
+   "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_altar_2.jpg",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "textures": {
+  "paving": {
+   "kind": "floor",
+   "sources": [
+    "i92"
+   ],
+   "pixels": [
+    642,
+    128
+   ]
+  },
+  "wood": {
+   "kind": "wood",
+   "sources": [
+    "i92"
+   ],
+   "pixels": [
+    24,
+    262
+   ]
+  },
+  "palko": {
+   "kind": "paint",
+   "sources": [
+    "i132"
+   ],
+   "pixels": [
+    2256,
+    2256
+   ]
+  },
+  "lantern": {
+   "kind": "paint",
+   "sources": [
+    "i132"
+   ],
+   "pixels": [
+    398,
+    398
+   ]
+  },
+  "drum": {
+   "kind": "drum",
+   "sources": [
+    "i132"
+   ],
+   "pixels": [
+    5120,
+    988
+   ]
+  },
+  "spandrels": {
+   "kind": "paint",
+   "sources": [
+    "i46"
+   ],
+   "pixels": [
+    1896,
+    1896
+   ]
+  },
+  "conchNorth": {
+   "kind": "paint",
+   "sources": [
+    "i46"
+   ],
+   "pixels": [
+    1416,
+    724
+   ]
+  },
+  "conchSouth": {
+   "kind": "paint",
+   "sources": [
+    "i46"
+   ],
+   "pixels": [
+    1416,
+    724
+   ]
+  },
+  "kracker": {
+   "kind": "paint",
+   "sources": [
+    "v6",
+    "i133"
+   ],
+   "pixels": [
+    1584,
+    2112
+   ]
+  },
+  "scagliola": {
+   "kind": "stone",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    156,
+    906
+   ]
+  },
+  "rose": {
+   "kind": "stone",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    150,
+    32
+   ]
+  },
+  "roseDark": {
+   "kind": "stone",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    184,
+    74
+   ]
+  },
+  "base": {
+   "kind": "image",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    264,
+    288
+   ]
+  },
+  "corinthian": {
+   "kind": "image",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    345,
+    226
+   ]
+  },
+  "abacus": {
+   "kind": "image",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    230,
+    157
+   ]
+  },
+  "window": {
+   "kind": "glass",
+   "sources": [
+    "i91"
+   ],
+   "pixels": [
+    176,
+    304
+   ]
+  },
+  "confessional": {
+   "kind": "image",
+   "sources": [
+    "i91"
+   ],
+   "pixels": [
+    150,
+    352
+   ]
+  },
+  "clergy": {
+   "kind": "image",
+   "sources": [
+    "i91"
+   ],
+   "pixels": [
+    92,
+    156
+   ]
+  },
+  "visitation": {
+   "kind": "image",
+   "sources": [
+    "i134"
+   ],
+   "pixels": [
+    1152,
+    1642
+   ]
+  },
+  "joseph": {
+   "kind": "image",
+   "sources": [
+    "i135"
+   ],
+   "pixels": [
+    1152,
+    1642
+   ]
+  },
+  "conchEast": {
+   "kind": "paint",
+   "sources": [
+    "i114"
+   ],
+   "pixels": [
+    815,
+    469
+   ]
+  },
+  "eastLight": {
+   "kind": "cut",
+   "sources": [
+    "i114"
+   ],
+   "pixels": [
+    653,
+    489
+   ]
+  },
+  "highAltar": {
+   "kind": "image",
+   "sources": [
+    "i128"
+   ],
+   "pixels": [
+    1612,
+    2292
+   ]
+  },
+  "triumph": {
+   "kind": "cut",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    471,
+    231
+   ]
+  },
+  "cartouche": {
+   "kind": "cut",
+   "sources": [
+    "i46"
+   ],
+   "pixels": [
+    300,
+    234
+   ]
+  },
+  "roseFrieze": {
+   "kind": "stone",
+   "sources": [
+    "i85"
+   ],
+   "pixels": [
+    126,
+    39
+   ]
+  },
+  "galleryCrest": {
+   "kind": "cut",
+   "sources": [
+    "i85"
+   ],
+   "pixels": [
+    162,
+    120
+   ]
+  },
+  "green": {
+   "kind": "stone",
+   "sources": [
+    "i85"
+   ],
+   "pixels": [
+    48,
+    234
+   ]
+  },
+  "michaelVault": {
+   "kind": "paint",
+   "sources": [
+    "i85"
+   ],
+   "pixels": [
+    421,
+    254
+   ]
+  },
+  "northPanel": {
+   "kind": "image",
+   "sources": [
+    "i85"
+   ],
+   "pixels": [
+    170,
+    210
+   ]
+  },
+  "pedestal": {
+   "kind": "stone",
+   "sources": [
+    "i123"
+   ],
+   "pixels": [
+    112,
+    116
+   ]
+  },
+  "corona": {
+   "kind": "stone",
+   "sources": [
+    "i85"
+   ],
+   "pixels": [
+    94,
+    93
+   ]
+  },
+  "altarStep": {
+   "kind": "stone",
+   "sources": [
+    "i128"
+   ],
+   "pixels": [
+    276,
+    98
+   ]
+  },
+  "crucifix": {
+   "kind": "cut",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    195,
+    684
+   ]
+  },
+  "pulpit": {
+   "kind": "cut",
+   "sources": [
+    "i131"
+   ],
+   "pixels": [
+    760,
+    1900
+   ]
+  },
+  "pewFront": {
+   "kind": "wood",
+   "sources": [
+    "i74"
+   ],
+   "pixels": [
+    222,
+    47
+   ]
+  },
+  "chapelStone": {
+   "kind": "floor",
+   "sources": [
+    "i91"
+   ],
+   "pixels": [
+    96,
+    62
+   ]
+  },
+  "carvedBench": {
+   "kind": "cut",
+   "sources": [
+    "i145"
+   ],
+   "pixels": [
+    540,
+    798
+   ]
+  },
+  "northOne": {
+   "kind": "cut",
+   "sources": [
+    "i129"
+   ],
+   "pixels": [
+    388,
+    628
+   ],
+   "profile": 0
+  },
+  "northTwo": {
+   "kind": "cut",
+   "sources": [
+    "i111"
+   ],
+   "pixels": [
+    499,
+    949
+   ],
+   "profile": 1
+  },
+  "southOne": {
+   "kind": "cut",
+   "sources": [
+    "i72"
+   ],
+   "pixels": [
+    665,
+    939
+   ],
+   "profile": 2
+  },
+  "southTwo": {
+   "kind": "cut",
+   "sources": [
+    "i36"
+   ],
+   "pixels": [
+    495,
+    936
+   ],
+   "profile": 3
+  },
+  "urn0": {
+   "kind": "cut",
+   "sources": [
+    "i112"
+   ],
+   "pixels": [
+    466,
+    938
+   ],
+   "profile": 4
+  },
+  "urn1": {
+   "kind": "cut",
+   "sources": [
+    "i113"
+   ],
+   "pixels": [
+    466,
+    938
+   ],
+   "profile": 5
+  },
+  "westBishop": {
+   "kind": "cut",
+   "sources": [
+    "i108"
+   ],
+   "pixels": [
+    508,
+    924
+   ],
+   "profile": 6
+  },
+  "basil": {
+   "kind": "cut",
+   "sources": [
+    "i109"
+   ],
+   "pixels": [
+    510,
+    921
+   ],
+   "profile": 7
+  },
+  "northFathers": {
+   "kind": "image",
+   "sources": [
+    "i127"
+   ],
+   "pixels": [
+    944,
+    1219
+   ]
+  },
+  "southFathers": {
+   "kind": "image",
+   "sources": [
+    "i126"
+   ],
+   "pixels": [
+    944,
+    1219
+   ]
+  },
+  "aloysius": {
+   "kind": "image",
+   "sources": [
+    "i137"
+   ],
+   "pixels": [
+    502,
+    992
+   ]
+  },
+  "ignatius": {
+   "kind": "image",
+   "sources": [
+    "i139"
+   ],
+   "pixels": [
+    502,
+    992
+   ]
+  },
+  "michael": {
+   "kind": "image",
+   "sources": [
+    "i138"
+   ],
+   "pixels": [
+    502,
+    992
+   ]
+  },
+  "catherine": {
+   "kind": "image",
+   "sources": [
+    "i142"
+   ],
+   "pixels": [
+    502,
+    992
+   ]
+  },
+  "xavier": {
+   "kind": "image",
+   "sources": [
+    "i141"
+   ],
+   "pixels": [
+    502,
+    992
+   ]
+  },
+  "nepomuk": {
+   "kind": "image",
+   "sources": [
+    "i140"
+   ],
+   "pixels": [
+    502,
+    992
+   ]
+  },
+  "highAltarFront": {
+   "kind": "image",
+   "sources": [
+    "i128"
+   ],
+   "pixels": [
+    687,
+    187
+   ]
+  },
+  "visitationFront": {
+   "kind": "image",
+   "sources": [
+    "i134"
+   ],
+   "pixels": [
+    416,
+    94
+   ]
+  },
+  "josephFront": {
+   "kind": "image",
+   "sources": [
+    "i135"
+   ],
+   "pixels": [
+    416,
+    94
+   ]
+  },
+  "aloysiusFront": {
+   "kind": "image",
+   "sources": [
+    "i137"
+   ],
+   "pixels": [
+    416,
+    187
+   ]
+  },
+  "ignatiusFront": {
+   "kind": "image",
+   "sources": [
+    "i139"
+   ],
+   "pixels": [
+    416,
+    187
+   ]
+  },
+  "michaelFront": {
+   "kind": "image",
+   "sources": [
+    "i138"
+   ],
+   "pixels": [
+    416,
+    187
+   ]
+  },
+  "catherineFront": {
+   "kind": "image",
+   "sources": [
+    "i142"
+   ],
+   "pixels": [
+    416,
+    187
+   ]
+  },
+  "xavierFront": {
+   "kind": "image",
+   "sources": [
+    "i141"
+   ],
+   "pixels": [
+    416,
+    187
+   ]
+  },
+  "nepomukFront": {
+   "kind": "image",
+   "sources": [
+    "i140"
+   ],
+   "pixels": [
+    416,
+    187
+   ]
+  },
+  "aisleRunner": {
+   "kind": "image",
+   "sources": [
+    "i128"
+   ],
+   "pixels": [
+    220,
+    156
+   ]
+  },
+  "votiveBed": {
+   "kind": "stone",
+   "sources": [
+    "i74"
+   ],
+   "pixels": [
+    28,
+    24
+   ]
+  },
+  "westUpper": {
+   "kind": "image",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    234,
+    473
+   ]
+  },
+  "westCove": {
+   "kind": "stone",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    116,
+    91
+   ]
+  },
+  "westEntry": {
+   "kind": "image",
+   "sources": [
+    "i130"
+   ],
+   "pixels": [
+    664,
+    612
+   ]
+  },
+  "organL": {
+   "kind": "cut",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    259,
+    471
+   ]
+  },
+  "organR": {
+   "kind": "cut",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    273,
+    473
+   ]
+  },
+  "positive": {
+   "kind": "cut",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    153,
+    271
+   ]
+  },
+  "westConch": {
+   "kind": "paint",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    761,
+    344
+   ]
+  },
+  "galleryBarrel": {
+   "kind": "paint",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    656,
+    174
+   ]
+  },
+  "organSkirt": {
+   "kind": "paint",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    708,
+    304
+   ]
+  },
+  "westOval": {
+   "kind": "cut",
+   "sources": [
+    "i78"
+   ],
+   "pixels": [
+    219,
+    152
+   ]
+  },
+  "vestibulePanel": {
+   "kind": "image",
+   "sources": [
+    "i78"
+   ],
+   "pixels": [
+    122,
+    322
+   ]
+  },
+  "westCrest": {
+   "kind": "cut",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    237,
+    140
+   ]
+  },
+  "anne": {
+   "kind": "image",
+   "sources": [
+    "i136"
+   ],
+   "pixels": [
+    463,
+    816
+   ]
+  },
+  "barbara": {
+   "kind": "image",
+   "sources": [
+    "b4"
+   ],
+   "pixels": [
+    512,
+    700
+   ]
+  },
+  "calvary": {
+   "kind": "image",
+   "sources": [
+    "b0"
+   ],
+   "pixels": [
+    484,
+    730
+   ]
+  },
+  "barbaraFresco": {
+   "kind": "paint",
+   "sources": [
+    "b1"
+   ],
+   "pixels": [
+    602,
+    443
+   ]
+  },
+  "gallery0": {
+   "kind": "paint",
+   "sources": [
+    "i77"
+   ],
+   "pixels": [
+    198,
+    120
+   ]
+  },
+  "gallery1": {
+   "kind": "paint",
+   "sources": [
+    "i77"
+   ],
+   "pixels": [
+    198,
+    120
+   ]
+  },
+  "gallery2": {
+   "kind": "paint",
+   "sources": [
+    "i77"
+   ],
+   "pixels": [
+    198,
+    120
+   ]
+  },
+  "gallery3": {
+   "kind": "paint",
+   "sources": [
+    "i77"
+   ],
+   "pixels": [
+    198,
+    120
+   ]
+  },
+  "gallery4": {
+   "kind": "paint",
+   "sources": [
+    "i77"
+   ],
+   "pixels": [
+    198,
+    120
+   ]
+  },
+  "gallery5": {
+   "kind": "paint",
+   "sources": [
+    "i77"
+   ],
+   "pixels": [
+    198,
+    120
+   ]
+  },
+  "lintel": {
+   "kind": "image",
+   "sources": [
+    "i11"
+   ],
+   "pixels": [
+    174,
+    27
+   ]
+  },
+  "chapelFresco": {
+   "kind": "paint",
+   "sources": [
+    "i74"
+   ],
+   "pixels": [
+    224,
+    132
+   ]
+  },
+  "apseRail": {
+   "kind": "image",
+   "sources": [
+    "i102"
+   ],
+   "pixels": [
+    558,
+    95
+   ]
+  }
+ }
+}

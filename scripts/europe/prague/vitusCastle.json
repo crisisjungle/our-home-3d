@@ -1,0 +1,89 @@
+{
+  "c0": {
+    "w": 1920,
+    "h": 1440,
+    "n": 22,
+    "rms": 3.51,
+    "eye": [
+      -700.43220851,
+      73.33163807,
+      -498.52539342
+    ],
+    "target": [
+      -710.28637944,
+      74.08143667,
+      -491.71855
+    ],
+    "up": [
+      0.05367089,
+      0.99803812,
+      -0.03223895
+    ],
+    "shift": -0.3151122,
+    "fov": 22.26725337,
+    "photo": {
+      "file": "vri/monastic/src/c0-1920.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha,_Hrad%C4%8Dany,_Hrad,_katedr%C3%A1la,_chodba_01.jpg",
+      "author": "Daniel Baránek",
+      "license": "CC BY-SA 3.0"
+    }
+  },
+  "c13": {
+    "w": 1920,
+    "h": 1228,
+    "n": 58,
+    "rms": 4.78,
+    "eye": [
+      -827.5587612,
+      74.16984684,
+      -387.45629904
+    ],
+    "target": [
+      -816.33497853,
+      74.6245752,
+      -391.6776643
+    ],
+    "up": [
+      -0.03836143,
+      0.99924799,
+      0.00564415
+    ],
+    "shift": -0.2273115,
+    "fov": 38.40253307,
+    "photo": {
+      "file": "vri/monastic/src/c13-3840.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:J21_917_dritter_Burghof.jpg",
+      "author": "Falk2",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "w3": {
+    "w": 1920,
+    "h": 1260,
+    "n": 33,
+    "rms": 6.07,
+    "eye": [
+      -715.70464403,
+      74.23209888,
+      -494.89859629
+    ],
+    "target": [
+      -704.65825376,
+      73.55132396,
+      -499.53689419
+    ],
+    "up": [
+      0.05494907,
+      0.99836622,
+      -0.01566821
+    ],
+    "shift": -0.92496125,
+    "fov": 28.48467281,
+    "photo": {
+      "file": "vri/monastic/src/w3-3840.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Pra%C5%BEsk%C3%BD_hrad,_U_Svat%C3%A9ho_Ji%C5%99%C3%AD,_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_(50275000136).jpg",
+      "author": "Paul Korecky",
+      "license": "CC BY-SA 2.0"
+    }
+  }
+}

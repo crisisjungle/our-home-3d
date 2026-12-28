@@ -1,0 +1,112 @@
+[
+  {
+    "eye": [
+      137.87024,
+      13.69963,
+      36.29626
+    ],
+    "target": [
+      153.73617,
+      15.46742,
+      35.2252
+    ],
+    "up": [
+      -0.1104859,
+      0.9938707,
+      0.0037263
+    ],
+    "fov": 32.407457,
+    "key": "ct166",
+    "label": "透过老城桥塔看圣救主堂",
+    "marks": 15,
+    "rms": 5.772,
+    "source": "https://www.ceskatelevize.cz/porady/11377586330-nas-karel-iv/216411033110003/cast/468604/",
+    "title": "Česká televize · Náš Karel IV. · 3/10 Karlův most · Staroměstská mostecká věž",
+    "seconds": 166.707,
+    "duration": 320,
+    "episodeOffset": 1187,
+    "size": [
+      1318,
+      743
+    ],
+    "checks": [
+      "圣救主堂山墙与圣母龛",
+      "栏杆下的三座拱门",
+      "桥塔拱顶框景"
+    ],
+    "rimSamples": 9,
+    "rimRms": 12.25
+  },
+  {
+    "eye": [
+      -123.06177,
+      3.57142,
+      10.66349
+    ],
+    "target": [
+      -107.18918,
+      5.56355,
+      10.96738
+    ],
+    "up": [
+      -0.1238975,
+      0.9918259,
+      -0.0305075
+    ],
+    "fov": 10.103453,
+    "key": "ct290",
+    "label": "伏尔塔瓦河上望铜穹顶与老城桥塔",
+    "marks": 16,
+    "rms": 5.568,
+    "source": "https://www.ceskatelevize.cz/porady/11377586330-nas-karel-iv/216411033110003/cast/468604/",
+    "title": "Česká televize · Náš Karel IV. · 3/10 Karlův most · Staroměstská mostecká věž",
+    "seconds": 290.697,
+    "duration": 320,
+    "episodeOffset": 1187,
+    "size": [
+      1318,
+      743
+    ],
+    "checks": [
+      "圣方济各堂的穹顶、采光亭和十字架",
+      "老城桥塔双尖与南侧塔尖",
+      "桥南侧三盏煤气灯"
+    ]
+  },
+  {
+    "eye": [
+      -188.06406,
+      14.36303,
+      -32.12186
+    ],
+    "target": [
+      -172.27338,
+      14.80312,
+      -29.58008
+    ],
+    "up": [
+      -0.0202718,
+      0.9986902,
+      -0.0469781
+    ],
+    "fov": 4.889258,
+    "key": "ct293",
+    "label": "桥面长焦看圣救主堂与老城桥塔",
+    "marks": 25,
+    "rms": 29.334,
+    "source": "https://www.ceskatelevize.cz/porady/11377586330-nas-karel-iv/216411033110003/cast/468604/",
+    "title": "Česká televize · Náš Karel IV. · 3/10 Karlův most · Staroměstská mostecká věž",
+    "seconds": 293.647,
+    "duration": 320,
+    "episodeOffset": 1187,
+    "size": [
+      1318,
+      743
+    ],
+    "checks": [
+      "桥上十盏灯的灯帽与五处基脚",
+      "老城桥塔西面拱顶",
+      "圣救主堂山墙、穹顶和两座葱形塔"
+    ]
+  }
+]

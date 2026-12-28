@@ -1,0 +1,50 @@
+Praha · gas lighting, street light survey, summer orthophotography
+Hlavní město Praha / MHMP · Veřejné osvětlení · 30 June 2026, exportVO.csv
+https://opendata-storage.praha.eu/enoproxio/Verejne_osvetleni_MHMP.zip
+https://opendata-storage.praha.eu/EVM_verejne_osvetleni/Verejne_osvetleni_MHMP_dokumentace.html
+Praha · positions converted into the project's local metre grid. Electric points inform the estimated distribution of light and do not specify luminaire design. The gas fixtures use the bridge parapet, wall, and street positions. Some coordinates are moved onto the surveyed support, some occluded points omitted. The paired fixtures by St Nicholas and eight-armed lights have separate geometry. The lamp in Hradčanské náměstí is located from the aerial and street imagery. Heights, mounting, decorative profiles, colour, light output, night-time shadow and ignition are approximations.
+Prague City Tourism · lamplighter route, Charles Bridge and Knights of the Cross Square
+https://prague.eu/cs/akce/lampar-na-karlove-moste/
+Naše Praha 20/2023, p. 7
+https://www.nasepraha.cz/wp-content/uploads/2023/12/NPC_2023_20_web.pdf#page=7
+Klub Za starou Prahu · 8.5 m lamp
+https://www.zastarouprahu.cz/webdata/89B96123-8EC5-4C0E-BE19-1BB260D0FA27_02.pdf#page=42
+Mojmir Churavy, 2023 · lamplighter, source for the flame and glass · CC0
+https://commons.wikimedia.org/wiki/File:Lampar_Zazeh_Plynove_Lampy_Praha_2023.webm
+https://creativecommons.org/publicdomain/zero/1.0/
+Juandev (2021). Cross Square in snow. Stone rail opening and terminal post references.
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_2021,_%C3%BAnor_(003).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+The armorial and figure samples are documented in the photograph register (lan3, lan10).
+
+Staroměstské náměstí · glass and opal lamps
+The 18 pole locations use MHMP coordinates. Seventeen head counts are from © OpenStreetMap contributors (ODbL 1.0, https://www.openstreetmap.org/copyright). See globes.json for node identifiers. The six arms at 103972, finishes, light levels and mounting details are estimates.
+The height at 103971 (3.886 m to the globes) was estimated on sro2L and sro8L. The opaque 2022 heads at 103973 differ from the clear ones in the church photograph so23L.
+https://www.openstreetmap.org/node/11528393967
+https://www.openstreetmap.org/node/8549884576
+ŠJů · light fitting reference, 7 February 2016, CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_lampa_a_Meeting_Point.jpg
+Elekes Andor · Old Town Square (1), (2), 2 November 2022, CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Old_Town_Square_(1).ogg
+https://commons.wikimedia.org/wiki/File:Old_Town_Square_(2).ogg
+directory.webp is a perspective-corrected crop of the second film at 00:10.00. CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+
+泰恩学校与白独角兽之家前的灯柱
+103962、103963、103964 以市政坐标定位。后两根玻璃球中心高度按实拍估算为 4.11 m 和 4.09 m，第一根沿用约 4.10 m。灯臂与玻璃球半径据以下实拍比对。
+VitVit · 2012 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:SN_T%C3%BDn_4.jpg
+https://commons.wikimedia.org/wiki/File:SN_T%C3%BDn_5.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Malostranské náměstí · Letenská
+2026 年 6 月 30 日 MHMP 公共照明图层的 100679–100683、100688 为电灯柱基点。180328–180335 为教堂南侧双头煤气灯基点。高度、灯头数量与朝向按街景估测，市政表只给出灯杆类型和位置。电车接触线各跨的高度、挂钩位置与端头入墙处为街景和轨道位置推算。
+© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright
+西侧三根支柱和站场三面钟
+https://www.openstreetmap.org/node/11824157656
+https://www.openstreetmap.org/node/11824157657
+https://www.openstreetmap.org/node/11824157658
+https://www.openstreetmap.org/node/4589036841
+实拍对照见 mala 目录中的 stern14、tomas7、schnell1 和 cupola 目录中的 crown157。
+
+Malostranské náměstí · horní část
+MHMP 180336–180343、180350–180358 号灯位及 100695、100698 号广场灯沿用 exportVO.csv。灯架、灯头大小与玻璃反光按 V132、V133、V149 和 Q30 复核。两盏高杆灯的平面位置按 IPR 摄影网格修正，灯架顶高估计 8.960 m 和 8.872 m。原图、制作方式与许可见 prague/cupola/CREDITS.txt。

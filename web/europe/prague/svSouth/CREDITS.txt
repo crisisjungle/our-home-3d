@@ -1,0 +1,67 @@
+Praha · Malá Strana · Kostel svatého Mikuláše, jižní průčelí a Alegorie Víry
+
+IPR 76469 建筑轮廓与 2023 年摄影测量 © IPR Praha，CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+沿教堂南面切取两层窗列、石基与檐口的投影和进深，另以 50 像素/米的正投影逐段读取檐墙开孔和栏柱轴线，保留两端西门及 77005 钟楼。夜景复用街灯模块 MHMP 180330 至 180335 的灯杆位置，各灯照度、雕刻背面和窗花厚度为推定。
+
+ornament.webp · 下列 Wikimedia Commons 摄影经透视校正、局部补线、裁切、分片重排、色调调整及压缩，合成改编部分采用 CC BY-SA 4.0。
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/2.0/
+
+Matěj Baťha · CC BY-SA 2.0 · 信德寓像正面、金十字架、两侧童子、壁龛、基座、花饰和灰泥
+https://commons.wikimedia.org/wiki/File:Praha,_Malostranske_namesti_-_chram_sv_Mikulase_(detail_vyzdoby).jpg
+
+Matěj Baťha · CC BY-SA 2.0 · 钟楼门旁八皮石材，取同一基座上无遮挡区域横向续接
+https://commons.wikimedia.org/wiki/File:Praha,_Malostranske_namesti_-_chram_sv_Mikulase_(bocni_vchod).jpg
+
+VitVit · CC BY-SA 4.0 · 西南转角上层柱头及玻璃，重复用于南墙近邻窗
+https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_MS_bok.JPG
+
+Matěj Orlický · CC BY-SA 3.0 · 西侧两扇较短窗的拱心与柱头
+https://commons.wikimedia.org/wiki/File:South_facade_of_Saint_Nicholas_in_Mal%C3%A1_Strana.jpg
+
+VitVit · CC BY-SA 4.0 · 横厅高窗左右分别取样的石雕、窗栅和线脚，去除电车架空线遮挡。另由同图 1920 像素原片提取檐口金属表面和屋顶石像的东南面轮廓及颜色
+https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_MS_v%C4%9B%C5%BE.JPG
+
+现场日夜关系、台阶与西南折角的辅助核对
+
+VitVit · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_Mikul%C3%A1%C5%A1_1.jpg
+
+Dezidor · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_93.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+贴图中复用了同楼材质和实拍纹样。单幅正面照片只能约束雕塑轮廓和正面颜色，侧背造型、分石和玻璃细格仍有近似值。
+
+西南入口前的浅石带、路缘与标高 · data base © IPR Praha · CC BY 4.0
+Praha 1 ZPS OPL 1000423769731、1000423761736，KR 100021799424、100021799423、100021799422，2026-11-30。结合夏季正射图与地形点核对转角和台阶，实拍缺失处用 fabric 中 stone0、sett5 的同类石材贴图延续。摄影视角不能分辨所有单块地砖。
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+
+西南门上窗玻璃沿用前述 VitVit 南面实拍，改编图像为 CC BY-SA 4.0。高窗、下窗及梯边栏杆的位置另以以下 Commons 摄影核对。原件未随城市另行打包。
+Chabe01 · CC BY-SA 4.0 · W79 西门正面
+https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Nicolas_Mala_Strana_Prague_10.jpg
+Andrzej Otrębski · CC BY-SA 4.0 · W57 两层窗及下方铁格
+https://commons.wikimedia.org/wiki/File:Praha_kosciol_sw_Mikolaja_1.jpg
+Matěj Orlický · CC BY-SA 3.0 · V31 挡杆回钩及横档
+https://commons.wikimedia.org/wiki/File:South_facade_of_Saint_Nicholas_in_Mal%C3%A1_Strana.jpg
+Dezidor · CC BY 3.0 · V90 门前护栏与踏步
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_93.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+西向山花 crest.webp、crest.bin。2017 年两张 Strahov 实拍经透视校准后裁取并合成 IHS、贝壳、正中像、檐饰、鹰徽和屋面，W57 原片用于主窗菱形玻璃。纹理改编及两组雕刻起伏均为 CC BY-SA 4.0。四尊侧像沿用 westgate 的摄影素材，署名见原件说明。
+Tilman2007 · CC BY-SA 4.0 · V38
+https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha,_Mal%C3%A1_Strana_20170807_025.jpg
+Tilman2007 · CC BY-SA 4.0 · V43
+https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha,_Mal%C3%A1_Strana_20170905_013.jpg
+Andrzej Otrębski · CC BY-SA 4.0 · W57
+https://commons.wikimedia.org/wiki/File:Praha_kosciol_sw_Mikolaja_1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+ŠJů · CC BY-SA 3.0 · V88 另角度核验，未采用像素
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%BD_svat%C3%BD_Mikul%C3%A1%C5%A1,_od_Strahova.jpg
+https://creativecommons.org/licenses/by-sa/3.0/

@@ -1,0 +1,24 @@
+{
+  "python": "3.12.13",
+  "opencv": "5.1.0",
+  "numpy": "2.5.5",
+  "rasterio": "1.5.2",
+  "scipy": "1.18.1",
+  "original": "3da77f95b14981a96814e39cc591db70e64a282df61e48cc689285e7343179ff",
+  "refined": "144a0ac13fbb041c22518640965186f904579ddaed07d1e23ade6d56b3f9a374",
+  "sha256": {
+    "northern-cape.json": "c835cf284d040e6292454d08a85a9bda2b167c083bff83c69dc33d8441364ab6",
+    "northern-shingle.json": "8064051e55d400091aa278068345d93307f426ed286e36ec9fa119b9bf5dfbf1",
+    "native.json": "5b71964b39b9347753a11088ec6491e6c60d617ee1f8dbab3f1d72b44471d540",
+    "views19.json": "6e98489aa86639822b63d101abd41098e4f974b546c6208fe77b809d461d85ef",
+    "tracks19.json": "ebc1cf647d8861dc4c243c0bd30220b5b27bb9c0ba0935f81701c3407183289a"
+  },
+  "texture": {
+    "sha256": "537605cce84b00c994fd35aff8576f076cca924051f398dd6a4f7891085bfe72",
+    "size": [
+      1908,
+      1920
+    ],
+    "bytes": 830374
+  }
+}

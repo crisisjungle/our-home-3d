@@ -1,0 +1,989 @@
+{
+  "origin_lat_lon": [
+    64.926214,
+    -23.312376
+  ],
+  "crs": "+proj=aeqd +lat_0=64.926214 +lon_0=-23.312376 +datum=WGS84 +units=m +type=crs",
+  "units": "metres east, north, up. Pixel centres at (col+0.5,row+0.5).",
+  "aerial": {
+    "credit": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+    "overview": "https://www.natt.is/en/resources/open-data/aerial-photos",
+    "terms": "https://www.natt.is/en/resources/open-data",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "plates": {
+      "7654": {
+        "id": "1991-07-22, L_7654",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7654.tif",
+        "advertised_resolution_cm": 52,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1991/03_img_original_qv/L28-L-7654_qv_rot.webp",
+          "cache": "refs/field13/check/plates/7654.webp",
+          "size": 1832078,
+          "resolution": [
+            4503,
+            4266
+          ],
+          "sha256": "f43423d510a997b2c9dabe624c825b064558af2b0db404a140ca7cdc0b131ea7"
+        },
+        "original": {
+          "resolution": [
+            16908,
+            15882
+          ],
+          "total_bytes": 161133787,
+          "tiff_compression": 5,
+          "range_convention": "half-open, row-major, grayscale uint8",
+          "ranges": [
+            {
+              "rows": [
+                7000,
+                7480
+              ],
+              "byte_range": [
+                74959981,
+                80829819
+              ],
+              "sha256": "2bf07d6ae7a83fa981df640155fb5cb9c7777b2ba165a0e1fffea7de826147aa",
+              "pixels_sha256": "9f85ab97ecfcb42bf73d5d3e54306d38f43bf475bd477c7c3d0657371355b94a",
+              "tiff_counts": "eNodk2tIllEQhKnIKCSi9EdoJSEVhc0oFBYFSkIlQfGBRhejwlDJ6EpKoUXRTTQUEwtD60uSCg1DpSQxUSg0VJQSjSKjItAoMawfUT3G4bzvuczO7uzuCWpI/bqjcrWqSbHu1KA+aJRdq5oV7VDL1apShupVoRme7yXuUyTnIX6hTj3VOn8FH+c4/rP9QyFe5UtOdI0TQEc6yaOa7u2u8i5v8iJutjHDvMIxXuCNzmIV8FqnO411jjfz3+xURpFvu9hHnesSN3oH5zGOcL/isdvnDZ7tcDjTHOtsR+F9igeZ9XqsFj1D13JP9V/Ncp3u67W60NmgWp3Re7UrRycU1E2wX7SYOCeVPNFL9Wmm53hCUX6PxYhCPa4I5+uBPuubGslRG9yPWL8hQ6fVAetFZataB1SE/YguaD/om+TrBqdRnus/oMPgq9V1bAb0UKlax7pApcplZGCfrHOw1+iQ9imgPNZRLtExMFYS+3S+25WpBG3REYVooVZqp65iNaDDcCRTnXJOimEfBL9Ht4itEi8txDWka9TwLqsGXVYs6lNB1usj0f9Wj96pjGizsOkC1QH6BJZbUBFAXT74BFYVOo7iXLzeA5WvyP9eC4nhBhnNAHWe3ROsKrSeka2DWq552ov15D6NsRvW3ajJJLYgmbyHTRGIFFR8R1kKiuvJSw38Ddy2w7gGfAGcLVTrCvMq1XxHZX5RjWY09KpbJdpIbIWc55LBHLyUoWMrHtPhjFEiUbbpE/UppUL5xNiD1lt8u/F/UuPkpYQYSsliper4NmmCdzGp7QweA7B2Y9+M1Vuq+IpXkke/h/qTfsKch+7vxNbEfRe9MUzt2/QcfJA5imU4PTbAzRj12eD1Puul9O0p3kIvPB1YdNBjw1pAx4TR20mO9gidM83T6KAx/pFezdtaRqfHerJLA473P0lEU7Q="
+            },
+            {
+              "rows": [
+                7480,
+                7880
+              ],
+              "byte_range": [
+                80829819,
+                85745774
+              ],
+              "sha256": "d50dad999f74faa5a3500c16367c529e4084c162f3bc147351edd823c5286b77",
+              "pixels_sha256": "925e67d9a524b00985896e49e198a5bcc26302bca2bb0fe0dd726f7962c6c292",
+              "tiff_counts": "eNodkntIVWEQxFFRUUzsj7DIUDS8keiMSmChEahkJAQWRYVEkWJQFL0JMirC6AGCvUADqShKKooSkyQhJPGKRWGiYaRUJBV5MVIytJ9y+Dhnv52dnZ09ec70sNK8wwXe6CxvdcC9eqtptWlIlQ7pgwaV5BH1qdArHOm/SvUJV3qDs13ihV7vMC92hbe71im+7t2+4vO+5kdu9TkfoiLNC0Akeb7LvJR8CdgiH3C9a1zuTnrFEJc6x+u81std7E2gjvko73xnuBBd+5znOI9qQqXw7PJpL6J3hfd4UvPokeFvSqc6z8u8Cp4sD+mZXuqdhhXpoIJM8Uhv1MVNnXrVr05dpSIDdbEe1E/9QMcLjSueLrHu018lMOuQJpXoXHrFeS7exDjaX/QbR6aU7DVORvUfBfwLrngPwJJD7xIm/qx7+oizq72EqdPQleJEfC5mnp185+L8oLK90reYOcJRuLLZp9zoM64in0CnFG/hKaOqZtbvI/CEo2RGUyp6QnSbVpj7FQ3PNnoF8DkWRKFn9KQTB1Aoz8O1fBhKuQ3Dq/fsd0oRbtcoKkPoHlc3TmUycwiXCzymPHdoANdSUPdd4WRGyD1Rs9p5B/BuEj8n6B3UP80w3dEDvdJruL7x9RVMkedQG9RtzkfYxtQKtp/d3OQvO64O4hM6TNSkS5xGkM3gWnSD5xP4HhAXVa19Oql6NtRCXQiGx2B7iLr0XJd1gV33gXyKjpbZTXez5U6dVQN393SQfDOM1ZwqndZe3SVuou9D8EHdhzXKbaolV05UB65B+/Uf6icRPw=="
+            },
+            {
+              "rows": [
+                7880,
+                8680
+              ],
+              "byte_range": [
+                85745774,
+                95687124
+              ],
+              "sha256": "eae2f42b90c446ea661f9c68d83e44e836cd6fd306476fb6d10386879584991a",
+              "pixels_sha256": "b7b9c6af6f3cf3c1c89fa7871dd768d4fe02aef017d248567b3fb1088041b701",
+              "tiff_counts": "eNodkw9wz3UYx6ltQlGX/0dFMf/6PM/7F2KLrExjLtb8WRIZw2TMWq2lmiO7WW1a4erI1nHdnG6cIaa6I/8v5zThuNal/Cuk/KfUy+5z38/v8/s8z/N+3u/39/mWWLGV2RtWYi9bsPFWYNk20ZJtmmXZGOttqfaBvWZ9TRZvq22GjbLF1staWIw9YtHWx06H38LlEGX/hnPhb0732mDrbgfDjnA23GVHw/7wU9gc6sKFcL/tCbfCPvJXhsLQ2lrb7fBHqA33WC3xaFsZZoYV1DxlsZZA52ftWhjK3ssuhZb2MLfR1hwm0XYzXA2duG1sj8N0OfwXWgZM58Av2/JYGShJpuZGOBMesE7mML4aksjpwmoH+7rQEJ6D7WnrZ69YlHVjj+DBnb0bXYbbQ3gwCsQ8Oqy2DVZqb9qHtsrmW6al2CAbhxN3HMnlPofMQrxbbC9Yus2ylVZL3ltWwzMLP7NAmQhyH/K3gDEZfploW03W8/icSt8Unnh8jMLZLvZfiMCzByoa4n06LDPqvXgQZxbbd3RYY1VEh9b37ANKIazbo3kgatPBXIiT8fy7GW6HYKNhUECHvrbRKmwZehaT8S7evAqnjbbAPoFZuW22nXbA/rQ2vsYu2j6LcfMhPtl7e5I/57me4HHe3Yf7i77NN7Iqfbcf9iVe6ue8mSq8zA/4WT/ua7m9SHSJb/dD/CvzG95CzbTfa6nY6Sf8utd5R3VVnFLUXzFqrM667Of9ijdRT20B7x8qotRAJ/wZBX2s1/W+chWrtmqvkWT30BX/nixTB/3qbXSXErjrrXjd9nY6T/dqYndrm18At8qXeY3/4PM8wxd4sa+HX1td9y1+yct9ij/GfbkvrVfzhU/3T30auVWcxsJ+Czp2e2NV4kWZz/U5/jWxajLPgLScVep7/QjK/6JbGzj/AtJ5b0D3G3jVXu00AhVRsL+Prp3h1QjWMXKdxYlyOpxAe0+10nE/6k2JpSlZ49UPJYaulkqU4VQi6pOVrpfITFJz/BuN/kZktdBh76AIpz71ruYrS1OUqdU6xrODtULF7Es1U9OpT1GO8vSe1miRSoh8pgIq5mqVthKvomqdTlKZSLc81apzJC6yS7/rtPZqu55UmlI1FfyVahJpGqnWfhBKqFlL1Vb9qA302qVKzeH5RvtYe3QQvHVqEKlQoU6pDH1ZsFpHz+marXfglEzkK21StWpAWaJJMCzipgy2SWSNg+H6eg2lGkb3NN52GgwHkDkfjDuMEqjJ1ASNwfFiur7N/WxNVLYGg1OkIfjTH2ezeSe59BwLtoORSGWsDuHkAN5SLK5P0Od6gunsz6SmghZHTpI68jsJJjlUzmAvZObSOBWDkcNsDgJtHsqGaSCV4+g3jvOjMBhOdAyo+by1mexbVYH7I4kM4r6ICc+gbpG2aSf+V4JZgqsVKMvHkxV8A0u5KWMvRuFA+heB8xFVc/BmPuoLiE8kWgrDfNiMADkXzKk8ReQshW1Xvp7e6Lrld2anFVov+zU/5S11hNk7z6mGuT7nx3wTvyX+JZNd7jvqZ/5n/5a5r/OTHoVD/wP/pRC8"
+            },
+            {
+              "rows": [
+                8680,
+                9480
+              ],
+              "byte_range": [
+                95687124,
+                105214108
+              ],
+              "sha256": "cccc8b026f50bc2796cdb24e79543c0e5352d802bd95e2da95243f0187d2b471",
+              "pixels_sha256": "8f1e65c16abf61f39baa16458921a1687ade755750fdd913ac905305d029ab37",
+              "tiff_counts": "eNoVVAtMlmUUVoZmJcNEwTk1LxOC73+e9/yDzDbDNm9BWQ5tXpvSUkotMQZdTFSUQkWFbIJpmZpS6F/qMFJpapo6nf0pCXhDmE68oui8oIk97uz7vvOe85znPO/3ved7aC1Wb8V2xGosxF9lnfzNdtNOWZPtt1qL9Ef6W+y6XbGddl9XqL/cgrbVFlmqldta2yNM0Hz+WiHa+q9rfclK7F37wjLEWWBLbaPdsYvyy+0fYUvsB/vQ4u0TIebYeHtHXo78X2y17ottjZj72RRZok20dEuRly0bZqPkp9sQG2sjLUY2WDwjrZsNENspV+metvYWZ5fcX67JPXZhFiaeMNvnrrrDrrN1tyhrcRXuujvuat2P7r7wnvq/YnddvNidnpcVdXbT9beLrqcFXbXLcQkuxAWYxAPYjky0Qjxu+ObLYnzRvkTfPe+Bt9K75cV7o7xEL8m7GNfVC/GSvRzvmDfTy/d+9Yb4Knx1vkkI4CiSGMWf+Qcv8zEj3GHGuhY2s5J+F+q6OLgY185FufaySj7jwt0ubuEG9nUPeY0xro/rKdxj9nSPeJMNbORZPuIJnpQV83chb2t9j5eEOMUD8h6IpZvYuroI10MsT/IdVN3N1bCfel3l866MAR7ialbxLkPdE9a27gaLFFvFBfyeK7ieFdzHfG5nibrWsZyF/FPZHYou5DLu13ohM7SzNxUNqHYQ5zKTY5nGzZzNbPEEpTCPKYrP40AOE/pFkieQwEc4izCGsQ6HsAqpupZjAo4gDy8jDUswB4tQgnLswwYU41PMxlCMwQqtivCdcDmqiBUyFfMxBdMwUJg8IRepIoBcZGOYMJPwGV7DeKRgKV7AaGFSkC5bpoo9+AbThSnVPQ2T0QfDhUjDe2LOR4Yqi7ARP0lJkZCjkYU3kKjsZtRhHQ6gWeoCwn2AtaiU1j2oR4S+dLUwm3AYu/A1pqrvCvHtxklVNKBJz02q3ougsmViqFePGqzUPU/xudpfJgaJYab4pmKWrny9l2xll2hvxbIRGKfaEdK1RdpLlVso/iCOi2O31C1VfAt24DdUq9dWrbfrnZzGVzin/mekqwE7FY/iHfRgiL5EL57BLUQzgXGMpI+N+j7/qfacWDrxNGJ5G+Hsy3DlWuuLVSsTyQhWojU7yhrFGMUm9Jbfgo46D2/xX4Qyln3E04AL6hDKHnozV7T/Z3kNjejOq2jFl8SSxV7CDebbsgS2o1/nZZBsAMfprCTqHPXnDPWOFsde3FBVRz4lVLIUdZE3Uaert3RXIl76wzlUNaOYKrbJOnXz+CWX6MzO4jT5pjrqPlxTM03MWapoRotmNFxMTXo/QQxQpyhpiNYuurID26simufRRrvvrapZnKTen3OC8h/zVZ32QiFmKJrJeFUkMVeaCqQgV+hxmqB1UjRVGjKFnafeqSzjWmnM0apUmGRNxRge1KxM524uFve36pKhqlzN1XJNWYHmOkvZ95ku9R9p5hboKhJPueazWHNZpv/L62Ku0n+lUJ0mCzubNazXHNfyvFgq+Lf+J7V6Fmru1+utHeEaeQF2dhU8pg7bNP27uJVt3EH9Y/YrdkHMz7kqHhd2ndguiGGjOm3jUf4PkWQvpg=="
+            },
+            {
+              "rows": [
+                9480,
+                10280
+              ],
+              "byte_range": [
+                105214108,
+                114941431
+              ],
+              "sha256": "069d49206431e43226af0fb7d9e576cc90b36ae31de906fe35183e8ffe909378",
+              "pixels_sha256": "ab7751f7af9921d6d77be6d6cda00a7e695f416fee912d929205f9f686ebd896",
+              "tiff_counts": "eNodkg9M1XUUxScmBgsFBwvEwvHXZNxzqelAZ1kjddp0vgqXSyonzdSySdOyVYPFpuWyZmWKyzKNlYGLKUnBtEXqtEBlOMVkqGgwNJ7JeMyX0ue5735/vt97v/ece86ttT8tWbfsssVrrAYsh/+bnOQobGmKU4j/ROXKNJ+zDEUrSY/zN4HcVcrXei3RMi3SFCXoil20HvvbXFkq0r92xrbb+1Zsq63Djlibhew7+9AO2Qgdsc32DfEOKyNeahX2g63k2Un0FztoTfYWucX2Cbsqq7YnbI2VW7YtsLW23DbwfpH9a3f3FTbLnrFm7q+yHbbV7nB/P7j7wdpv663GGq3SgmQMWheVt1iYd791W4udsOMwDtlROwBy2OrsLP3GarweU5f1khOkXjIdz0OPoGWpWPegxrA9qE7YH7U8tOi3+zSd06eUrIlqs2GqHLZdVmt/EamGw2Z6rbVTKHoZjGs2HnVmKV237RZMWuwcnI+B9xM+9KNgJ6h9KHYWdpXc/NFO2x5024gqX5Bbzf6UtfKNhtdMfMrSvXBIV5QWwnahUkFK1GRcugVeIf6Mxb1rYPTe7b8JXartcxTfA0qDrUOBf9CnA4Qm+9puwylMv7G6AG4D+2xN1Rz6u2npTEE0iAWsLNA2MAXPKmiR7ouJZCgNBuMVwxQUyTUDXnmcrNFizeTOHL2ncr2u3foAzR5issqpsFpv8A6oTE9rAc90Zq5Mb2quSvStXtVasupVrW1MW5sOqE7r9LFqtVQv6V19xG4jGCVaqU9VoUq9TbXd/E8gUsF3E7uNIG6DbyEIpcxtA1n7NKgOfaadZAX0HCgNoJWqE+wt5O7TMVDrdY59tZ6n0lc6rx6d0ffEDquGbnZwepVVr1+pfwNW9bqkZir9rl26oBiv0YDMi3xYKT6OleaZ3qaQujTCb2q2DynOu5TtqV7gT/JM8wk+SI2Q0v1+H+EDaNAC1kG9oypQt6LQMvh8qaBOg9Cnab7EV3jA+5Tj83wka7Sf139q1RiPdvNcz/ApHuVXqDpE1QzikegFOh2CVSMMMv1ln+ohRbBTvU6/ofJ1+uhQP2ukx3qn9oLYza0T9LoLDq/g6iL6n6vlrABaRHTeouOKBWGip3s2dWPBzvcUf8CTPYF1TaPoKxuWQ+gVzTeBfQb1/4BbGE8inDL9ou5InuOjOGtG7wQPgn2J28PkTaNars/3SS56fsHncJLreaD0agUaF1J1ki8mEkbnobtKjYJLB9+ghpXoM8mdwq0YcjPxJ+BjWAUg5hIJaiKcEzzJ49FqEAcfxosDTN9JHaXCRfyoQoeraiTzOA51UbUdzSJ+tirK2xXpOB4WiWgaR91kvFgGziN4nYczqX6DvL06RLSd7jfh2WTiPeg3jjuF8FtKZgndpfhseEVcyqDODCYl2q9zL4yGo+miVwHqtcAszuO8iZlrhud5eCZSr5e68fSUjcMR5VN9Aarlo98QLJOYwzSPOJ2IFo+Sl+An1cQMFDI13UxVFG7U6Wcc7qHfPhRN8v8BeMAgWg=="
+            },
+            {
+              "rows": [
+                10280,
+                11080
+              ],
+              "byte_range": [
+                114941431,
+                124518543
+              ],
+              "sha256": "7013b6a1f55e6cd96f56fbedaa10611a31557ee3184b54aa60f337445ff80e9c",
+              "pixels_sha256": "a3e689bca0206803125363f0a245cb411970f3f69abd405dd5e7c25071f6218e",
+              "tiff_counts": "eNodlHtM1lUYx9P+UBRbShQpzQBFmZzvc5o4ZJAavtMBk7IQiWz6pkWBU6epgcMhXoaZS8WCyK3Ju2K21HTdLJ0mmzovaJAmGg6VDMNCRsm8zT6ys/P+znnOc/l+v885b5w/Y612yY4yfrAT1mD77BOrsp/tnt21Lmu3HXy77awdtEG+n//WHtgw32Hm5XtMPt+P8tl+tB/ro30k9luMAT7Dp/goP4hx1wb7Tuvrm62Pv0hsmH/UN1gGmZ7yTRbpT1u8D1mBLaLmJXvPJttuK7KPbLW9Y0F7w961zZYPwjqrBVcdCO9wdsharNNuWoc96w/ZRWqcsf220/7GVmvV9p0dx+M0ca12ASY3rA0O12DTaQGf5gP+JCijWMX753y4f96PYddJpi48RvjHfJgf7K9Qq9V6sLSBPhY2I/zTWFtgMcRftmY7hy677SRV71g9aJrsmF3hNIDfHYv2cWSqB0s33Fqofsk+g2cJCHfZMiu19VZuL8A51cZZtr1io2yOvc862roVZf3tpu6rUTd0Wrc1wCKtR+d0XeE2zMbYRJtpUyzB4m0AvzNtEtbbSiLHYDus86pWrRbqUx3UUWaDTmm/9iqkI2rXVzqgSq3Um/oe2wf4bVcZu6mK1WIt1Szt0heqU5XK9brytIZsy7VCKeQM8V3eG7FJS5Spt8m0VCWap1cV1EZto+ZsfErl9KT+c51utB7RedftvMJ0zw3SMxquYYpQl8vEeyXe9906zdUMvag0pWq+8tVHSWTL0ARNpOp0jddkvhFKUEALQLQCnwl4bgNnUW/lTLzH6Zobrv5qdFfdeGXBJkojlU61fvLkSCa6HHZZWqQp7FOxdrgI8MSrAvY5iiNrtsayW6tlcO1QCxq1oloFLHOIDoEok9hcTWO0uXb3q9vrKt00l+vyXDHzR7faTXevuZfcQFfoKtxsV+QCLt1NdSlui1vpVuD1Fradbp875o64Pmpx4WBK1hDdcEH9CaLH0e4WJ0PRIQOFC2A8jQ4VsQrQo4c9yUIJjyqlKLiQkxmoN1SFWqfRRE9klwbqHdpAbxcRl01HwmAxn26lEzeDnhWrht4W0Nc8lErVJHy3k7tQW7WKnJ+j/XB0nadEdotRMhZ9+4EpCZWSwNuXvHF0J53TOcw1xG8F8VzQfa1mNdHhHLqUhKWCGQfexVQaSaYydB8CrwVgWst9+5DzRE5mgTyPXQF1kvENgDpIlod9i9DLeNfAeQ83sBy/KhiUcienwmgD1eaA/kv0qkOJwzpO/5p0lVfU10I6obNaT5VvUCxE1HodAmMz+wf6Vz/x0jYQ0ajLvJDNvb8h3s0FvHaSrZCRQM0ckCeDehu2KrgFVc+6hPsbBq4aNKgE5UZwLdNvLld/uXsuBp0G0tsYPUF8FB1eon94FeFoWo6+BcwS8lWArAzFV8FkI2pNgVcAnYpRJQaPIDevml6koEI4vdmE2rN6uayC9R4YFlE1iMab0OAUfFth/zv/AnW89SNwrdQv+oN5AEuaboK2AZ3qif8YzjWwbyDmei+jhRK58tB9HCOWehncuSzwJPbe1/8BygENXQ=="
+            },
+            {
+              "rows": [
+                11080,
+                11880
+              ],
+              "byte_range": [
+                124518543,
+                134118455
+              ],
+              "sha256": "4d188249ffff174c24a6e72f126778885ab44ed0f05e154a04f723fa40498dca",
+              "pixels_sha256": "d9a4941ba48c05166c8baab569ab2befe822809991150733687f55f8095b1f56",
+              "tiff_counts": "eNodVA1MllUUHk0NmExMC9dSChJBOs9zCyuYOihZFH9NSIwmSeoy07RhZfpNVJRSE4PJnAaDsqFB4MRNxSlD08TplJJhWWJqophM/AvrC6GHb3fv+9733nOec85zfuagChvwDnJxDNmowDQUYS0q8TpKsQnvIwUv4kMs08qDB+uwTTKV+BZ1+ArfYA/y0YguDOZ9hLALh/CvbppxArvwJRZjCRpwUJpnhfWZ5Ct114ztqJbVUn1LhfiyrCciGc/IUgYWYQzOW7rs+iMdMzAVkfqOwkKE62SCMGNgkjli7TZI57dtGEbjceQgTu9Q9FqrjcQpC8dxu2Rb7Ts7bF7bYWfsD/PY57ZZ3x6LwFhJR2GKEBNkYYIsB2OVsG/aNeu1ECElAoo8DbOxAGXiJEacDEMS3kOsfElCljD+sqfwt0VJdo189YibakVZI95q5WkVjuA8lovZNUKqFBM7USy2T2r1Y4g4y9NdLfZJb6G4SkOJND/WrlpM7sIXYnud9ArEVIyYWKabHDFeJZkZwi2Vb0u1z5bMNExSDgtRLr0C/CDEUqFsx35cww7faYnOPJI5pcy9iTblqUjoO5WZLZK/iQNo0juQ/WhFC3bDjwMod+DV7X79BeimVtnehWH05yAeUyaPCa1MUl7hLfNluBkrFeFscZckK2my/Yl4jVDFLBFjWZiPNySXIRaX+rjcJz9XyofZYiZfGB7tDggzXppluIE/cVcWh7IeR+XFaUVzEu24gicYzWDO5ViGczVjuYg5fFL7JCbwUULfDczlCqbqncw4TmCFeCsQ+lqxuhv1YviBKveWkK4glH7sEOpp8VEPf2VmpOIdzib8hx5cECM9qvEIPsTtkuhCt/QeiAc/7hGbp1Tfwbwj/upwXR7e1N0ovsoSJrKc8zifjTzJ4zzDOHeChZzCFHmcyulMZ4h8zWY8Z+nJpXGqPL2n2gjgZIZKZgiD5H8fxnAch/Ku6iZKUc8TwguSjmA11/FZLqFHa5UsTWSRMFKFtpHr+ZFYyZSdTdIpZzM7WSc/CvXvYZnOCmR3PXczX+d1kvhez4+Sa+XXwt1KPxfhxrl2/sMLPMTf2MTf2cYWBrtuHqaXVzna/cJu3mAv4S4ozudcjLvCc4x0dIHuLTfZ5bho7cZrxbl3XaYLdWGSHOn6+LTrYZjrZIwb7sLdYNfPR9xldslWP+8xyGW4s7zOQNcotMu8yFscLqkO/sSHXS/b9Q0S2g7x2sITHOqq2cC9YrqR+3mQnyrKXNVBIfOYJSZmsYYLuFjxFnOLIq7nNkW5VzFX8G1VTqru0qWV7augeOUuRXorOMf3DGjmielJQsqT5VZ+oAy9pJXMMLYjVsxniP9w/Q/UxfOqngh1jD+9iGYnpnOg4/tUJ9m8rm7pV2U1+OpmiDLbgHvqPH/1VJvWUWxWv3SrjjpU//d99XcIF3Fcu05NhWLN159xRv1wV92foSdfHZSnvopX3wXggUViorpvpiZqgmZTmCaEV1MxAO32ms76bISm1m3NxYmafSM0Tx/DJWuxOmuyq3bOglBjv1qbbbB8m2urbaat0c0rlmYZNtUCbbnFWaKNt0wLsf8BhKYkrw=="
+            }
+          ],
+          "crop_xyxy": [
+            2728,
+            7000,
+            7280,
+            11880
+          ],
+          "crop_sha256": "75fab619f839dc92b2ada13fa63ac29fe1342e4ee5eaa30006fb99a6342017e4",
+          "crop_dimensions": [
+            4552,
+            4880
+          ]
+        }
+      },
+      "7655": {
+        "id": "1991-07-22, L_7655",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7655.tif",
+        "advertised_resolution_cm": 52,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1991/03_img_original_qv/L28-L-7655_qv_rot.webp",
+          "cache": "refs/north17/thumbs/7655.webp",
+          "size": 1560290,
+          "resolution": [
+            4499,
+            4262
+          ],
+          "sha256": "fb782ee32fddff3c6614e864907749e98778920a512e3f861691d5c412a7d1c3"
+        },
+        "original": {
+          "resolution": [
+            16908,
+            15882
+          ],
+          "total_bytes": 154257294,
+          "tiff_compression": 5,
+          "range_convention": "half-open, row-major, grayscale uint8",
+          "ranges": [
+            {
+              "rows": [
+                7000,
+                7480
+              ],
+              "byte_range": [
+                76452537,
+                82255569
+              ],
+              "sha256": "2003090619015db7f9c9e91197139dcea09e380ed31843168b274cf9b5c5b119",
+              "pixels_sha256": "c3f099aac5f673841ae3b14aeb8d9e1d51e47fe8af6136147dda9e629d5e9835",
+              "tiff_counts": "eNodUXtMzmEUXtFcpuXeFrYm+iO+5zlMJhtZwh+NUbmUS30lSqyGuZRQWSJNGIlv5X7J9WsuuTSXcl1l1lz2GWM0M43VWlgTz9rZ+/7O7zznPM85502wfDtjWVZhD+2mnbQr5paVWZCNsbnyCoS77ZwdtiJbYy6bZGn2THkvrMpu2ynLs8WWpPpiizOnHbJM22TrVXXXPN3Mq22ZbbFttsr2W6q8MitRTaUYPPKTxLZUzG5boajTEizbohULs/E2ynZKcaK8ErFutRTxxtoMi7J4dZYifL9yo4VPsR4Wo3uyDbNA8/AVZ4l1oIXYR/6mr/lbHf/xBtv5hC28xRqWcx/38BhdQltYyYOs43M+pVt3GQu5kjEsZjU72MrrOlV8zQLmq/I1s5jODB7lBdbzLL2sQ6yZfKO8Rl4SbwV3ya/leTZJs17f+3zETmlUsFQKbt6WShBTGcc8hjCUE7mEaZzAhTTp/oI3vdmJNOk84G5O4ziGsx0taEcX/DmckapuxjcM4QD2pQ9fohZ/8RkH8BKPldeBh/iJp2iCL2vxBKsU+4DBbBTDJQzjHKmGcR0nMZqBDOAY8fWRgrf4goV9Qie+ir1Leu9xEffQjBOowSK8lUoTAvkKjbKLiEQmErELm5VzDSlwIR4nlXEf/bERW5GMdNTBg9PyM2SFKEcDEvRXiauoFl8N+nEv5sCJ7cLTpTESg+ElS8QghCAAfxzBGItWh7/muIxiTMdQRGA5otAL4QhVRm/0ww+HH/46fPHO0eLoKTRZWDiCZR2KtjkChESoYqZYnFiNWCyVWoT8EUJHi8FH3Rdqg/u0w/nq/oDUcvFc0avd03nwBXeQhxxkKdaAIv2X6C7VHnLwXW/Qpj3dwlHtOBs7hESIa56yczWVE8exVtv6CD8eUg8uvY9LlRlwYAPWafpy6ZzAEXUYj6k6UaqKU0fz1Od2zMYCnNHeFujkqmKJMjKxF/8BPOJMvw=="
+            },
+            {
+              "rows": [
+                7480,
+                7880
+              ],
+              "byte_range": [
+                82255569,
+                86924863
+              ],
+              "sha256": "8963d6094a1c835fb7fd3f6219254688737a7c80cac4f7f4f974db24ea474de5",
+              "pixels_sha256": "7bcac5eff151e4263b059669a07b4b7145b293ccc679ba21cd04b1a8420c3ec3",
+              "tiff_counts": "eNodkGtojmEcxpGFvMtCkUPZtGVc1/WUkiJTfJCWwxc+OKRQEhGa2JxyyCFnw4amvGFjqxn2Mps5NPI6xRh7zbYaMT6sOc2LyZWe7vu5n///+v/uX0+ZwjqkWpXouhKDBj1RRKd1T72CwcGAID3oHlxXtWKKu3NX9ZoehIKkYFTwWA2qU8ip1CAxOK1GvVSx0oI8Z8M6rlxlKlv3TX2uVnXqhynvfcpSgUrVPYjqknlX9NpTZ/RZZ316qGZXi23zVZX65tQtm+zSHM1WqpZrlpZpgaZojOYJGq8k9dYIf89QuvopytuMsI09XJukODv4i8OVoBSbpDjdwb8MqZ1DNchzIYX5mC+4hct4l6eYz/0sYTkr+Yot3m+aVs5s7uYRruVWXuVA1fAw9zLMAq7kel7kFWc2stC5MjbwHf9wM89xG7OY6Uwpo2ziBfeyuNCEPN4wa43n9nE7c/idxTzJGlcPcRVXcJPvKeM0zudEpjPDjHVcwplczHF2nMDRnMvBNsjgHA4zL9e+S3nMtD32v2TKNh7gTq8cJwvtvsDMddzhymTfvt78+UzkbRzHIrShJ5+hGUmMIgcteINyr49I41+8R38mM4bfznTgA/5gguf6cio/IsOrGk0YxYBj2Yi3aEQ9nuKT34/QlS1I5kjWIo5bOIps5GEDzmA/SlCBXLQigdWoQh12eK93vtO3xm0RR6m9LuM8niDELzbpwxtmNCEfJ8xox098QwSv7bkcd2zcl0V4idXoxq+mxlDkJ4xnKDCnzKmICXXu78ZhHMRKm0T+u1ag1rbl6MI2pLIKMTxAjatD/GeqUGlKqw0u4ppJufgHeKMp2g=="
+            },
+            {
+              "rows": [
+                7880,
+                8680
+              ],
+              "byte_range": [
+                86924863,
+                95656015
+              ],
+              "sha256": "0c2cf5d24927bb6f5d2995ef78a1d3f9fedafd54edc1d467ea8836bc86c1ef15",
+              "pixels_sha256": "3124cb0b597b7ba9e33f15fae02e648e0edeab21c895d2197e42ee3483ed69d9",
+              "tiff_counts": "eNodlAtMl1UYxkWqiZMuGE0FYZCa53lPiko0x9yqRZoXGPgHyQJzmmJDLV1SyrxkhNhsYJjhhjArw1BT593MaVRbakpcVl6m5rykhtFAUcP68d+3853zve9z3stznvMl+wI/yY/3o/wGv9rf8b/4Tf6YL/Gf+Vpf6atYFfm5vtGv5bvWB3yd3+vz/To/1vfxPfx9+88uWZQP8zftAT/a92Ye5EN9pL9jV+0xEI34f7RT1s9399X2k31t1bbT6m29VVihvWJ5lm+vWauu64p6MkdbT3vYBlkP2621uqAJ1s3irU1hdk3Dbaj9qz90FLSzyTbWRtkYS8I61KLsQUsBWWEHsZVZrvUn9ggLsedsnj1jV3RbF3VS/e1x62unFGPjbDj+JMuwAHtH20CLsRm8e7POsSeZu1mkndU2/a3j+ktb1KRTOsa6hVGsFTqgGzqhUhCFKtMiTVeR8jRN87RcO8C/p7e0UAHNxPI2c4A9XylTExnFStMwLK/rtrvvwpXKvvc1H99ImbJARPFIgxWLLV7n3QF3w3W6AUpSsgaqzd1zv7uNLlSdjHhddqYI8GFqd2nEfkRHXYSeVpzusc94d4APIdt596e77tpdb/L0VS+ixeiSiwQbrbEq0Af0uJXaSzRLk9XMKeRro87SyztUUqU9qtUc+svSBlXrEB1VaRfdL9aXWkmvMzWbvVv1LogskAvxFHOS+zRXb7JvCfMS1cBhK9yt0cfaBD85ytYCTvagpmIp0Dpth8GPYKxJv6pBl/WNJmHfRIwini14VuslJdDDBHjMgbcu1sbBaiSWLDwRsGQwGEJncepGny1uCFGyNAW+X9UM+juoCr2hFC3DNlW5atR+1XMOEzQiWH8qOxM0hMjJZA/gyYSpYXjyYCuVfCtZpeNRMH82fH3Bag9xKtDqBTrdQe0nVE69Xex+CpMF7MjGU8qTTt4srHvUD10e0hFdQ6e1PA3wcVGVMFkKv2VaxShDa2tgdD5nHNA/LozuzrlvXYuLVrgyOKEw6hqJtxDMejS1hapq9B2a/JwayjnVHJ5CzuQ3cqSTcbfquH37qLtRg7h9t1B2ve7qlgaYN2ct6P4MqtjJTehuDTrHLW2Due1aGrwJ+/U9Fe9mXFKb4uw0+8uJ1QTyZ+KfJv9m0E34W9XL6qikEU6WYzuih6wGz2liX0Vt/a2ZyIvUrhDsG+CumjuyjvwnqaKWuzYPDbTC4HQ6yaTTPJSQi3VBUC2LqXIv55od1N8kdh8mSx3cbdNNfQIfpdjT0OwMziJDiSCXMXfFelEvoJEk3ulgUsg6EfXOCd64J8AlaAw3LxF+n4XraFCx2CPV4bq0184JDEFz4epJLWVwnAtiCohO9xRKSVIoty1azdzEWCJ1uEzqTGNEBRUVQbYEjdfLQexsVqnUVM531y3O4GsueZPpaSlV5FN/ZlDzzzP2wdkKat0Ffheau0Ptq1DiVniZBn4W8RP5Swwmajz9Bag8l8wZRE/i3xBK9S2ujv9QHz2qu+6428bf4rD7wVW6zdiXuHL3IU+J2+vOui7sGf4l512z+x9yxwXn"
+            },
+            {
+              "rows": [
+                8680,
+                9480
+              ],
+              "byte_range": [
+                95656015,
+                103576960
+              ],
+              "sha256": "ef370863e760cf6d6c1921402758ce9f1e0f6012a7e448cb80407276d21ef223",
+              "pixels_sha256": "7cfd870d1b9f4d305f48959cf811474b4ed8bd3f5c5dc8a3c78a1f8316bbf05e",
+              "tiff_counts": "eNodlH1M1lUUx2ej4dDZFCbTcjb9nXPvWa3SUbqlZLPNbNbWlpv2hy4j5h/O8i3fy0RT810mgiAoQiIIPgyUNBAm4XxBCIIeB+FwOBgqi3SSTGd9Hvbs/u55+Z5zvufce5+wFVqH/WOV9rM12W92yc7bSSuzbNtpx/mdsAYLsdrsnP1q10EV2i5bakm2wY7ZHnwL7TX0TWD3gC5E2m1bbb19g7TcVtlRpHQ7grTAPja1V+y5j3zjLc6iTfhOI0PYD/jR1uIf+04/wgZ9nL1o4yzWZtm7Nt/etsk2x97AFk2GUexTWVOsy1f4Rj8OyzDrILLTV/sW3+u7/DC7h1zgW32t7/fX/CG0Uz7X7/AbfZHf4lP9Wr/M/+hLfZlvJq7R9/lb/iq4Yh/2aT7T5/gaX+LTkTf7LDIVIO/yyX613+u3kWWzX4GU4pf4RH/f/e42OnH/6lmdpVM1XcrkJ/lcRsoouRmUBtuCjCAn+CLYFxwIKoIzwdlgMBgIbgZjZIRMl7VyTxJUdY7m6Sn9S2e6z9wMd87dcUkuy6W5o+6sq3KPXL3b5L52qe6gK3J/oJW4fe4k2hl3Gv9Bt93tdOvAtrt89iNuvdvqpmFPcgvcGixZ7rgrJ34d2iqX7BaRbSW8k8i7xn3potws9x7Z5rkP3cvIM9xs945b5ua7SS7GjXSxaDFujDutf+pLIN9yCXR8XTv1gd7Xm7pFL+sxvaSV+otu1UV6UE/o97pdT+Ndrjt1iR7VfZqpu9G+BZGgi3WCxuoonaLROkmfS7S2Sb2E5a70iWq/tEm7PJCQPJIGuSYb5IJcllOSJ2mSK5WSIztkrL5OfBfIiN6E5wboeumXyfpQhrPapVf+k/HaQnS+VMgBaZVYHZQOqUbqkFtyReqkhegeKl+QGuqlSRbIu1TJkGXUawMRkijtlQFplHLJxncDTAjUYXwP5A786pHCMK0h83eygthyKmZIiaRIquzHnsueLqVySAqIzR/KU4Q3XbYhd5KtDfRm+ZQqBfJEqtBSpZA9i1UlF+WqnJA18oOsA7VXlsonslJ2IW1A+oqqq0GnSKYkyx7qZKAlE1NJnlKqVMOhBSaLsbfSeSls+8mYDjKFybaCq5W/ZYJ2cyebYHdNmom4QWcRuZS4WuL6sRUjj2fyt+m7G1s3d76dXHXwbuVkMpll+ZDWwnS65Sm9DYAtp2YP5/hQuugxm6y36SUbax218tDrYHwbpkvp+gKxNZzlWB2vffKYE73HObygDVRs5Jb0DZ15IRE9SM3gz1P9MPF3idvPK8yBfRGTLebk85j8IfYQVUQj1cLMtFNidBi3qB1OHTBrYtJR+oQua+FeACoHazG1emDQQ59Z2CtA55A5JM+IKEHOh/kVMlZzQmX0WYXvCpw6QeXSRzvMYjTM3sMsClmNTLmbqCZY5FHhIoxDdBC5mc3wzkYqYVXA5bF4fUr/M3UiTOPJM0iPkRvbwFwjLKJ4MYn6pr6qH+hkjeMfZSL3X3ljXfimcefvcAr9YJtA90ocPQvvdDbY5+Cm8yJH6Ps6XJ+JaSK+hKE3Ga9zeaFG9adwWMRLnauj9SPyztP/AUQrVFA="
+            },
+            {
+              "rows": [
+                9480,
+                10280
+              ],
+              "byte_range": [
+                103576960,
+                111541781
+              ],
+              "sha256": "6627eb045716dd159ddbe5f3a3b142615ede206ec9450e8dc848b5d32f7de15a",
+              "pixels_sha256": "0188f1228c580ce755ac825b9df04e4997cd6471693ae98f80f424846be425eb",
+              "tiff_counts": "eNodkQtMl1UYxhFBKZXAa2KakO/zvIWWt2VGaqVoREpmE3XLTYcXyNt0M21Mu2i5NTezvECOTMxpuTRRvGBlSmpKKOYFIVRCwoS84SUTpef/39k53znv5fc853zjYeiOIrtt0eiMtojDULyOJMVeRBNU2gNrsDplb1u+7bOtVmwnrNRKLEfzVztoRXbY1thqe9fWW6ViFYrutavqO6fOQO0ZxS5aHGKQgEicsBq7ZbtVedLuWguU2367J4UPVRuJUJ2/0Gm3qMWqiMA5+8uWil0krfVi77Mqy9IuS16uWhTqld+jsdfK5bBSvSXS/sqWK7Zf2nl2TO7y5XeBjbIVqiqV7jELQ4kdELNK5FKrt/ZyFooyO6XTD3JcYf/YdtX/Ikqdsn9bo3IdEYZT8lBuTbSLwGXdpkJKbdAgB/UaNVIuVjZa+QYLRzwCb5En573RXKM3botXpZFj6+xL+0h9RVLao/vs1PmoWFEIxz29xz3rgDbad0YH0RIQ4EeLd1ncJxUps2uqCmjlixKJo9YXvVTdaDfsgl6vTJ7bospi0E8v2wpdle0HiBaOp9UVg/b6yx31z+PRF1MxDKMxUX9+NAYiAynKDVZ2ltY0dU3AcMWS8AzGK5OB51RbqDlU/aMwHzOQiUkYo9wEeU0QzRSfpI6peBtzsQTvYRVytcvFBhxFPuZgMVbjpKIF0pwjRoIUhoudI8W5GmtVu0o1K9S9AtlYiOXYJKXp4k5RJBPbcESUs7iJx3gDh7FL++bsxxAW4xvsxiUpnUctSnAadXig028oRh4uYCuOY4tqZijXlLW6S7Ui23BVPRWi5qEK9/EwzyCEx8UtUbQMm8WJYjzbsQ27cSgTOZmpTOLL7MOejOVg7eN5C2FsSXIMW+nbjf8ihW/J1X08xALsl5NmLJROe3ZiU5ZgB34Suw5d2F+kvozj42zCBzDREhUJUGdpt4nvcyYX6tSDI5is/WtSG8cB6pvNNC7iNOlkKjeG6VzMT5jNKcwIfmfzZ37MpRyk+mTOY5ZmT3kM4fNS9KDCAHbho/Ibwl4MY2uppCgyiPNVvYgfiJrG8dL4lDvUvYsbtWZzg2aGPK4MukvjKk4XayTfkGYGczmHS7iOn8tVEl+R3wxOEHGl5mdat2tuUU+6eAUsVO189c3TOTNY851mtvQ262YpQeZi9e2U6g4x1wVvNl3KyxQt4BoeU3wTj4h0kbXK12i9w9Ye4f/xa17iHv7JU9zHap5jqDdqdvFu3syrWanIZpbyNBtYzrVi5PIQz/Ig7/Ka4o3BG19juMeIVssfRQqQC8U6oZp6KdWq67iU6xU5xP4e67/zPL8Xr5qRPsxf9ae8k9Q6+SMe7SF+h3+wpd9nd78pcjO/ImqEv+B9/Lo6DojayB4+1d90qPMKQ/wdZRsZ62N9iLfwUFFe8t7+hEaCf+sjfZSnerpP8yzF032yNNtp1IsaqEkWZaA/65SDaYpfYaIiEd5dpESNWL3FEO8qXy18o25xXZ7GqjJZvama8BH6jvOZPtEX+Er/H16IEqI="
+            },
+            {
+              "rows": [
+                10280,
+                11080
+              ],
+              "byte_range": [
+                111541781,
+                119721152
+              ],
+              "sha256": "3350c16c2663feeb67aa5480ad0c76f78724ce05a39622bc2b1487abe55e74ac",
+              "pixels_sha256": "def110ba20732b54930b59c64e8512099b1b7fa9aae667e9cad522c16740d553",
+              "tiff_counts": "eNollAtIV2cYxqVIEsPQGYpRFDvnPE9hJJaxMBrJRNE1dN1QrGyha6vVim7M1WazFk3XrpZd1mZzxRa22sJYFAtbYRRJYyMpEldjYhRJYRQO99Pxcf7/c7739jzv7YDLvcM1nAqv9hqv9Dpnu8il/txf+RVn8FbjAi+yvNCzkWaiOSjd5SxP5XaiczyfZ5wfqUtz/Ly71KY+/aWHnLu6wftoP9BwL+a8gPcCv+H13utab+BrLs8H+B3rXBe60ks9z/ngKCZmJtIiUIzE6wxP8RgnOZVI+WDJwcuLLiP+BCe4X2m+p3kgnIlWNtaj8TPKgeeArhDbMq/g7XvYFjrFJbBa7q3O46xxk3/zfv8Mpt2u8hZ/w/+XvsbtATd6LToryM4u13sTNvXIG9yMxmf+1j+5FV+rHBFzL6iWE2UqyAvQzeBfWMfzNtWTXYd2CRE2oFuL31L4VmFb6s08a8nCIqwqOXWw3gG/CqwbfIg45cTPcDL8c+GbDMsB9Q/l9paeaSzWJTAuQv8lYq/GxyY454NrNoznk8k+jXQilumeRIb6dVVP1aNh6KRTlzQyOcbDPB5/19Sri0ols13q1h4d13kd1gP9o1Yd0309UaMu6zR6v2i53tKH6uS2U4+o9z3F+qFO6rr+RHqN+w7uxnq4O5Tgx3i6BN4xVLRPj+mO3/UvX8nYPCHCDWwG++dTvamtWqJyValG20DwNXfLiJWrDF0B3R4QnNc+tagdu1s6pwv6Q7+iuVlnVa+d+g7pIfpwIp15TCd0m/iXYdxNhEYw3MLzOeRndVQf42+PtqtBu1Sng+jXw2yxftDbaNwgXje8ejUepNOoUgo5HIBZFr6f0ntxyOJ8nwx1wy/JIxzjK3h8TneindG70fQoProeXgmbwqPhyjAvTAxvBseDfcGC4NWgPDgcnA2+CC4Eo8K7wb0gQn4kbA4vhnfCnjAr2hjtiE5F7ZxFsFpFNk6Q18tk5nV9okown4HPJZ4WcLeBuAFex1QNq338lpOzJXDL1xRNV44mKtBkTQOZ1RvNVCz3G/Ueeduul+E/aLGMem+jroVk4wJZbCbyQTLVSkbayGyx1hH/INIq6rQd6UdqIrcnqUEPsc/QDR1UppfaJvr/zHSQydMgO67B3u1Tov/WgMYxGal03WPFc5vmp0gfaJZjmaVOjWCOe6lzK/zS0JpEH03wTbqrk+9U5isfixYw3mbDXAXpAP+nqEU7FW6nNmfosgSq0aVRVE1EC6hhFv2XhnX20DQ0KwVf9xXDnkhlWgdnJgbPWUzdQmxihiLn+TWmMoabDHogCb04Nkwym+kumIvZYAl8p2OdybOCJwYUtznn6PFu3SQDPZxnIE9hT2XQ8/FDvuayG0qY2BlM8Pt4qmZiczyL+zImugLdLUz0OqSzQHCAs4FNdsQtIFrJPtpPtDo21W52xY9sp3fYFXXslOqhHSl4FFGFHNikwHsm3xG4C7CtYA81sLPyYFzFVs9mG2XivxYcNUSsA9l6osxDcy5Rl/IspP/ngzKXSP8B49XzEg=="
+            },
+            {
+              "rows": [
+                11080,
+                11880
+              ],
+              "byte_range": [
+                119721152,
+                128146184
+              ],
+              "sha256": "76b00ff54ce124ad0df1151898abf52120c9fee5c154fe9666e4c484c98e8715",
+              "pixels_sha256": "4e6ef644beafe40e0239b933df03356eb951a942781fd63373f9421d3974c3be",
+              "tiff_counts": "eNodlH9wz3Ucx2/XcGJ+NITz+9eezzf90NyQcmFR4mKbHxNTJraVIUnNTd9FSrRpa+VHYcWtazcnNCWOmwm19POQcjdNc2NO0R86oofd9z7v7/v9+vF8PV+v1/v1nq/7tVDlmql0xWuiemu5JmuWzPllLdVW7VGJtusDvaFsreX8I6eD2qiz2sZ+h26pTgP8pB/2s57gDh7lBp3XYbVwM1/TX+rqFr6MpEKf6jfsj4JTpC91CawiFWNZzf9eIhyFRwQmndVHQ5ShXNZ4JSpB96mlWuvvuJ/jTsWdjeuIlTVFj6qfxugJDVOmxipF07BM1QhkAV0gl3i11UPspyO/GJeslVrDPp1fquaA8BzIE6lAKw3Xi3j01Axyfh5dHjV4gf+x2A7QMuRdlazFsBmP5Ug8Z4ExDUkEhMeI/DSMi/EpIEomUYbDZCSyVOWoEIwZeotvCdUsJt+tZJdLJUoaMy/Rcepbo9NarzLqcVK/UOOrVPiwLivateiiHeMDukEPPiLqNn2C7SqtUCmMi/Caol1UNYJuBQxrwdhGxd/TbtZyrdMmMMvY7UFXpwZ6cV77iVsBg93aR1fPqBIudaC8zalEh0Dcp6/p4Sn2x9mX43UQ/mv5lYBdpp/wyAP9EB6buTGFsL7NoRyUUh3D55yuoK1WD18glxjXKdZn0exXF6d6nHv4vDp4gKPIL9Zt3NlXOffDugmSS3h08jk4XybWdd22u8CpDberLb923Li2Hu/eHugMPw7eI76leX7f2V7gSZ7Nt9orvdNjsIn2ELciViy3NRZ9El9fj/UImLzm6U5EmuwH4ZRhuTu6QX6Abwhrlpug74vVv6on08+oQIQepnMTqqlqAXO0Efl6OpFDVSqpUwHVq1czWEbh2csb+AbC9hXiLXQO7Fb7Q2/0U5zWeavTYHHcs7CY6Sp0aZ7qyY7AtsTLvQO/JL/qfC/yaHKKkFs2KIs8F75ZfgmMNOcyh8XeQoRFyIbj2w+UlV6F55suBS/LH/uAT/srf4FlFvJNMNsCbpYLfNi/wmKcC4m/A07vUssqdjtd4QafdA1rvf/A+083DaNDr9AhNA1R4Tqy03jfdJ+QHLqFoaFNuCv0D/khEhYjWRo2hdKQGZJCUUgJs5HMDZ+HDSGeU0pID3khI2SHrDApFIdBIKaEhNAlxISO4YxjwEtAPjlMDFNDdIgNPcNF3xtGhdZom4dx+KeFwjA/rMJmbhBsZoc+YFzzCd+JVw25VpHtTv/uWr7moW+4A/ZNQ/tw0y0bo3RhjeZX6/4wSMa/PWsCOXRCGoNHdyJ3Y7csDMN2ZLiHHIeB0R/NYOw7Uodv3YzTEap1wv+w1lGXerr8HXGr/A0VrPQR+vA6ulqv8VF6W0HX8r0LfSE9SqQLP6Cbxz3I5zbk09Fn6PgCuruEXVLj3b792s7ENsnvgNXZlWrnwfQ60Xdzx0cwOw3M5DmmPMrHmJ4bTPApbuVe5vkQb20Mc3RFB7jHZWhjmcvuTGI1c1nDi/E9ltt5sTbzokWY8EzemjxevQpueKom8FrN0VD9F/c/wI39aA=="
+            }
+          ],
+          "crop_xyxy": [
+            8028,
+            7000,
+            12560,
+            11880
+          ],
+          "crop_sha256": "2aa3aa273faf49e72cbf5cca71b004f108d446cadaa35c59c4c1c9d1fbf6919d",
+          "crop_dimensions": [
+            4532,
+            4880
+          ]
+        }
+      },
+      "7656": {
+        "id": "1991-07-22, L_7656",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7656.tif",
+        "advertised_resolution_cm": 52,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1991/03_img_original_qv/L28-L-7656_qv_rot.webp",
+          "cache": "refs/north17/thumbs/7656.webp",
+          "size": 1545812,
+          "resolution": [
+            4515,
+            4279
+          ],
+          "sha256": "dab1361070aece1d30ff3e108b019adb61341787c15789124fdb1f39c3d79c31"
+        },
+        "original": {
+          "resolution": [
+            16908,
+            15882
+          ],
+          "total_bytes": 159393809,
+          "tiff_compression": 5,
+          "range_convention": "half-open, row-major, grayscale uint8",
+          "ranges": [
+            {
+              "rows": [
+                6860,
+                7480
+              ],
+              "byte_range": [
+                75450617,
+                82689501
+              ],
+              "sha256": "c5fb75803298e04e0b10e8c1389303986a91ca9763934ac0b159b0787038bd60",
+              "pixels_sha256": "70abf54b7a8dcfd8118e9389b8510f431b86cc8b81cb2622036c58aa06bae671",
+              "tiff_counts": "eNodkw1M1lUUxpMESWFIUyptCCsZwnnORQMTBzQYk5zZVkYUkw2dRhETm2giaTn7IJe0zGZomroZrGURmzmFFU5raksZZmnCADElc7p00y2B9bPdvf/33HvPx/M859zXQ2NoD51hXsgPxWFRiOb7cigNrWFheDYkhZQQH9JDZpgeEkOPR+L1cIgKk8KskBZyQmQYG2aymxm2E1fCSVF4KpTjExv6vds7/C+/5ntY2/xzb/XtXuUn/Ihv9aP+mX+NddI/9LVe5z94ra/zal/l632NZ3spJ1/5Ad/nx7we3xxf4Vm+xCu93N/Fb71/4ct9jsd4v6Z5rE9w80z/WVP9RX/O8/yWzIs5+VupPt171acOJWNFe5f+1Wi/pEbt0MdarQq9qQZ2q7VJKXxn6Bk9oVUqU6VS+T6tLD3Ayb2qZl+nYs3SOM1Xhh5Tvl7QctXye0+LlanJelLDVkCeTEWpXNGK1BS9ottWqjFkTlAE+wwN2RVLwXqEqGs2YpGaqCSN1x1LVozSsaZyEq8Rm6gBy8Aeqzg9qkFL1A3rs/120k7bRTtkd2yySjRPhXocTK/piDaqGYT5KtBSUI9TInaRngfbbC3SGvymaKFq8A2wWQrKBeCKg80kObyz2GepCiZl7BKUp7mq117u51CphNyV3NYQ+yrfD/QW7OdzXstpPIyL/keSAJ+56FaIfulkn0G1yagRqysWgV8RKwokdzleh8du+8kOWIO12XE7aqdYEeo0l7SWGjV0yVEiCiWC7ifyqo1B1ST+Z2samkVoFB4FKJEM3zKlaQP1K+BcoJfoTjGZdupL+vyddqtJB3VW3Tqv99XG6sG+pOvaB4tmdSrGu5mXixrW7zqkZUxPAyiqyfm9buLVR+ZV9ChbK2GdiyZb6PJGfYRqK8GQQaU2fap12sParG/UQvxmlFrMfZGWgKWFXGfJdIyendIICneAZhnYF6BZObEr9LYGwHiP9+hX5riLXON9tO8FQad+UT9cdlG5Qqf1o/ZTcZe6yNhMTDsczzDpNzTKh7UVbCVUqsGzVefwrMe3SUMwb6HmQSKa8ByA+U1Q7STHIBXf0X2+CfuwHvR2ThuIqgJbDSsVvR9C10Lw/mb/2LCl6oJdtjSmdJsN2nkbsqt2wW4zrxOYnVxw5tGXMiYvgd7dosOXLTADG5TDS8gmo9A0mf8I5iSJdxjHS/nDesmZS9d7bYCsZ+zua4jXcTI02gkm5U87xxv61g7bG/YJ9zuszv4DJZCHTw=="
+            },
+            {
+              "rows": [
+                7480,
+                7880
+              ],
+              "byte_range": [
+                82689501,
+                87163969
+              ],
+              "sha256": "2f66e808594a77dae82a1f7d936c99297ee9aa3de2952d428f262add962cd3ae",
+              "pixels_sha256": "07ab3357ce7586605146121c9b96134cf2b1bcda11c3a69b22764485b4ff4211",
+              "tiff_counts": "eNodUAtoDmAUJc0mRKHVkOZVzjn/Vl6RQhIl0bzGEBKNFqMoNha2WojIY2rTyiOU15qFzezBtma1eU3bsI0ZMxlbmil/jnW7373fveeee76vUrdUoqAq1aaQQK3uKyJQp8d6pGp3cnRVd9WgLlvQ9tkxzzEs0KEW9ShfjarTS722PVKTutUvUKAPqle6TuqhvtlqlKV7RtYaNzDQoqcqV5pSdVZHzVSmDO3TfiXZVyheW7wtQ9eUrO1arwuapsWKVYwGOo5WtLr5jB/5h5+4Xn/YwzMs5yDlsJpRGqbvTOZotTHSeTc7+ca+SGs1W8u1VfP0lzDXEp3WOk3VFMmoX0bs0RpNVF+18AVbOEeD1U5plMYas8rK5ipUQzVenQy3/+YENbGQYa7VsIhNbPQtl8NUyN3ssKofrPf5hd0MstmdZt/664tV37CiVxyhYs81eHcHJ+q9s+fMYAGz2cZWjrHeVpYyVB3W28p21vmVpaxipecPsYQD/NJs/0OUSrird0txr44eY/J4kmWs4GXmu3KFOfyPzeM6nuJZ8+Syhtd5kdt4iW/NfIaJvO2f2suFPGD915nEGC7idMZzAoewC40Yx0jvncE+3MAEhrICIc6DCOcCTuYsOz0by5meGcporuYksw1nI/6iHhF8h3coRDpK8BMXEEQUR7IdP1CHPHS5fguZyMUHHMdN417gPDYjERsxH0lIxhGswCkkYCVScA5XfD5HKr6iClloRi3uINv3fXhoj8Um7MUTxDlLwQkcwwPs8M40cxcZl4nDuOxsJ1YhxjtWYhnG46Dn1zrORSSWuhPneirGYCT+AQHMKtM="
+            },
+            {
+              "rows": [
+                7880,
+                8680
+              ],
+              "byte_range": [
+                87163969,
+                95650257
+              ],
+              "sha256": "cbdcbc2af72c4332aa2510288a02b9059a7e95554940593586cc365e739c5cd5",
+              "pixels_sha256": "b46ec4871a47d38974bd40596fdebcf9e941c89cc308a4ab384c704fc088f868",
+              "tiff_counts": "eNodlA1MlmUUhgMFFENhKAVRWASc+6AwCPuRSTIYhQN1OR0tF8PZdLmYDmOrNFnNLdcP03RaNlbicrqmlWlppIk5f0jUJAmbzSRIhERBBAVH18f37Hnf5zvP+b3Pud9Yn+8xPs+f8af8Ic/y2Z7vrXrQ4z3Ju5TmGd6ku+pWio/yYn/SJ7l5mN9Vsy7pF3UqCctIb9MhJBE+qPv8ph7zixpQi8I8wds1ml2rDsX4s9jPRjbKH/WxHoHnY3jpxH891jd1Qvd7C56adERfs8/qukL9iMb6LV3QIOd4Vqtq1KV92FxgtWB5Sgd0VXW6oi/J6TqaDci78Nip87rI/QYdRs+8kXhdOsc+T5RTauX2Mrn2k0M70Tt4X9VxNNq4a1asB2JsRbNZ2/Gylbt67dCn2qj17HeorEKLtUbv6hWt5W41/0u0VIWaogV6WhnK1iKN0XPK03xlKZLTq3pZ45TOTYKSlIhWnqZxY+iFoTNsyciDVIBGMXrJeCvVdGxmKBWtSDVaFNKZikGrSBE6YcPWaoMWjEYeMTN0x/bbMfvTmqzHLlmD9XG+jOQ//h2zdvvJvrODdscOsP6wTzgPoDNgSYpTu3XbTOWTb4nKiVJC9HLNUTX1V5F9J1hcoAN7QCXas/1x7wHDdvrVQhd20cEaEPhAgb6v1TpwWqUtYPUD1tv1Oc9NyHboK+0Eu1LQ20m31+gNvYfeat4VquS8kPc+ertR74PYLKWB6BxwnqsXqDxR0SA0h3wqtEQTkS0E6SXEzUSvmF2ALBU8YzQZ7enUkYuXKfgqxq6MCl9jZyHNUR+Y/A6KCYrFx1zsovETrBA1W6KGrANssxSvM/avDZn4FYJ0JV6Xg/bDRMsh7+VErNIKcpo30v3FdLucuJvBqoYqlhJ1Af3KRVZGlAzsRQfL9CKWhXoJlMqp8CyzvId5OwDCA1S0BhbdU5B3M6/fgtYunWZuf+R0CsTrRvpSC7bVMKBa+7GvR/sQPJjqKfB6EtyL5zTBT2NxSwE/V+hP68jcp3gf8x7tT7CC/BFY2s8XIJ9nG1p3FY8syVPp8gQfTbeLfaov9Oc92kO9E8abF3kzd+Gwul/3sA3lS3BFPXwRztHBWvJp0F6y7uf5BVkfh+utWkmv91Ljm+S/iI6UMnFVVLWKjm7mpoSOf0Q968FiH/OwDJ0qUDGQW8ekFNHHUpiShGYmfY3mJhlMZ430tQg858KHdLpTwAQUgGxgGgK8mwbaORoPozKR5BA9Gy+5yEMUxR7P85KFoTtoBcxPQC8OP3H0rg9OdVskXO21bXDqDCyKhYfh8HI0tuN0EpYNwbKT1gu7jtpvds3+hn8Nttt+tm+skX8hWEepx8Lhcj2zNWz/YNNgdejutiA42IT0ht0mUq/FUVmvlY1wYAwxJpLhA3w9gvmfpg5yuA1345Cmg1Elmc5g1gKTNFnX7KIZEzzM5PbZX3aDdxQ5NvDuIvdf+W50k+NB+5g121bY2/aWreb7cJRsNlk1a4tV2ev2ma207+2wbbBl6HzI3mb/A1yFC6E="
+            },
+            {
+              "rows": [
+                8680,
+                9480
+              ],
+              "byte_range": [
+                95650257,
+                103709372
+              ],
+              "sha256": "9275458d0e059ac1a3e7b69e8651243bd4ca93dda4232c7f6f1b87ddaa07110a",
+              "pixels_sha256": "f1d175e481510fb33bbec2a15a50654ec9f46d2a5cf99da0bc68f00c0380d299",
+              "tiff_counts": "eNodlA1wyHUYx3NkbWdZOt0QWf7/5/uMUyuLU6Qob7k6Z15aSnLNuZCXvOUlihrzMowhs1jeCmsLTTsvaVsy65iWvL9MVI5QXq7Y9dnud7+35+X7fX6/3/P8NvgqL/UDfsZv+x9+1iu8xA/5117uf/oRbxTfNP6mn2IdHV/qm/2Gb/erXum7vdhv1sxVeG/3i6zKfYdn+z7Pw74c2+W+1uf5Rz7b13i67/VxPtAf92VgT/fR3sy7eYKPRNbPn2J81od4C8Z3fLgPwivdN4Aw0ef4XF/ib7FbxtjTn/f23hvMGZ5Cm+7TsOmH/G3QGnsbH+bdQX4BSXN/wJviPRq7ZF+AXXc4unm8J2HXz+vDd1F/q4U/4229idfzcl3RNd3vZTqslarQaW1jXKq1+hb5Zf2mQkX6HTUGu57XhqUBeAG8x3Vev+qEYtld1gdqrUilmduTFmHbw5VhctgnbBreG14NSoK0ICUYEEwKegWdghHBS0GXYHIwPMgKtgZngzvBfWHvcEG4Jzwfxlg762Eb7YpFaYRylK88+M9ri7YqW5/plH4koqNEdkDHibNMv2iXmnuFCrRfuVqoGfQ8bcRrDrYlWoNVrnprFKdbjmwDkmzaQY3RJBDnabBe08tK0YsaIKmr4vSEOqB9Q18SQ0DvgfcMzveIGqoz9h+i60vPUC98GilZz9Eaqb4eVl21AS1Kf1lbNQGp0kppBfa7rbN8O2P7bSF9nc23z+07m21D6V/Ze5aIZJOtQjuWOdWm06baLPbv22bmbZZpE6zYdmE72EbYq9bTBlmODUSz3g7bT7Ql4H5qlZZhc203bAMszRaBPxLNIvhK7ShIB+2QXbJRIK+uwbuO/344JoC2GY8frNCy7Jj9B0aO5eKXQ59qH4NaaDuwXw1fqRUh78PJqlkLiLbQ9lmECuC9AM8uW0ArQlZpd63K6pIdkToIZjGRFhF1mZ20aF2yvfYzvIXIihm/YK6jc+CfJM71RHrCInUBzGt2hNhWgxilWjpCzMesiYo40aEanEru8x+rDUsD3eCmo3mXtqpDO231FKtQT/Muceqk/rpljiSS96qPdRX5Fsv7uWJ0nVWEWuoeXi8GTYxaqRmraHVXEnnxLy95m9Pcspaw3LUkdUQXKlG18e+vLpqoR5G1ZEwAqZPa6xWyI4l9B+JOAM31EMxXLAU/6UF21ZkTR3Z1ZJdAJrZm7gxzF6Kvsjg8H0OXyCmreRJBE7kVxyqGuGPJ4FbsSq0W/Tr31YG8i4AxkWztq3bgtOf0vfSmJmsYtllUwRai7ao0amU+mZ5PLWRrLGMmFZRMXr9LtRTyG+RTMytqaidTm/gZhrCagmwo1ZWBfCk+2/DNo0a3UCfT4BgP02J9gr4rlVUB3xDuZSO9L+tx+C+GOROOKdiXUMVZxDAe5plgzCSiIv6W75VO21kTyUxiyUc+lOpK1yyssqnDPDhSqeEcJN/AO59/IQPNODSzwD+qc+iq/4GdcDT0A/xlrf0m3mXaw4+wCawc8FO5lTQ4hhPhaSTpNSfN5c3HMGYS/QpOlsRJU/W6/ge1+A9t"
+            },
+            {
+              "rows": [
+                9480,
+                10280
+              ],
+              "byte_range": [
+                103709372,
+                112134467
+              ],
+              "sha256": "419b1805b9ff5acec693736de4c5bb3db6ce3e03330096630b53dc2f20490f16",
+              "pixels_sha256": "3c02aa2d3412c5bc6f90367f8657bfa27c61f28c1190e1361bfdc2c45775bd61",
+              "tiff_counts": "eNodkAl4z3Ucx3nkHmlauR4i8zl+Up45Hq1kKLlyjDzkPuec5aqHZo6QXDFW2MZT5llzPo6FYh5jz6wYOZaEPI4VViSFZb2ePd/n//99Pp/38Xl/v8NkloyU0dJBBssAWSZJMk6WygpZJXNlPdgwaSDtZSLzRTJUIuR9iZWuYP3kY0mXA7IJ7k7JlLWyRuKlt4wAmyPHZD7zNXJYEmWhzJbF8OfLHvg/SYFkw0+jOi7JkiH5sJeBVddjUkYvy3Y2bZIfJExDtJY+q4O0pZZIqL6gaXJaSuS6PORkyX48EtmXLEckB80B8m5BV0af0Ry67+V3uSmXmayR79i5gR0/01fSbHkgxXJNUlEWyn/ySEL0AYzDeD4i34/4/yrnStPF8jYFdNmSS+K11KGaT3eH1HfY9Y9c5JzDuZDvEVyLyFbCm+SCVyi9Q5iGajlOiL6ob2gTHa9vandtqhO0j87T0fx31bY6SRdyBmh7/UTX6U6QmTpKV+tQ3Qo6QV+jWgFjmr6tnegjtR9O03SqtgLrzzvF81L9qEfDj9JojWD6NXgcdawu0TmoBuI+FYdoHUvXGGy/ZqCM1xm6XndpDNqX2dRWu7A9VT9nwzQSfFDqMBX/WBTf6gXSpeK+GNYQ8u7SBN1E6qWaq1l6QjO1AF6KFutJPaLX4GeCr9TlZF5FhuV6Rm+i2sn2LFTx6O7h+1ift0pWog+1ot3WS3pe85gX62nwK3ju1rNMi6mOagN7qKe4VQb7boKe1Pm6TTfrIb2hfzHNpcskxUo023QH2o26F24B7A5W3f5kWw2rYY+1RMtblDWzatbSOturVptfX84862hjbJQNtCR7yz6yjXbcsi3SuoHkWLqlWZyNRPGulUddltxGpmrWHHY9q2ntbDyOZa2JJdgCmwEvjskim2If2mz71CbbZ0yXMWmH63Drb72tLfviqDrZdDgpMDbaOltiG3CYTKYEm2QxZOmEfq41hT8Zvz3Ug+Gl81uA3xhmI2H35C49rLUNsfesjlWFHc0sBpee1h3Xvfgm2UW7bfl899lhu8zJs/O2xW7YZiYn6K/geM4qeEWv7Ad5gxQrQnPBEu2qPYKTbIdw2kdfSJKjdtd+s194oQ34FZp4PQ/z8+D38HjO/7ByXsXDPcSj/CmvyaQhv1pewZ9YuL/ijbyv14dR27v4OJ/oYz3C34HRjU59hLdx90hvjWcN7+ozUER4qHf2sl7XG7ArFL8YvnetPr979tjuk/OCPQ3aEeVVe51NLXCph8tcevVBPgbfNijrew9v5tHei28rXCP8XwtKu34e78PQhJNkhLfw5kxb0YVRRXngA0G7oG3EzZ5YY+5WufSWDV38ltXkPp3ZVwtNJEl6+RL85vhMT0U3y/twkym+3rd7sm/zRP/C9/s63+GLfY2v9K2e5FmeAnaJeronoDrgeb7bzzK/5fmeCf+Qn/LjftDP+N8eHoQEYUGR33cJbvhXnsM0w7/xvejS/Uuf7as9jT6PjRlewOyk3/brXiW47kVeN3iJEx3UQTs8qBpEBDHBC0HdoNBLwCKC2kHTYFDQLPgfJioVng=="
+            },
+            {
+              "rows": [
+                10280,
+                11080
+              ],
+              "byte_range": [
+                112134467,
+                120898711
+              ],
+              "sha256": "dd1c0d193e7bce8c334683fed290719d90b744a128a58f7ee03f0fa47272fe5b",
+              "pixels_sha256": "1f8282e2cf8fed864fe1dd13fef4a7fcd06f2078ca5ecd0416c1d920ed2bf695",
+              "tiff_counts": "eNodlA9wz3UYx2nNth8mf5YtI82k7/s94mjsVFLjTP3sWCFpLl2oa9l+nWSpEJE/nT8hkhxdcUtduxAOxeVvroxk2tpZdivMn/xfZ3pt973f7/P9fJ7neT/v5/08n2/YjXxDJ1Wlpm7qW6wVivMjznSiB7i12/NUaom+VpGW6i3laLbe5LdNf+L5kZZpOdEX1MR7VKJD+lTTWMt1lLVIv+qADuucruumWjrKJ3RcR1SjRNepvX9WMjkrib7Hp9TY97uJUxzrOGexNnEnnvZ4xMMr2SG3dAfOO7ozp9UKPAuWsa5QGdbr6uTunmC7GX7t3MoxvqpdqtNtdbBA6+poP0yew+oI7jmFPLAho32f3/VQT3eOA7/oFmCls7Yl201l4lFNRWUqpeauWGvQYjP1psNsvS6RoR0+53VGj4F0QSf0h+J9Gz1DPoOe18gX4z7+TRd1mn0JSHu1B62KGrhEuy/19HEv9/YBlPtGOxXlO1ysK1qPzzZVo3A5mdJ8SQnuD888X0HFGg1Ej3YwiaPqDKf6bXdx2POJNvu/1Q/sNvhUoHiUr+lRagrxNHIyp5cV7WOapy+1QGs1VQPo6yzN1Gq9oo10bDs1ReOZgMp9ibyobDR+34OcRtbeILYgUwr7dOq9pjZ+yM9jSXQ+KsW7VqNd4HHOxSeVmBDcb1DTedXqlFqB2wzfXLqT5ST38wg0mOxRVDHO8/y7P3YJaz6dWeK93uf4tKi00y71Dq/3du/kt8GnvJn/Ajqa7xkehtdrWCNokOeZ7gluQFfqmLEkehOFdjV0MQFuvygM17voXa0GeTzT0tTdPMRjYZDlUuZzKNVE/DjMz+lBNLOfBXM2J6O9hmxjmLfxHgnaZY31C6DFo0cYtW4p1uUaTr/aNtRWqgzm6Yoq6f2PnB3VGH2iiObqOT2gQo1StnprkIboCfXQU5yNV2f6MVKpulNT6Ec3ZShLPfWVXtd+erRLHyhXM/QesS9rK/duCnezs/4LUkHJ1TgQpmoRd3Yb/a1k4nZwU5drJWfH4JCn3fqW9+/p9Bv0PaKnmc7bTOVh7cPjoP5izverGL9C8iwjxzpu/hJN1wpOV2oVTOqZLmS/Rd/pc6LO6yxzWqTFrLuY4w2oXMZEL+RWFJPvM2x7qXouTLYoX1/Au1hzwK1H2Q3mD3iUwGgBNbT2GnJuVP2drQI9GgU3ouAhjYDHWm0CvQJtNhNzgGwr4VamV1mXq4uPUPVJvkCLiN5EXDYKrOOrFWGNMIUzNKzB+iFVLuVZRc27NZE+5ODbXQOp7RmFYTlNg/UknWimXsrENgCfOB0PLgQ7g03BoeBq8G9wPUhA+xvBpSBZZ4OqIEaN8R6se9VXXXnGEJeqFA0HOZFHDd1Mpv9R6o8lW8bSjaqTdDe7Qjx6kj2MTTBNVwfwskBLBy1bIbVWJdli9E9QHhwMfuLtYNBczVULixBxGVQ4XwVwHayheom3MNlzNIEaN+gd9hPRfCu3fRLf8TxUCzMxk5nLFZytRrFJ7CL0JpX4xeyS4FhfZW3QWLeCFJUGPfQ/8Zz6qQ=="
+            },
+            {
+              "rows": [
+                11080,
+                11720
+              ],
+              "byte_range": [
+                120898711,
+                128029526
+              ],
+              "sha256": "1bd00927fc4ae5ef25782c4d87f2345a3af04a62a410a0b4c6e78a75f30907e0",
+              "pixels_sha256": "91b3aceb12da848dc405830d8706a6fd32933c52a41f2b6087a71a9ef67a0d25",
+              "tiff_counts": "eNodUg1MkFUUFVdWpEuyHyeYP6H1nXM+QYWZkVoiJSKaYOCsgKUpGQXmgiUpUqQgijbtZy5xJUYWMo3NGjkD0jlljVnk1NxaDNqUFTMFp2Xr1L699+6799xz7z3vA3IwEvORgTwsxHgkYZE9eYjFcDyM2V5jEIlrwZEgBukYgTlYbFyxUavxDlZhH3agHmfxC/pwDd3oxRt4C2lGlSMFpcYvxGtYjhvBcPSa469gthl/Cy4GdwEIcTO4BReCy0GfzwlmjXTlu0FEYxCyMBV9wX047fgI/BkMRQy6gm+CC0b3Bz3BzSAL05yR7sxoTMY8d9sf9AbDcC/iXXeM2Yd5ZWMB7nCtAvPeDFKxzLF8lJn/AWRinLHLXTnB0z6JKhRhjePvG7UKhahwD+uxCVuwEksxHcnOetXMSa6Y6Qlpb6UZMsyfau8z9q63KitwDHX2FFmHZvyItdiPVmzFJet21Kx7fDtg/lrrdwp70YaDGMeTaDDuJXcxgMFstrJtaMQfAK+jAxGMovi3cTOZwBhmcRKncBRncC7zmWgrgbl8nLF8nU8wtDWWmUzjP86/ioBDjInmFZxHF+KcO4Abfq953MZilvBpMycyhfF8kOOcPcN2LlOZbfaJ5kv0uY67jK5jD7fzFM9xn++lXMJ3WcEmtnELq1nOFkZot/l7eJQ/sJG/8gg/4XNcyhru5wF7T3Azu/k5+zhKUxWnCEVppL5nlB5SsmZrou601c9kPa+39bKW6VnVKFYp/opVrw5tsH+nPtVx1apRUWGHLuqkjmmzruhNbVS1PtMHXh1q1Rdq1x6tNnqwOZM0WjP1qKv2coLa2M5YTXLNdh7yVElcw8e8J3C69SgjPPdo39KtZK53MceeNGNSWcYFttd6+lLWOrbO526u4Bl+x2tssAqz1MlFWqISV4tXpuYq1dOs9xTx7qfZHe1RqbL1irYp32eCO5ulyUbFiUp3l4nGP6U5Gq8CZVmjR3SdIzXcHd9uxGIjSsxQoyq9Z65KfayVKjf7WCuX6IwMY/I03/YGIwutzC69qApHK3wWOedr7bZ13PthK1qvveY7bnW/0lk12Dugy2pyhRM6o6s6rW91UF/6/oIxjTqvrdphpT/0uzS6x9VmbHcvrYoMz2laGB0O9vm72nRJ3frZe5cZB3Rb2KIh4U+KDmPCqLDLNaaE94SR4VDfO3V/eGsYEQ4K/3u5QWHb/++aaZUKfd9u/Q5Z0ybVqUwf2W5Rp+fe6C4aPGW1v53KsVXl+Cxr0OR+Kv1XrLSdYkXmeqoC63DYvP8C+myPeg=="
+            }
+          ],
+          "crop_xyxy": [
+            12816,
+            6860,
+            16880,
+            11720
+          ],
+          "crop_sha256": "d17e63ae6526dfbe78754c3c17b9e7d2a1fd6417423392db3bf28ab900d9675d",
+          "crop_dimensions": [
+            4064,
+            4860
+          ]
+        }
+      },
+      "7717": {
+        "id": "1975-09-04, D_7717",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7717.tif",
+        "advertised_resolution_cm": 60,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1975/03_img_original_qv/D26-D-7717_qv_rot.webp",
+          "cache": "refs/north17/thumbs/7717.webp",
+          "size": 641426,
+          "resolution": [
+            4351,
+            4347
+          ],
+          "sha256": "1967e92c693f7d3deed4875eac9bcba5004f1c432787ac32ab1c5d1cc130fdb3"
+        },
+        "original": {
+          "resolution": [
+            12712,
+            11890
+          ],
+          "total_bytes": 151244268,
+          "tiff_compression": 1,
+          "range_convention": "half-open, row-major, grayscale uint8",
+          "ranges": [
+            {
+              "rows": [
+                7720,
+                8520
+              ],
+              "byte_range": [
+                98136648,
+                108306248
+              ],
+              "sha256": "fb478ca441467be3cfbbe1ff77bea5357d547fab6103cea979686c330ac26512",
+              "pixels_sha256": "fb478ca441467be3cfbbe1ff77bea5357d547fab6103cea979686c330ac26512"
+            },
+            {
+              "rows": [
+                8520,
+                9320
+              ],
+              "byte_range": [
+                108306248,
+                118475848
+              ],
+              "sha256": "4ce31577973418dca3cd23448fcdba233d3656621e39e497ab1d3b90d2f91a10",
+              "pixels_sha256": "4ce31577973418dca3cd23448fcdba233d3656621e39e497ab1d3b90d2f91a10"
+            },
+            {
+              "rows": [
+                9320,
+                9620
+              ],
+              "byte_range": [
+                118475848,
+                122289448
+              ],
+              "sha256": "02628ccaed92c87ab9db844153ad14ede10a55e451847ff855cddef0d67787b7",
+              "pixels_sha256": "02628ccaed92c87ab9db844153ad14ede10a55e451847ff855cddef0d67787b7"
+            },
+            {
+              "rows": [
+                9620,
+                10420
+              ],
+              "byte_range": [
+                122289448,
+                132459048
+              ],
+              "sha256": "a3732fcdc91e958068d298575f4edd16cc7bddd245a55ce42e2270badf6a56a4",
+              "pixels_sha256": "a3732fcdc91e958068d298575f4edd16cc7bddd245a55ce42e2270badf6a56a4"
+            },
+            {
+              "rows": [
+                10420,
+                11120
+              ],
+              "byte_range": [
+                132459048,
+                141357448
+              ],
+              "sha256": "8a8eccdb5f33109f8ce7eb75f291ee6d9d73d50139aee798ce93d983f6231e8c",
+              "pixels_sha256": "8a8eccdb5f33109f8ce7eb75f291ee6d9d73d50139aee798ce93d983f6231e8c"
+            },
+            {
+              "rows": [
+                11120,
+                11790
+              ],
+              "byte_range": [
+                141357448,
+                149874488
+              ],
+              "sha256": "f3d88584e2324c88bac75112b4d23f469ae39766e4801f84e606e272a8434b41",
+              "pixels_sha256": "f3d88584e2324c88bac75112b4d23f469ae39766e4801f84e606e272a8434b41"
+            }
+          ],
+          "crop_xyxy": [
+            1376,
+            7720,
+            6800,
+            11788
+          ],
+          "crop_sha256": "e700fdf14d77414ea45297be8e1c7189e90b802a8f691d9e7ee08f0ecc835f13",
+          "crop_dimensions": [
+            5424,
+            4068
+          ]
+        }
+      },
+      "7725": {
+        "id": "1975-09-04, D_7725",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7725.tif",
+        "advertised_resolution_cm": 58,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1975/03_img_original_qv/D26-D-7725_qv_rot.webp",
+          "cache": "refs/field13/check/plates/7725.webp",
+          "size": 995404,
+          "resolution": [
+            3733,
+            3874
+          ],
+          "sha256": "0cf2f0134a77e1b4e2b37a44def1226a4b78f3f731315e91f44d1a98f3afb7b5"
+        },
+        "original": {
+          "cache": "refs/field13/originals/7725.tif",
+          "size": 151244268,
+          "resolution": [
+            12712,
+            11890
+          ],
+          "sha256": "04e1781187b5c2e425b7d262f3adff656cc6e1c7206c02107c623fe5a4e10259"
+        }
+      },
+      "7726": {
+        "id": "1975-09-04, D_7726",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7726.tif",
+        "advertised_resolution_cm": 59,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1975/03_img_original_qv/D26-D-7726_qv_rot.webp",
+          "cache": "refs/field13/check/plates/7726.webp",
+          "size": 653810,
+          "resolution": [
+            3779,
+            3915
+          ],
+          "sha256": "877a75ae7a1f62ff0a9707d95cec270d580201f46915e22166b032fb43199e0a"
+        },
+        "original": {
+          "cache": "refs/field13/originals/7726.tif",
+          "size": 151244268,
+          "resolution": [
+            12712,
+            11890
+          ],
+          "sha256": "f0cd0cff7ff8d7eaa76d7930c70d75b32bf1e75f20178a2bb7e3d937d4f32ed6"
+        }
+      },
+      "2270": {
+        "id": "1985-08-13, J_2270",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1985/01_img_original/J12-J-2270.tif",
+        "advertised_resolution_cm": 72,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1985/03_img_original_qv/J12-J-2270_qv_rot.webp",
+          "cache": "refs/north17/thumbs/2270.webp",
+          "size": 779580,
+          "resolution": [
+            3247,
+            3070
+          ],
+          "sha256": "86ed128bf6b5960a3efd9d9edbfd5883b378b764f8c9793e816853701045e3dc"
+        }
+      },
+      "2269": {
+        "id": "1985-08-13, J_2269",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1985/01_img_original/J12-J-2269.tif",
+        "advertised_resolution_cm": 72,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1985/03_img_original_qv/J12-J-2269_qv_rot.webp",
+          "cache": "refs/north17/thumbs/2269.webp",
+          "size": 676352,
+          "resolution": [
+            3226,
+            3047
+          ],
+          "sha256": "58290a8ac023c18d9529cdb648f82e4f57a1ea7dbb29e721def10c18264c492c"
+        }
+      },
+      "4855": {
+        "id": "1960-07-06, DMA_4855",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1960/01_img_original/DMA31-04855.tif",
+        "advertised_resolution_cm": 62,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1960/03_img_original_qv/DMA31-04855_qv_rot.webp",
+          "cache": "refs/north17/thumbs/4855.webp",
+          "size": 578502,
+          "resolution": [
+            3251,
+            3071
+          ],
+          "sha256": "4eefd7c6d6e799de34c4624e7d5563f6a38b4d52b6b8119b57a3dc737912b9f7"
+        }
+      },
+      "4856": {
+        "id": "1960-07-06, DMA_4856",
+        "source": "https://atlas.natt.is/loftmyndasafn/download/1960/01_img_original/DMA31-04856.tif",
+        "advertised_resolution_cm": 63,
+        "quicklook": {
+          "url": "https://atlas.natt.is/loftmyndasafn/download/1960/03_img_original_qv/DMA31-04856_qv_rot.webp",
+          "cache": "refs/north17/thumbs/4856.webp",
+          "size": 571958,
+          "resolution": [
+            3236,
+            3055
+          ],
+          "sha256": "2e0fbdae2a07a07dbe372499f7d283fe50e536319de544387fb865b32ea37724"
+        }
+      }
+    }
+  },
+  "satellite": {
+    "credit": "Polar Geospatial Center, University of Minnesota. ArcticDEM 2 m strips s2s041",
+    "overview": "https://www.pgc.umn.edu/data/arcticdem/",
+    "terms": "https://www.pgc.umn.edu/guides/stereo-derived-elevation-models/pgc-dem-products-arcticdem-rema-and-earthdem/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "search": "https://stac.pgc.umn.edu/api/v1/search?collections=arcticdem-strips-s2s041-2m&bbox=-23.333%2C64.924%2C-23.294%2C64.947&limit=100",
+    "old_tile": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/mosaics/v4.1/2m/15_51/15_51_1_1_2m_v4.1_meta.txt",
+    "old_tile_source_sha256": "5dae1819b0d58bd71219c80545da7be7a739c1a756ad6925e2037ab8cb62505a",
+    "strips": {
+      "29": {
+        "id": "SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2",
+        "date": "2019-07-22T13:33:26Z",
+        "convergence_deg": 55.541934,
+        "pair": "WV02_20190722_10300100962E6E00_10300100979BAF00",
+        "window": [
+          5712,
+          7625,
+          1479,
+          1644
+        ],
+        "width": 13846,
+        "height": 16842,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2_dem.tif",
+            "array_sha256": "3c1037a86a41e55581bb9119a8787ee0bbb500be6b626edb6c08c6092079d2bf"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2_bitmask.tif",
+            "array_sha256": "04cf4df415034f635452685e03b790d3da98d35b435c5e981e0b32280fdcbd27"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2_matchtag.tif",
+            "array_sha256": "5d21e794a290c8517df101fee7f0d3c5a7c360c5e48c156ab616f36937ffb423"
+          }
+        }
+      },
+      "12": {
+        "id": "SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1",
+        "date": "2022-09-15T16:28:05Z",
+        "convergence_deg": 32.394289,
+        "pair": "WV01_20220915_10200100CB46C500_10200100CDBC7800",
+        "window": [
+          10430,
+          6403,
+          1479,
+          1644
+        ],
+        "width": 17885,
+        "height": 23225,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1_dem.tif",
+            "array_sha256": "f0ca37d2ce84f79bf60c8d7bab864c7fb757faaf07d5bc7ca517dc42fe7dae6d"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1_bitmask.tif",
+            "array_sha256": "6b4fdadc8adf509c45fcf602a51bdaf86085ee07437b466a98a5f916fd4d8f5c"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1_matchtag.tif",
+            "array_sha256": "fb097cfed26e9e5842c97122892f4288001f82d1592ef2adc8acf79a1df57fee"
+          }
+        }
+      },
+      "11": {
+        "id": "SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1",
+        "date": "2022-10-17T13:52:53Z",
+        "convergence_deg": 36.272862,
+        "pair": "WV02_20221017_10300100DA99BC00_10300100DC09FC00",
+        "window": [
+          2745,
+          9104,
+          1479,
+          1644
+        ],
+        "width": 16469,
+        "height": 21378,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1_dem.tif",
+            "array_sha256": "9d02d8809f543ae2a6335794167e11a165d066cddaa881531786c2406a285f7f"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1_bitmask.tif",
+            "array_sha256": "9df3599899b0162c14741ab25f4f8e73e5acd57d80b7018b1928526800f7bc41"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1_matchtag.tif",
+            "array_sha256": "1555871791a2267ffeb5012c8d05dd0f031f2bdf78b47fe62fde687d0c01fbb3"
+          }
+        }
+      },
+      "7": {
+        "id": "SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1",
+        "date": "2023-07-12T13:14:06Z",
+        "convergence_deg": 43.23399,
+        "pair": "WV02_20230712_10300100E954B200_10300100E95C1500",
+        "window": [
+          1385,
+          7355,
+          1479,
+          1644
+        ],
+        "width": 14783,
+        "height": 21466,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1_dem.tif",
+            "array_sha256": "6f9b03b9c66d95bb38af654bf6cbeb2baec8db3ade1faafefb8c513e46ff8c1d"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1_bitmask.tif",
+            "array_sha256": "bb97c28171e012a8683219ba1dfc4c8d9b927b66f383052e3416e8308b70f10f"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1_matchtag.tif",
+            "array_sha256": "9695e3834e1e97057153cb98693a7d962bf3726264cc719e043477c0bcd43550"
+          }
+        }
+      },
+      "6": {
+        "id": "SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1",
+        "date": "2023-07-18T16:12:35Z",
+        "convergence_deg": 43.020243,
+        "pair": "WV01_20230718_10200100DC594800_10200100DCCA4000",
+        "window": [
+          2494,
+          8664,
+          1479,
+          1644
+        ],
+        "width": 14421,
+        "height": 18587,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1_dem.tif",
+            "array_sha256": "39cff1d1f3247e97dc147e74654a37ce12af236ad0436b2c4b616492a71f0733"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1_bitmask.tif",
+            "array_sha256": "8f5c2ad7f6adfa8fc615a489f7f5883daafc532ec74ece3efab36d940fb7c608"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1_matchtag.tif",
+            "array_sha256": "523564832b2984083dd5e043d61eb1e9217457086badf0f709dcb04f43c2260b"
+          }
+        }
+      },
+      "5": {
+        "id": "SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1",
+        "date": "2023-08-13T16:00:41Z",
+        "convergence_deg": 40.90878,
+        "pair": "WV01_20230813_10200100DD306F00_10200100DEE17500",
+        "window": [
+          10068,
+          5490,
+          1479,
+          1644
+        ],
+        "width": 16027,
+        "height": 22663,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1_dem.tif",
+            "array_sha256": "e56ff063d091d10a8e87bd29d1c0d7574d5ac437c7376113f77d0ee15bedbc44"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1_bitmask.tif",
+            "array_sha256": "e6df0a9cc6c006c10dedd2c9343c233502e2b0480c81552540aa66c9a7d622b4"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1_matchtag.tif",
+            "array_sha256": "47edc238b1d085d50eef3a5fda1e8fe83c306ac8a10ff48c2bd2d15f7c413a2d"
+          }
+        }
+      },
+      "3": {
+        "id": "SETSM_s2s041_WV02_20240910_10300101046BE800_1030010104B0FF00_2m_seg1",
+        "date": "2024-09-10T17:37:06Z",
+        "convergence_deg": 36.719466,
+        "pair": "WV02_20240910_10300101046BE800_1030010104B0FF00",
+        "window": [
+          7624,
+          7105,
+          1479,
+          1644
+        ],
+        "width": 16490,
+        "height": 21158,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240910_10300101046BE800_1030010104B0FF00_2m_seg1_dem.tif",
+            "array_sha256": "53c4d522958f4686420951ec4eae0037ae48046b25ad8ea3f051c1e8b43f3b50"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240910_10300101046BE800_1030010104B0FF00_2m_seg1_bitmask.tif",
+            "array_sha256": "cbb0aeeddf8a34ac67229f956e7c6dccc164aa3a490a246bd6ac732eddc8f324"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240910_10300101046BE800_1030010104B0FF00_2m_seg1_matchtag.tif",
+            "array_sha256": "ddb07b3da6a16bf113b91ef137da4e6e0ce5f7ed949ff2ecc87c42d3026c2b4f"
+          }
+        }
+      },
+      "2": {
+        "id": "SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1",
+        "date": "2024-09-11T17:54:18Z",
+        "convergence_deg": 38.752344,
+        "pair": "WV03_20240911_104001009C1A6D00_104001009E50DF00",
+        "window": [
+          6936,
+          6106,
+          1479,
+          1644
+        ],
+        "width": 13880,
+        "height": 20428,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1_dem.tif",
+            "array_sha256": "471547cc7cfd2f7ca42c9bbd5177635c92f126495a715d500edab5fdcc9be1f3"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1_bitmask.tif",
+            "array_sha256": "ed195876963eece746f30603817455a03299e162e262f5b18e13f5c6bbb4291b"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1_matchtag.tif",
+            "array_sha256": "b57ff3bfc2e81813abaaa430f053e8c5d5375cf216cf067426f8eddb6d7ab48b"
+          }
+        }
+      },
+      "1": {
+        "id": "SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2",
+        "date": "2024-09-12T18:04:31Z",
+        "convergence_deg": 38.899493,
+        "pair": "WV02_20240912_1030010104628000_103001010472B300",
+        "window": [
+          6790,
+          6636,
+          1479,
+          1644
+        ],
+        "width": 15100,
+        "height": 21251,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2_dem.tif",
+            "array_sha256": "8833cae0c197022f6aebfd87d34aac5e8e328374bcea75dc7a250048b2214cfd"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2_bitmask.tif",
+            "array_sha256": "8d910649254de264efb145c0630360ae6fa0a79e5d3d95e9b7d3312bc2ed7752"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2_matchtag.tif",
+            "array_sha256": "c9d51be51018d8787db02295ef2fe4a1ad90aa3ff64733f8b7df699f19c5222a"
+          }
+        }
+      },
+      "0": {
+        "id": "SETSM_s2s041_WV01_20240913_102001010217E500_1020010102CC8B00_2m_seg1",
+        "date": "2024-09-13T20:43:26Z",
+        "convergence_deg": 36.320476,
+        "pair": "WV01_20240913_102001010217E500_1020010102CC8B00",
+        "window": [
+          2697,
+          9581,
+          1479,
+          1644
+        ],
+        "width": 18449,
+        "height": 23475,
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20240913_102001010217E500_1020010102CC8B00_2m_seg1_dem.tif",
+            "array_sha256": "baee8a8b31a6b64395723b7503b144fea5ee5950753d2855826061a210b9eb11"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20240913_102001010217E500_1020010102CC8B00_2m_seg1_bitmask.tif",
+            "array_sha256": "69e276a6e869ca14598eab4927b99945e1f38f99a95f0c19884c2ab1bd88d932"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20240913_102001010217E500_1020010102CC8B00_2m_seg1_matchtag.tif",
+            "array_sha256": "c914cfa8ff9d899a7a6f94156908c704a9df7cecc59abfcf02bf962a1acf5433"
+          }
+        }
+      }
+    }
+  },
+  "ground_photo": {
+    "id": "video/65",
+    "file": {
+      "size": 34698765,
+      "resolution": [
+        7561,
+        5037
+      ],
+      "sha256": "50b5651110daa4444feda2345e5275f5ce3418783ae537ed4e5962bf5cbcd3f0"
+    },
+    "author": "salomon10",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirkjufell_-_35315960722.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kirkjufell_-_35315960722.jpg",
+    "sha1_match": "6bbf43f5fb7c38b0cf632fcabdc7b48350961d79",
+    "capture": "2017:06:14 23:20:40",
+    "model": "ILCE-7RM2",
+    "lens": "FE 24-70mm F2.8 GM",
+    "focal_mm": 65.0,
+    "P": [
+      [
+        2836.7265769081564,
+        -15244.315396994176,
+        284.0875200828574,
+        38120588.009474166
+      ],
+      [
+        2615.3285366557884,
+        -417.79472033792604,
+        -15019.234931769122,
+        9798324.77792046
+      ],
+      [
+        0.9980373804547731,
+        -0.0621290900962548,
+        0.00783347807718955,
+        3495.353298753836
+      ]
+    ],
+    "source_pose": [
+      [
+        1440.6864244580506,
+        -7742.120238653305,
+        144.2793383306669,
+        19360277.470755298
+      ],
+      [
+        1328.173594751937,
+        -212.17369359229994,
+        -7627.397847025097,
+        4976000.552297109
+      ],
+      [
+        0.9980373804547731,
+        -0.0621290900962548,
+        0.00783347807718955,
+        3495.353298753836
+      ]
+    ],
+    "scale": [
+      1.9690104166666667,
+      1.9691164972634871
+    ],
+    "faces_new_crop": [
+      925,
+      687,
+      7561,
+      2580
+    ],
+    "matched_sift_count": 6797,
+    "sift_inliers": 6771,
+    "sift_error_thumbnail": {
+      "count": 6797,
+      "p25_50_75_90": [
+        0.07207,
+        0.12142,
+        0.20008,
+        0.31459
+      ]
+    }
+  }
+}

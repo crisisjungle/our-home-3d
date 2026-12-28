@@ -1,0 +1,41 @@
+[
+  {
+    "id": "c3_4_38-raw",
+    "title": "Santa Maria del Fiore (Florence) - Frescos inside the dome by Giorgio Vasari.jpg",
+    "author": "Yair Haklai",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_%28Florence%29_-_Frescos_inside_the_dome_by_Giorgio_Vasari.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Santa_Maria_del_Fiore_%28Florence%29_-_Frescos_inside_the_dome_by_Giorgio_Vasari.jpg",
+    "sha256": "af5634ded010df3f3db21f92fa379ff0f6f1e330e24b96e233f82c9cdb2cf5fa",
+    "frame": [
+      4032,
+      2268
+    ]
+  },
+  {
+    "id": "c3_4_10-raw",
+    "title": "Duomo di firenze, affresco vasari-zuccari, 0.JPG",
+    "author": "Sailko",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_firenze%2C_affresco_vasari-zuccari%2C_0.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Duomo_di_firenze%2C_affresco_vasari-zuccari%2C_0.JPG",
+    "sha256": "797531d1fe3e00bb76129f40778a53782c0be09865fd6655c8ac291f19782aa3",
+    "frame": [
+      3648,
+      2736
+    ]
+  },
+  {
+    "id": "c3_4_39-raw",
+    "title": "Santa Maria del Fiore cupola fresco central.jpg",
+    "author": "Arnold Paul",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_cupola_fresco_central.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Santa_Maria_del_Fiore_cupola_fresco_central.jpg",
+    "sha256": "158bdfc15c1e7ba98edca7309827071a00358756fa022abf1bc884c88ca3f5ea",
+    "frame": [
+      3264,
+      2448
+    ]
+  }
+]

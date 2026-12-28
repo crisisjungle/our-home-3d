@@ -1,0 +1,624 @@
+{
+  "orbit": [
+    {
+      "mode": "motion",
+      "w": 960,
+      "h": 540,
+      "fps": 30,
+      "frame": 450,
+      "info": {
+        "meadow": {
+          "start": [
+            138,
+            139,
+            43,
+            225,
+            916,
+            124,
+            56
+          ],
+          "end": [
+            142,
+            503,
+            57,
+            198,
+            879,
+            155,
+            56
+          ],
+          "sky": 2,
+          "at": 0,
+          "count": 90
+        },
+        "marks": {
+          "start": [
+            32,
+            480,
+            55,
+            37,
+            529,
+            31,
+            55
+          ],
+          "end": [
+            24,
+            525,
+            53,
+            45,
+            537,
+            34,
+            55
+          ],
+          "sky": 2,
+          "at": 3,
+          "count": 90
+        },
+        "bank": {
+          "start": [
+            13,
+            498,
+            40,
+            37,
+            561,
+            37,
+            61
+          ],
+          "end": [
+            27,
+            518,
+            42,
+            30,
+            535,
+            35,
+            61
+          ],
+          "sky": 2,
+          "at": 6,
+          "count": 90
+        },
+        "turn": {
+          "start": [
+            52,
+            542,
+            55,
+            21,
+            496,
+            37,
+            55
+          ],
+          "end": [
+            30,
+            486,
+            48,
+            43,
+            543,
+            39,
+            55
+          ],
+          "sky": 2,
+          "at": 9,
+          "count": 90
+        },
+        "slope": {
+          "start": [
+            226,
+            681,
+            151,
+            223,
+            1383,
+            345,
+            54
+          ],
+          "end": [
+            269,
+            855,
+            257,
+            224,
+            1286,
+            372,
+            54
+          ],
+          "sky": 2,
+          "at": 12,
+          "count": 90
+        }
+      },
+      "errors": []
+    },
+    {
+      "mode": "motion",
+      "w": 960,
+      "h": 540,
+      "fps": 30,
+      "frame": 450,
+      "info": {
+        "meadow": {
+          "start": [
+            138,
+            139,
+            43,
+            225,
+            916,
+            124,
+            56
+          ],
+          "end": [
+            142,
+            503,
+            57,
+            198,
+            879,
+            155,
+            56
+          ],
+          "sky": 2,
+          "at": 0,
+          "count": 90
+        },
+        "marks": {
+          "start": [
+            32,
+            480,
+            55,
+            37,
+            529,
+            31,
+            55
+          ],
+          "end": [
+            24,
+            525,
+            53,
+            45,
+            537,
+            34,
+            55
+          ],
+          "sky": 2,
+          "at": 3,
+          "count": 90
+        },
+        "bank": {
+          "start": [
+            13,
+            498,
+            40,
+            37,
+            561,
+            37,
+            61
+          ],
+          "end": [
+            27,
+            518,
+            42,
+            30,
+            535,
+            35,
+            61
+          ],
+          "sky": 2,
+          "at": 6,
+          "count": 90
+        },
+        "turn": {
+          "start": [
+            52,
+            542,
+            55,
+            21,
+            496,
+            37,
+            55
+          ],
+          "end": [
+            30,
+            486,
+            48,
+            43,
+            543,
+            39,
+            55
+          ],
+          "sky": 2,
+          "at": 9,
+          "count": 90
+        },
+        "slope": {
+          "start": [
+            226,
+            681,
+            151,
+            223,
+            1383,
+            345,
+            54
+          ],
+          "end": [
+            269,
+            855,
+            257,
+            224,
+            1286,
+            372,
+            54
+          ],
+          "sky": 2,
+          "at": 12,
+          "count": 90
+        }
+      },
+      "errors": []
+    }
+  ],
+  "earth0": {
+    "track": "flight",
+    "sound": false,
+    "width": 960,
+    "height": 540,
+    "encoder": "libx264",
+    "fps": 30,
+    "received": 1026,
+    "unique": 690,
+    "frames": 857,
+    "seconds": 28.566666666666666,
+    "worstGap": 0.18332600593566895,
+    "stamps": [
+      [
+        0,
+        "飞屋菜单"
+      ],
+      [
+        2.53,
+        "阳台起飞"
+      ],
+      [
+        7.2,
+        "客厅飘窗"
+      ],
+      [
+        9.03,
+        "灯下看山"
+      ],
+      [
+        11.1,
+        "阳台"
+      ],
+      [
+        12.8,
+        "转到屋外"
+      ]
+    ],
+    "errors": [],
+    "readback": [
+      [
+        1.67,
+        {
+          "body": "iceland",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        3.43,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        5.23,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        7.03,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        8.9,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "bay",
+          "sky": "白昼"
+        }
+      ],
+      [
+        10.73,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "lamp",
+          "sky": "白昼"
+        }
+      ],
+      [
+        12.57,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        14.33,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        16.17,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        17.93,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        19.77,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        21.6,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        23.33,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        25.13,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        27,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        28.57,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ]
+    ]
+  },
+  "earth8": {
+    "track": "flight",
+    "sound": false,
+    "width": 960,
+    "height": 540,
+    "encoder": "libx264",
+    "fps": 30,
+    "received": 1060,
+    "unique": 693,
+    "frames": 852,
+    "seconds": 28.4,
+    "worstGap": 0.13332796096801758,
+    "stamps": [
+      [
+        0,
+        "飞屋菜单"
+      ],
+      [
+        2.67,
+        "阳台起飞"
+      ],
+      [
+        6.93,
+        "客厅飘窗"
+      ],
+      [
+        8.87,
+        "灯下看山"
+      ],
+      [
+        10.83,
+        "阳台"
+      ],
+      [
+        12.57,
+        "转到屋外"
+      ]
+    ],
+    "errors": [],
+    "readback": [
+      [
+        1.63,
+        {
+          "body": "iceland",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        3.4,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        5.3,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        7.17,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "bay",
+          "sky": "白昼"
+        }
+      ],
+      [
+        8.97,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "lamp",
+          "sky": "白昼"
+        }
+      ],
+      [
+        10.7,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "lamp",
+          "sky": "白昼"
+        }
+      ],
+      [
+        12.5,
+        {
+          "tour": "接管",
+          "body": "iceland airborne cabin scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        14.33,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        16.17,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        17.97,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        19.8,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        21.6,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        23.43,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        25.23,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        27.03,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ],
+      [
+        28.4,
+        {
+          "tour": "接管",
+          "body": "iceland airborne scenic",
+          "seat": "balcony",
+          "sky": "白昼"
+        }
+      ]
+    ]
+  }
+}

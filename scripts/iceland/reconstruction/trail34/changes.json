@@ -1,0 +1,64 @@
+{
+ "previous": "3257985671dcbce66392cff92e3cedfa299092aeb3bd271642172b892ff9ad21",
+ "current": "62ab750ca48b68e6f8820faf6180aa6c81e3c8b0857bc2583f07e98e3c24a876",
+ "raw": {
+  "changed": 12315,
+  "alpha_changes": 0,
+  "bounds_en": [
+   79.6562,
+   101.5312,
+   -4.0938,
+   12.9688
+  ],
+  "inside": {
+   "pixels": 33792,
+   "mean_abs_max": 1.565903,
+   "peak": 120,
+   "above_12": 1183
+  },
+  "outside": {
+   "pixels": 16743424,
+   "mean_abs_max": 0.000127,
+   "peak": 8,
+   "above_12": 0
+  },
+  "north": [
+   72.829,
+   132.485
+  ],
+  "south": [
+   71.626,
+   128.518
+  ]
+ },
+ "decoded": {
+  "changed": 3116484,
+  "alpha_changes": 0,
+  "bounds_en": [
+   -111.9688,
+   143.9688,
+   -143.9688,
+   12.5312
+  ],
+  "inside": {
+   "pixels": 33792,
+   "mean_abs_max": 2.948242,
+   "peak": 120,
+   "above_12": 1143
+  },
+  "outside": {
+   "pixels": 16743424,
+   "mean_abs_max": 0.368485,
+   "peak": 15,
+   "above_12": 12
+  },
+  "north": [
+   72.987,
+   132.51
+  ],
+  "south": [
+   71.466,
+   128.89
+  ]
+ }
+}

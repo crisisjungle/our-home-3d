@@ -1,0 +1,123 @@
+[
+  {
+    "key": "d3_0",
+    "id": "agnese",
+    "source": "d3_0-raw",
+    "inside": false,
+    "walkable": true,
+    "title": "圣依搦斯堂前的鸽子与铁花",
+    "read": "先看石阶上的八根高柱，柱头各有一只衔枝的鸽子。中间两扇铁门为参观打开，能沿石阶走到门楣的天使头像下。原片经过透视校正，两侧门框和灯柱仍有偏差。",
+    "credit": {
+      "title": "Façade of Sant'Agnese in Agone, Piazza Navona, Rome.jpg",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_Sant%27Agnese_in_Agone%2C_Piazza_Navona%2C_Rome.jpg",
+      "license": "CC0"
+    },
+    "sha256": "af5f608eff2a5fedb664c3aa1078d5e6059eaaefe43bdcb472f977ec4d4dfe1c",
+    "original": [
+      8369,
+      7774
+    ],
+    "capture": {
+      "camera": "[NIKON Z 7_2]",
+      "date": "2024:02:12 11:24:44",
+      "focalMm": 14.008,
+      "equivalent35mm": 14
+    },
+    "crop": [
+      3040,
+      5540,
+      6760,
+      7040
+    ],
+    "size": [
+      1240,
+      500
+    ],
+    "camera": [
+      -37.559981829,
+      1.688431836,
+      6.400989755,
+      63.354668353,
+      1.650159354,
+      2.249855705,
+      22.536777275,
+      0.0,
+      0.000151717,
+      0.99998469,
+      -0.005531367
+    ],
+    "fov": 22.536777275,
+    "hShift": -0.3031385124,
+    "shift": -0.5310863004,
+    "fullFov": 91.839155637,
+    "marks": 17,
+    "rmsOriginalPx": 94.181,
+    "rmsCropPx": 94.181,
+    "rmsPx": 31.3937,
+    "holdout": 15,
+    "holdoutRmsOriginalPx": 107.9487,
+    "holdoutRmsCropPx": 107.9487,
+    "holdoutRmsPx": 35.9829
+  },
+  {
+    "key": "d3_6",
+    "id": "agnese",
+    "source": "d3_6-raw",
+    "inside": false,
+    "walkable": true,
+    "title": "从摩尔人喷泉望向双钟塔",
+    "read": "近处摩尔人背向镜头，右侧路灯把视线引向教堂的钟塔。远处的方尖碑属于四河喷泉。灯柱、喷泉的高度据照片估算，山花、塔尖和街道远端仍有错位，游客与临时设施会不同。",
+    "credit": {
+      "title": "Rome Sant'Agnese in Agone 2020 P01 facade.jpg",
+      "author": "Fallaner",
+      "page": "https://commons.wikimedia.org/wiki/File:Rome_Sant%27Agnese_in_Agone_2020_P01_facade.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "sha256": "a9de7dfdf3c5db506a46803751616a6e282fcea979ace997f14ce29275f2f904",
+    "original": [
+      5184,
+      3456
+    ],
+    "capture": {
+      "camera": "Canon EOS 600D",
+      "date": "2020:09:22 18:19:22",
+      "focalMm": 24.0
+    },
+    "crop": [
+      0,
+      0,
+      5184,
+      3456
+    ],
+    "size": [
+      1230,
+      820
+    ],
+    "camera": [
+      -50.938644624,
+      1.714988346,
+      -100.618744358,
+      3.697096232,
+      1.038062447,
+      -15.674776989,
+      36.823148424,
+      0.0,
+      0.020666909,
+      0.999772232,
+      -0.00532563
+    ],
+    "fov": 36.823148424,
+    "hShift": 0.2746851094,
+    "shift": -0.5732197599,
+    "fullFov": 36.823148424,
+    "marks": 23,
+    "rmsOriginalPx": 40.6923,
+    "rmsCropPx": 40.6923,
+    "rmsPx": 9.655,
+    "holdout": 12,
+    "holdoutRmsOriginalPx": 52.9086,
+    "holdoutRmsCropPx": 52.9086,
+    "holdoutRmsPx": 12.5536
+  }
+]

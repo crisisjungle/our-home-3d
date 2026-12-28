@@ -1,0 +1,80 @@
+{
+  "hV2": {
+    "file": "vri/src/v2-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_203.jpg/1920px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_203.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20220924112912",
+    "size": [
+      1920,
+      1280
+    ],
+    "author": "Diego Delso (1974–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_203.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "63dcc8b27c92105a2cb53196bec9c06e7809aa450eb2f72c93e8f448005993a0",
+    "date": "2022-07-02"
+  },
+  "hA24": {
+    "file": "hill/refs/a24-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Pra%C5%BEsk%C3%BD_hrad_-_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c%2C_Ludv%C3%ADkovo_k%C5%99%C3%ADdlo.jpg/1920px-Pra%C5%BEsk%C3%BD_hrad_-_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c%2C_Ludv%C3%ADkovo_k%C5%99%C3%ADdlo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20261020170317",
+    "size": [
+      1920,
+      1280
+    ],
+    "author": "Skot",
+    "source": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad_-_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c,_Ludv%C3%ADkovo_k%C5%99%C3%ADdlo.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "6624ca6a2909510a38fb926feed2584cbce442dfb71862ea29566a9f1445c77f",
+    "date": "2026-05-08"
+  },
+  "hA27": {
+    "file": "hill/refs/a27-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Pra%C5%BEsk%C3%BD_hrad%2C_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c_02.jpg/1920px-Pra%C5%BEsk%C3%BD_hrad%2C_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20090110094731",
+    "size": [
+      1920,
+      1277
+    ],
+    "author": "Francesco Gasparetti",
+    "source": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c_02.jpg",
+    "license": "CC BY 2.0",
+    "sha256": "6cbc6ebd075f8234926042e2f384ba4cfcf93efada10a08e757435341b773ad3",
+    "date": "2007-08-08"
+  },
+  "hB89": {
+    "file": "hill/refs/b89-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Prague_Castle_Garden.jpg/1920px-Prague_Castle_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250610163206",
+    "size": [
+      1920,
+      1280
+    ],
+    "author": "Perituss",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_Castle_Garden.jpg",
+    "license": "CC0",
+    "sha256": "85e43b2ad559ed699ddfbf2891fd12d27b6bf40c2e18a5a2a1ced79b9e3f70f2",
+    "date": "2010-07-20"
+  },
+  "hG64": {
+    "file": "hill/refs/g64-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Pra%C5%BEsk%C3%BD_hrad%2C_Nov%C3%BD_a_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c_01.jpg/1920px-Pra%C5%BEsk%C3%BD_hrad%2C_Nov%C3%BD_a_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20090110093017",
+    "size": [
+      1920,
+      1277
+    ],
+    "author": "Francesco Gasparetti",
+    "source": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_Nov%C3%BD_a_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c_01.jpg",
+    "license": "CC BY 2.0",
+    "date": "2007-08-08",
+    "sha256": "ce6b1d93b58f1c3431dce3b55515c30610ee3d1e6e3225e4ccfb5d49f7bba501"
+  },
+  "hG65": {
+    "file": "hill/refs/g65-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Pra%C5%BEsk%C3%BD_hrad%2C_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c%2C_Ludv%C3%ADkovo_k%C5%99%C3%ADdlo_01.jpg/960px-Pra%C5%BEsk%C3%BD_hrad%2C_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c%2C_Ludv%C3%ADkovo_k%C5%99%C3%ADdlo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "Sarah and Jason",
+    "source": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c,_Ludv%C3%ADkovo_k%C5%99%C3%ADdlo_01.jpg",
+    "license": "CC BY-SA 2.0",
+    "date": "2007-09-05",
+    "sha256": "63513ac844de7d8ba4b74ee123a1496cf87a6c5ee989ee4905248ab80f5955f4"
+  }
+}

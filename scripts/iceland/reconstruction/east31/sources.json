@@ -1,0 +1,504 @@
+{
+  "crs": "+proj=aeqd +lat_0=64.926214 +lon_0=-23.312376 +datum=WGS84 +units=m +type=crs",
+  "origin_lat_lon": [
+    64.926214,
+    -23.312376
+  ],
+  "aerial": {
+    "credit": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+    "overview": "https://www.natt.is/en/resources/open-data/aerial-photos",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "terms": "https://www.natt.is/en/resources/open-data",
+    "plates": {
+      "3638": {
+        "id": "1959-08-07, DMA23-03638",
+        "url": "https://atlas.natt.is/loftmyndasafn/download/1959/01_img_original/DMA23-03638.tif",
+        "file": "refs/air10/original3638.tif",
+        "sha256": "f2fe9ddbc544660ebb26f90a8b9923cb687647d449966f9f6d54a9b6b59e986a",
+        "bytes": 69942612,
+        "loadedSize": [
+          12792,
+          12061
+        ]
+      },
+      "3639": {
+        "id": "1959-08-07, DMA23-03639",
+        "url": "https://atlas.natt.is/loftmyndasafn/download/1959/01_img_original/DMA23-03639.tif",
+        "file": "refs/air10/original3639.tif",
+        "sha256": "91033614058fb879c04a6ddec3195f28c1a79813ae9ee29d9558ac8721753b5b",
+        "bytes": 72000746,
+        "loadedSize": [
+          12792,
+          12061
+        ]
+      },
+      "7654": {
+        "id": "1991-07-22, L_7654",
+        "url": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7654.tif",
+        "nativeSize": [
+          16908,
+          15882
+        ],
+        "file": "refs/north17/film/7654-chip.tif",
+        "gray_sha256": "75fab619f839dc92b2ada13fa63ac29fe1342e4ee5eaa30006fb99a6342017e4",
+        "loadedSize": [
+          4552,
+          4880
+        ]
+      },
+      "7655": {
+        "id": "1991-07-22, L_7655",
+        "url": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7655.tif",
+        "nativeSize": [
+          16908,
+          15882
+        ],
+        "file": "refs/north17/film/7655-chip.tif",
+        "gray_sha256": "2aa3aa273faf49e72cbf5cca71b004f108d446cadaa35c59c4c1c9d1fbf6919d",
+        "loadedSize": [
+          4532,
+          4880
+        ]
+      },
+      "7656": {
+        "id": "1991-07-22, L_7656",
+        "url": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7656.tif",
+        "nativeSize": [
+          16908,
+          15882
+        ],
+        "file": "refs/north17/film/7656-chip.tif",
+        "gray_sha256": "d17e63ae6526dfbe78754c3c17b9e7d2a1fd6417423392db3bf28ab900d9675d",
+        "loadedSize": [
+          4064,
+          4860
+        ]
+      },
+      "7725": {
+        "id": "1975-09-04, D_7725",
+        "url": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7725.tif",
+        "nativeSize": [
+          12712,
+          11890
+        ],
+        "file": "refs/field13/originals/7725.tif",
+        "sha256": "04e1781187b5c2e425b7d262f3adff656cc6e1c7206c02107c623fe5a4e10259",
+        "bytes": 151244268,
+        "loadedSize": [
+          12712,
+          11890
+        ]
+      },
+      "7726": {
+        "id": "1975-09-04, D_7726",
+        "url": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7726.tif",
+        "nativeSize": [
+          12712,
+          11890
+        ],
+        "file": "refs/field13/originals/7726.tif",
+        "sha256": "f0cd0cff7ff8d7eaa76d7930c70d75b32bf1e75f20178a2bb7e3d937d4f32ed6",
+        "bytes": 151244268,
+        "loadedSize": [
+          12712,
+          11890
+        ]
+      }
+    }
+  },
+  "satellite": {
+    "credit": "Polar Geospatial Center, University of Minnesota. ArcticDEM 2 m strips s2s041",
+    "terms": "https://www.pgc.umn.edu/guides/stereo-derived-elevation-models/pgc-dem-products-arcticdem-rema-and-earthdem/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "doi": "https://doi.org/10.7910/DVN/C98DVS",
+    "strips": {
+      "29": {
+        "id": "SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2",
+        "date": "2019-07-22T13:33:26Z",
+        "window": [
+          5712,
+          7625,
+          1479,
+          1644
+        ],
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2_dem.tif",
+            "array_sha256": "3c1037a86a41e55581bb9119a8787ee0bbb500be6b626edb6c08c6092079d2bf",
+            "file": "refs/north17/pgc/w29-dem.tif"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2_bitmask.tif",
+            "array_sha256": "04cf4df415034f635452685e03b790d3da98d35b435c5e981e0b32280fdcbd27",
+            "file": "refs/north17/pgc/w29-mask.tif"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2_matchtag.tif",
+            "array_sha256": "5d21e794a290c8517df101fee7f0d3c5a7c360c5e48c156ab616f36937ffb423",
+            "file": "refs/north17/pgc/w29-matchtag.tif"
+          }
+        },
+        "usage": "fit",
+        "transform": [
+          2.0,
+          0.0,
+          1017528.0,
+          0.0,
+          -2.0,
+          -2560738.0
+        ]
+      },
+      "12": {
+        "id": "SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1",
+        "date": "2022-09-15T16:28:05Z",
+        "window": [
+          10430,
+          6403,
+          1479,
+          1644
+        ],
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1_dem.tif",
+            "array_sha256": "f0ca37d2ce84f79bf60c8d7bab864c7fb757faaf07d5bc7ca517dc42fe7dae6d",
+            "file": "refs/north17/pgc/w12-dem.tif"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1_bitmask.tif",
+            "array_sha256": "6b4fdadc8adf509c45fcf602a51bdaf86085ee07437b466a98a5f916fd4d8f5c",
+            "file": "refs/north17/pgc/w12-mask.tif"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1_matchtag.tif",
+            "array_sha256": "fb097cfed26e9e5842c97122892f4288001f82d1592ef2adc8acf79a1df57fee",
+            "file": "refs/north17/pgc/w12-matchtag.tif"
+          }
+        },
+        "usage": "fit",
+        "transform": [
+          2.0,
+          0.0,
+          1017528.0,
+          0.0,
+          -2.0,
+          -2560738.0
+        ]
+      },
+      "11": {
+        "id": "SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1",
+        "date": "2022-10-17T13:52:53Z",
+        "window": [
+          2745,
+          9104,
+          1479,
+          1644
+        ],
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1_dem.tif",
+            "array_sha256": "9d02d8809f543ae2a6335794167e11a165d066cddaa881531786c2406a285f7f",
+            "file": "refs/north17/pgc/w11-dem.tif"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1_bitmask.tif",
+            "array_sha256": "9df3599899b0162c14741ab25f4f8e73e5acd57d80b7018b1928526800f7bc41",
+            "file": "refs/north17/pgc/w11-mask.tif"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1_matchtag.tif",
+            "array_sha256": "1555871791a2267ffeb5012c8d05dd0f031f2bdf78b47fe62fde687d0c01fbb3",
+            "file": "refs/north17/pgc/w11-matchtag.tif"
+          }
+        },
+        "usage": "fit",
+        "transform": [
+          2.0,
+          0.0,
+          1017528.0,
+          0.0,
+          -2.0,
+          -2560738.0
+        ]
+      },
+      "7": {
+        "id": "SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1",
+        "date": "2023-07-12T13:14:06Z",
+        "window": [
+          1385,
+          7355,
+          1479,
+          1644
+        ],
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1_dem.tif",
+            "array_sha256": "6f9b03b9c66d95bb38af654bf6cbeb2baec8db3ade1faafefb8c513e46ff8c1d",
+            "file": "refs/north17/pgc/w07-dem.tif"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1_bitmask.tif",
+            "array_sha256": "bb97c28171e012a8683219ba1dfc4c8d9b927b66f383052e3416e8308b70f10f",
+            "file": "refs/north17/pgc/w07-mask.tif"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1_matchtag.tif",
+            "array_sha256": "9695e3834e1e97057153cb98693a7d962bf3726264cc719e043477c0bcd43550",
+            "file": "refs/north17/pgc/w07-matchtag.tif"
+          }
+        },
+        "usage": "fit",
+        "transform": [
+          2.0,
+          0.0,
+          1017528.0,
+          0.0,
+          -2.0,
+          -2560738.0
+        ]
+      },
+      "6": {
+        "id": "SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1",
+        "date": "2023-07-18T16:12:35Z",
+        "window": [
+          2494,
+          8664,
+          1479,
+          1644
+        ],
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1_dem.tif",
+            "array_sha256": "39cff1d1f3247e97dc147e74654a37ce12af236ad0436b2c4b616492a71f0733",
+            "file": "refs/north17/pgc/w06-dem.tif"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1_bitmask.tif",
+            "array_sha256": "8f5c2ad7f6adfa8fc615a489f7f5883daafc532ec74ece3efab36d940fb7c608",
+            "file": "refs/north17/pgc/w06-mask.tif"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1_matchtag.tif",
+            "array_sha256": "523564832b2984083dd5e043d61eb1e9217457086badf0f709dcb04f43c2260b",
+            "file": "refs/north17/pgc/w06-matchtag.tif"
+          }
+        },
+        "usage": "fit",
+        "transform": [
+          2.0,
+          0.0,
+          1017528.0,
+          0.0,
+          -2.0,
+          -2560738.0
+        ]
+      },
+      "5": {
+        "id": "SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1",
+        "date": "2023-08-13T16:00:41Z",
+        "window": [
+          10068,
+          5490,
+          1479,
+          1644
+        ],
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1_dem.tif",
+            "array_sha256": "e56ff063d091d10a8e87bd29d1c0d7574d5ac437c7376113f77d0ee15bedbc44",
+            "file": "refs/north17/pgc/w05-dem.tif"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1_bitmask.tif",
+            "array_sha256": "e6df0a9cc6c006c10dedd2c9343c233502e2b0480c81552540aa66c9a7d622b4",
+            "file": "refs/north17/pgc/w05-mask.tif"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1_matchtag.tif",
+            "array_sha256": "47edc238b1d085d50eef3a5fda1e8fe83c306ac8a10ff48c2bd2d15f7c413a2d",
+            "file": "refs/north17/pgc/w05-matchtag.tif"
+          }
+        },
+        "usage": "fit",
+        "transform": [
+          2.0,
+          0.0,
+          1017528.0,
+          0.0,
+          -2.0,
+          -2560738.0
+        ]
+      },
+      "2": {
+        "id": "SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1",
+        "date": "2024-09-11T17:54:18Z",
+        "window": [
+          6936,
+          6106,
+          1479,
+          1644
+        ],
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1_dem.tif",
+            "array_sha256": "471547cc7cfd2f7ca42c9bbd5177635c92f126495a715d500edab5fdcc9be1f3",
+            "file": "refs/north17/pgc/w02-dem.tif"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1_bitmask.tif",
+            "array_sha256": "ed195876963eece746f30603817455a03299e162e262f5b18e13f5c6bbb4291b",
+            "file": "refs/north17/pgc/w02-mask.tif"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1_matchtag.tif",
+            "array_sha256": "b57ff3bfc2e81813abaaa430f053e8c5d5375cf216cf067426f8eddb6d7ab48b",
+            "file": "refs/north17/pgc/w02-matchtag.tif"
+          }
+        },
+        "usage": "audit",
+        "transform": [
+          2.0,
+          0.0,
+          1017528.0,
+          0.0,
+          -2.0,
+          -2560738.0
+        ]
+      },
+      "1": {
+        "id": "SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2",
+        "date": "2024-09-12T18:04:31Z",
+        "window": [
+          6790,
+          6636,
+          1479,
+          1644
+        ],
+        "sources": {
+          "dem": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2_dem.tif",
+            "array_sha256": "8833cae0c197022f6aebfd87d34aac5e8e328374bcea75dc7a250048b2214cfd",
+            "file": "refs/north17/pgc/w01-dem.tif"
+          },
+          "mask": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2_bitmask.tif",
+            "array_sha256": "8d910649254de264efb145c0630360ae6fa0a79e5d3d95e9b7d3312bc2ed7752",
+            "file": "refs/north17/pgc/w01-mask.tif"
+          },
+          "matchtag": {
+            "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2_matchtag.tif",
+            "array_sha256": "c9d51be51018d8787db02295ef2fe4a1ad90aa3ff64733f8b7df699f19c5222a",
+            "file": "refs/north17/pgc/w01-matchtag.tif"
+          }
+        },
+        "usage": "audit",
+        "transform": [
+          2.0,
+          0.0,
+          1017528.0,
+          0.0,
+          -2.0,
+          -2560738.0
+        ]
+      }
+    }
+  },
+  "shore": {
+    "bay97": {
+      "author": "Joe deSousa",
+      "source": "https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42541650734).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2842541650734%29.jpg",
+      "license": "CC0",
+      "rgb_sha256": "e2adda6c98da7e566f9e906d5872bae9c29881a69a0aafb0250fb0d66ceca143",
+      "file": "refs/video/clips/nikon/97-native.jpg",
+      "size": [
+        10846,
+        3353
+      ],
+      "sha256": "f21c3d840293aa08691aefe7b43c1a545d7fa5c24e18d27f6d705b1621b049e9",
+      "usage": "fit",
+      "bytes": 18186426
+    },
+    "bay166": {
+      "author": "Sergei Gussev",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19826263149).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Iceland_%2819826263149%29.jpg",
+      "license": "CC BY 2.0",
+      "rgb_sha256": "4ef3e2149da544d35850132f85860a3f43b280fa0d6099c92effedda0a059113",
+      "file": "refs/video/clips/phone/166.jpg",
+      "size": [
+        3264,
+        2448
+      ],
+      "sha256": "2a13b2182d6e71c0573c1bdc361b029fab7b3196247059bbac99161c2830ac8e",
+      "usage": "fit",
+      "bytes": 1839621
+    },
+    "bay170": {
+      "author": "Sergei Gussev",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(20012980985).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Iceland_%2820012980985%29.jpg",
+      "license": "CC BY 2.0",
+      "rgb_sha256": "f6479099fb28e888caa7750ed664e4afd33702c143f1174cfa42ff2278e11a09",
+      "file": "refs/video/clips/phone/170.jpg",
+      "size": [
+        3264,
+        2448
+      ],
+      "sha256": "612943d25049cc84c3d80ee6fe070fa9232d5b5eb72782206d7cb3a222921b50",
+      "usage": "fit",
+      "bytes": 2177644
+    },
+    "bay168": {
+      "author": "Sergei Gussev",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19390338584).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Iceland_%2819390338584%29.jpg",
+      "license": "CC BY 2.0",
+      "rgb_sha256": "965459e3cfe79b4e40e8abad994ac3f437976a4d5475889a7d4827337e97ff85",
+      "file": "refs/video/clips/phone/168.jpg",
+      "size": [
+        3264,
+        2448
+      ],
+      "sha256": "37dc32d414566a24dac668152f2902b90983e2692992582d1c92ccf8fdcac45d",
+      "usage": "audit",
+      "bytes": 2227316
+    },
+    "bay172": {
+      "author": "Sergei Gussev",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19825057230).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Iceland_%2819825057230%29.jpg",
+      "license": "CC BY 2.0",
+      "rgb_sha256": "7140570ea8721ba1199ef9a4d930795008b9f23dad332911bd7df772e33f75c1",
+      "file": "refs/video/clips/phone/172.jpg",
+      "size": [
+        3264,
+        2448
+      ],
+      "sha256": "e5efd097c61b5d1c7f9fa809d012e3ab23ddb198467f13799dc9cb750771435e",
+      "usage": "audit",
+      "bytes": 2472917
+    }
+  },
+  "runtime": {
+    "eastern-gullies": {
+      "kind": "eastern-gullies",
+      "parent": 7,
+      "e": 474,
+      "n": 1626,
+      "pitch": 0.5,
+      "nx": 245,
+      "ny": 845,
+      "unit": 0.012,
+      "raw_sha256": "ff08938d6645776967f0c8636d1d36fdee9e1c9c0c697b87c5379424880ebce5",
+      "bytes": 207025
+    },
+    "eastern-cover": {
+      "e": 279,
+      "n": 1880,
+      "nx": 385,
+      "ny": 916,
+      "raw_sha256": "b40ca2d000dd3945e56320b0c54d4fe98c47d5b46da66805ed9d01376ff8f964",
+      "bytes": 705320
+    }
+  }
+}

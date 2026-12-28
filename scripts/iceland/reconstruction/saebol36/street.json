@@ -1,0 +1,392 @@
+{
+  "title": "KartaView · Grundarfjörður, Iceland · Sæból and western Route 54",
+  "author": "Kjarrval",
+  "date": "2019-06-19",
+  "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "terms": "https://kartaview.org/landing/open-imagery",
+  "sequences": [
+    "https://api.kartaview.org/2.0/sequence/2855610?join=user",
+    "https://api.kartaview.org/2.0/sequence/2855622?join=user"
+  ],
+  "projection": {
+    "coordinateSystem": "WGS84 / local azimuthal equidistant, metres",
+    "originLatLon": [64.926214,-23.312376],
+    "original": [
+      "latitude",
+      "longitude",
+      "headingDegrees",
+      "projectedEast",
+      "projectedNorth"
+    ],
+    "image": [
+      "PLANE",
+      1920,
+      1080
+    ],
+    "camera": [
+      "east",
+      "north",
+      "heightASL",
+      "targetEast",
+      "targetNorth",
+      "targetHeightASL",
+      "verticalFovDegrees"
+    ],
+    "render": [1440,810],
+    "sky": 2
+  },
+  "limits": [
+    "Source images are publicly processed, privacy-blurred frames. Image files are not embedded. Each SHA-256 identifies the referenced CDN response.",
+    "GPS heading is travel direction, unreliable when turning or standing still. The API reports fieldOfView=0. No calibrated lens or precise camera height was available.",
+    "The game camera starts approximately 1.53 m above the terrain. Bearing, tilt and field of view are estimated from lamp posts, street edges, signs, horizon and mountain skyline. Roll is omitted. The largest horizontal change from the recorded GPS is 9.4 m, at frame 469.",
+    "2019 roadside photographs and the 2025 municipal orthophoto differ in road markings, islands, parked cars and some roof finishes. Use these views for repeatable visual comparison. Independent metric accuracy is unknown.",
+    "previousCamera preserves superseded poses for three views. At frame 492 the island, lamp and roof positions refine the approach. At frame 469 both sign disks and the next lamp set the approach distance. At frame 79 the nearest lamp was initially misidentified as its successor. The replacement uses three lamp positions and keeps the vehicle between frames 75 and 84."
+  ],
+  "views": {
+    "K2855622-41": {
+      "sequence": 2855622,
+      "index": 41,
+      "photo": 1029538702,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=41",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzJlZDYwXzVmMjc4MjZjZDA3N2EuanBn",
+      "sha256": "88a0053e2c37870728908325fd0f60095e7e13550bf121ea373ee01b3e31ff1a",
+      "shotDate": "2019-06-19 18:33:28.000",
+      "original": [64.924487,-23.267046,72.98,2144.502,-191.777],
+      "camera": [2148.542,-191.858,12.025,2176.006,-179.786,17.322,47.552]
+    },
+    "K2855622-43": {
+      "sequence": 2855622,
+      "index": 43,
+      "photo": 1029538790,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=43",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzBmNDc4XzVmMjc4Mjc1MzhjZDAuanBn",
+      "sha256": "957d891bef3e1d4dbb39d7a98e0ea98cfa4d5a6264a3c789b9b40da14e18c7f1",
+      "shotDate": "2019-06-19 18:33:30.000",
+      "original": [64.924525,-23.266782,70.95,2156.988,-187.532],
+      "camera": [2156.582,-188.878,12.019,2184.773,-178.618,17.309,47]
+    },
+    "K2855622-53": {
+      "sequence": 2855622,
+      "index": 53,
+      "photo": 1029539326,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=53",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzUxMjEyXzVmMjc4MmEwMzNiY2EuanBn",
+      "sha256": "1bed770315c3be00cc55a076b3c9a06e3b88a5f4a6e34a4c203efea2ab28efd3",
+      "shotDate": "2019-06-19 18:33:40.000",
+      "original": [64.924737,-23.266386,0,2175.705,-163.882],
+      "camera": [2178.124,-165.932,11.576,2165.245,-138.838,17.049,49.5]
+    },
+    "K2855622-64": {
+      "sequence": 2855622,
+      "index": 64,
+      "photo": 1029540062,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=64",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzY3ZWY0XzVmMjc4MmM5M2U2NzQuanBn",
+      "sha256": "a77738d0aa1f5723c634d0cb8b37bbab7c843f035dc69990e418d2b25252cc68",
+      "shotDate": "2019-06-19 18:33:53.000",
+      "original": [64.924754,-23.266397,308.19,2175.183,-161.987],
+      "camera": [2178.382,-165.287,11.567,2163.782,-139.079,16.953,48.577]
+    },
+    "K2855622-75": {
+      "sequence": 2855622,
+      "index": 75,
+      "photo": 1029541098,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=75",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzc2NzgyXzVmMjc4MmYzZDIxMWMuanBn",
+      "sha256": "555cf1305da1b9eeb55699606b1b65d280002b2ab4804f69c72e13a721c603bb",
+      "shotDate": "2019-06-19 18:34:05.000",
+      "original": [64.924825,-23.266496,350.64,2170.494,-154.075],
+      "camera": [2169.486,-153.694,11.087,2155.87,-126.961,16.321,47.688]
+    },
+    "K2855622-79": {
+      "sequence": 2855622,
+      "index": 79,
+      "photo": 1029541770,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=79",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzg4MGZjXzVmMjc4MzAzZGRhZGMuanBn",
+      "sha256": "39c57ae2d18a036fa8e438385aed91d1c4bc4cea24f48659313bf0e1452fe6db",
+      "shotDate": "2019-06-19 18:34:09.000",
+      "original": [64.924903,-23.266522,345.73,2169.258,-145.379],
+      "camera": [2171.067,-146.502,10.912,2162.59,-117.725,15.686,49.101],
+      "previousCamera": [2165.02,-128.694,10.345,2155.945,-100.099,15.807,47.953]
+    },
+    "K2855622-84": {
+      "sequence": 2855622,
+      "index": 84,
+      "photo": 1029542162,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=84",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzNmYTEzXzVmMjc4MzFhMTJhMjguanBn",
+      "sha256": "3c178fce59bcd6cbe04fd428acd737e888f331c51364da91c5d0bd5eb0ffb0b9",
+      "shotDate": "2019-06-19 18:34:14.000",
+      "original": [64.924997,-23.266591,338.63,2165.986,-134.901],
+      "camera": [2170.041,-137.055,10.688,2158.594,-109.324,16.039,47.589]
+    },
+    "K2855622-122": {
+      "sequence": 2855622,
+      "index": 122,
+      "photo": 1029544662,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=122",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyX2E5YWUyXzVmMjc4M2M4MDBjOWQuanBn",
+      "sha256": "8bb92eb2e34bee524ec6049e5f5d0a6b6f9773ddc974b7452bcd54f22bd57235",
+      "shotDate": "2019-06-19 18:34:52.000",
+      "original": [64.925438,-23.26695,11.96,2148.967,-85.746],
+      "camera": [2152.565,-87.123,9.405,2144.234,-58.303,15.128,47.189]
+    },
+    "K2855622-139": {
+      "sequence": 2855622,
+      "index": 139,
+      "photo": 1029545542,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=139",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyX2U3ZDNiXzVmMjc4NDExODZhYjYuanBn",
+      "sha256": "ee049e77499b70c2346303a2f0fc31e133eaeb28772be0bc58fcedbe4b7b5415",
+      "shotDate": "2019-06-19 18:35:10.000",
+      "original": [64.925484,-23.266916,22.97,2150.572,-80.616],
+      "camera": [2151.835,-84.536,9.396,2147.951,-54.789,14.88,47.326]
+    },
+    "K2855622-146": {
+      "sequence": 2855622,
+      "index": 146,
+      "photo": 1029545886,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=146",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzQyMTMzXzVmMjc4NDJmZTJiOWIuanBn",
+      "sha256": "5e2108d2e3cb40e888709b798e02f4f797191c6f4351602ee4df5abd4a4463ee",
+      "shotDate": "2019-06-19 18:35:17.000",
+      "original": [64.925536,-23.26672,64.74,2159.84,-74.812],
+      "camera": [2159.707,-74.88,9.353,2187.857,-64.509,15.072,46.867]
+    },
+    "K2855622-155": {
+      "sequence": 2855622,
+      "index": 155,
+      "photo": 1029546330,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=155",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzIyOGNiXzVmMjc4NDU3MjczYmIuanBn",
+      "sha256": "7ff5fb1b4b7db88332736776aaafe65b4c19ebdb4449e83f9dfd7b6199a8951c",
+      "shotDate": "2019-06-19 18:35:26.000",
+      "original": [64.92557,-23.266471,82.92,2171.616,-71.013],
+      "camera": [2172.137,-70.908,9.346,2200.141,-60.147,14.426,46.844]
+    },
+    "K2855622-376": {
+      "sequence": 2855622,
+      "index": 376,
+      "photo": 1029574858,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=376",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyX2FkZWU5XzVmMjc4Njc3YzQ3MGUuanBn",
+      "sha256": "8233229767bc1613594c39682f53b2c50a95b3ddfdab1fa6a48a1591a3cb5bf4",
+      "shotDate": "2019-06-19 18:39:33.000",
+      "original": [64.924658,-23.266168,248.89,2186.025,-172.682],
+      "camera": [2186.025,-172.682,11.511,2158.209,-183.921,17.125,47]
+    },
+    "K2855622-401": {
+      "sequence": 2855622,
+      "index": 401,
+      "photo": 1029579938,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=401",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyX2VlOTVhXzVmMjc4NmFjODBjN2YuanBn",
+      "sha256": "0229304ca3c76d9191256001fcf9910350fab4389cb4b2467a67cf193d678fef",
+      "shotDate": "2019-06-19 18:39:58.000",
+      "original": [64.923982,-23.270366,247.24,1987.474,-248.189],
+      "camera": [1987.174,-245.61,12.631,1960.259,-258.86,18.251,46.965]
+    },
+    "K2855622-407": {
+      "sequence": 2855622,
+      "index": 407,
+      "photo": 1029580118,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=407",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzZjN2UxXzVmMjc4NmJiMzJmZjQuanBn",
+      "sha256": "5f04f86c54e71191bcc9cc9f22d225a0aea7b804270b0fe8f2ff6ddba767fe4d",
+      "shotDate": "2019-06-19 18:40:04.000",
+      "original": [64.923853,-23.271417,246.78,1937.761,-262.604],
+      "camera": [1939.58,-261.822,12.788,1912.318,-274.342,18.728,47.2]
+    },
+    "kv475": {
+      "sequence": 2855610,
+      "index": 475,
+      "photo": 1029563790,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=475",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwX2M3OWYzXzVmMjc4NjViN2FiZGIuanBn",
+      "sha256": "98fd3c2398b4f500fc6c1ecfdb4d28ed372fd7df6221e09e974ab56cf032adc0",
+      "shotDate": "2019-06-19 18:32:22.000",
+      "original": [64.922247,-23.27939,74.38,1560.654,-441.88],
+      "camera": [1561.483,-443.603,14.534,1590.069,-434.5,21.205,46.868]
+    },
+    "kv479": {
+      "sequence": 2855610,
+      "index": 479,
+      "photo": 1029570034,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=479",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwXzI0MTFjXzVmMjc4NjY4ODBlYjcuanBn",
+      "sha256": "a4ab158147c7ddb6ee5c3f4484214ca7fa44d62810e0d0d8563b2903f0b84b51",
+      "shotDate": "2019-06-19 18:32:26.000",
+      "original": [64.922381,-23.278281,71.23,1613.115,-426.912],
+      "camera": [1608.78,-431.629,15.874,1636.497,-420.148,21.795,46.932]
+    },
+    "kv492": {
+      "sequence": 2855610,
+      "index": 492,
+      "photo": 1029579794,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=492",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwXzYxMDY2XzVmMjc4NjllNjBkNzUuanBn",
+      "sha256": "804c292f549d43dcd79999c11fb204dfec85b8c36087e99d121ea8a0e131717d",
+      "shotDate": "2019-06-19 18:32:39.000",
+      "original": [64.923111,-23.275388,56.55,1749.942,-345.446],
+      "camera": [1744.137,-346.626,15.429,1767.356,-327.629,20.674,50.25],
+      "previousCamera": [1748.778,-342.998,15.319,1773.486,-325.982,20.749,47.24]
+    },
+    "K2855622-47": {
+      "sequence": 2855622,
+      "index": 47,
+      "photo": 1029539010,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=47",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzU0MTNiXzVmMjc4Mjg1NzAyNTIuanBn",
+      "sha256": "e6ecb699833137764e72c44376abb1a1303134fa8fd102b6e3ca7b146d562ce1",
+      "shotDate": "2019-06-19 18:33:34.000",
+      "original": [64.924597,-23.266398,35.24,2175.149,-179.491],
+      "camera": [2175.149,-179.491,11.918,2192.356,-154.917,17.073,47]
+    },
+    "K2855622-49": {
+      "sequence": 2855622,
+      "index": 49,
+      "photo": 1029539114,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=49",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzlmYWM0XzVmMjc4MjhmNDM3YzguanBn",
+      "sha256": "8bc16b0ee3791be5d673df5553bb2a3b6ab087c1b753f19b6c2ac71648406325",
+      "shotDate": "2019-06-19 18:33:36.000",
+      "original": [64.924649,-23.266345,355.82,2177.652,-173.692],
+      "camera": [2176.839,-176.194,11.775,2173.225,-146.412,16.723,47.66]
+    },
+    "K2855622-51": {
+      "sequence": 2855622,
+      "index": 51,
+      "photo": 1029539222,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=51",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyX2VkNmFhXzVmMjc4Mjk3NDc3YjguanBn",
+      "sha256": "12e3a83489254f82af6e7b9087217b8e7de4a804455cb1c72f3c82a59eb4ec89",
+      "shotDate": "2019-06-19 18:33:38.000",
+      "original": [64.924703,-23.266367,348.65,2176.607,-167.672],
+      "camera": [2178.937,-168.662,11.696,2165.504,-141.837,17.181,47.529]
+    },
+    "K2855622-105": {
+      "sequence": 2855622,
+      "index": 105,
+      "photo": 1029543746,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=105",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyX2JkZjUwXzVmMjc4Mzc3YTkwYWIuanBn",
+      "sha256": "463e960a7521e03c611f6841dd2a8b5e9a9b6bdc6a715d3600cb1f96fa7d9bdc",
+      "shotDate": "2019-06-19 18:34:35.000",
+      "original": [64.925098,-23.266671,346.39,2162.193,-123.643],
+      "camera": [2162.193,-123.643,10.145,2150.471,-96.028,15.542,47]
+    },
+    "K2855622-115": {
+      "sequence": 2855622,
+      "index": 115,
+      "photo": 1029544274,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=115",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyX2YyY2Y0XzVmMjc4M2E1ZWI4OTguanBn",
+      "sha256": "5cb4aa5997e5840f8adf5a6cf02e513e79c3d2b96cd24aa83c11ecb0b643660d",
+      "shotDate": "2019-06-19 18:34:45.000",
+      "original": [64.925293,-23.266842,336.1,2154.088,-101.908],
+      "camera": [2154.088,-101.908,9.521,2143.337,-73.901,14.973,47]
+    },
+    "K2855622-150": {
+      "sequence": 2855622,
+      "index": 150,
+      "photo": 1029546074,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855622&sequenceIndex=150",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjIyXzM4MTk0XzVmMjc4NDQwYTg1ZWQuanBn",
+      "sha256": "4bbdc5deb3d157797a9b0369d587eb342017282206bc5e82551d5102dc534ea6",
+      "shotDate": "2019-06-19 18:35:21.000",
+      "original": [64.925562,-23.26658,66.4,2166.461,-71.908],
+      "camera": [2166.461,-71.908,9.405,2194.468,-61.157,14.965,47]
+    },
+    "kv469": {
+      "sequence": 2855610,
+      "index": 469,
+      "photo": 1029559798,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=469",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwX2M2NjJhXzVmMjc4NjQ1NDU4YTMuanBn",
+      "sha256": "519dbf0d9e4584762397be5d5e54eab7debb42e24dfc745ddd3ccf4931670c40",
+      "shotDate": "2019-06-19 18:32:16.000",
+      "original": [64.92207,-23.281165,77.01,1476.684,-461.656],
+      "camera": [1467.366,-462.591,12.561,1496.061,-453.84,18.446,46.783],
+      "previousCamera": [1476.684,-461.656,12.759,1505.915,-454.908,18.103,47]
+    },
+    "kv417": {
+      "sequence": 2855610,
+      "index": 417,
+      "photo": 1029551186,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=417",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwXzk4Zjk5XzVmMjc4NTcyOTkxMTcuanBn",
+      "sha256": "e162ae3c696526cca1f5a66ab6815cf3139cc06c8b52955b26369e4d9ce17e0d",
+      "shotDate": "2019-06-19 18:31:24.000",
+      "original": [64.924493,-23.300075,133.57,581.944,-191.82],
+      "camera": [582.481,-191.267,7.514,605.67,-210.302,13.711,47.487]
+    },
+    "kv425": {
+      "sequence": 2855610,
+      "index": 425,
+      "photo": 1029551558,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=425",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwXzZlNTY3XzVmMjc4NTkxYTdmNzAuanBn",
+      "sha256": "0d3484640651eaaa318542cbdca6e6c9a3207fb1ba00e8accc156d5798cc6943",
+      "shotDate": "2019-06-19 18:31:32.000",
+      "original": [64.92359,-23.297608,126.02,698.678,-292.472],
+      "camera": [698.652,-292.269,6.374,724.515,-307.471,11.986,47.517]
+    },
+    "kv433": {
+      "sequence": 2855610,
+      "index": 433,
+      "photo": 1029556134,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=433",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwX2MzMDNjXzVmMjc4NWIyNzE5MWYuanBn",
+      "sha256": "3280fad296fe7013b1868556764dd9545b9373a8c79682474ac5c28722f7bc78",
+      "shotDate": "2019-06-19 18:31:40.000",
+      "original": [64.922861,-23.294872,115.9,828.141,-373.716],
+      "camera": [827.668,-374.459,5.451,855.444,-385.792,11.474,47.601]
+    },
+    "kv445": {
+      "sequence": 2855610,
+      "index": 445,
+      "photo": 1029558546,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=445",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwXzA5MGY4XzVmMjc4NWUzYmU1ZjEuanBn",
+      "sha256": "f3af9c9b1eb37f8b4926ce25f1a9c01148729a351407f4cc9119d33d0c6a9238",
+      "shotDate": "2019-06-19 18:31:52.000",
+      "original": [64.922074,-23.289953,102.11,1060.898,-461.387],
+      "camera": [1061.001,-462.211,5.925,1090.711,-466.369,12.272,47.48]
+    },
+    "kv450": {
+      "sequence": 2855610,
+      "index": 450,
+      "photo": 1029558766,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=450",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwXzBhZDY4XzVmMjc4NWY4NjM4MDkuanBn",
+      "sha256": "e7a180a0ff8f959042694c2f507daaa37c4a077a203c786b9bdf102d0ada4241",
+      "shotDate": "2019-06-19 18:31:57.000",
+      "original": [64.921926,-23.288096,98.12,1148.764,-477.855],
+      "camera": [1148.692,-479.218,6.245,1178.631,-481.144,12.915,47.608]
+    },
+    "kv458": {
+      "sequence": 2855610,
+      "index": 458,
+      "photo": 1029559166,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=458",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwXzg5ZWU2XzVmMjc4NjFhOTc0NDkuanBn",
+      "sha256": "abbfa47779c597cbd55f254a273b154ac473f69f26b78d3796aa4b14973cf686",
+      "shotDate": "2019-06-19 18:32:05.000",
+      "original": [64.921863,-23.285116,89.27,1289.76,-484.821],
+      "camera": [1289.541,-487.712,9.468,1319.289,-483.834,16.206,47.658]
+    },
+    "kv462": {
+      "sequence": 2855610,
+      "index": 462,
+      "photo": 1029559342,
+      "metadata": "https://api.kartaview.org/2.0/photo/?sequenceId=2855610&sequenceIndex=462",
+      "source": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyMC84LzMvcHJvYy8yODU1NjEwX2QyMTQwXzVmMjc4NjI5YzE4Y2UuanBn",
+      "sha256": "88925b8a5bef6d48b86e4b62ddd8d582cad66de3012d862f473500edd6d2d707",
+      "shotDate": "2019-06-19 18:32:09.000",
+      "original": [64.921887,-23.283653,83.75,1358.978,-482.115],
+      "camera": [1359.346,-483.105,10.721,1388.605,-476.48,17.474,47.604]
+    }
+  }
+}

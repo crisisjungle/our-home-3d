@@ -1,0 +1,242 @@
+{
+  "q83": {
+    "file": "vri/src/q83-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Praha-SvVit_130310_2web.jpg/960px-Praha-SvVit_130310_2web.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130312130506",
+    "size": [
+      960,
+      640
+    ],
+    "author": "Petr Jehlik",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha-SvVit_130310_2web.jpg",
+    "license": "CC BY-SA 3.0",
+    "sha256": "a073f75cb03d76425c47cb67f846560bb13a6473f3433748e1730cfd55c6c4e8"
+  },
+  "q67": {
+    "file": "vri/src/q67-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Praha_1%2C_Pra%C5%BEsk%C3%BD_hrad%2C_3._n%C3%A1dvo%C5%99%C3%AD_20170807_001.jpg/1920px-Praha_1%2C_Pra%C5%BEsk%C3%BD_hrad%2C_3._n%C3%A1dvo%C5%99%C3%AD_20170807_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20171215072029",
+    "size": [
+      1920,
+      1282
+    ],
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Pra%C5%BEsk%C3%BD_hrad,_3._n%C3%A1dvo%C5%99%C3%AD_20170807_001.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "5b272bec9cfa9da2f342e8c31c86750565c3b73b1832b2234a769d76c67fd202"
+  },
+  "q105": {
+    "file": "vri/src/q105-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tower%2C_st.vit%2C_96_m%2C_president_-_panoramio.jpg/1920px-Tower%2C_st.vit%2C_96_m%2C_president_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20161215154623",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "juja1811",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower,_st.vit,_96_m,_president_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "sha256": "8eb57bc3710835deecc4fdd5b77e2c383a0039fd1015593caf9b11dfb3490fa6"
+  },
+  "q37": {
+    "file": "vri/src/q37-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Prague_-_2006-08-26_-_IMG_1038.JPG/1920px-Prague_-_2006-08-26_-_IMG_1038.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180301154321",
+    "size": [
+      1920,
+      1275
+    ],
+    "author": "Poudou99",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_-_2006-08-26_-_IMG_1038.JPG",
+    "license": "CC BY-SA 4.0",
+    "sha256": "8fd3acf7f872511f6eb14e7e3beab28311b9a826164419802acba606be28901b"
+  },
+  "u6": {
+    "file": "refs/vitus/6-2100.jpg",
+    "url": "https://images.unsplash.com/photo-1571464691127-cc858dfc055d?fm=jpg&w=2100&q=91",
+    "size": [
+      2100,
+      1575
+    ],
+    "author": "Emery ENGOUINDI",
+    "source": "https://unsplash.com/photos/people-walking-beside-concrete-church-ws_UerWmAUE",
+    "license": "Unsplash License",
+    "sha256": "52a7d8c902bf831d03e11b1cbde828d9756bbb91f84360cf2292eabf97c1e2c8"
+  },
+  "u20": {
+    "file": "refs/vitus/20-2100.jpg",
+    "url": "https://images.unsplash.com/photo-1654084747154-0b21cfd57aa0?fm=jpg&w=2100&q=91",
+    "size": [
+      2100,
+      1402
+    ],
+    "author": "Raik Loesche",
+    "source": "https://unsplash.com/photos/a-large-cathedral-with-a-clock-on-its-side-lD6b_wEEg_Y",
+    "license": "Unsplash License",
+    "sha256": "86bf37ac5abb6c0dcc6af2f0d0078904dd3e679b1bd8acedfa5ac83b4983c5ca"
+  },
+  "u22": {
+    "file": "refs/vitus/22-1900.jpg",
+    "url": "https://images.unsplash.com/photo-1558370142-c90d11872930?fm=jpg&w=1900&q=92",
+    "size": [
+      1900,
+      2920
+    ],
+    "author": "Polina Podlesnaya",
+    "source": "https://unsplash.com/photos/low-angle-photo-of-concrete-building-V-tCxUTy5sY",
+    "license": "Unsplash License",
+    "sha256": "1ec37e894351b9abb80a8dd3f3109ac6838714095d7896ee16f7386f6915093c"
+  },
+  "u31": {
+    "file": "refs/vitus/31-1550.jpg",
+    "url": "https://images.unsplash.com/photo-1619551535571-0819ee554a42?fm=jpg&w=1550&q=91",
+    "size": [
+      1550,
+      2322
+    ],
+    "author": "Frédéric Barriol",
+    "source": "https://unsplash.com/photos/gray-concrete-building-with-gray-wooden-door-VYgJbeWxPiM",
+    "license": "Unsplash License",
+    "sha256": "4447f83d35b896bfa0ca621c9ff7dcd80d90d15f202f1bd737c7f66189bf009b"
+  },
+  "d162": {
+    "file": "vri/portal/src/d162-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Saint_Vitus_Cathedral_exterior_at_night._Prague%2C_Czech_Republic%2C_Western_Europe._October_24%2C_2012.jpg/1920px-Saint_Vitus_Cathedral_exterior_at_night._Prague%2C_Czech_Republic%2C_Western_Europe._October_24%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150806065259",
+    "size": [
+      1920,
+      1278
+    ],
+    "author": "Mstyslav Chernov",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Vitus_Cathedral_exterior_at_night._Prague,_Czech_Republic,_Western_Europe._October_24,_2012.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "cad6325673ef511957cb8a2028f8c59284f85d57d8aa915cba4366212aff3014"
+  },
+  "d55": {
+    "file": "vri/portal/src/d55-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/J21_913_Veitsdom%2C_Hauptfassade.jpg/1920px-J21_913_Veitsdom%2C_Hauptfassade.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20241226030526",
+    "size": [
+      1920,
+      1280
+    ],
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J21_913_Veitsdom,_Hauptfassade.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "05518d520c49c9df1cda01d034228c4fc244eeb6768b56ffb9a8a7bd38acd60e"
+  },
+  "d80": {
+    "file": "vri/portal/src/d80-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Prag_-_Veits-Kathedrale_auf_dem_Hradschin_-_von_Westen_-_Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta%2C_V%C3%A1clava_Vojt%C4%9Bcha_-_od_z%C3%A1padu_-_panoramio_%281%29.jpg/1920px-Prag_-_Veits-Kathedrale_auf_dem_Hradschin_-_von_Westen_-_Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta%2C_V%C3%A1clava_Vojt%C4%9Bcha_-_od_z%C3%A1padu_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2698
+    ],
+    "author": "giggel",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag_-_Veits-Kathedrale_auf_dem_Hradschin_-_von_Westen_-_Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta,_V%C3%A1clava_Vojt%C4%9Bcha_-_od_z%C3%A1padu_-_panoramio_(1).jpg",
+    "license": "CC BY 3.0",
+    "sha256": "3d9dc49aecb42ef06f232af12f2ed93b906cc916e25a4443d6a1c1e604c3d8c3"
+  },
+  "u6hi": {
+    "file": "vri/portal/src/u6-native.jpg",
+    "url": "https://images.unsplash.com/photo-1571464691127-cc858dfc055d?fm=jpg&fit=max&w=5100&q=97",
+    "size": [
+      5100,
+      3825
+    ],
+    "author": "Emery ENGOUINDI",
+    "source": "https://unsplash.com/photos/people-walking-beside-concrete-church-ws_UerWmAUE",
+    "license": "Unsplash License",
+    "sha256": "37f74a4250521f99992616ff77b7240c4102dc6a391c173f4a85b7a71ba4ffdc"
+  },
+  "u20hi": {
+    "file": "vri/portal/src/u20-native.jpg",
+    "url": "https://images.unsplash.com/photo-1654084747154-0b21cfd57aa0?fm=jpg&fit=max&w=4200&q=96",
+    "size": [
+      4200,
+      2804
+    ],
+    "author": "Raik Loesche",
+    "source": "https://unsplash.com/photos/a-large-cathedral-with-a-clock-on-its-side-lD6b_wEEg_Y",
+    "license": "Unsplash License",
+    "sha256": "afba9a82a525047f7ce123958ac2aa0067ce20539eb7c9bc8997793e2dab649c"
+  },
+  "q52": {
+    "file": "vri/src/q52-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Prague_Castle_-_panoramio_%284%29.jpg/1920px-Prague_Castle_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20161231124230",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "ktanaka",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_Castle_-_panoramio_(4).jpg",
+    "license": "CC BY 3.0",
+    "sha256": "b0acf8b1856e2c69b2bde0200fea05fb4a6e5c2d43e4ee6af9f074ff63de4ae7"
+  },
+  "y9": {
+    "file": "vri/src/y9-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/In_Praha_109.JPG/960px-In_Praha_109.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1434
+    ],
+    "author": "Хомелка",
+    "source": "https://commons.wikimedia.org/wiki/File:In_Praha_109.JPG",
+    "license": "CC BY-SA 3.0",
+    "sha256": "58c901dd0c78418d4e89d4bd352275c0821b36cb8ad17d7e74f3da79d10592b7"
+  },
+  "j0": {
+    "file": "vri/portal/src/j0-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hrad_73.JPG/960px-Hrad_73.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1280
+    ],
+    "author": "Ergane",
+    "source": "https://commons.wikimedia.org/wiki/File:Hrad_73.JPG",
+    "license": "CC BY-SA 3.0",
+    "sha256": "89ebbe7185635b4f12a285c819eca810be450191d24b0ad7d480e8fe009b320a"
+  },
+  "w0": {
+    "file": "vri/portal/src/w0-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hrad_60.JPG/960px-Hrad_60.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1280
+    ],
+    "author": "Ergane",
+    "source": "https://commons.wikimedia.org/wiki/File:Hrad_60.JPG",
+    "license": "CC BY-SA 3.0",
+    "sha256": "01cfb91de6c33cc5ef6af96ffbd679aa9c6b32f6f4a9d04c2aa7b6f6d8e347fb"
+  },
+  "j2": {
+    "file": "vri/portal/src/j2-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Prague_1%2C_Czech_Republic_-_panoramio_%28211%29.jpg/960px-Prague_1%2C_Czech_Republic_-_panoramio_%28211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1444
+    ],
+    "author": "h_laca",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_1,_Czech_Republic_-_panoramio_(211).jpg",
+    "license": "CC BY 3.0",
+    "sha256": "673f8c4980e43ae98ba0bc2d2d9f3e23a67408d4e5e3c68ea8d6ed126ed3e6a4"
+  },
+  "w2": {
+    "file": "vri/portal/src/w2-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Eingangst%C3%BCre_St._Veit_Kathedrale_Prag_2.jpg/960px-Eingangst%C3%BCre_St._Veit_Kathedrale_Prag_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "Edelmauswaldgeist",
+    "source": "https://commons.wikimedia.org/wiki/File:Eingangst%C3%BCre_St._Veit_Kathedrale_Prag_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "fc63f7a982550afaba025a278cc9aacfb00439d884acced49cfa449a8b3ecbc8"
+  },
+  "q114": {
+    "file": "vri/src/q114-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/T%C5%99et%C3%AD_N%C3%A1dvo%C5%99%C3%AD_Pra%C5%BEsk%C3%A9ho_Hradu_%2848792219057%29.jpg/1920px-T%C5%99et%C3%AD_N%C3%A1dvo%C5%99%C3%AD_Pra%C5%BEsk%C3%A9ho_Hradu_%2848792219057%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20191020171618",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "Warren LeMay from Cullowhee, NC, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:T%C5%99et%C3%AD_N%C3%A1dvo%C5%99%C3%AD_Pra%C5%BEsk%C3%A9ho_Hradu_(48792219057).jpg",
+    "license": "CC0",
+    "sha256": "57e9dee9cd6393242c6daa5df9b718aeee641d3c9625f163104ff92252b3152e"
+  }
+}

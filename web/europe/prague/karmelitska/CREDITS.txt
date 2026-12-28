@@ -1,0 +1,210 @@
+Karmelitská, Tržiště, Malostranské náměstí · Praha 1 · Malá Strana
+
+Photographs on Wikimedia Commons
+The source table is scripts/europe/prague/karmelitska/origins.json.
+details.webp and arcades.webp contain separately rectified and resized
+photographic fragments. Their transformations include masking, correction
+for exposure, and resampling to surveyed dimensions. The 2007 front panel,
+route and destination, mirror, lights, windows and livery of tram 7156,
+and the sign faces, use V28. V28 also supplies crossing.webp. V157 supplies
+the street paving in setts.webp. No source is a current timetable.
+The adapted photographic textures are released under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+v27 · Matěj Baťha · 10. 2007 / October 2007 · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Karmelitska_-_pohled_smerem_k_Malostranskemu_namesti.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+
+v28 · Matěj Baťha · 10. 2007 / October 2007 · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Karmelitska_-_pohled_z_Malostranskeho_namesti_1.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+
+v85 · Øyvind Holmstad · 1 May 2014 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_Klokke_p%C3%A5_Mala_Strana_Clock.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+w17 · Tilman2007 · 10 August 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Karmelitsk%C3%A1_301-29,_Tr%C5%BEi%C5%A1t%C4%9B_301-2_20170810_001.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+v157 · Jorge Franganillo · 26 April 2018 · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Prague_Saint_Nicholas_Bell_Tower_(42479802632).jpg
+https://creativecommons.org/licenses/by/2.0/
+
+h29 · Palickap · 19 September 2013 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_d%C5%AFm_U_Zlat%C3%A9ho_o%C5%99echu.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+h31 · Dobroš · 26 February 2022 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Karmelitsk%C3%A1_%C4%8Dp.516-III,.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+tablet · Matěj Baťha · 10. 2007 / October 2007 · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Karmelitska_31_-_detail.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+
+h33 · Tilman2007 · 10 August 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Karmelitsk%C3%A1_267-33_20170810_002.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+corner · Tilman2007 · 10 August 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Karmelitsk%C3%A1_267-33_20170810_003.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+north · Michal Kmínek · 16 September 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_-_dvojd%C5%AFm_%C4%8Dp._267_a_516_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m.,_Karmelitsk%C3%A1_4,_Mal%C3%A1_Strana.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+grapes · Matěj Baťha · 10. 2007 / October 2007 · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Praha_1,_Karmelitska_-_Malostranske_namesti_-_U_zlateho_hroznu.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+
+h26 · Palickap · 2 November 2013 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Karmelitsk%C3%A1_26.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s5 · Michal Kmínek · 16 September 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_Glaubic%C5%AF,_U_zlat%C3%A9ho_stromu_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._5,_Mal%C3%A1_Strana.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s6 · Matěj Baťha · 9.-10.6. 2008 · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Praha,_Malostranske_namesti_-_nadacni_dum_Karla_a_Karoliny_Palliardi.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+s7 · Michal Kmínek · 16 September 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_zlat%C3%A9_%C5%A1tiky,_U_Hub%C3%A1lk%C5%AF_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._7,_Mal%C3%A1_Strana.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s8 · Michal Kmínek · 16 September 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_t%C5%99%C3%AD_zlat%C3%BDch_hv%C4%9Bzd_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._8,_Mal%C3%A1_Strana.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s9 · Jerzy Strzelecki · 2 May 2015 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C5%BDernov%C5%AF,_U_ber%C3%A1nka,_U_Vogl%C5%AF_01(js).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s10 · Simon Legner ( User:simon04 ) · 20 May 2019 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_10_(IMG_0262).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+s9rear · Michal Kmínek · 16 September 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C5%BDernov%C5%AF,_U_ber%C3%A1nka,_U_Vogl%C5%AF_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._9,_Mal%C3%A1_Strana.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s10rear · Michal Kmínek · 7 February 2009 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_zlat%C3%A9ho_lva_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._10,_Mal%C3%A1_Strana.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s8rear · Matěj Baťha · 9.-10.6. 2008 · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Praha,_Malostranske_namesti_-_U_tri_zlatych_hvezd_(restaurace).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+s134 · cs:ŠJů · 13 January 2010 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_ji%C5%BEn%C3%AD_vozovka.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s117 · Simon Legner ( User:simon04 ) · 20 May 2019 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_9_(IMG_0263).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+s112 · Simon Legner ( User:simon04 ) · 20 May 2019 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_10_(IMG_0265).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+v29 · Matěj Baťha · 10. 2007 / October 2007 · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Karmelitska_-_pohled_z_Malostranskeho_namesti_2.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+
+r9 · cs:ŠJů · 13 January 2010 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_taxistanovi%C5%A1t%C4%9B.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Shared photographs and texture files
+
+../mala/checker.webp, pale.webp, broad.webp and setts.webp
+Tiia Monto · Tram stop Malostranské náměstí · 28 July 2014 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tram_stop_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+../mala/portico.webp
+Aktron / Wikimedia Commons · Šternberský palác, podloubí · 9 September 2012 · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana,_%C5%A0ternbersk%C3%BD_pal%C3%A1c,_podloub%C3%AD.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+../mostecka/kerb.webp
+Jorge Láscar from Australia · Praha, Mostecká · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Praha,_Mosteck%C3%A1_-_Lascar.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+../mostecka/arcFloor.webp
+Zákupák · Taxi Praha ST1 · Public domain
+https://commons.wikimedia.org/wiki/File:Taxi_Praha_ST1.jpg
+
+../roofline/bobrovka.webp
+Uoaei1 · Praha Hradčany from Malá Strana Bridge Tower · 30 April 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_Hrad%C4%8Dany_from_Mal%C3%A1_Strana_Bridge_Tower_20170430.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Measurements and geographical sources
+Data base © IPR Praha, Institut plánování a rozvoje hlavního města Prahy · CC BY 4.0
+Historic city model, 2023 photogrammetry and ground mesh, Praha 1 ZPS OPL
+and KR, and summer imagery. Survey polygons are locally clipped, triangulated
+and reprojected. Building and street heights retain the original city datum.
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+https://creativecommons.org/licenses/by/4.0/
+
+© OpenStreetMap contributors · ODbL 1.0
+Clock location, building reference for 270/3 and tram axes and gauge.
+The extracted rail records are in scripts/europe/prague/mala_railways.json.
+https://www.openstreetmap.org/node/4777008805
+https://www.openstreetmap.org/way/29169293
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Reference dimensions and vehicle identification
+Dopravní podnik hl. m. Prahy · Tramvaje T3.SUCS, T3M, T3R.P, T3R.PLF · January 2009 · pp. 3–4
+https://www.prazsketramvaje.cz/obrazky/stahuj/testy/ucebnice_t3.pdf
+Československé vagonky Tatra · T3 factory drawing, page 1 and technical data
+https://www.prazsketramvaje.cz/clanky/19__-t3.pdf
+Pražské tramvaje · T3R.PLF conversion table
+https://www.prazsketramvaje.cz/view.php?cisloclanku=2006103101
+https://commons.wikimedia.org/wiki/Category:Tram_7156_(Prague)
+https://relay.transphoto.org/vehicle/65684/
+T3SUCS running gear, same-series comparison
+https://www.tram.mobilnitabla.cz/vuz/7188
+NT1 reference rail section
+https://zakazky.pmdp.cz/document_4292/f4e0ad9201c0ba327e7d99c12dc89601-priloha-c-2-kolejnice-nt1-r10-pdf
+
+T3SUCS 7188 geometry comparison only. The continuous rear window, upper tail lamps,
+wiper, door layout, side window spacing and intake were checked on these images.
+No pixels from this vehicle are included in the scene.
+https://commons.wikimedia.org/wiki/File:2024-07-28_Malostransk%C3%A1,_Praha_01,_CZ,_Tatra_T3SUCS,_7188.jpg
+https://commons.wikimedia.org/wiki/File:J36_334_Karmelitergasse,_ET_7188.jpg
+https://commons.wikimedia.org/wiki/File:J36_335_Karmelitergasse,_ET_7188.jpg
+
+262/9 · U Žernovů / U beránka / U Voglů
+nine-roof.js · 临广场的主坡、横坡、四座老虎窗和两座烟道按 IPR Praha 2023 年 L16 测绘复核。与 2009 年楼体共用屋脊和两侧山墙边线。
+data base © IPR Praha · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+上列 s9（Jerzy Strzelecki）、s9rear（Michal Kmínek）和 s117（Simon Legner）用于核对门牌、东侧石栏十个小孔和三角山花两边的瓦口。下列 V111、V112（Simon Legner）用于检查西侧石栏后的空隙，V111 还可辨认主脊上的两顶烟帽。
+八块测绘图的横向瓦缝间距为 0.203 至 0.209 米。横坡沿进深铺瓦，主坡沿屋脊排瓦。复用上列 Uoaei1 的 bobrovka.webp，未逐瓦采集本栋颜色、磨损和窗内分格。
+
+261/10 · U Zlatého lva / U Mecenáše
+inn.webp / inn.json · 窗框、店面题字、门洞、白墙、山花与屋顶。以 V111、V112 同时校正窗位和门拱，V134 确认 2010 年门面。屋面和通往 Tržiště 的转角按 IPR Praha 2023 与现场照片辨认。纹理经透视校正、分块、调色和遮挡补色，改编图依 CC BY-SA 4.0 共享。
+data base © IPR Praha · https://creativecommons.org/licenses/by/4.0/
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+V111 · 梅采纳谢餐馆的断山花 · Simon Legner ( User:simon04 ) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_10_(IMG_0262).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+V112 · 从拱廊看三金冠之家 · Simon Legner ( User:simon04 ) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_10_(IMG_0265).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+V134 · 沿南街望向圣尼古拉钟楼 · cs:ŠJů · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_ji%C5%BEn%C3%AD_vozovka.jpg
+https://creativecommons.org/licenses/by-sa/3.0/

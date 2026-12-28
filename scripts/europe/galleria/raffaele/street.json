@@ -1,0 +1,166 @@
+{
+ "0": {
+  "credit": [
+   "lienyuan lee",
+   "Taken on 27 September 2015",
+   [
+    "CC BY 3.0"
+   ]
+  ],
+  "info": "https://commons.wikimedia.org/wiki/File:Cioccolati_Italiani_%E7%BE%A9%E5%A4%A7%E5%88%A9%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%86%B0%E6%B7%87%E6%B7%8B_-_panoramio.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Cioccolati_Italiani_%E7%BE%A9%E5%A4%A7%E5%88%A9%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%86%B0%E6%B7%87%E6%B7%8B_-_panoramio.jpg",
+  "size": [
+   4608,
+   3456
+  ],
+  "sha256": "559a838b81da8da28233854a6afc528cbcb46b1b3d8ca46dae946c32252a3771"
+ },
+ "1": {
+  "credit": [
+   "Kaz Ish",
+   "Taken on 14 July 2012",
+   [
+    "CC BY-SA 3.0"
+   ]
+  ],
+  "info": "https://commons.wikimedia.org/wiki/File:Milan_%2C_Italy_-_panoramio_%286%29.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Milan_%2C_Italy_-_panoramio_%286%29.jpg",
+  "size": [
+   3648,
+   2736
+  ],
+  "sha256": "401922e86ca0d95453aa335d71da731559e344ec24e7a6715501ece77b7e1dd3",
+  "pose": [
+   58.471423108,
+   1.649498284,
+   -113.732860112,
+   1.086292569,
+   15.126238193,
+   184.607610644,
+   2495.910617318,
+   1821.817817078,
+   1372.3695294,
+   -0.015281938,
+   0.005055827
+  ]
+ },
+ "2": {
+  "credit": [
+   "Oliviaegastone",
+   "22 July 2017, 21:05:02",
+   [
+    "CC BY-SA 4.0"
+   ]
+  ],
+  "info": "https://commons.wikimedia.org/wiki/File:Milano_-_via_San_Raffaele_verso_il_Duomo.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Milano_-_via_San_Raffaele_verso_il_Duomo.jpg",
+  "size": [
+   363,
+   810
+  ],
+  "sha256": "fd09fdf42223bca3cf6f125e9f6362a3666e24b564f6d5387269338c5ec2cda4",
+  "pose": [
+   54.749887742,
+   1.684775068,
+   -121.756708352,
+   -0.142814312,
+   15.048344558,
+   178.443194455,
+   1318.60628166,
+   210.962115184,
+   376.076531808,
+   0.000420361,
+   8.664e-06
+  ]
+ },
+ "FMc": {
+  "credit": [
+   "Josef Moser",
+   "2018-03-26",
+   [
+    "CC BY-SA 4.0"
+   ]
+  ],
+  "info": "https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Dachaufgang_c.jpg",
+  "size": [
+   4128,
+   3096
+  ],
+  "sha256": "aedb61df28c2288e9a83cde26207404e641e20e1a9de7cd269efd99aaad50246",
+  "camera": [
+   [
+    66.00592244012056,
+    35.6909853875259,
+    -19.42409035721033
+   ],
+   [
+    [
+     0.9948617630793569,
+     -0.0016137340930833,
+     -0.10122977933844575
+    ],
+    [
+     0.02672942462641975,
+     -0.9602098914752815,
+     0.27799730605199885
+    ],
+    [
+     -0.09765044916319708,
+     -0.2792747037869792,
+     -0.9552329713755282
+    ]
+   ],
+   2813.8042984912104,
+   [
+    2108.14017894732,
+    1322.4397180844537
+   ]
+  ],
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mail%C3%A4nder_Dom_Dachaufgang_c.jpg"
+ },
+ "FZ2": {
+  "credit": [
+   "Zairon",
+   "2018-10-04",
+   [
+    "CC BY-SA 4.0"
+   ]
+  ],
+  "info": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_2.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_2.jpg",
+  "size": [
+   4537,
+   3211
+  ],
+  "sha256": "a2477c143970b919c4a12f5a7a4a8c830f7b8ddf96f48953708336c7564d178d",
+  "camera": [
+   [
+    44.96109731670331,
+    35.20217385296083,
+    -19.42480172889377
+   ],
+   [
+    [
+     0.9999562313178887,
+     -0.0028001369491927825,
+     -0.00892718777616547
+    ],
+    [
+     0.00019287268600984894,
+     -0.9477910333085333,
+     0.3188920193107218
+    ],
+    [
+     -0.009354049852985828,
+     -0.31887978363798564,
+     -0.9477490096741539
+    ]
+   ],
+   4742.541296867703,
+   [
+    2268.5,
+    1372.570987159272
+   ]
+  ]
+ }
+}

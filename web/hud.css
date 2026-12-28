@@ -1,0 +1,113 @@
+/* Shared flight, walking and indoor instruments. Only controls receive pointer events. */
+:root,:host{
+ --edge:max(clamp(22px,3.45vw,86px),env(safe-area-inset-left),env(safe-area-inset-right));
+ --top:max(clamp(20px,4.15vh,54px),env(safe-area-inset-top));
+ --base:max(clamp(22px,4.8vh,56px),env(safe-area-inset-bottom));
+ --serif:"Songti SC",STSong,"Noto Serif CJK SC",serif;
+ --sans:"Helvetica Neue",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+ --night:#0b1b2bee;--rule:#c6dff333;--muted:#c1d0dc;--wash:#c2ddff12;--ink:#122234;
+ --gold:#ffdc90;--paper:#f6fbff;--shadow:0 1px 3px #010d21b3,0 2px 12px #050d1eaa;
+ --cell:clamp(35px,2.94vw,45px);--tap:39px;--hands:39px;--meter:clamp(127px,10.7vw,173px)
+}
+.scene-ui{
+ color:var(--paper);text-shadow:var(--shadow);pointer-events:none;
+ font:500 13px/1.35 var(--sans);font-variant-numeric:tabular-nums;
+ -webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none
+}
+.scene-ui button{display:inline-flex;align-items:center;justify-content:center;font-family:inherit;white-space:nowrap;cursor:pointer;border:0}
+.scene-ui svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.scene-ui output{font:inherit;letter-spacing:inherit}
+.scene-ui .key-hints{display:flex;align-items:center;justify-content:center;gap:18px;letter-spacing:.07em;font-size:12px;white-space:nowrap}
+.scene-ui button{
+ position:relative;pointer-events:auto;touch-action:manipulation;min-height:var(--tap);padding:0 7px;
+ border-radius:0;gap:6px;background:none;color:inherit;font-size:13px;font-weight:550;
+ letter-spacing:.055em;text-shadow:inherit;transition:color .14s,transform .14s,opacity .14s
+}
+.scene-ui svg{width:20px;height:20px;stroke-width:1.58;filter:drop-shadow(0 1px 2px #000819a1)}
+.scene-ui button:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.scene-ui button:active{transform:scale(.94)}
+.scene-ui button:disabled{opacity:.39;cursor:default}
+.scene-ui button:is(.active,[aria-pressed=true],:focus-visible,:active){color:var(--gold)}
+@media(hover:hover){
+ .scene-ui button:not(:disabled):hover{color:var(--gold)}
+ .scene-ui button:not(:disabled,#roof-view):hover svg{translate:0 -1px}
+}
+.scene-ui .logbook{position:absolute;display:flex;align-items:center;top:var(--top);left:var(--edge);gap:11px;white-space:nowrap}
+.scene-ui .wings{width:47px;height:42px}
+.scene-ui .spark{fill:var(--gold);stroke:none}
+.scene-ui .scene-title{
+ display:block;max-width:23vw;overflow:hidden;text-overflow:ellipsis;letter-spacing:.13em;
+ font:650 clamp(18px,1.61vw,27px)/1.27 var(--serif)
+}
+.scene-ui .miles{margin-top:4px;display:flex;align-items:center;gap:8px;letter-spacing:.075em;font-size:11.5px}
+.scene-ui .miles:before{content:"";width:5px;height:5px;border:1px solid var(--gold);transform:rotate(45deg);margin-left:2px}
+.scene-ui .heading{
+ position:absolute;display:flex;
+ top:var(--top);left:50%;transform:translateX(-50%);width:clamp(180px,29vw,490px);
+ justify-content:center;align-items:flex-start;height:35px
+}
+.scene-ui .scale{
+ position:absolute;inset:0;overflow:hidden;filter:drop-shadow(0 1px 2px #000819a1);
+ mask-image:linear-gradient(90deg,transparent,#000 17%,#000 83%,transparent),
+  linear-gradient(90deg,#000 calc(50% - var(--space,22px) - 7px),transparent calc(50% - var(--space,22px)),transparent calc(50% + var(--space,22px)),#000 calc(50% + var(--space,22px) + 7px)),
+  linear-gradient(transparent 18px,#000 20px);
+ mask-composite:intersect,add
+}
+#direction-tape{position:absolute;left:-10%;width:100%;top:23px;display:flex}
+#direction-tape span{position:relative;flex:0 0 30%;display:flex}
+#direction-tape span:before{
+ content:attr(data-side);position:absolute;top:-20px;left:0;transform:translateX(-50%);font-size:11px;font-weight:600
+}
+#direction-tape i{flex:1;border-left:1px solid #eef7ffbf;height:3px}
+#direction-tape i:nth-child(3n+1){height:6px}
+#direction-tape span i:first-child{height:10px;border-color:white}
+.scene-ui .bearing{position:relative;font-size:15px;font-weight:650;letter-spacing:.02em;line-height:18px}
+.scene-ui .bearing:after{
+ content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);
+ border-inline:4px solid transparent;border-top:6px solid var(--gold);
+ filter:drop-shadow(0 1px 2px #000819a1)
+}
+.scene-ui .caption{display:inline-flex;align-items:center;gap:5px;font-size:12px;letter-spacing:.16em;font-weight:600}
+.scene-ui .caption svg{width:16px;height:17px;color:var(--gold);stroke-width:1.95}
+.scene-ui .climb{font-size:11px;letter-spacing:.05em;color:var(--gold);margin-right:5px}
+.scene-ui .reading{display:flex;align-items:baseline;gap:7px;font-size:12px;font-weight:600;letter-spacing:.06em}
+.scene-ui .reading output{
+ font:500 italic clamp(32px,3.1vw,56px)/1.08 "Helvetica Neue",Arial,sans-serif;
+ letter-spacing:-.035em;font-variant-numeric:tabular-nums
+}
+.scene-ui .throttle,.scene-ui .lift-dial{
+ height:6px;width:var(--meter);transform:skew(-22deg);filter:drop-shadow(0 1px 2px #04132877)
+}
+.scene-ui .throttle{
+ background:#e3f1ff6e;mask-image:repeating-linear-gradient(90deg,#000 0 5px,transparent 5px 7px)
+}
+.scene-ui .meter-fill{display:block;height:100%;transform-origin:0 50%;background:linear-gradient(90deg,white 25%,var(--gold))}
+.scene-ui .key-hints span{display:flex;align-items:center;gap:6px}
+.scene-ui kbd{
+ display:inline-block;padding:0 4px;text-align:center;font:500 11px/16px "Helvetica Neue",Arial,sans-serif;border:1px solid #fffb;
+ border-radius:0;min-width:17px;letter-spacing:.04em;opacity:1
+}
+
+@media(max-width:1080px),(max-height:620px){
+ :root,:host{--edge:max(20px,env(safe-area-inset-left),env(safe-area-inset-right));--base:max(15px,env(safe-area-inset-bottom));--top:max(16px,env(safe-area-inset-top))}
+}
+@media(max-width:790px),(max-height:495px){
+ :root,:host{--cell:35px;--tap:36px;--edge:max(14px,env(safe-area-inset-left),env(safe-area-inset-right));--base:max(10px,env(safe-area-inset-bottom));--top:max(10px,env(safe-area-inset-top))}
+ .scene-ui .logbook{gap:6px}
+ .scene-ui .wings{width:33px;height:34px}
+ .scene-ui .scene-title{font-size:17px;letter-spacing:.06em}
+ .scene-ui .miles{font-size:11px;margin-top:2px;letter-spacing:.035em}
+}
+@media(max-width:380px){
+ .scene-ui .scene-title{font-size:15px}
+ .scene-ui .wings{width:27px}
+}
+@media(prefers-reduced-motion:reduce){
+ .scene-ui button{transition:none}
+ .scene-ui button:active{transform:none}
+}
+
+/* Match the instruments to the monochrome world. The WebGL canvas keeps
+   the original colours until the wave reaches each surface. */
+body.code-world :is(.scene-ui,#stick,#note,#mapCredit),:host(.code-world) :is(.shade,.hud,.touch,#safety){filter:grayscale(1)}
+body.code-intro :is(#residence,#iceland-tools,#stick,#note){visibility:hidden}

@@ -1,0 +1,107 @@
+[
+  {
+    "key": "redMarbleWest",
+    "index": 211,
+    "title": "八使徒 · 左侧四人",
+    "read": "留意左边两人转头的方向和垂下的衣角。第二、三人之间有两根细柱，下面接着一块三瓣托座。",
+    "photo": "milan/fonte/ln33.jpg",
+    "credit": {
+      "author": "Miguel Hermoso Cuesta",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_03.JPG"
+    },
+    "frame": [
+      1560,
+      1040
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          14.2241528,
+          2.0175106,
+          -24.3022021
+        ],
+        "target": [
+          13.8380469,
+          4.4656383,
+          -31.9086199
+        ]
+      },
+      "roll": 0.00426369,
+      "shift": -0.00100951,
+      "hShift": 0.00021146,
+      "fov": 25.9159827,
+      "stat": "拟合 2015 年实拍，按 1560 × 1040 像素核对外角和中央接缝，6 点的横纵坐标均方根误差 1.16 像素。两张历史图版辅助估计进深。原片的镜头畸变、临时布线和拍摄时的侧光没有完全复现。"
+    }
+  },
+  {
+    "key": "redMarbleEast",
+    "index": 212,
+    "title": "八使徒 · 右侧四人",
+    "read": "左侧两位把书托在手中，上下石带都有刻字。最右边一位持两把钥匙。",
+    "photo": "milan/fonte/ln34.jpg",
+    "credit": {
+      "author": "Miguel Hermoso Cuesta",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_04.JPG"
+    },
+    "frame": [
+      1560,
+      1040
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          17.9717074,
+          1.988526,
+          -24.0064772
+        ],
+        "target": [
+          18.0258599,
+          4.2938724,
+          -31.666924
+        ]
+      },
+      "roll": -0.00766371,
+      "shift": 0.0011045,
+      "hShift": -0.00052054,
+      "fov": 25.9199907,
+      "stat": "拟合 2015 年实拍，按 1560 × 1040 像素核对外角和中央接缝，6 点的横纵坐标均方根误差 1.19 像素。两张历史图版辅助估计进深。原片的镜头畸变、临时布线和拍摄时的侧光没有完全复现。"
+    }
+  },
+  {
+    "key": "fonteSails",
+    "index": 219,
+    "title": "两条船之间的红袍人",
+    "read": "两侧的帆船夹着中间低一截的小尖拱。往下看，左边的石柱挡住了一小条玻璃。上方同一圈内还嵌着三个圆形花饰。",
+    "photo": "milan/fonte/fonteLight.jpg",
+    "credit": {
+      "author": "Miguel Hermoso Cuesta",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_02.JPG"
+    },
+    "frame": [
+      754,
+      1272
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          11.2864806,
+          1.6766803,
+          -14.3150359
+        ],
+        "target": [
+          16,
+          17.14,
+          -29.311
+        ]
+      },
+      "roll": 0,
+      "shift": 0,
+      "hShift": 0,
+      "fov": 14.6015683,
+      "stat": "2015 年实拍，经畸变校正后截取上半窗。原片 5184 × 3456 像素，27 个交点的横纵坐标均方根误差 1.40 像素。前景石柱的轮廓约束了相机位置。图像也用于玻璃表面。窗梃进深和花饰为估算，柱后及下半窗仅按可见轮廓与色块复原。"
+    }
+  }
+]

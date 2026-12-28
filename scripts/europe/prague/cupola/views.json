@@ -1,0 +1,372 @@
+[
+  {
+    "key": "crown25",
+    "title": "从莫斯特街望向四面钟",
+    "read": "看钟面两边的窄窗和钟楼旁的圆顶。接着数从钟楼挑出的石托，抬头找顶上的金色星芒。",
+    "stat": "原片按宽 960 像素计算，40 处标记的拟合均方根偏差为 4.26 像素。四面的时针和分针随所选照片同步转动。钟面被完全遮挡的角度沿用这张照片的读数。",
+    "frame": [
+      960,
+      1451
+    ],
+    "eye": [
+      -410.3569356,
+      13.0642867,
+      -96.6783614
+    ],
+    "target": [
+      -428.3509011,
+      18.7561519,
+      -103.2980196
+    ],
+    "up": [
+      0.2686242,
+      0.9586389,
+      0.09408776
+    ],
+    "fov": 15.8972401,
+    "shift": -1.198e-05,
+    "hShift": 2.182e-05,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v25.jpg",
+      "author": "Petr Šmerkl, Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_St_Nicholas_of_Mala_Strana_in_Prague_2011.jpg",
+      "sha256": "62eaaf911e756e4781afeab367cf939dae03300a328a26875eb4eee0fe9822be"
+    }
+  },
+  {
+    "key": "crown10",
+    "title": "小城桥塔上看两座塔冠",
+    "read": "沿着街道看向西边。钟楼在左，圆顶在右，穹顶上方的灯亭在画面里和钟楼的尖顶接近等高。",
+    "stat": "原片按宽 960 像素计算，39 处标记的拟合均方根偏差为 1.95 像素。前景行人和远处的天际线取自不同年份。",
+    "frame": [
+      960,
+      1444
+    ],
+    "eye": [
+      -337.3860329,
+      38.3543781,
+      -88.2112387
+    ],
+    "target": [
+      -356.9251688,
+      37.8343959,
+      -92.4481931
+    ],
+    "up": [
+      -0.02507662,
+      0.99966074,
+      -0.00704052
+    ],
+    "fov": 32.240716,
+    "shift": -6.303e-05,
+    "hShift": -0.00010766,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v10.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20190817_Widok_z_Wie%C5%BCy_Ma%C5%82ostra%C5%84skiej_w_Pradze_1508_5571_DxO.jpg",
+      "sha256": "64b697a5f16d44ec4a7b471fa10e98b96f7c4b6124263beb2da000df8ed5173b"
+    }
+  },
+  {
+    "key": "crown157",
+    "title": "卡尔梅利街的街钟和教堂",
+    "read": "顺着电车线向北找钟楼、穹顶和灯亭。看街钟下方禁停牌后露出的红色敞篷车。",
+    "stat": "原片按宽 960 像素计算，38 处标记的拟合均方根偏差为 3.08 像素。另用 7 处近景点校正镜头，偏差 4.85 像素。车头受遮挡，按后轮和折篷推定车身。",
+    "frame": [
+      960,
+      1281
+    ],
+    "eye": [
+      -555.7992089,
+      10.5821106,
+      -44.2027019
+    ],
+    "target": [
+      -557.0402207,
+      11.2750691,
+      -64.1521304
+    ],
+    "up": [
+      0.00193012,
+      0.99939956,
+      0.03459483
+    ],
+    "fov": 50.5453213,
+    "shift": -0.55197916,
+    "hShift": -0.01746193,
+    "sky": 0,
+    "mode": "walk",
+    "photo": {
+      "file": "prague/cupola/v157.jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prague_Saint_Nicholas_Bell_Tower_(42479802632).jpg",
+      "sha256": "0db0e8a2c04081b68e05128bddd540454e2556388944f0745063a9e181447013"
+    }
+  },
+  {
+    "key": "crown192",
+    "title": "北面的石栏、红瓦与穹顶",
+    "read": "看石栏透空中的红瓦、百叶天窗和两道排水沟。上方的鎏金火焰与拱窗交替出现。",
+    "stat": "原片按宽 960 像素计算，35 处标记的拟合均方根偏差为 9.68 像素。前景另取 8 处标记参与拟合，偏差 7.56 像素。瓦片按可辨认的 13 列、10 行重复铺设。",
+    "frame": [
+      960,
+      1280
+    ],
+    "eye": [
+      -601.8027091,
+      34.5510761,
+      -209.4320031
+    ],
+    "target": [
+      -593.6709279,
+      44.1311432,
+      -193.8725543
+    ],
+    "up": [
+      -0.23352619,
+      0.87773685,
+      -0.41838205
+    ],
+    "fov": 33.8721818,
+    "shift": 0.01246535,
+    "hShift": 0.01647146,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v192.jpg",
+      "author": "JiriMatejicek",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Chram_sv_Mikulase_kopule.jpg",
+      "sha256": "b1ff826552d933902013a3d4e6e8559f443642d5930640a52ead8afe8e520ce4"
+    }
+  },
+  {
+    "key": "crown191",
+    "title": "长焦下的灯亭和围栏",
+    "read": "从围栏的角柱向上看，八面拱窗之间可见成对的壁柱与突出的檐口。",
+    "stat": "原片按宽 960 像素计算，18 处标记的拟合均方根偏差为 1.89 像素。对照保留长焦原片的视野。围栏背面按同一圈中可见的部分延续。",
+    "frame": [
+      960,
+      720
+    ],
+    "eye": [
+      -921.2237834,
+      74.5131636,
+      -309.1775292
+    ],
+    "target": [
+      -902.8165536,
+      74.4081298,
+      -301.3568607
+    ],
+    "up": [
+      0.00288119,
+      0.99997375,
+      0.00664857
+    ],
+    "fov": 1.7264683,
+    "shift": 1.04e-06,
+    "hShift": -9e-08,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v191.jpg",
+      "author": "Jiří Bernard",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha_Hrad%C4%8Dany_-_panoramio_(176).jpg",
+      "sha256": "d57a7e6bd582b32b753f53f96438d6296e65d188538bb0f74315a099ee13e6a6"
+    }
+  },
+  {
+    "key": "crown72",
+    "title": "南墙与市属钟塔的转角",
+    "read": "沿钟楼双柱往下看。绿灯柱的影子落在南墙上，塔门两侧各停着一辆敞篷车。",
+    "stat": "原片按宽 960 像素计算，38 处标记的拟合均方根偏差为 8.51 像素。南墙另取 15 点检查，偏差 21.78 像素。两辆车按 2015 年照片可见部分复原，白车底部在画面外。",
+    "frame": [
+      960,
+      1280
+    ],
+    "eye": [
+      -543.5723229,
+      13.7219956,
+      -121.717664
+    ],
+    "target": [
+      -554.3983575,
+      23.9015325,
+      -135.1032535
+    ],
+    "up": [
+      0.31783852,
+      0.86077667,
+      0.39754521
+    ],
+    "fov": 68.5225567,
+    "shift": -0.00100867,
+    "hShift": 0.02923643,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v72.jpg",
+      "author": "VitVit",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_MS_v%C4%9B%C5%BE.JPG",
+      "sha256": "bb8f207af2f7b99ecb147ca6db26b01926342db9dce2e2ff07139ce25189e3a1"
+    }
+  },
+  {
+    "key": "crown185",
+    "title": "从东北侧看钟楼阳台",
+    "read": "先看钟楼铁栏中的金饰和小圆洞，再往右下看三尊石像、镂空石栏和拱窗。",
+    "stat": "原片按宽 960 像素计算，24 处标记的拟合均方根偏差为 12.59 像素。东侧另用 13 处标记参与校准，偏差 3.87 像素。8 根栏柱中点复查为 0.78 像素。原照偏心裁切。漫游时沿画面中心方向看，切换对照恢复原画幅。",
+    "frame": [
+      960,
+      1438
+    ],
+    "eye": [
+      -508.2436736,
+      11.8640444,
+      -198.6389472
+    ],
+    "target": [
+      -519.9282374,
+      19.4175192,
+      -184.2717628
+    ],
+    "up": [
+      0.27727765,
+      0.92475074,
+      -0.26067828
+    ],
+    "fov": 25.5697808,
+    "shift": -0.93425708,
+    "hShift": 1.08809108,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v185.jpg",
+      "author": "Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_2-25,_556-29,_Kl%C3%A1%C5%A1ter_jezuitsk%C3%BD,_s_kostelem_sv._Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_20170810_008.jpg",
+      "sha256": "5bb55b2f5c1a4fbeb8030106751e962cad1b7882801f96e7649310b78a706544"
+    }
+  },
+  {
+    "key": "crown24",
+    "title": "钟塔门洞与脚下的拼石",
+    "read": "从人行道的黑白拼石走向塔门。留意路缘排水盖、白色折牌、黄黑门槛和门洞深处透出的亮光。",
+    "stat": "原片按宽 960 像素计算，18 处标记的拟合均方根偏差为 4.73 像素。门洞按 2008 年照片定位，深处结构由可见部分推定。两位访客使用扫描替身。",
+    "frame": [
+      960,
+      1280
+    ],
+    "eye": [
+      -563.4299421,
+      13.7835906,
+      -133.0202104
+    ],
+    "target": [
+      -562.6629287,
+      14.2200583,
+      -153.0007306
+    ],
+    "up": [
+      -0.00018981,
+      0.99976163,
+      0.02183217
+    ],
+    "fov": 41.1977982,
+    "shift": -0.24293317,
+    "hShift": -0.00019905,
+    "sky": 0,
+    "mode": "walk",
+    "photo": {
+      "file": "prague/cupola/v24.jpg",
+      "author": "Matěj Baťha",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha,_Malostranske_namesti_-_chram_sv_Mikulase_(bocni_vchod).jpg",
+      "sha256": "6735ac1e0cbee29c5fbdc7e00968d706804c6abfd21a231579f37bd7fb114479"
+    }
+  },
+  {
+    "key": "crown17",
+    "title": "从小城广场看灯火",
+    "read": "看钟面与上层檐口的明暗分界，再比对右边的穹顶和上方的灯亭。",
+    "stat": "原片按宽 960 像素计算，29 处标记的拟合均方根偏差为 5.44 像素。画面近处另取 5 个控制点，偏差 27.73 像素。夜间照明是模拟效果。",
+    "frame": [
+      960,
+      968
+    ],
+    "eye": [
+      -483.5349752,
+      11.3855447,
+      -120.3768913
+    ],
+    "target": [
+      -502.4709546,
+      12.7712778,
+      -126.6624641
+    ],
+    "up": [
+      0.06992884,
+      0.99750914,
+      0.00924505
+    ],
+    "fov": 49.1730675,
+    "shift": -0.68068323,
+    "hShift": 0.58650372,
+    "sky": 2,
+    "mode": "walk",
+    "photo": {
+      "file": "prague/nikSouth/v17.jpg",
+      "author": "Karelj",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mikul%C3%A1%C5%A1_night_1.jpg",
+      "sha256": "a5155e5287cdb99f0392de46655d680a93c86fd4eb6409fe0c97086b059ea73b"
+    }
+  },
+  {
+    "key": "crown16",
+    "title": "宫殿屋脊后的三尊石像",
+    "read": "先看近处咖啡馆转角两排窗户，再往上看。教堂东墙的石栏后露出一线红瓦，中间的石像戴着星冠。",
+    "stat": "以原片宽 960 像素计，宫殿 72 个窗角和穹顶下 4 个定位点的拟合均方根偏差为 3.62 像素。另用三尊立像的顶部和基座 6 处复查，偏差为 1.88 像素。",
+    "frame": [
+      960,
+      634
+    ],
+    "eye": [
+      -488.9132749,
+      11.6095147,
+      -172.6712142
+    ],
+    "target": [
+      -508.3926958,
+      14.6330236,
+      -169.2932625
+    ],
+    "up": [
+      0.14987469,
+      0.98849248,
+      -0.02049872
+    ],
+    "fov": 29.9793026,
+    "shift": -0.20672477,
+    "hShift": -0.1275268,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "navona/college/g16.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kleinseitner_Ring_52_Prag_1.jpg",
+      "author": "Ricardalovesmonuments",
+      "license": "CC BY-SA 4.0",
+      "sha256": "86141e65cf6eed6b323800e0a9a76165d2821827c2f73c1759f78d055d448b50"
+    }
+  }
+]

@@ -1,0 +1,820 @@
+{
+ "osm": "prior.json",
+ "natt": {
+  "credit": "Náttúrufræðistofnun, Natural Science Institute of Iceland. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Reprojected, local offsets, contrast, segmentation and water proximity.",
+  "survey1975": [
+   "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7725.tif",
+   "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7726.tif"
+  ],
+  "cameras": "../north17/cameras.json",
+  "orthomosaic1991": "https://gatt.natt.is/geonetwork/srv/api/records/4fd787a1-5f3f-43ab-8d23-280ecbe6a3fb?language=eng",
+  "dem10m": "https://gatt.natt.is/geonetwork/srv/api/records/e6712430-a63c-4ae5-9158-c89d16da6361",
+  "demSource": "https://ftp.natt.is/gisdata/raster/IslandsDEMv1.0_10x10m_isn2016_zmasl.tif"
+ },
+ "relief": {
+  "credit": "Porter et al., ArcticDEM Strips v4.1, Polar Geospatial Center. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. DEMs provided by the Polar Geospatial Center under NSF-OPP awards 1043681, 1559691, 1542736, 1810976, and 2129685.",
+  "catalog": "https://doi.org/10.7910/DVN/C98DVS",
+  "sources": "../north17/sources.json",
+  "registration": "../north19/sources.json",
+  "strip_ids": [
+   29,
+   12,
+   11,
+   7,
+   6,
+   5,
+   2,
+   1
+  ]
+ },
+ "sentinel": {
+  "credit": "Contains modified Copernicus Sentinel data 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026.",
+  "terms": "https://dataspace.copernicus.eu/terms-and-conditions",
+  "source": "Earth Search / Sentinel COGs, Sentinel-2 L2A 26WPT",
+  "days": [
+   {
+    "id": "S2B_26WPT_20180717_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20180717_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20180905_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20180905_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20190503_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20190503_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20190523_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20190523_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20190526_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20190526_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20190531_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20190531_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20190610_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20190610_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20190617_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20190617_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20190622_3_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20190622_3_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20190707_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20190707_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20190717_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20190717_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20190722_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20190722_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20190801_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20190801_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20190903_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20190903_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20190930_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20190930_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20200505_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20200505_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20200515_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20200515_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20200522_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20200522_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20200701_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20200701_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20200706_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20200706_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20200818_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20200818_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20200820_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20200820_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20200823_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20200823_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20200919_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20200919_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20210520_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20210520_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20210522_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20210522_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20210525_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20210525_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20210813_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20210813_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20210922_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20210922_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20220520_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20220520_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20220815_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20220815_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20220904_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20220904_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20220907_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20220907_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20230621_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230621_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20230704_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230704_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20230709_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20230709_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20230711_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230711_0_L2A",
+    "fields": "visual, scl"
+   },
+   {
+    "id": "S2B_26WPT_20230731_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230731_0_L2A",
+    "fields": "green, nir, scl"
+   },
+   {
+    "id": "S2B_26WPT_20230813_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230813_0_L2A",
+    "fields": "visual, scl"
+   },
+   {
+    "id": "S2A_26WPT_20230828_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20230828_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20240514_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20240514_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20240610_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20240610_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20240628_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20240628_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20240911_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20240911_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20240913_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20240913_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20240923_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20240923_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20250518_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20250518_1_L2A",
+    "fields": "visual, scl"
+   },
+   {
+    "id": "S2A_26WPT_20250521_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20250521_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20250613_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20250613_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20250630_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20250630_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20260519_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20260519_0_L2A",
+    "fields": "green, nir, scl"
+   },
+   {
+    "id": "S2C_26WPT_20260610_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_26WPT_20260610_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2C_26WPT_20260613_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_26WPT_20260613_0_L2A",
+    "fields": "visual, scl"
+   },
+   {
+    "id": "S2A_26WPT_20260725_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20260725_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20260801_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20260801_1_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2B_26WPT_20260827_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20260827_0_L2A",
+    "fields": "scl"
+   },
+   {
+    "id": "S2A_26WPT_20260831_1_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_26WPT_20260831_1_L2A",
+    "fields": "green, nir, scl"
+   },
+   {
+    "id": "S2C_26WPT_20260908_0_L2A",
+    "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_26WPT_20260908_0_L2A",
+    "fields": "visual, scl"
+   }
+  ],
+  "checks": "Initial screen of 171 candidate dates (May to September). At least 35 of 42 resampled 10 m centres in a fixed central patch were SCL water. These samples are not independent 20 m pixels. Rejected dates below record the product and central count. Also rejected 20190720 and 20200904 because of dark shadow at the bend.",
+  "rejected": [
+   [
+    "S2B_26WPT_20180501_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20180513_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20180518_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20180521_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20180528_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20180605_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20180620_0_L2A",
+    25
+   ],
+   [
+    "S2A_26WPT_20180705_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20180804_0_L2A",
+    11
+   ],
+   [
+    "S2B_26WPT_20180806_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20180816_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20180826_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20180829_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20180915_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20180923_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190501_0_L2A",
+    21
+   ],
+   [
+    "S2B_26WPT_20190506_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190511_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190521_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20190702_1_L2A",
+    29
+   ],
+   [
+    "S2B_26WPT_20190705_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190720_0_L2A",
+    42
+   ],
+   [
+    "S2A_26WPT_20190809_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190816_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190819_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20190824_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190908_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190915_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20190928_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20200502_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20200512_0_L2A",
+    5
+   ],
+   [
+    "S2B_26WPT_20200517_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20200520_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20200530_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20200604_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20200616_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20200619_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20200624_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20200704_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20200724_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20200904_0_L2A",
+    42
+   ],
+   [
+    "S2A_26WPT_20200922_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20200924_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20210512_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20210527_0_L2A",
+    5
+   ],
+   [
+    "S2B_26WPT_20210614_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20210704_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20210721_0_L2A",
+    28
+   ],
+   [
+    "S2B_26WPT_20210810_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20210907_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20220502_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20220522_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20220527_0_L2A",
+    7
+   ],
+   [
+    "S2B_26WPT_20220530_0_L2A",
+    33
+   ],
+   [
+    "S2A_26WPT_20220604_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20220624_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20220721_0_L2A",
+    13
+   ],
+   [
+    "S2B_26WPT_20220729_0_L2A",
+    29
+   ],
+   [
+    "S2A_26WPT_20220803_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20220818_0_L2A",
+    29
+   ],
+   [
+    "S2A_26WPT_20220823_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20220914_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20230502_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20230512_0_L2A",
+    1
+   ],
+   [
+    "S2B_26WPT_20230522_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20230527_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20230609_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20230716_1_L2A",
+    1
+   ],
+   [
+    "S2A_26WPT_20230726_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20230729_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20230808_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20230820_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20230904_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20230914_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20230917_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20240531_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20240605_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20240804_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20240807_0_L2A",
+    1
+   ],
+   [
+    "S2A_26WPT_20240812_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20240819_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20250511_1_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20250516_1_L2A",
+    28
+   ],
+   [
+    "S2C_26WPT_20250529_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20250531_1_L2A",
+    19
+   ],
+   [
+    "S2C_26WPT_20250605_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20250607_1_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20250608_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20250610_1_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20250615_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20250703_0_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20250705_0_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20250725_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20250809_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20250918_0_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20260501_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20260503_1_L2A",
+    23
+   ],
+   [
+    "S2C_26WPT_20260504_0_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20260511_0_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20260521_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20260529_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20260612_1_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20260620_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20260622_1_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20260703_0_L2A",
+    1
+   ],
+   [
+    "S2C_26WPT_20260809_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20260811_1_L2A",
+    17
+   ],
+   [
+    "S2A_26WPT_20260814_1_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20260817_0_L2A",
+    0
+   ],
+   [
+    "S2B_26WPT_20260906_0_L2A",
+    0
+   ],
+   [
+    "S2C_26WPT_20260911_0_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20260920_1_L2A",
+    0
+   ],
+   [
+    "S2A_26WPT_20260923_1_L2A",
+    0
+   ]
+  ]
+ },
+ "comparison_only": [
+  {
+   "id": 34476925,
+   "author": "Caio Cezar",
+   "title": "34476925",
+   "source": "https://www.pexels.com/zh-cn/video/4k-34476925/",
+   "license": "Pexels License",
+   "license_url": "https://www.pexels.com/license/",
+   "usage": "Autumn comparison frames. No signal from these frames used for Hóp."
+  },
+  {
+   "id": 34476924,
+   "author": "Caio Cezar",
+   "title": "34476924",
+   "source": "https://www.pexels.com/video/drone-footage-of-kirkjufell-mountain-in-iceland-34476924/",
+   "license": "Pexels License",
+   "license_url": "https://www.pexels.com/license/",
+   "usage": "Autumn comparison frames. No signal from these frames used for Hóp."
+  },
+  {
+   "id": "Bei",
+   "author": "Emily Bei Cheng",
+   "title": "Emily Bei Cheng, Kirkjufell · 2023-07-13",
+   "source": "https://www.peakbagger.com/peak.aspx?pid=31029",
+   "license": "未见开放许可，作测量或外观参照",
+   "license_url": null,
+   "usage": "Rough projected area comparison on the existing camera only. No texture, silhouette or geometry sampled for the game."
+  },
+  {
+   "id": "Vac",
+   "author": "Jozef Vacval",
+   "title": "Jozef Vacval, September 2022",
+   "source": "https://vacval.com/fotoalbumy/kirkjufell/album",
+   "license": "未见开放许可，作测量或外观参照",
+   "license_url": null,
+   "usage": "Rough projected area comparison on the existing camera only. No texture, silhouette or geometry sampled for the game."
+  }
+ ]
+}

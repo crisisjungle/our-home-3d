@@ -1,0 +1,138 @@
+[
+  {
+    "key": "bart2025",
+    "title": "圣巴多禄茂回到唱经席后方",
+    "read": "这张 2025 年 6 月 14 日的照片拍于修复和移位之后。留意左手书卷的倾角、右手下的垂带，以及脚边两行刻字。柱面和侧光按另外两张新址照片校准。",
+    "photo": "milan/bart/ba44.jpg",
+    "credit": {
+      "author": "Azurfrog",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:San_Bartolomeo_%C3%A9corch%C3%A9,_par_Marco_d%27Agrate_en_1562.jpg"
+    },
+    "frame": [
+      720,
+      1080
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          135.055194,
+          1.620333,
+          14.115699
+        ],
+        "target": [
+          135.676927,
+          2.676898,
+          16.40854
+        ]
+      },
+      "fov": 36.668568,
+      "roll": -0.04101453,
+      "hShift": 0.0,
+      "shift": 0.0,
+      "stat": "22 张实拍联合标定，长边 1512 像素下平均重投影误差 0.86 像素。这个值只衡量匹配点，不代表整座雕像的尺寸精度。"
+    }
+  },
+  {
+    "key": "bartBack",
+    "title": "从后面看肩上的垂褶",
+    "read": "2025 年 6 月 4 日的照片从后方仰拍。看两肩之间的斜褶、手和下垂的长条。原相机紧贴斜壁，漫游机位往通道内移，背部和支撑石柱仍有估测区域。",
+    "photo": "milan/bart/ba46.jpg",
+    "credit": {
+      "author": "Julian Lupyan",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:St._Bartholomew_Flayed_by_Marco_d%27Agrate_from_Behind,_Milan_Cathedral.jpg"
+    },
+    "frame": [
+      628,
+      1080
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          137.81,
+          1.756,
+          17.34
+        ],
+        "target": [
+          135.703873,
+          3.202364,
+          16.858065
+        ]
+      },
+      "fov": 47.576186,
+      "roll": 0.02486179,
+      "hShift": 0.01146186,
+      "shift": -0.01844292,
+      "stat": "按 13 个轮廓点估算，长边 1080 像素下均方根偏差约 39.3 像素。背面纹理来自背拍，照明和局部遮挡有差异。"
+    }
+  },
+  {
+    "key": "mondragone",
+    "title": "转角东面的龙纹铭牌",
+    "read": "先找盾牌上方的龙，再看底行的纪年和右下角的缺口。2007 年的这块石牌与 2025 年换位后的圣像左侧背景吻合。",
+    "photo": "milan/bart/da179.jpg",
+    "credit": {
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "page": "https://commons.wikimedia.org/wiki/File:3417_-_Milano,_Duomo_-_Deambulatorio_-_Lapide_Antonio_Mondragone_(%2B1518)_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg"
+    },
+    "frame": [
+      726,
+      770
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          136.837106,
+          1.98,
+          15.152658
+        ],
+        "target": [
+          138.382442,
+          2.76822,
+          17.089317
+        ]
+      },
+      "fov": 32.977572,
+      "roll": -0.03356559,
+      "hShift": 0.05629478,
+      "shift": 0.15978058,
+      "stat": "对齐石牌四角，长边 770 像素下均方根偏差约 9.0 像素。刻字沿用实拍，浮雕的深度按影调估算。"
+    }
+  },
+  {
+    "key": "caracciolo",
+    "title": "黑色大理石墓上的卧像",
+    "read": "在圣巴多禄茂像西侧，卡拉乔洛枢机的卧像上方竖立着三尊立像。墓框与柱子单独建模，人物按近照起伏。照片未拍清的底部刻文没有补写。",
+    "photo": "milan/bart/da182.jpg",
+    "credit": {
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "page": "https://commons.wikimedia.org/wiki/File:3422_-_Milano,_Duomo_-_Deambulatorio_-_Bambaia,_Monumento_Marino_Caracciolo_(%2B1538)_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg"
+    },
+    "frame": [
+      904,
+      600
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          133.369784,
+          1.861073,
+          16.302711
+        ],
+        "target": [
+          132.650821,
+          3.020024,
+          18.516289
+        ]
+      },
+      "fov": 41.082777,
+      "roll": -0.09284802,
+      "hShift": -0.21902655,
+      "shift": -0.37333333,
+      "stat": "按 11 个轮廓点拟合，长边 904 像素下均方根偏差约 42.2 像素。雕像进深和石材反光有差异。"
+    }
+  }
+]

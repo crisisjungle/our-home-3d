@@ -1,0 +1,150 @@
+{
+  "credit": "Náttúrufræðistofnun, CC BY 4.0. L28 1991, M16 1993, D26 1975.",
+  "index": "https://gis.natt.is/geoserver/wfs?service=wfs&version=1.0.0&request=GetFeature&outputFormat=application%2Fjson&typeName=kortasafn%3Aloftmyndasafn_photo_points_fp&bbox=-23.33627%2C64.91562%2C-23.33527%2C64.91602%2CEPSG%3A4326&srsName=EPSG%3A4326",
+  "plates": {
+    "7654": {
+      "heiti": "1991-07-22, L_7654",
+      "geom": {
+        "type": "Point",
+        "coordinates": [
+          -23.3613,
+          64.9292,
+          5392.3468
+        ]
+      },
+      "alt_m": "5486",
+      "ground_res": 52,
+      "focal_mm": 151.78,
+      "url_qv_rot": "https://atlas.natt.is/loftmyndasafn/download/1991/03_img_original_qv/L28-L-7654_qv_rot.webp",
+      "url_full": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7654.tif",
+      "tif": {
+        "size": 161133787,
+        "sha256": "707cf7c54cc75b80e69e62ae6cf889f73aaf7ad99bf1f370acabf428ffa95ebc"
+      },
+      "webp": {
+        "size": 1832078,
+        "sha256": "f43423d510a997b2c9dabe624c825b064558af2b0db404a140ca7cdc0b131ea7"
+      }
+    },
+    "7655": {
+      "heiti": "1991-07-22, L_7655",
+      "geom": {
+        "type": "Point",
+        "coordinates": [
+          -23.2994,
+          64.9297,
+          5450.9132
+        ]
+      },
+      "alt_m": "5486",
+      "ground_res": 52,
+      "focal_mm": 151.78,
+      "url_qv_rot": "https://atlas.natt.is/loftmyndasafn/download/1991/03_img_original_qv/L28-L-7655_qv_rot.webp",
+      "url_full": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7655.tif",
+      "tif": {
+        "size": 154257294,
+        "sha256": "c786cb0f67fe62f29f6989040a8260f675980b865a5b2b16000ecacbe9e8e447"
+      },
+      "webp": {
+        "size": 1560290,
+        "sha256": "fb782ee32fddff3c6614e864907749e98778920a512e3f861691d5c412a7d1c3"
+      }
+    },
+    "3392": {
+      "heiti": "1993-07-31, M_3392",
+      "geom": {
+        "type": "Point",
+        "coordinates": [
+          -23.3641,
+          64.9202,
+          3440.9334
+        ]
+      },
+      "alt_m": "3500",
+      "ground_res": 32,
+      "focal_mm": 151.78,
+      "url_qv_rot": "https://atlas.natt.is/loftmyndasafn/download/1993/03_img_original_qv/M16-M-3392_qv_rot.webp",
+      "url_full": "https://atlas.natt.is/loftmyndasafn/download/1993/01_img_original/M16-M-3392.tif",
+      "tif": {
+        "size": 168642292,
+        "sha256": "d5464aa6d27fac6153b5f4cfff5d302d90f6f1c205bc443394e0726e68a911ab"
+      },
+      "webp": {
+        "size": 1938596,
+        "sha256": "368de70dee4326337e1459ebf997fa3a5bc273a3bd2a6d3ee854ff30630e7d0e"
+      }
+    },
+    "3391": {
+      "heiti": "1993-07-31, M_3391",
+      "geom": {
+        "type": "Point",
+        "coordinates": [
+          -23.3242,
+          64.9202,
+          3452.1037
+        ]
+      },
+      "alt_m": "3500",
+      "ground_res": 32,
+      "focal_mm": 151.78,
+      "url_qv_rot": "https://atlas.natt.is/loftmyndasafn/download/1993/03_img_original_qv/M16-M-3391_qv_rot.webp",
+      "url_full": "https://atlas.natt.is/loftmyndasafn/download/1993/01_img_original/M16-M-3391.tif",
+      "tif": {
+        "size": 173399686,
+        "sha256": "cf92d22027b7ae6e9640d9ca75c0d97a8c15c8685c28e8c97e5f311f25e4a268"
+      },
+      "webp": {
+        "size": 1930858,
+        "sha256": "3771b524a702bca4b9e162dbde114ee6ad2d82562db5e3ef84b15b68d489b7d1"
+      }
+    },
+    "7724": {
+      "heiti": "1975-09-04, D_7724",
+      "geom": {
+        "type": "Point",
+        "coordinates": [
+          -23.3536,
+          64.9053,
+          4532.057
+        ]
+      },
+      "alt_m": "4570",
+      "ground_res": 56,
+      "focal_mm": 152.1,
+      "url_qv_rot": "https://atlas.natt.is/loftmyndasafn/download/1975/03_img_original_qv/D26-D-7724_qv_rot.webp",
+      "url_full": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7724.tif",
+      "tif": {
+        "size": 151244268,
+        "sha256": "c872c934aced975a639e192ee2b9c820fab120e57b7ef21166f98233f2f1d056"
+      },
+      "webp": {
+        "size": 1294580,
+        "sha256": "b7fb40bb0ddd4b78f86e9c2958dd34a63c945a54213caaf971088df3e5dbd310"
+      }
+    },
+    "7725": {
+      "heiti": "1975-09-04, D_7725",
+      "geom": {
+        "type": "Point",
+        "coordinates": [
+          -23.3401,
+          64.9272,
+          4573.8589
+        ]
+      },
+      "alt_m": "4570",
+      "ground_res": 58,
+      "focal_mm": 152.1,
+      "url_qv_rot": "https://atlas.natt.is/loftmyndasafn/download/1975/03_img_original_qv/D26-D-7725_qv_rot.webp",
+      "url_full": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7725.tif",
+      "tif": {
+        "size": 151244268,
+        "sha256": "04e1781187b5c2e425b7d262f3adff656cc6e1c7206c02107c623fe5a4e10259"
+      },
+      "webp": {
+        "size": 995404,
+        "sha256": "0cf2f0134a77e1b4e2b37a44def1226a4b78f3f731315e91f44d1a98f3afb7b5"
+      }
+    }
+  }
+}

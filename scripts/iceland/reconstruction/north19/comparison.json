@@ -1,0 +1,1519 @@
+{
+  "measurements": {
+    "ship78": {
+      "spur": {
+        "base": {
+          "n": 98565,
+          "fine": 0.4184,
+          "medium": 0.7194,
+          "wide": 0.6751,
+          "green": 0.7248,
+          "texture": 0.7537,
+          "mean_rgb": [
+            56.20000076293945,
+            71.80000305175781,
+            51.0
+          ],
+          "mean_ref": [
+            63.099998474121094,
+            69.9000015258789,
+            43.400001525878906
+          ]
+        },
+        "v8": {
+          "n": 98565,
+          "fine": 0.4778,
+          "medium": 0.7491,
+          "wide": 0.7092,
+          "green": 0.718,
+          "texture": 0.7683,
+          "mean_rgb": [
+            56.0,
+            67.0,
+            48.20000076293945
+          ],
+          "mean_ref": [
+            63.099998474121094,
+            69.9000015258789,
+            43.400001525878906
+          ]
+        }
+      },
+      "plain": {
+        "base": {
+          "n": 48486,
+          "fine": -0.0293,
+          "medium": 0.2596,
+          "wide": 0.529,
+          "green": 0.6768,
+          "texture": 0.5827,
+          "mean_rgb": [
+            62.0,
+            89.9000015258789,
+            56.20000076293945
+          ],
+          "mean_ref": [
+            54.20000076293945,
+            67.5,
+            40.29999923706055
+          ]
+        },
+        "v8": {
+          "n": 48486,
+          "fine": 0.002,
+          "medium": 0.3961,
+          "wide": 0.539,
+          "green": 0.6307,
+          "texture": 0.615,
+          "mean_rgb": [
+            62.29999923706055,
+            74.80000305175781,
+            44.099998474121094
+          ],
+          "mean_ref": [
+            54.20000076293945,
+            67.5,
+            40.29999923706055
+          ]
+        }
+      },
+      "side": {}
+    },
+    "ship94": {
+      "spur": {
+        "base": {
+          "n": 233654,
+          "fine": 0.5603,
+          "medium": 0.6845,
+          "wide": 0.6533,
+          "green": 0.5737,
+          "texture": 0.6739,
+          "mean_rgb": [
+            56.20000076293945,
+            71.0,
+            58.900001525878906
+          ],
+          "mean_ref": [
+            47.599998474121094,
+            59.79999923706055,
+            57.400001525878906
+          ]
+        },
+        "v8": {
+          "n": 233654,
+          "fine": 0.5744,
+          "medium": 0.7105,
+          "wide": 0.676,
+          "green": 0.6648,
+          "texture": 0.702,
+          "mean_rgb": [
+            56.29999923706055,
+            67.0,
+            56.29999923706055
+          ],
+          "mean_ref": [
+            47.599998474121094,
+            59.79999923706055,
+            57.400001525878906
+          ]
+        }
+      },
+      "plain": {
+        "base": {
+          "n": 99215,
+          "fine": -0.0162,
+          "medium": 0.2026,
+          "wide": 0.3232,
+          "green": 0.5336,
+          "texture": 0.5171,
+          "mean_rgb": [
+            61.0,
+            88.30000305175781,
+            62.79999923706055
+          ],
+          "mean_ref": [
+            47.20000076293945,
+            63.20000076293945,
+            54.0
+          ]
+        },
+        "v8": {
+          "n": 99215,
+          "fine": -0.0041,
+          "medium": 0.2368,
+          "wide": 0.317,
+          "green": 0.4292,
+          "texture": 0.447,
+          "mean_rgb": [
+            61.099998474121094,
+            75.0,
+            53.099998474121094
+          ],
+          "mean_ref": [
+            47.20000076293945,
+            63.20000076293945,
+            54.0
+          ]
+        }
+      },
+      "side": {
+        "base": {
+          "n": 54912,
+          "fine": 0.3959,
+          "medium": 0.5429,
+          "wide": 0.5851,
+          "green": 0.4774,
+          "texture": 0.6424,
+          "mean_rgb": [
+            52.70000076293945,
+            68.4000015258789,
+            60.0
+          ],
+          "mean_ref": [
+            45.900001525878906,
+            59.29999923706055,
+            66.69999694824219
+          ]
+        },
+        "v8": {
+          "n": 54912,
+          "fine": 0.3177,
+          "medium": 0.5526,
+          "wide": 0.5449,
+          "green": 0.6053,
+          "texture": 0.6865,
+          "mean_rgb": [
+            52.70000076293945,
+            62.0,
+            54.400001525878906
+          ],
+          "mean_ref": [
+            45.900001525878906,
+            59.29999923706055,
+            66.69999694824219
+          ]
+        }
+      }
+    },
+    "ship93": {
+      "spur": {
+        "base": {
+          "n": 175417,
+          "fine": 0.3243,
+          "medium": 0.4801,
+          "wide": 0.3927,
+          "green": 0.463,
+          "texture": 0.2081,
+          "mean_rgb": [
+            61.70000076293945,
+            76.9000015258789,
+            72.5999984741211
+          ],
+          "mean_ref": [
+            53.400001525878906,
+            68.19999694824219,
+            38.5
+          ]
+        },
+        "v8": {
+          "n": 175417,
+          "fine": 0.3338,
+          "medium": 0.5023,
+          "wide": 0.4207,
+          "green": 0.6306,
+          "texture": 0.1804,
+          "mean_rgb": [
+            61.79999923706055,
+            73.5,
+            70.69999694824219
+          ],
+          "mean_ref": [
+            53.400001525878906,
+            68.19999694824219,
+            38.5
+          ]
+        }
+      },
+      "plain": {
+        "base": {
+          "n": 78860,
+          "fine": -0.0036,
+          "medium": 0.2353,
+          "wide": 0.2754,
+          "green": 0.6661,
+          "texture": 0.3288,
+          "mean_rgb": [
+            64.80000305175781,
+            90.80000305175781,
+            73.5999984741211
+          ],
+          "mean_ref": [
+            27.700000762939453,
+            44.5,
+            25.200000762939453
+          ]
+        },
+        "v8": {
+          "n": 78860,
+          "fine": -0.0091,
+          "medium": 0.2929,
+          "wide": 0.2433,
+          "green": 0.6012,
+          "texture": 0.2268,
+          "mean_rgb": [
+            64.5999984741211,
+            78.69999694824219,
+            66.30000305175781
+          ],
+          "mean_ref": [
+            27.700000762939453,
+            44.5,
+            25.200000762939453
+          ]
+        }
+      },
+      "side": {
+        "base": {
+          "n": 53974,
+          "fine": 0.0957,
+          "medium": 0.1746,
+          "wide": 0.2885,
+          "green": 0.2974,
+          "texture": -0.0557,
+          "mean_rgb": [
+            60.79999923706055,
+            77.5999984741211,
+            75.0
+          ],
+          "mean_ref": [
+            22.799999237060547,
+            35.099998474121094,
+            30.700000762939453
+          ]
+        },
+        "v8": {
+          "n": 53974,
+          "fine": 0.1107,
+          "medium": 0.2515,
+          "wide": 0.2859,
+          "green": 0.4965,
+          "texture": -0.0112,
+          "mean_rgb": [
+            60.20000076293945,
+            71.19999694824219,
+            71.30000305175781
+          ],
+          "mean_ref": [
+            22.799999237060547,
+            35.099998474121094,
+            30.700000762939453
+          ]
+        }
+      }
+    },
+    "air7655": {
+      "spur": {
+        "base": {
+          "n": 439252,
+          "fine": 0.0953,
+          "medium": 0.312,
+          "wide": 0.3085,
+          "green": 0.0,
+          "texture": 0.2578,
+          "mean_rgb": [
+            79.4000015258789,
+            96.4000015258789,
+            98.5999984741211
+          ],
+          "mean_ref": [
+            128.89999389648438,
+            128.89999389648438,
+            128.89999389648438
+          ]
+        },
+        "v8": {
+          "n": 439252,
+          "fine": 0.0918,
+          "medium": 0.3118,
+          "wide": 0.308,
+          "green": 0.0,
+          "texture": 0.342,
+          "mean_rgb": [
+            79.30000305175781,
+            93.30000305175781,
+            97.0999984741211
+          ],
+          "mean_ref": [
+            128.89999389648438,
+            128.89999389648438,
+            128.89999389648438
+          ]
+        }
+      },
+      "plain": {
+        "base": {
+          "n": 311357,
+          "fine": 0.2075,
+          "medium": 0.7581,
+          "wide": 0.6265,
+          "green": 0.0,
+          "texture": 0.5223,
+          "mean_rgb": [
+            86.80000305175781,
+            110.69999694824219,
+            102.69999694824219
+          ],
+          "mean_ref": [
+            146.3000030517578,
+            146.3000030517578,
+            146.3000030517578
+          ]
+        },
+        "v8": {
+          "n": 311357,
+          "fine": 0.2403,
+          "medium": 0.8213,
+          "wide": 0.6684,
+          "green": 0.0,
+          "texture": 0.752,
+          "mean_rgb": [
+            83.69999694824219,
+            98.0999984741211,
+            98.4000015258789
+          ],
+          "mean_ref": [
+            146.3000030517578,
+            146.3000030517578,
+            146.3000030517578
+          ]
+        }
+      },
+      "side": {
+        "base": {
+          "n": 367467,
+          "fine": 0.1999,
+          "medium": 0.6053,
+          "wide": 0.5034,
+          "green": 0.0,
+          "texture": 0.6366,
+          "mean_rgb": [
+            80.19999694824219,
+            99.80000305175781,
+            99.19999694824219
+          ],
+          "mean_ref": [
+            112.69999694824219,
+            112.69999694824219,
+            112.69999694824219
+          ]
+        },
+        "v8": {
+          "n": 367467,
+          "fine": 0.2454,
+          "medium": 0.5907,
+          "wide": 0.4955,
+          "green": 0.0,
+          "texture": 0.5387,
+          "mean_rgb": [
+            79.0999984741211,
+            93.5999984741211,
+            96.9000015258789
+          ],
+          "mean_ref": [
+            112.69999694824219,
+            112.69999694824219,
+            112.69999694824219
+          ]
+        }
+      }
+    },
+    "air7654": {
+      "spur": {
+        "base": {
+          "n": 112547,
+          "fine": 0.1177,
+          "medium": 0.4338,
+          "wide": 0.3594,
+          "green": 0.0,
+          "texture": 0.1069,
+          "mean_rgb": [
+            86.4000015258789,
+            102.4000015258789,
+            109.9000015258789
+          ],
+          "mean_ref": [
+            53.400001525878906,
+            53.400001525878906,
+            53.400001525878906
+          ]
+        },
+        "v8": {
+          "n": 112547,
+          "fine": 0.2418,
+          "medium": 0.3941,
+          "wide": 0.3506,
+          "green": 0.0,
+          "texture": 0.0762,
+          "mean_rgb": [
+            86.80000305175781,
+            100.30000305175781,
+            107.9000015258789
+          ],
+          "mean_ref": [
+            53.400001525878906,
+            53.400001525878906,
+            53.400001525878906
+          ]
+        }
+      },
+      "plain": {
+        "base": {
+          "n": 448023,
+          "fine": 0.1553,
+          "medium": 0.6682,
+          "wide": 0.5484,
+          "green": 0.0,
+          "texture": 0.4699,
+          "mean_rgb": [
+            92.69999694824219,
+            114.80000305175781,
+            110.69999694824219
+          ],
+          "mean_ref": [
+            114.30000305175781,
+            114.30000305175781,
+            114.30000305175781
+          ]
+        },
+        "v8": {
+          "n": 448023,
+          "fine": 0.5355,
+          "medium": 0.8301,
+          "wide": 0.7395,
+          "green": 0.0,
+          "texture": 0.6851,
+          "mean_rgb": [
+            90.19999694824219,
+            104.4000015258789,
+            107.5999984741211
+          ],
+          "mean_ref": [
+            114.30000305175781,
+            114.30000305175781,
+            114.30000305175781
+          ]
+        }
+      },
+      "side": {
+        "base": {
+          "n": 471161,
+          "fine": 0.1627,
+          "medium": 0.5617,
+          "wide": 0.4708,
+          "green": 0.0,
+          "texture": 0.6083,
+          "mean_rgb": [
+            88.5999984741211,
+            107.30000305175781,
+            108.5
+          ],
+          "mean_ref": [
+            74.5999984741211,
+            74.5999984741211,
+            74.5999984741211
+          ]
+        },
+        "v8": {
+          "n": 471161,
+          "fine": 0.3403,
+          "medium": 0.5996,
+          "wide": 0.5287,
+          "green": 0.0,
+          "texture": 0.5327,
+          "mean_rgb": [
+            87.80000305175781,
+            102.19999694824219,
+            106.69999694824219
+          ],
+          "mean_ref": [
+            74.5999984741211,
+            74.5999984741211,
+            74.5999984741211
+          ]
+        }
+      }
+    },
+    "air7717": {
+      "spur": {
+        "base": {
+          "n": 439789,
+          "fine": 0.0527,
+          "medium": 0.2726,
+          "wide": 0.2749,
+          "green": 0.0,
+          "texture": 0.0854,
+          "mean_rgb": [
+            87.30000305175781,
+            100.9000015258789,
+            104.5999984741211
+          ],
+          "mean_ref": [
+            103.5,
+            103.5,
+            103.5
+          ]
+        },
+        "v8": {
+          "n": 439789,
+          "fine": 0.1364,
+          "medium": 0.3704,
+          "wide": 0.3559,
+          "green": 0.0,
+          "texture": 0.2992,
+          "mean_rgb": [
+            87.4000015258789,
+            98.4000015258789,
+            103.0999984741211
+          ],
+          "mean_ref": [
+            103.5,
+            103.5,
+            103.5
+          ]
+        }
+      },
+      "plain": {
+        "base": {
+          "n": 418643,
+          "fine": 0.0447,
+          "medium": 0.2987,
+          "wide": 0.2259,
+          "green": 0.0,
+          "texture": 0.3537,
+          "mean_rgb": [
+            90.5999984741211,
+            111.0999984741211,
+            107.30000305175781
+          ],
+          "mean_ref": [
+            121.19999694824219,
+            121.19999694824219,
+            121.19999694824219
+          ]
+        },
+        "v8": {
+          "n": 418643,
+          "fine": 0.2143,
+          "medium": 0.4777,
+          "wide": 0.3715,
+          "green": 0.0,
+          "texture": 0.4945,
+          "mean_rgb": [
+            90.80000305175781,
+            104.19999694824219,
+            103.80000305175781
+          ],
+          "mean_ref": [
+            121.19999694824219,
+            121.19999694824219,
+            121.19999694824219
+          ]
+        }
+      },
+      "side": {
+        "base": {
+          "n": 349214,
+          "fine": 0.1619,
+          "medium": 0.5329,
+          "wide": 0.468,
+          "green": 0.0,
+          "texture": 0.4996,
+          "mean_rgb": [
+            76.80000305175781,
+            93.19999694824219,
+            93.0
+          ],
+          "mean_ref": [
+            143.1999969482422,
+            143.1999969482422,
+            143.1999969482422
+          ]
+        },
+        "v8": {
+          "n": 349214,
+          "fine": 0.2895,
+          "medium": 0.6292,
+          "wide": 0.5575,
+          "green": 0.0,
+          "texture": 0.533,
+          "mean_rgb": [
+            76.19999694824219,
+            88.30000305175781,
+            91.0
+          ],
+          "mean_ref": [
+            143.1999969482422,
+            143.1999969482422,
+            143.1999969482422
+          ]
+        }
+      }
+    },
+    "air3639": {
+      "spur": {
+        "base": {
+          "n": 351116,
+          "fine": 0.0519,
+          "medium": 0.2024,
+          "wide": 0.2095,
+          "green": 0.0,
+          "texture": 0.1244,
+          "mean_rgb": [
+            72.0999984741211,
+            87.5,
+            84.30000305175781
+          ],
+          "mean_ref": [
+            146.0,
+            146.0,
+            146.0
+          ]
+        },
+        "v8": {
+          "n": 351116,
+          "fine": 0.076,
+          "medium": 0.3108,
+          "wide": 0.28,
+          "green": 0.0,
+          "texture": 0.251,
+          "mean_rgb": [
+            71.9000015258789,
+            83.30000305175781,
+            81.80000305175781
+          ],
+          "mean_ref": [
+            146.0,
+            146.0,
+            146.0
+          ]
+        }
+      },
+      "plain": {
+        "base": {
+          "n": 702449,
+          "fine": 0.0134,
+          "medium": 0.2229,
+          "wide": 0.2283,
+          "green": 0.0,
+          "texture": 0.1815,
+          "mean_rgb": [
+            75.0,
+            99.80000305175781,
+            86.0999984741211
+          ],
+          "mean_ref": [
+            157.6999969482422,
+            157.6999969482422,
+            157.6999969482422
+          ]
+        },
+        "v8": {
+          "n": 702449,
+          "fine": 0.1177,
+          "medium": 0.4775,
+          "wide": 0.3975,
+          "green": 0.0,
+          "texture": 0.4048,
+          "mean_rgb": [
+            74.0,
+            87.30000305175781,
+            79.0
+          ],
+          "mean_ref": [
+            157.6999969482422,
+            157.6999969482422,
+            157.6999969482422
+          ]
+        }
+      },
+      "side": {
+        "base": {
+          "n": 191686,
+          "fine": 0.1261,
+          "medium": 0.4622,
+          "wide": 0.4179,
+          "green": 0.0,
+          "texture": 0.2829,
+          "mean_rgb": [
+            71.5,
+            90.5,
+            83.80000305175781
+          ],
+          "mean_ref": [
+            143.6999969482422,
+            143.6999969482422,
+            143.6999969482422
+          ]
+        },
+        "v8": {
+          "n": 191686,
+          "fine": 0.1843,
+          "medium": 0.6151,
+          "wide": 0.5148,
+          "green": 0.0,
+          "texture": 0.4008,
+          "mean_rgb": [
+            69.69999694824219,
+            80.9000015258789,
+            79.19999694824219
+          ],
+          "mean_ref": [
+            143.6999969482422,
+            143.6999969482422,
+            143.6999969482422
+          ]
+        }
+      }
+    },
+    "controlSouth": {
+      "v8": {
+        "mean": 0.000649,
+        "fraction_over_4": 2e-06
+      }
+    },
+    "controlEast": {
+      "v8": {
+        "mean": 0.044695,
+        "fraction_over_4": 0.001806
+      }
+    },
+    "controlFalls": {
+      "v8": {
+        "mean": 0.000298,
+        "fraction_over_4": 1e-06
+      }
+    },
+    "controlWest": {
+      "v8": {
+        "mean": 0.006552,
+        "fraction_over_4": 8.1e-05
+      }
+    }
+  },
+  "mesh": {
+    "frozen": {
+      "hardware": {
+        "fragment": 16,
+        "vertex": 16,
+        "combined": 32
+      },
+      "variants": [
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "farm",
+            "houseShade",
+            "yardPaths"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "BANK_GRID",
+          "samplers": [
+            "grain",
+            "bankDepth",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "farm",
+            "houseShade",
+            "yardPaths"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "KIRKJUFELL_WEST",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "farm",
+            "houseShade",
+            "yardPaths"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "tidalDepth"
+          ],
+          "count": 14
+        },
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "farm",
+            "houseShade",
+            "yardPaths"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "bankDepth",
+            "covePhoto",
+            "waves",
+            "basalt",
+            "lichen",
+            "joints",
+            "bankPhoto",
+            "brink",
+            "spillPhoto",
+            "turf",
+            "elbowPhoto",
+            "pierPhoto",
+            "nosePhoto",
+            "fissures",
+            "rimMap"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "bankDepth",
+            "alcovePhoto",
+            "basalt",
+            "lichen",
+            "turf",
+            "joints",
+            "bankPhoto",
+            "sill",
+            "fissures",
+            "rimMap"
+          ],
+          "count": 11
+        },
+        {
+          "flags": "MYRARHYRNA",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints"
+          ],
+          "count": 13
+        }
+      ],
+      "meshes": {
+        "教会山 · 草沟 HAYFIELD": {
+          "tiles": 12,
+          "verts": 191488,
+          "triangles": 377056
+        },
+        "教会山 · 草沟 · 2 m HAYFIELD": {
+          "tiles": 12,
+          "verts": 191488,
+          "triangles": 132772
+        },
+        "教会山 · 草沟 · 4 m HAYFIELD": {
+          "tiles": 12,
+          "verts": 191488,
+          "triangles": 82518
+        },
+        "教会山 ": {
+          "tiles": 34,
+          "verts": 259580,
+          "triangles": 498478
+        },
+        "教会山河口 · 砾滩 ": {
+          "tiles": 10,
+          "verts": 73914,
+          "triangles": 100308
+        },
+        "教会山顶 KIRKJUFELL_WEST": {
+          "tiles": 5,
+          "verts": 29982,
+          "triangles": 57880
+        },
+        "教会山顶 ": {
+          "tiles": 13,
+          "verts": 49217,
+          "triangles": 92218
+        },
+        "教会山 · 断崖 KIRKJUFELL_WEST": {
+          "tiles": 18,
+          "verts": 207504,
+          "triangles": 406014
+        },
+        "教会山 · 断崖 ": {
+          "tiles": 12,
+          "verts": 96750,
+          "triangles": 187930
+        },
+        "教会山 · 岩台 KIRKJUFELL_WEST": {
+          "tiles": 26,
+          "verts": 432666,
+          "triangles": 851968
+        },
+        "教会山 · 岩台 · 远 KIRKJUFELL_WEST": {
+          "tiles": 26,
+          "verts": 432666,
+          "triangles": 232752
+        },
+        "教会山 · 岩台 ": {
+          "tiles": 86,
+          "verts": 1304694,
+          "triangles": 2567168
+        },
+        "教会山 · 岩台 · 远 ": {
+          "tiles": 86,
+          "verts": 1304694,
+          "triangles": 704176
+        },
+        "教会山 · 南坡岩坎 ": {
+          "tiles": 70,
+          "verts": 1089270,
+          "triangles": 2143744
+        },
+        "教会山 · 南坡岩坎 · 远 ": {
+          "tiles": 70,
+          "verts": 1089270,
+          "triangles": 587360
+        },
+        "教会山 · 上游谷地 ": {
+          "tiles": 1,
+          "verts": 19914,
+          "triangles": 39220
+        },
+        "教会山 · 牧场裸石 ": {
+          "tiles": 1,
+          "verts": 10175,
+          "triangles": 16500
+        },
+        "教会山瀑布 · 停车场与巴士 ": {
+          "tiles": 1,
+          "verts": 62714,
+          "triangles": 31056
+        }
+      },
+      "check": {
+        "check": 35949,
+        "repeated": 596,
+        "faces": 69221,
+        "maxHeight": 0,
+        "maxCentre": 1.9895196601282805e-13,
+        "maxNormal": 0.006923823542393588,
+        "worst": [
+          {
+            "x": 300,
+            "y": 2800,
+            "z": 1.5,
+            "d": 0.006923823542393588,
+            "owners": [
+              "峡湾",
+              "教会山"
+            ]
+          },
+          {
+            "x": 141.33333333333334,
+            "y": 2174.6666666666665,
+            "z": 139.96666971842447,
+            "d": 1.9895196601282805e-13,
+            "owner": "教会山"
+          }
+        ],
+        "open": 25,
+        "examples": [
+          [
+            "260,2800:280,2800",
+            1
+          ],
+          [
+            "280,2800:300,2800",
+            1
+          ],
+          [
+            "300,2800:320,2800",
+            1
+          ],
+          [
+            "320,2800:340,2800",
+            1
+          ],
+          [
+            "340,2800:360,2800",
+            1
+          ],
+          [
+            "268,2800:272,2800",
+            1
+          ],
+          [
+            "272,2800:276,2800",
+            1
+          ],
+          [
+            "276,2800:280,2800",
+            1
+          ],
+          [
+            "280,2800:284,2800",
+            1
+          ],
+          [
+            "284,2800:288,2800",
+            1
+          ]
+        ]
+      }
+    },
+    "trial": {
+      "hardware": {
+        "fragment": 16,
+        "vertex": 16,
+        "combined": 32
+      },
+      "variants": [
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "farm",
+            "houseShade",
+            "yardPaths"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "BANK_GRID",
+          "samplers": [
+            "grain",
+            "bankDepth",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "farm",
+            "houseShade",
+            "yardPaths"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "KIRKJUFELL_WEST",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "farm",
+            "houseShade",
+            "yardPaths"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "KIRKJUFELL_NORTH",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "northPhoto",
+            "turf",
+            "joints"
+          ],
+          "count": 14
+        },
+        {
+          "flags": "KIRKJUFELL_WEST KIRKJUFELL_NORTH",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "northPhoto",
+            "turf",
+            "joints"
+          ],
+          "count": 14
+        },
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "tidalDepth"
+          ],
+          "count": 14
+        },
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints",
+            "farm",
+            "houseShade",
+            "yardPaths"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "bankDepth",
+            "covePhoto",
+            "waves",
+            "basalt",
+            "lichen",
+            "joints",
+            "bankPhoto",
+            "brink",
+            "spillPhoto",
+            "turf",
+            "elbowPhoto",
+            "pierPhoto",
+            "nosePhoto",
+            "fissures",
+            "rimMap"
+          ],
+          "count": 16
+        },
+        {
+          "flags": "",
+          "samplers": [
+            "grain",
+            "bankDepth",
+            "alcovePhoto",
+            "basalt",
+            "lichen",
+            "turf",
+            "joints",
+            "bankPhoto",
+            "sill",
+            "fissures",
+            "rimMap"
+          ],
+          "count": 11
+        },
+        {
+          "flags": "MYRARHYRNA",
+          "samplers": [
+            "grain",
+            "exposure",
+            "cliffAtlas",
+            "cover",
+            "crags",
+            "grass",
+            "basalt",
+            "lichen",
+            "reliefShade",
+            "slopePhoto",
+            "bankPhoto",
+            "turf",
+            "joints"
+          ],
+          "count": 13
+        }
+      ],
+      "meshes": {
+        "教会山 · 草沟 HAYFIELD": {
+          "tiles": 12,
+          "verts": 191488,
+          "triangles": 377056
+        },
+        "教会山 · 草沟 · 2 m HAYFIELD": {
+          "tiles": 12,
+          "verts": 191488,
+          "triangles": 132772
+        },
+        "教会山 · 草沟 · 4 m HAYFIELD": {
+          "tiles": 12,
+          "verts": 191488,
+          "triangles": 82518
+        },
+        "教会山 ": {
+          "tiles": 28,
+          "verts": 208726,
+          "triangles": 400110
+        },
+        "教会山 KIRKJUFELL_NORTH": {
+          "tiles": 6,
+          "verts": 42880,
+          "triangles": 82405
+        },
+        "教会山 · 北角 KIRKJUFELL_NORTH": {
+          "tiles": 5,
+          "verts": 38967,
+          "triangles": 75872
+        },
+        "教会山河口 · 砾滩 ": {
+          "tiles": 10,
+          "verts": 73914,
+          "triangles": 100308
+        },
+        "教会山顶 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+          "tiles": 2,
+          "verts": 11078,
+          "triangles": 21372
+        },
+        "教会山顶 KIRKJUFELL_NORTH": {
+          "tiles": 2,
+          "verts": 9478,
+          "triangles": 17920
+        },
+        "教会山顶 KIRKJUFELL_WEST": {
+          "tiles": 3,
+          "verts": 18904,
+          "triangles": 36508
+        },
+        "教会山顶 ": {
+          "tiles": 11,
+          "verts": 39739,
+          "triangles": 74298
+        },
+        "教会山 · 断崖 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+          "tiles": 6,
+          "verts": 82896,
+          "triangles": 162558
+        },
+        "教会山 · 断崖 KIRKJUFELL_NORTH": {
+          "tiles": 4,
+          "verts": 36598,
+          "triangles": 71478
+        },
+        "教会山 · 断崖 KIRKJUFELL_WEST": {
+          "tiles": 12,
+          "verts": 124608,
+          "triangles": 243456
+        },
+        "教会山 · 断崖 ": {
+          "tiles": 8,
+          "verts": 60152,
+          "triangles": 116452
+        },
+        "教会山 · 岩台 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+          "tiles": 2,
+          "verts": 33282,
+          "triangles": 65536
+        },
+        "教会山 · 岩台 · 远 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+          "tiles": 2,
+          "verts": 33282,
+          "triangles": 17904
+        },
+        "教会山 · 岩台 KIRKJUFELL_NORTH": {
+          "tiles": 6,
+          "verts": 97782,
+          "triangles": 192512
+        },
+        "教会山 · 岩台 · 远 KIRKJUFELL_NORTH": {
+          "tiles": 6,
+          "verts": 97782,
+          "triangles": 52640
+        },
+        "教会山 · 岩台 KIRKJUFELL_WEST": {
+          "tiles": 24,
+          "verts": 399384,
+          "triangles": 786432
+        },
+        "教会山 · 岩台 · 远 KIRKJUFELL_WEST": {
+          "tiles": 24,
+          "verts": 399384,
+          "triangles": 214848
+        },
+        "教会山 · 岩台 ": {
+          "tiles": 80,
+          "verts": 1206912,
+          "triangles": 2374656
+        },
+        "教会山 · 岩台 · 远 ": {
+          "tiles": 80,
+          "verts": 1206912,
+          "triangles": 651536
+        },
+        "教会山 · 南坡岩坎 ": {
+          "tiles": 70,
+          "verts": 1089270,
+          "triangles": 2143744
+        },
+        "教会山 · 南坡岩坎 · 远 ": {
+          "tiles": 70,
+          "verts": 1089270,
+          "triangles": 587360
+        },
+        "教会山 · 上游谷地 ": {
+          "tiles": 1,
+          "verts": 19914,
+          "triangles": 39220
+        },
+        "教会山 · 牧场裸石 ": {
+          "tiles": 1,
+          "verts": 10175,
+          "triangles": 16500
+        },
+        "教会山瀑布 · 停车场与巴士 ": {
+          "tiles": 1,
+          "verts": 62714,
+          "triangles": 31056
+        }
+      },
+      "check": {
+        "check": 66898,
+        "repeated": 1357,
+        "faces": 125456,
+        "maxHeight": 0,
+        "maxCentre": 3.1789148735583694e-07,
+        "maxNormal": 0,
+        "worst": [
+          null,
+          {
+            "x": 100.66666666666667,
+            "y": 2418.6666666666665,
+            "z": 22.333332697550457,
+            "d": 3.1789148735583694e-07,
+            "owner": "教会山"
+          }
+        ],
+        "open": 0,
+        "examples": []
+      }
+    }
+  }
+}

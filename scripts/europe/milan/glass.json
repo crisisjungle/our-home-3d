@@ -1,0 +1,72 @@
+{
+  "choir61": {
+    "file": "choir61-1920.jpg",
+    "size": [
+      1920,
+      2580
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_1.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "3137a204d14db972da4ad5f177c6e4dc7473a7855958d4700bede64e0061c0c0"
+  },
+  "choir62": {
+    "file": "choir62-1280.jpg",
+    "size": [
+      1280,
+      980
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_2.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_2.jpg/1280px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "1aebdd4ed2cf40c036ba5801dfc994fce25c1e49d066f4e1d0b262de7989054a"
+  },
+  "choir64": {
+    "file": "choir64-1920.jpg",
+    "size": [
+      1920,
+      2639
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "6f46a0f18adeb5cbc07a6bcbd9bf221d38ebce9dafe738de0228c8c8d93923a5"
+  },
+  "art19": {
+    "file": "art19-full.jpg",
+    "size": [
+      2261,
+      3392
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_In_S12.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/53/Duomo_In_S12.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "d43b1a1110b387169705eefca180afa163eed54b3f64ef38a7d732c1de047f7c"
+  },
+  "choir53": {
+    "file": "choir53-1280.jpg",
+    "size": [
+      1280,
+      1004
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_4.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_4.jpg/1280px-Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "cd59c7d20f0716948f3362b4945c56b45fea776f9af9ce06ef0001f2b8596246"
+  },
+  "choir56": {
+    "file": "choir56-1280.jpg",
+    "size": [
+      1280,
+      1009
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorrosette_1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Milano_Cattedrale_di_Santa_Maria_Nascente_Chorrosette_1.jpg/1280px-Milano_Cattedrale_di_Santa_Maria_Nascente_Chorrosette_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "b764d1fb624eab829ec8ac1f8c984fabf56fce4de3297d5d12722f3e9db10f65"
+  },
+  "choir55": {
+    "file": "choir55-1280.jpg",
+    "size": [
+      1280,
+      986
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_6.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_6.jpg/1280px-Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "a0ae1fba9759f9b2213746011a36075a4031b4fa9b3e4adf1666a856cec61a71"
+  }
+}

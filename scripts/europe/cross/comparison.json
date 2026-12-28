@@ -1,0 +1,374 @@
+{
+  "register": [
+    {
+      "key": "ke1L",
+      "size": [
+        720,
+        960
+      ],
+      "marked": 44,
+      "rmsPx": 4.54
+    },
+    {
+      "key": "ke92L",
+      "size": [
+        720,
+        1031
+      ],
+      "marked": 44,
+      "rmsPx": 5.553
+    },
+    {
+      "key": "ke81L",
+      "size": [
+        720,
+        960
+      ],
+      "marked": 47,
+      "rmsPx": 6.405
+    },
+    {
+      "key": "ke8L",
+      "size": [
+        720,
+        960
+      ],
+      "marked": 39,
+      "rmsPx": 6.21
+    },
+    {
+      "key": "ke101L",
+      "size": [
+        1920,
+        1280
+      ],
+      "marked": 31,
+      "rmsPx": 6.425
+    }
+  ],
+  "vertices": 39518,
+  "triangles": 72164,
+  "extra": [
+    {
+      "mark": "nose",
+      "source": "ke83L",
+      "position": [
+        -0.09544,
+        8.92789,
+        0.60052
+      ],
+      "workPixel": [
+        388,
+        168
+      ],
+      "nearestPixel": 0.0,
+      "ke92L": {
+        "measured": [
+          344,
+          136
+        ],
+        "projected": [
+          345.27,
+          122.78
+        ],
+        "distance": 13.286
+      },
+      "ke81L": {
+        "measured": [
+          367,
+          163
+        ],
+        "projected": [
+          379.93,
+          152.57
+        ],
+        "distance": 16.61
+      }
+    },
+    {
+      "mark": "brooch",
+      "source": "ke83L",
+      "position": [
+        -0.04739,
+        8.44593,
+        0.34916
+      ],
+      "workPixel": [
+        396,
+        255
+      ],
+      "nearestPixel": 0.0,
+      "ke92L": {
+        "measured": [
+          349,
+          181
+        ],
+        "projected": [
+          350.7,
+          172.3
+        ],
+        "distance": 8.862
+      },
+      "ke81L": {
+        "measured": [
+          374,
+          194
+        ],
+        "projected": [
+          376.42,
+          194.13
+        ],
+        "distance": 2.429
+      }
+    },
+    {
+      "mark": "hem",
+      "source": "ke83L",
+      "position": [
+        -0.11585,
+        6.32594,
+        0.41645
+      ],
+      "workPixel": [
+        374,
+        668
+      ],
+      "nearestPixel": 0.0,
+      "ke92L": {
+        "measured": [
+          350,
+          364
+        ],
+        "projected": [
+          345.3,
+          349.95
+        ],
+        "distance": 14.812
+      },
+      "ke81L": {
+        "measured": [
+          374,
+          349
+        ],
+        "projected": [
+          374.29,
+          340.3
+        ],
+        "distance": 8.706
+      }
+    },
+    {
+      "mark": "boot.left",
+      "source": "ke83L",
+      "position": [
+        -0.15546,
+        5.71704,
+        0.20548
+      ],
+      "workPixel": [
+        362,
+        815
+      ],
+      "nearestPixel": 0.0,
+      "ke92L": {
+        "measured": [
+          340,
+          420
+        ],
+        "projected": [
+          342.9,
+          407.9
+        ],
+        "distance": 12.444
+      },
+      "ke81L": {
+        "measured": [
+          362,
+          397
+        ],
+        "projected": [
+          365.84,
+          388.33
+        ],
+        "distance": 9.483
+      }
+    },
+    {
+      "mark": "boot.right",
+      "source": "ke83L",
+      "position": [
+        0.43121,
+        5.72511,
+        0.35519
+      ],
+      "workPixel": [
+        491,
+        813
+      ],
+      "nearestPixel": 0.0,
+      "ke92L": {
+        "measured": [
+          403,
+          420
+        ],
+        "projected": [
+          395.13,
+          403.13
+        ],
+        "distance": 18.612
+      },
+      "ke81L": {
+        "measured": [
+          415,
+          397
+        ],
+        "projected": [
+          410.57,
+          389.09
+        ],
+        "distance": 9.068
+      }
+    },
+    {
+      "mark": "theology.nose",
+      "source": "ke48L",
+      "position": [
+        -0.02219,
+        3.33301,
+        1.11652
+      ],
+      "workPixel": [
+        116,
+        70
+      ],
+      "nearestPixel": 0.0,
+      "ke92L": {
+        "measured": [
+          354,
+          618
+        ],
+        "projected": [
+          352.61,
+          613.24
+        ],
+        "distance": 4.958
+      },
+      "ke81L": {
+        "measured": [
+          405,
+          565
+        ],
+        "projected": [
+          403.95,
+          560.45
+        ],
+        "distance": 4.67
+      }
+    },
+    {
+      "mark": "theology.book",
+      "source": "ke48L",
+      "position": [
+        0.49527,
+        2.97497,
+        1.39867
+      ],
+      "workPixel": [
+        210,
+        135
+      ],
+      "nearestPixel": 0.0,
+      "ke92L": {
+        "measured": [
+          401,
+          657
+        ],
+        "projected": [
+          403.59,
+          646.23
+        ],
+        "distance": 11.076
+      },
+      "ke81L": {
+        "measured": [
+          452,
+          599
+        ],
+        "projected": [
+          453.04,
+          589.42
+        ],
+        "distance": 9.637
+      }
+    },
+    {
+      "mark": "foil.left",
+      "source": "arch",
+      "position": [
+        -0.2515,
+        4.148,
+        1.07167
+      ],
+      "workPixel": null,
+      "nearestPixel": null,
+      "ke92L": {
+        "measured": [
+          337,
+          552
+        ],
+        "projected": [
+          330.24,
+          535.26
+        ],
+        "distance": 18.054
+      },
+      "ke81L": {
+        "measured": [
+          389,
+          510
+        ],
+        "projected": [
+          384.72,
+          493.88
+        ],
+        "distance": 16.675
+      }
+    },
+    {
+      "mark": "foil.right",
+      "source": "arch",
+      "position": [
+        0.2515,
+        4.148,
+        1.07167
+      ],
+      "workPixel": null,
+      "nearestPixel": null,
+      "ke92L": {
+        "measured": [
+          370,
+          550
+        ],
+        "projected": [
+          378.77,
+          534.7
+        ],
+        "distance": 17.641
+      }
+    }
+  ],
+  "errors": {
+    "ke92L": {
+      "n": 9,
+      "median": 13.286,
+      "rms": 13.985,
+      "maximum": 18.612
+    },
+    "ke81L": {
+      "n": 8,
+      "median": 9.276,
+      "rms": 10.738,
+      "maximum": 16.675
+    }
+  }
+}

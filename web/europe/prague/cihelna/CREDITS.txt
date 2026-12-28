@@ -1,0 +1,32 @@
+Cihelná · 旧砖厂、临河露台、小城酒馆、兵工厂与公园
+
+地形、楼体、正射与屋面颜色
+© Institut plánování a rozvoje hlavního města Prahy (IPR Praha) · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://geoportalpraha.cz/data-a-sluzby/clanky-a-projekty/3D-model/3D-mesh
+https://geoportalpraha.cz/data-a-sluzby/4de7f48f18924557b8eb67bc6f1e4102
+https://geoportalpraha.cz/en/data-and-services/articles-and-projects/ortofoto/ortofoto-barevne
+原城建筑、2023 年夏季网格和 2026 年两期正射测量。局部切片、重投影、改正坡度与高程、分离檐口和开口、重采样、补缝及调色。树冠有插补。市政灯具位置据 MHMP, Veřejné osvětlení。反射画面从本地三维场景重新绘制。
+
+影片与照片用于观察、相机定位和几何核对
+Mixkit · Castle lights in Prague · 27452
+https://mixkit.co/free-stock-video/castle-lights-in-prague-27452/
+https://virtualni.praha.eu/nocni/hergertova-cihelna
+Bricks Prague · Terrace / CloudPano
+https://bricksprague.com/terrace
+https://app.cloudpano.com/tours/E-HgY_drj
+Franz Kafka Museum / Café Cihelna / Prague City Tourism
+https://kafkamuseum.cz/en/gallery/
+https://cs.cafecihelna.cz/
+https://prague.eu/en/objevujte/franz-kafka-museum/
+Minube · Rosangela Calza, Ciro, Mariana Fachin
+https://www.minube.net/place/kafka-museum-a7949
+Malostranská pivnice / White Swan
+https://www.malostranskapivnice.cz/en/Photogallery/
+https://whiteswan.cz/cs/
+Městská část Praha 1 / TaK Architects · Park Cihelná
+https://www.praha1.cz/park-cihelna-se-otevrel-verejnosti/
+https://www.praha1.cz/otevreni-parku-cihelna-se-blizi/
+https://tak2002.cz/project/park-cihelna/
+
+菜单中的机位包括相片对位和另选的观察角度。步行路线由本作安排。露台桌椅、树叶、车辆和行人按不同拍摄时段择一显示，未确认的细节有估计。铺石样区经轮廓描摹、几何插补和程序着色后重复使用。

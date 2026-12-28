@@ -1,0 +1,37 @@
+[
+  {
+    "key": "carloStudy",
+    "index": 203,
+    "title": "从北廊望向圣嘉禄彩窗",
+    "read": "两根石柱之间，四列彩窗下方有一段向内倾斜的石板。留意中央两座小尖塔比两侧高一格。",
+    "photo": "milan/tecla/hime-1.jpg",
+    "credit": {
+      "author": "HiMeTop contributors, Università Campus Bio-Medico di Roma",
+      "license": "CC BY-SA 3.0",
+      "page": "https://himetop.wikidot.com/six-physicians-portraits"
+    },
+    "frame": [
+      672,
+      896
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          88.1779056,
+          1.6166977,
+          -12.6456017
+        ],
+        "target": [
+          93.1903461,
+          4.4099949,
+          -18.2199117
+        ]
+      },
+      "roll": 0.02000228,
+      "shift": -0.00342807,
+      "hShift": 0.00097065,
+      "fov": 50.5737661,
+      "stat": "基准为 672 × 896 像素。V26 共 61 项横纵坐标，透视重投影均方根偏差 2.85 像素，最大偏差约 14.4 像素，出现在顶端玫瑰窗。原片窗下的临时围挡未留在模型里。色彩取自修复后的展图，人物轮廓参考 1911 年画稿。"
+    }
+  }
+]

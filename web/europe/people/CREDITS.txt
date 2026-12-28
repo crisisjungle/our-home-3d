@@ -1,0 +1,34 @@
+行人扫描与动画
+
+HSRD-100 by Digital Reality Lab (www.digitalrealitylab.com), licensed under CC BY 4.0
+https://huggingface.co/datasets/digitalrealitylab/HSRD-100
+https://creativecommons.org/licenses/by/4.0/
+选用十名模特的三十二组着装全身扫描。处理包括网格精简和量化、漫反射图集、衣料调色、分离双腿权重、行走及驻足动画。来源编号、原图包与摘要详见 scripts/europe/visitors.json 和 scripts/europe/summer.json。路线、人群分布、停留和朝向由本作品设计，同一模特会多次出现。没有使用游客追踪信息。
+
+步态参考 · TEVY, Casual Walker · CC0 1.0
+https://tevy.dev/models/casual-walker
+https://tevy.dev/models.json
+https://creativecommons.org/publicdomain/zero/1.0/
+采样骨骼轨迹，按各扫描姿势的髋、膝、踝位置和步长重新绑定。
+
+泰恩学校露台 · seated.bin
+沿用上述十名模特中的八名，含不同服装配色的十组座姿。使用髋膝踝关节变形、网格松弛、脚底与座面校正及小幅呼吸动作。座位、人数、低头和转向取自模拟。原扫描没有在这里拍摄。
+
+小城广场 260/11 号露台与两侧穿廊
+十个座位复用同一份 seated.bin 和上列扫描。以本地木台标高、椅面与脚底校正位置。小城广场和穿廊中的行走者同样沿用上述素材。人物及出现时间均为场景安排。
+
+小城广场 261/10 和 262/9 · 2019 年 5 月 20 日
+V111 和 V112 两个时刻分开显示三名或两名站立者，s117 提供邻拱内四个用餐者的参考。复用上述行走和坐姿扫描，按照片估算衣色、遮光、朝向和身高。模型不对应实拍人物身份。照片署名与时间参照 prague/cupola/CREDITS.txt。
+
+小城钟楼 556/29 号
+V24 门道两人，V72 两车各一人。用上述 HSRD-100 扫描和座姿库按可见尺度、方位及衣色布置，朝向与姿势有估计。人物是替身，和照片里的人物身份无关。
+
+莫斯特街与小城广场东口
+2019 年 8 月从桥塔看街道时，实拍中辨认的 127 处人影采用上列扫描。2016 年 10 月 24 人，2012 年 9 月 12 人和 8 个座位。步行与等待的分配、遮挡下的脚点、转向、速度、衣着及伞下位置均为估计。座姿沿用 seated.bin。取景来源和衍生署名见 prague/roofline/CREDITS.txt 及 prague/mostecka/CREDITS.txt。
+
+Cihelná · 露台、旧院和河边石阶
+沿用 Digital Reality Lab 的 HSRD-100 · CC BY 4.0。river.bin 根据七个夏季扫描重设坐姿、手臂位置和脚底接触，三人屈膝坐在石阶中的木板，四人分坐在长凳上。另有沿街行人、院内与露台食客。排布参考 TaK、White Swan 和院内照片，具体人物、步态与时序由本作安排。
+
+米兰北广场
+沿用上述 Digital Reality Lab 的 HSRD-100 扫描与步行动画。分两条流线经过北墙长窗、路灯和地铁站口，另有驻足人群。参考 Zairon 所摄 Nordseite 1 的行人分布，路线与相位经步行面检测。各人的身份和轨迹没有照搬照片。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Nordseite_1.jpg

@@ -1,0 +1,74 @@
+[
+  {
+    "key": "ksk28",
+    "label": "金斯基宫与两座门廊",
+    "eye": [
+      685.32415,
+      8.25782,
+      -149.12905
+    ],
+    "target": [
+      700.15673,
+      12.42864,
+      -153.44168
+    ],
+    "up": [
+      -0.2529632,
+      0.9653823,
+      0.0636129
+    ],
+    "roll": 0.54672,
+    "fov": 42.640752,
+    "anchors": 73,
+    "rms": 12.08,
+    "photo": {
+      "file": "kin/src/k28-3840.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Galerie_nationale_Prague_7.jpg/3840px-Galerie_nationale_Prague_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "size": [
+        3840,
+        2560
+      ],
+      "author": "Chabe01",
+      "source": "https://commons.wikimedia.org/wiki/File:Galerie_nationale_Prague_7.jpg",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "key": "ksk36",
+    "label": "俯瞰金斯基宫的折面屋顶",
+    "eye": [
+      659.52,
+      50.43,
+      -64.47
+    ],
+    "target": [
+      669.29826,
+      46.62566,
+      -76.54943
+    ],
+    "up": [
+      0.1604265,
+      0.9712267,
+      -0.1760172
+    ],
+    "roll": -0.79901,
+    "fov": 21.412286,
+    "anchors": 52,
+    "rms": 6.82,
+    "photo": {
+      "file": "kin/src/k36-3840.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/J21_836_Kinsk%C3%BD-Palais%2C_%C2%BBZur_steinernen_Glocke%C2%AB.jpg/3840px-J21_836_Kinsk%C3%BD-Palais%2C_%C2%BBZur_steinernen_Glocke%C2%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "size": [
+        3840,
+        2560
+      ],
+      "author": "Falk2",
+      "source": "https://commons.wikimedia.org/wiki/File:J21_836_Kinsk%C3%BD-Palais,_%C2%BBZur_steinernen_Glocke%C2%AB.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "check": {
+      "count": 8,
+      "rms": 13.92
+    }
+  }
+]

@@ -1,0 +1,662 @@
+{
+ "live0": {
+  "track": "flight",
+  "sound": false,
+  "width": 960,
+  "height": 540,
+  "encoder": "libx264",
+  "fps": 30,
+  "received": 751,
+  "unique": 519,
+  "frames": 625,
+  "seconds": 20.833333333333332,
+  "worstGap": 0.13332796096801758,
+  "stamps": [
+   [
+    0,
+    "飞屋菜单"
+   ],
+   [
+    2.93,
+    "阳台起飞"
+   ],
+   [
+    6.77,
+    "客厅飘窗"
+   ],
+   [
+    8.93,
+    "灯下看山"
+   ],
+   [
+    10.77,
+    "阳台"
+   ],
+   [
+    12.17,
+    "屋外看溪谷"
+   ],
+   [
+    15.1,
+    "手动接管"
+   ],
+   [
+    16.87,
+    "转向"
+   ],
+   [
+    19.4,
+    "回到屋里"
+   ]
+  ],
+  "waypoints": [],
+  "errors": [],
+  "readback": [
+   [
+    1.17,
+    {
+     "seat": "balcony",
+     "body": "iceland",
+     "tour": null,
+     "sky": "极光"
+    }
+   ],
+   [
+    2.43,
+    {
+     "seat": "balcony",
+     "body": "iceland",
+     "tour": null,
+     "sky": "白昼"
+    }
+   ],
+   [
+    3.73,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne cabin scenic",
+     "tour": "接管",
+     "sky": "白昼"
+    }
+   ],
+   [
+    7.8,
+    {
+     "seat": "bay",
+     "body": "iceland airborne cabin scenic",
+     "tour": "接管",
+     "sky": "白昼"
+    }
+   ],
+   [
+    9,
+    {
+     "seat": "lamp",
+     "body": "iceland airborne cabin scenic",
+     "tour": "接管",
+     "sky": "白昼"
+    }
+   ],
+   [
+    11.63,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne cabin scenic",
+     "tour": "接管",
+     "sky": "白昼"
+    }
+   ],
+   [
+    12.93,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic",
+     "tour": "接管",
+     "sky": "白昼"
+    }
+   ],
+   [
+    15.57,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic",
+     "tour": "环游",
+     "sky": "白昼"
+    }
+   ],
+   [
+    19.47,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic cabin",
+     "tour": "环游",
+     "sky": "白昼"
+    }
+   ]
+  ]
+ },
+ "live5": {
+  "track": "flight",
+  "sound": false,
+  "width": 960,
+  "height": 540,
+  "encoder": "libx264",
+  "fps": 30,
+  "received": 1214,
+  "unique": 900,
+  "frames": 1094,
+  "seconds": 36.46666666666667,
+  "worstGap": 0.16666007041931152,
+  "stamps": [
+   [
+    0,
+    "飞屋菜单"
+   ],
+   [
+    2.9,
+    "阳台起飞"
+   ],
+   [
+    6.67,
+    "客厅飘窗"
+   ],
+   [
+    8.87,
+    "灯下看山"
+   ],
+   [
+    10.7,
+    "阳台"
+   ],
+   [
+    12.03,
+    "屋外看溪谷"
+   ],
+   [
+    15,
+    "手动接管"
+   ],
+   [
+    16.73,
+    "转向"
+   ],
+   [
+    19.3,
+    "回到屋里"
+   ],
+   [
+    20.77,
+    "按 Y 切换到极光"
+   ],
+   [
+    23.1,
+    "按 Y 切换到落日"
+   ],
+   [
+    25.47,
+    "按 Y 切换到白昼"
+   ],
+   [
+    27.8,
+    "按 Y 切换到秋暮"
+   ],
+   [
+    30.1,
+    "按 Y 切换到秋晴"
+   ],
+   [
+    32.47,
+    "按 Y 切换到晴昼"
+   ]
+  ],
+  "waypoints": [],
+  "errors": [],
+  "readback": [
+   [
+    1.17,
+    {
+     "seat": "balcony",
+     "body": "iceland",
+     "tour": null,
+     "sky": "极光"
+    }
+   ],
+   [
+    2.4,
+    {
+     "seat": "balcony",
+     "body": "iceland",
+     "tour": null,
+     "sky": "晴昼"
+    }
+   ],
+   [
+    3.63,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne cabin scenic",
+     "tour": "接管",
+     "sky": "晴昼"
+    }
+   ],
+   [
+    7.77,
+    {
+     "seat": "bay",
+     "body": "iceland airborne cabin scenic",
+     "tour": "接管",
+     "sky": "晴昼"
+    }
+   ],
+   [
+    8.97,
+    {
+     "seat": "lamp",
+     "body": "iceland airborne cabin scenic",
+     "tour": "接管",
+     "sky": "晴昼"
+    }
+   ],
+   [
+    11.6,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne cabin scenic",
+     "tour": "接管",
+     "sky": "晴昼"
+    }
+   ],
+   [
+    12.87,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic",
+     "tour": "接管",
+     "sky": "晴昼"
+    }
+   ],
+   [
+    15.53,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic",
+     "tour": "环游",
+     "sky": "晴昼"
+    }
+   ],
+   [
+    19.43,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic cabin",
+     "tour": "环游",
+     "sky": "晴昼"
+    }
+   ],
+   [
+    22.07,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic cabin",
+     "tour": "环游",
+     "sky": "极光"
+    }
+   ],
+   [
+    23.37,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic cabin",
+     "tour": "环游",
+     "sky": "落日"
+    }
+   ],
+   [
+    25.97,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic cabin",
+     "tour": "环游",
+     "sky": "白昼"
+    }
+   ],
+   [
+    28.5,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic cabin",
+     "tour": "环游",
+     "sky": "秋暮"
+    }
+   ],
+   [
+    31.17,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic cabin",
+     "tour": "环游",
+     "sky": "秋晴"
+    }
+   ],
+   [
+    33.73,
+    {
+     "seat": "balcony",
+     "body": "iceland airborne scenic cabin",
+     "tour": "环游",
+     "sky": "晴昼"
+    }
+   ]
+  ]
+ },
+ "orbit-low": {
+  "mode": "motion",
+  "w": 960,
+  "h": 540,
+  "fps": 30,
+  "frame": 540,
+  "platform": "present",
+  "info": {
+   "aboveFalls": {
+    "start": [
+     41,
+     -67,
+     28,
+     27,
+     -7,
+     17,
+     59
+    ],
+    "end": [
+     12,
+     -12,
+     26,
+     6,
+     9,
+     13,
+     55
+    ],
+    "sky": 2,
+    "at": 0,
+    "count": 90,
+    "path_sha256_f64le": "9d3308ac41a59a8b7a3b24b90e7391e168aa2302d152f1e91c179eb7b32fa494"
+   },
+   "lowHill": {
+    "start": [
+     33,
+     465,
+     50,
+     213,
+     1231,
+     257,
+     51
+    ],
+    "end": [
+     12,
+     541,
+     51,
+     194,
+     1224,
+     224,
+     50
+    ],
+    "sky": 2,
+    "at": 3,
+    "count": 90,
+    "path_sha256_f64le": "dac7776747890ffcecdeb33bed54e38c8b71f87d469a4e71143ba58fa27a9ff4"
+   },
+   "front": {
+    "start": [
+     132,
+     727,
+     170,
+     216,
+     1271,
+     325,
+     46
+    ],
+    "end": [
+     314,
+     915,
+     289,
+     228,
+     1327,
+     365,
+     47
+    ],
+    "sky": 2,
+    "at": 6,
+    "count": 90,
+    "path_sha256_f64le": "5470c85647ea551cdcce19ec5525ef8e65e79a21b134502a9ae5e3521e13978d"
+   },
+   "arc": {
+    "start": [
+     405,
+     1213,
+     442,
+     219,
+     1331,
+     431,
+     51
+    ],
+    "end": [
+     372,
+     1491,
+     498,
+     222,
+     1331,
+     438,
+     53
+    ],
+    "sky": 2,
+    "at": 9,
+    "count": 90,
+    "path_sha256_f64le": "b5a96eb4f29a1a13e5542d9d81b674d1dcb0e34c42535bb4d89eec87589ac796"
+   },
+   "wide": {
+    "start": [
+     807,
+     702,
+     138,
+     205,
+     1380,
+     183,
+     47
+    ],
+    "end": [
+     1031,
+     1233,
+     106,
+     223,
+     1407,
+     202,
+     46
+    ],
+    "sky": 2,
+    "at": 12,
+    "count": 90,
+    "path_sha256_f64le": "2d88b2630035157a633879f3ddc391f29700c91c45effad2f4f21745a1b1ae86"
+   },
+   "bay": {
+    "start": [
+     960,
+     1292,
+     21,
+     236,
+     1346,
+     173,
+     43
+    ],
+    "end": [
+     1143,
+     1522,
+     86,
+     206,
+     1434,
+     217,
+     42
+    ],
+    "sky": 2,
+    "at": 15,
+    "count": 90,
+    "path_sha256_f64le": "480f55b6596088ec4338dece7b7a67f24c2bfc922d1aa8f1f66147e3cfd17bba"
+   }
+  },
+  "errors": []
+ },
+ "orbit-sun": {
+  "mode": "motion",
+  "w": 960,
+  "h": 540,
+  "fps": 30,
+  "frame": 540,
+  "platform": "present",
+  "info": {
+   "aboveFalls": {
+    "start": [
+     41,
+     -67,
+     28,
+     27,
+     -7,
+     17,
+     59
+    ],
+    "end": [
+     12,
+     -12,
+     26,
+     6,
+     9,
+     13,
+     55
+    ],
+    "sky": 5,
+    "at": 0,
+    "count": 90,
+    "path_sha256_f64le": "9d3308ac41a59a8b7a3b24b90e7391e168aa2302d152f1e91c179eb7b32fa494"
+   },
+   "lowHill": {
+    "start": [
+     33,
+     465,
+     50,
+     213,
+     1231,
+     257,
+     51
+    ],
+    "end": [
+     12,
+     541,
+     51,
+     194,
+     1224,
+     224,
+     50
+    ],
+    "sky": 5,
+    "at": 3,
+    "count": 90,
+    "path_sha256_f64le": "dac7776747890ffcecdeb33bed54e38c8b71f87d469a4e71143ba58fa27a9ff4"
+   },
+   "front": {
+    "start": [
+     132,
+     727,
+     170,
+     216,
+     1271,
+     325,
+     46
+    ],
+    "end": [
+     314,
+     915,
+     289,
+     228,
+     1327,
+     365,
+     47
+    ],
+    "sky": 5,
+    "at": 6,
+    "count": 90,
+    "path_sha256_f64le": "5470c85647ea551cdcce19ec5525ef8e65e79a21b134502a9ae5e3521e13978d"
+   },
+   "arc": {
+    "start": [
+     405,
+     1213,
+     442,
+     219,
+     1331,
+     431,
+     51
+    ],
+    "end": [
+     372,
+     1491,
+     498,
+     222,
+     1331,
+     438,
+     53
+    ],
+    "sky": 5,
+    "at": 9,
+    "count": 90,
+    "path_sha256_f64le": "b5a96eb4f29a1a13e5542d9d81b674d1dcb0e34c42535bb4d89eec87589ac796"
+   },
+   "wide": {
+    "start": [
+     807,
+     702,
+     138,
+     205,
+     1380,
+     183,
+     47
+    ],
+    "end": [
+     1031,
+     1233,
+     106,
+     223,
+     1407,
+     202,
+     46
+    ],
+    "sky": 5,
+    "at": 12,
+    "count": 90,
+    "path_sha256_f64le": "2d88b2630035157a633879f3ddc391f29700c91c45effad2f4f21745a1b1ae86"
+   },
+   "bay": {
+    "start": [
+     960,
+     1292,
+     21,
+     236,
+     1346,
+     173,
+     43
+    ],
+    "end": [
+     1143,
+     1522,
+     86,
+     206,
+     1434,
+     217,
+     42
+    ],
+    "sky": 5,
+    "at": 15,
+    "count": 90,
+    "path_sha256_f64le": "480f55b6596088ec4338dece7b7a67f24c2bfc922d1aa8f1f66147e3cfd17bba"
+   }
+  },
+  "errors": []
+ }
+}

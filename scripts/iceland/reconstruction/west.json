@@ -1,0 +1,172 @@
+{
+  "use": "Images accessed 2026-12-19 UTC. Crop, register, mask foreground and sky, estimate cover, normalise colour and contrast, reproject to the terrain and mix with filtered aerial detail. Resample heights, adjust datum and local relief, and quantise offsets.",
+  "coordinate_system": "Metres east, north and up from 64.926214 N, 23.312376 W. Each P maps [E,N,H,1] to homogeneous pixels with the first centre at [0.5,0.5].",
+  "registration": "#84 registered against the landform. #83, #173 and #175 adjusted on shared terrain. Upper and lower polylines trace usable ground at width 960. The #84 upper contour follows the image gradient along the northern shoulder. Its lower contour follows the rope and rail.",
+  "elevation": {
+    "arctic2.tif": {
+      "credit": "Porter, Claire, et al. ArcticDEM v4.1, 2 m mosaic, 15_51_1_1. Polar Geospatial Center and Byrd Polar and Climate Research Center, 2023",
+      "page": "https://doi.org/10.7910/DVN/3VDC4W",
+      "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/mosaics/v4.1/2m/15_51/15_51_1_1_2m_v4.1_dem.tif",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "epsg": 3413,
+      "bounds": [1016238, -2565296, 1021798, -2559422]
+    },
+    "is10.tif": {
+      "credit": "Náttúrufræðistofnun, ÍslandsDEM v1.0, 10 m",
+      "page": "https://gatt.natt.is/geonetwork/srv/api/records/e6712430-a63c-4ae5-9158-c89d16da6361",
+      "url": "https://ftp.natt.is/gisdata/raster/IslandsDEMv1.0_10x10m_isn2016_zmasl.tif",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "epsg": 8088,
+      "bounds": [2489620, 292920, 2502810, 305840]
+    }
+  },
+  "views": {
+    "84": {
+      "artist": "Joe deSousa",
+      "title": "File:Kirkjufellsfoss Waterfall (28352251847).jpg",
+      "date": "2018-06-26 13:42",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(28352251847).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kirkjufellsfoss_Waterfall_%2828352251847%29.jpg",
+      "sha256": "6c87b72179b0642a398c878db82d638c5864ed03742bfae7fdb205a634fd12a0",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": "../native/84.jpg",
+      "wh": [5975, 3989],
+      "P": [
+        [-3108.4921789370687, 5654.271281175472, 426.3160227322451, 246159.9514252871],
+        [-2710.813626882401, -26.8370668988839, -5433.129480421559, 278194.84993820783],
+        [-0.9914616763884642, -0.026333444133893102, 0.1277117612948144, 90.62476354208954]
+      ],
+      "top": [
+        [0, 95], [15, 89], [26, 79], [44, 69], [66, 64], [72, 54],
+        [99, 49], [128, 54], [144, 53], [171, 63], [194, 67], [215, 66],
+        [228, 69], [262, 70], [282, 76], [321, 84], [336, 92], [367, 105],
+        [397, 123],
+        [430, 141.22], [434, 142.81], [438, 144.29], [442, 146.18], [446, 148.73],
+        [450, 149.59], [454, 152.35], [458, 153.11], [462, 158.64], [466, 161.94],
+        [470, 167.88], [474, 168.79], [478, 170.97], [482, 172.48], [486, 174.14],
+        [490, 176.76], [494, 186.02], [498, 188.79], [502, 191.3], [506, 192.6],
+        [510, 193.85], [514, 196.55], [518, 198.26], [522, 199.94], [526, 202.02],
+        [530, 203.37], [534, 204.86], [538, 206.98], [542, 208.69], [546, 211.06],
+        [550, 212.77], [554, 214.45], [558, 216.38], [562, 219.51], [566, 221.88],
+        [570, 223.68], [574, 225.62], [578, 229.2], [582, 232.17], [586, 234.35],
+        [590, 238.47], [594, 239.36], [598, 239.76], [602, 241.32], [606, 244.74],
+        [610, 245.89], [614, 252.41], [618, 256.28], [622, 259.0], [626, 268],
+        [633, 271]
+      ],
+      "bottom": [
+        [0, 243], [98, 248], [156, 251], [214, 258], [279, 263], [313, 269],
+        [343, 273], [388, 274], [390, 271], [399, 271], [424, 272], [456, 275],
+        [465, 275], [469, 278], [506, 278], [549, 276], [598, 275], [617, 275],
+        [626, 273]
+      ],
+      "inset_sky": 0.83,
+      "inset_base": 0.35
+    },
+    "83": {
+      "artist": "Joe deSousa",
+      "title": "File:Kirkjufellsfoss Waterfall (29432886018).jpg",
+      "date": "2018-06-26 13:37",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(29432886018).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kirkjufellsfoss_Waterfall_%2829432886018%29.jpg",
+      "sha256": "2aab2bc07ae6dede096bde8999915346ca149b729128b551caff35d8eea80989",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "file": "../native/83.jpg",
+      "wh": [6016, 4016],
+      "P": [
+        [-1163.7749098457043, 4987.136590649743, -23.345784071991012, 102301.48718523764],
+        [-1901.2343719512464, 748.1439436901277, -4127.473433306239, 186170.87738514433],
+        [-0.9215628620871265, 0.38813922895877023, 0.008356444523555015, 75.97219585895516]
+      ],
+      "top": [
+        [2, 11], [29, 20], [74, 47], [95, 63], [106, 64], [124, 77],
+        [159, 98], [172, 112], [192, 122], [195, 129], [222, 143], [252, 160],
+        [277, 178], [290, 185], [303, 202]
+      ],
+      "bottom": [
+        [0, 187], [80, 196], [160, 192], [224, 199], [278, 203], [304, 204]
+      ],
+      "inset_sky": 6,
+      "inset_base": 4
+    },
+    "173": {
+      "artist": "Sergei Gussev",
+      "title": "File:Iceland (20013053155).jpg",
+      "date": "Taken on 28 June 2015, 13:36",
+      "page": "https://commons.wikimedia.org/wiki/File:Iceland_(20013053155).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Iceland_%2820013053155%29.jpg",
+      "sha256": "4f152ff486f04ddb316288a97cfefdfe2bb373a508b6fdbdd9840641575f7180",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "file": "v173.jpg",
+      "wh": [3264, 2448],
+      "P": [
+        [-1424.192828445575, 2878.327483053104, 332.6831096304069, 3180240.23671048],
+        [-1728.187157888467, 127.98086701400386, -2501.1026385807736, 2300880.326491908],
+        [-0.9798023742656998, 0.060148550631774475, 0.1907077849491054, 1285.7902074487656]
+      ],
+      "top": [
+        [4, 313], [16, 304], [48, 292], [60, 296], [96, 291], [111, 298],
+        [144, 293], [165, 283], [177, 286], [198, 294], [205, 304], [215, 309],
+        [217, 298], [223, 307], [247, 320], [256, 324], [280, 325], [324, 335],
+        [388, 329], [426, 335], [482, 341], [514, 356], [547, 375], [563, 389],
+        [595, 405], [618, 421], [630, 433], [635, 443], [646, 448]
+      ],
+      "bottom": [
+        [16, 420], [101, 432], [208, 447], [319, 463], [433, 467], [504, 479],
+        [570, 491], [615, 497], [643, 499]
+      ],
+      "inset_sky": 6,
+      "inset_base": 4
+    },
+    "175": {
+      "artist": "Sergei Gussev",
+      "title": "File:Iceland (19390495854).jpg",
+      "date": "Taken on 28 June 2015, 13:36",
+      "page": "https://commons.wikimedia.org/wiki/File:Iceland_(19390495854).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Iceland_%2819390495854%29.jpg",
+      "sha256": "d1db16bb724d4f5770f0b74d9435966f2f7c14f6453e2c4901a26e3a84ba4ee4",
+      "license": "https://creativecommons.org/licenses/by/2.0",
+      "file": "v175.jpg",
+      "wh": [3264, 2448],
+      "P": [
+        [-680.2768099598459, 3147.3650533374202, 437.0282484099217, 2349921.0498797097],
+        [-1891.213552366291, 551.9414774199046, -2347.999342396982, 2708405.903917215],
+        [-0.9169362263837701, 0.28100134284561457, 0.28331290486677957, 1308.067178801649]
+      ],
+      "top": [
+        [3, 375], [18, 380], [23, 388], [58, 389], [113, 404], [182, 401],
+        [214, 405], [238, 409], [290, 416], [330, 438], [354, 453], [368, 468],
+        [391, 479], [425, 503], [437, 519], [440, 526], [450, 530]
+      ],
+      "bottom": [
+        [0, 531], [62, 546], [180, 548], [243, 549], [302, 564], [440, 577]
+      ],
+      "inset_sky": 6,
+      "inset_base": 4
+    }
+  },
+  "film": {
+    "credit": "Náttúrufræðistofnun, Loftmyndasafn, 1993-07-31, M_3391",
+    "page": "https://www.natt.is/en/resources/open-data/aerial-photos",
+    "url": "https://atlas.natt.is/loftmyndasafn/download/1993/01_img_original/M16-M-3391.tif",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "file": "../west12/M3391-west.tif",
+    "full": "flight/M16-M-3391.tif",
+    "crop": [4720, 3440, 9400, 8840],
+    "P": [
+      [10145.232413562671, -53.37350187119614, -4293.057962417769, 20428390.18712723],
+      [-60.366811429720904, -10084.489289259538, -4557.615584460116, 8541589.526665544],
+      [0.005907475607359332, 0.007792175299104985, -0.9999521907251648, 3463.611785565472]
+    ],
+    "pixels_sha256": "ae409fbd29be4014dbe67a7b179ac94b52309e849e1caa4c6d650b577efb596f"
+  },
+  "check": {
+    "note": "Landmarks are photo rays intersected with the DEM. Optional aerial stereo was aligned to the same prior. Neither is ground truth.",
+    "landmarks": {
+      "A": [-1209.2322840850275, -189.6589153753348, 290.99730172585606],
+      "B": [-1296.1175863347019, -78.57477401857265, 272.0543408231251],
+      "C": [-1454.104351422941, 94.09868483900536, 312.8358020438265]
+    },
+    "stereo": "flight/stereo-dense.npz",
+    "companion": "https://atlas.natt.is/loftmyndasafn/download/1993/03_img_original_qv/M16-M-3392_qv_rot.webp"
+  }
+}

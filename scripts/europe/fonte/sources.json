@@ -1,0 +1,22 @@
+{
+  "ln33.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Duomo_nave_izquierda_03.JPG",
+    "sha256": "6392ec43f54f0230b0f9dd734ec42e4e070392fa3c61f932f9e5c47cb7af07d5"
+  },
+  "ln34.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Duomo_nave_izquierda_04.JPG",
+    "sha256": "3f49ed97f3c45927135e40fd23cef5478611eabbdd17403877861d42b758b189"
+  },
+  "basso.jpg": {
+    "url": "https://archive.org/download/ilduomodimilanoe00boit/page/n424.jpg",
+    "sha256": "a7507297322546105470f3a228474b0d967b81647b7e008bb3bb5af58340c019"
+  },
+  "archi.jpg": {
+    "url": "https://archive.org/download/gri_33125016448405/page/n52.jpg",
+    "sha256": "5984274ba7b93c72d05efc9e66d6f710d326537ecb8e286c2245c6b8302080e0"
+  },
+  "ln32.jpg": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Duomo_nave_izquierda_02.JPG",
+    "sha256": "f8262f638c2592daca1429df870f678f09fa640bb29cb4d9ebc1447bf485fdb7"
+  }
+}

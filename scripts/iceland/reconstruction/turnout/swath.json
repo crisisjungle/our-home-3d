@@ -1,0 +1,72 @@
+{
+  "overview": 0,
+  "window": [
+    4864,
+    17408,
+    2048,
+    2560
+  ],
+  "parts": [
+    {
+      "file": "turnout-row68.bin",
+      "offset": 1387181996,
+      "length": 802309,
+      "sha256": "9e24bb4f904baec9f7b7bc320e9e72dad1972273d42f318ef85a37df35ee2908"
+    },
+    {
+      "file": "turnout-row69.bin",
+      "offset": 1390625874,
+      "length": 999929,
+      "sha256": "17d0962f928f4f1894703c8a3ada1ae0f29baad06e502d5fd87cc02739dbb644"
+    },
+    {
+      "file": "turnout-row70.bin",
+      "offset": 1394044291,
+      "length": 991736,
+      "sha256": "6f61dfd8730b9f3d6dda43528e4bd8fe8b6ebfc132cbe0d5ab0f0bb90942d056"
+    },
+    {
+      "file": "turnout-row71.bin",
+      "offset": 1397514060,
+      "length": 1261014,
+      "sha256": "0b7ff0d21f4bd3487269a68019f73cc7e6c6a148eff2f25b67661db190ad3d22"
+    },
+    {
+      "file": "turnout-row72.bin",
+      "offset": 1401095011,
+      "length": 1246691,
+      "sha256": "c4336184c50d4529fc9d0fa1da348d22137b5e72f65077d4ddebd58f1c3f9f04"
+    },
+    {
+      "file": "turnout-row73.bin",
+      "offset": 1404361168,
+      "length": 1257228,
+      "sha256": "9ad0c754baead4c8b946bb6675eeb7af1009c7facb86a714fc84358f8d8f5e60"
+    },
+    {
+      "file": "turnout-row74.bin",
+      "offset": 1407891142,
+      "length": 1244791,
+      "sha256": "4153518ca26d32d24cf44aec610163475e2010224403b983796752c6ea8b28a1"
+    },
+    {
+      "file": "turnout-row75.bin",
+      "offset": 1411451895,
+      "length": 1056603,
+      "sha256": "a5d4615de2c51b0dc1517009a07f5a7aa30b0dbaa0b1f445b87f54f5c66f32e2"
+    },
+    {
+      "file": "turnout-row76.bin",
+      "offset": 1414679471,
+      "length": 1028436,
+      "sha256": "a6b25d7cc6b273d519291f0466e821e552bf0ad56dfe84b8f2d3078193379c8a"
+    },
+    {
+      "file": "turnout-row77.bin",
+      "offset": 1418467678,
+      "length": 235582,
+      "sha256": "06f9a9942097ff9291a94f30d51abeb0f79601dc82eb890912f284629789e480"
+    }
+  ],
+  "note": "N\u00c1TT Kirkjufellsfoss 2021-08-17. Sparse southwest swath in the native grid. Disturbed surface estimates and loose aggregate counts only."
+}

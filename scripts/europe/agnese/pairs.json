@@ -1,0 +1,240 @@
+[
+  {
+    "key": "agnesSouth",
+    "title": "圣依搦斯祭坛的四根石柱",
+    "read": "先看四根彩石柱的柱础，再对齐两侧立像和中央浮雕。这张照片用于核对尺寸，柱面纹理取自另一组近照。栏杆和立像进深仍为推算。",
+    "photo": "milan/agnese/tr26.jpg",
+    "credit": {
+      "author": "Giovanni Dall'Orto",
+      "license": "CC BY-SA 2.5 it",
+      "page": "https://commons.wikimedia.org/wiki/File:IMG_5873_-_Milano_-_Duomo_-_Altare_transetto_dx_-_Foto_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg"
+    },
+    "frame": [
+      832,
+      530
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          109.03280014,
+          1.52043995,
+          23.83580885
+        ],
+        "target": [
+          110.03276423,
+          1.90556959,
+          23.82733377
+        ]
+      },
+      "fov": 38.93608629,
+      "roll": -0.00019199,
+      "hShift": -0.02002411,
+      "shift": 0.15987184,
+      "stat": "按照片长边 832 像素计算，36 个标记点的拟合均方根偏差为 3.25 像素。"
+    }
+  },
+  {
+    "key": "agnesPanel",
+    "title": "圣依搦斯殉道",
+    "read": "从两侧托架看到浮雕上方的天使。中央银灰色石面来自这张近照，浮雕的前后层次根据阴影与轮廓估算。",
+    "photo": "milan/agnese/tr27.jpg",
+    "credit": {
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "page": "https://commons.wikimedia.org/wiki/File:IMG_5874_-_Milano_-_Duomo_-_Altare_transetto_dx_-_Foto_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg"
+    },
+    "frame": [
+      520,
+      832
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          109.98069507,
+          1.70248669,
+          23.93129246
+        ],
+        "target": [
+          110.98061389,
+          2.11795724,
+          23.91855066
+        ]
+      },
+      "fov": 33.8893206,
+      "roll": -0.01398275,
+      "hShift": 0.05874147,
+      "shift": 0.0187492,
+      "stat": "按照片长边 832 像素计算，9 个标记点的拟合均方根偏差为 4.90 像素。"
+    }
+  },
+  {
+    "key": "bustiFront",
+    "title": "《圣母进殿》祭坛全景",
+    "read": "看栏杆、三角山花和上方的雕像，再比较背后的圣马丁窗。祭坛的立面比例参考《新年鉴》的测绘图。",
+    "photo": "milan/agnese/pr11.jpg",
+    "credit": {
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(217).jpg"
+    },
+    "frame": [
+      551,
+      832
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          107.14740107,
+          1.43,
+          33.59689144
+        ],
+        "target": [
+          108.14633473,
+          1.69676289,
+          33.55072268
+        ]
+      },
+      "fov": 55.32217791,
+      "roll": 0.01126014,
+      "hShift": 0.12196705,
+      "shift": 0.09497867,
+      "stat": "按照片长边 832 像素计算，54 个标记点的拟合均方根偏差为 6.79 像素。"
+    }
+  },
+  {
+    "key": "bustiSteps",
+    "title": "走上九级石阶的女孩",
+    "read": "女孩走向台阶顶端的祭司，左右两群人围在下方。照片也用于制作石面，阶梯有独立踏面，人物背部和衣褶依据轮廓近似。",
+    "photo": "milan/agnese/pr9.jpg",
+    "credit": {
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(211).jpg"
+    },
+    "frame": [
+      551,
+      832
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          111.18479441,
+          1.52573618,
+          33.87058998
+        ],
+        "target": [
+          112.18379613,
+          1.98177909,
+          33.82591823
+        ]
+      },
+      "fov": 37.60766677,
+      "roll": 0.01603248,
+      "hShift": 0.05937548,
+      "shift": 0.19179126,
+      "stat": "按照片长边 832 像素计算，21 个标记点的拟合均方根偏差为 12.20 像素。"
+    }
+  },
+  {
+    "key": "martinTransept",
+    "title": "圣马丁生平彩窗",
+    "read": "先看上半部三列连续画格，再看错层的先知像。玻璃取自多次实拍，祭坛和雕像遮住的下缘没有补画。",
+    "photo": "milan/agnese/sg61.jpg",
+    "credit": {
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(218).jpg"
+    },
+    "frame": [
+      551,
+      832
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          108.79276757,
+          1.55111617,
+          33.62073515
+        ],
+        "target": [
+          109.79006427,
+          2.39472193,
+          33.69421505
+        ]
+      },
+      "fov": 49.91285127,
+      "roll": 0.00088818,
+      "hShift": 0.02189134,
+      "shift": -0.37619547,
+      "stat": "按照片长边 832 像素计算，35 个标记点的拟合均方根偏差为 0.87 像素。"
+    }
+  },
+  {
+    "key": "martinProphets",
+    "title": "六位先知的窄窗",
+    "read": "这里的横杆不贯穿三列。左右两对先知像比中央一对低一格。实拍也用于制作玻璃表面，细铅条仍保留在影像中。",
+    "photo": "milan/agnese/sg22.jpg",
+    "credit": {
+      "author": "Carlo Dell'Orto",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Duomo_(Milano)_Vetrata_di_San_Martino.jpg"
+    },
+    "frame": [
+      832,
+      555
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          105.48083302,
+          1.55139034,
+          32.85884931
+        ],
+        "target": [
+          106.47490508,
+          2.3330687,
+          32.96757249
+        ]
+      },
+      "fov": 10.07788875,
+      "roll": -0.05504228,
+      "hShift": 0.08863526,
+      "shift": -0.17506799,
+      "stat": "按照片长边 832 像素计算，15 个标记点的拟合均方根偏差为 4.67 像素。"
+    }
+  },
+  {
+    "key": "agnesFront",
+    "title": "圣依搦斯祭坛全景",
+    "read": "先看山花上方六尊雕像的姿态，再对齐铁栅的四根主柱。这张正面照也用于石材取样。栅栏后的祭台浮雕仅复现能够辨认的部分。",
+    "photo": "milan/agnese/chabe13.jpg",
+    "credit": {
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_13.jpg"
+    },
+    "frame": [
+      624,
+      832
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          106.70085484,
+          1.81,
+          24.19350535
+        ],
+        "target": [
+          107.70085397,
+          2.03626881,
+          24.19482823
+        ]
+      },
+      "fov": 64.77404664,
+      "roll": -8.823e-05,
+      "hShift": -0.00465288,
+      "shift": 0.04450936,
+      "stat": "按照片长边 832 像素计算，46 个标记点的拟合均方根偏差为 3.09 像素。"
+    }
+  }
+]

@@ -1,9 +1,10 @@
 // 浏览器端。file:// 始终单机，不发请求。联机页由临时服务器分配新路径。
-export function connect({onPeer=()=>{}, onLeave=()=>{}, onPatch=()=>{}, onStatus=()=>{}}={}) {
+export function connect({onPeer=()=>{}, onLeave=()=>{}, onPatch=()=>{}, onStatus=()=>{}, onCrew=()=>{}}={}) {
   const active = typeof location !== 'undefined' && /^https?:$/.test(location.protocol)
     && /^\/[A-Za-z0-9_-]{32}\/$/.test(location.pathname);
   const peers = new Set();
   let closed = false, socket = null, online = false, link = '', count = 1;
+  let crewAvailable = false, crewSeq = 0;
   let retry = 0, retryTimer, startupTimer, poseTimer, patchTimer, lastPose;
   let unsent = Object.create(null);
   const status = message => onStatus({online,count,message});
@@ -36,6 +37,10 @@ export function connect({onPeer=()=>{}, onLeave=()=>{}, onPatch=()=>{}, onStatus
     count = 1;
     for (const id of peers) onLeave(id);
     peers.clear();
+    if (crewAvailable) {
+      crewAvailable=false;
+      onCrew({type:'room',trip:0,scene:null,role:'none',occupied:false});
+    }
   }
   function dial() {
     if (closed) return;
@@ -60,11 +65,14 @@ export function connect({onPeer=()=>{}, onLeave=()=>{}, onPatch=()=>{}, onStatus
           for (const [id,p] of Object.entries(msg.peers)) receive(id,p);
           flushPose();
           flushPatch();
+          crewAvailable=!!msg.crew;
+          if (crewAvailable) onCrew(msg.crew);
           status(link ? '已连接到家' : '仅限本机连接');
           break;
         }
         case 'pose': receive(msg.peer,msg.value); break;
         case 'patch': onPatch(msg.value); break;
+        case 'crew': onCrew(msg.value); break;
         case 'count': count = msg.count; status(link ? '已连接到家' : '仅限本机连接'); break;
         case 'leave':
           count = msg.count;
@@ -92,6 +100,23 @@ export function connect({onPeer=()=>{}, onLeave=()=>{}, onPatch=()=>{}, onStatus
     dial();
   });
   return {
+    // 仅发送公共航线的飞行状态。离线不排队，重新连接后由玩家主动加入。
+    sendCrew({action,trip,scene,state,delta}) {
+      if (closed || !online || !crewAvailable || socket?.readyState!==1) return false;
+      if (!['start','join','leave','state','lift'].includes(action)) return false;
+      const value={action,seq:++crewSeq};
+      if (action==='start') {
+        if (scene!=='sea' && scene!=='cliffs') return false;
+        value.scene=scene;
+      } else value.trip=trip;
+      if (action==='state' || action==='start') {
+        const {x,z,alt,yaw,speed,v,balloons,paused,sky}=state||{};
+        value.state={x,z,alt,yaw,speed,v,balloons,paused,sky};
+      }
+      if (action==='lift') value.delta=delta;
+      send('crew',value);
+      return true;
+    },
     multiplayer:active,
     sendPose(pose) {
       if (closed || !active) return;
@@ -103,6 +128,7 @@ export function connect({onPeer=()=>{}, onLeave=()=>{}, onPatch=()=>{}, onStatus
       Object.assign(unsent,patch);
       if (!patchTimer && online) patchTimer = setTimeout(flushPatch,16);
     },
+    hasCrew() { return online && crewAvailable; },
     invite() { return online ? link : ''; },
     close() {
       if (closed) return;

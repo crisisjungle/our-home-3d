@@ -1,0 +1,150 @@
+Tomášská 24/8, 25/6 and 26/4 · Praha 1, Malá Strana
+
+details.webp and details.json · 59 cutouts from the following 16 photographs.
+The surface photographs have been cropped, resampled, corrected for perspective,
+adjusted for exposure and mapped onto measured surfaces and profiled details.
+The atlas and the photographic adaptations are distributed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+Source hashes and control coordinates in scripts/europe/prague/tomasskaNorth.
+
+d0 · Jerzy Strzelecki · 2 May 2015 · CC BY-SA 3.0
+Dům U zlatého jelena (Malá Strana) 01(js).jpg
+https://commons.wikimedia.org/wiki/File:D%C5%AFm_U_zlat%C3%A9ho_jelena_(Mal%C3%A1_Strana)_01(js).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+d3 · Michal Kmínek · 19 September 2012 · CC BY-SA 3.0
+Měšťanský dům U zlatého jelena (Malá Strana), Praha 1, Tomášská 4, Malá Strana.jpg
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_zlat%C3%A9ho_jelena_(Mal%C3%A1_Strana),_Praha_1,_Tom%C3%A1%C5%A1sk%C3%A1_4,_Mal%C3%A1_Strana.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+d4 · JCNazza · 10 October 2009 · CC BY 3.0
+Praha, dům U Zlatého jelena, průčelí - panoramio.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_d%C5%AFm_U_Zlat%C3%A9ho_jelena,_pr%C5%AF%C4%8Del%C3%AD_-_panoramio.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+d11 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 26 763.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_26_763.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+d12 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 26 765.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_26_765.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+d13 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 26 766.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_26_766.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v22 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská (od Thunovské k Besedě.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_(od_Thunovsk%C3%A9_k_Besed%C4%9B.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v29 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 24 a 25 774.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_24_a_25_774.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v30 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 24 a 25 775.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_24_a_25_775.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v31 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 24 a 25 776.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_24_a_25_776.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v33 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 24 a 25 780.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_24_a_25_780.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v34 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 24 a 25 783.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_24_a_25_783.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v35 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 24 a 25 784.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_24_a_25_784.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v36 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 26 764.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_26_764.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v44 · Palickap · 19 September 2013 · CC BY-SA 3.0
+Praha, Tomášská 8.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Tom%C3%A1%C5%A1sk%C3%A1_8.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v51 · Edelmauswaldgeist · 6 May 2023 · CC BY-SA 4.0
+Tomasska 4 Prag 2.jpg
+https://commons.wikimedia.org/wiki/File:Tomasska_4_Prag_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Additional photographs for dimensions, geometry and visual checks
+
+d6 · Palickap · 19 September 2013 · CC BY-SA 3.0
+Praha, dům U Zlatého jelena.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_d%C5%AFm_U_Zlat%C3%A9ho_jelena.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+d8 · MONUDET · 6 June 2012 · CC BY-SA 2.0
+Praha, Malá Strana - Tomášská 26 2010.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_26_2010.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+d9 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 26 761.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_26_761.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+d15 · Marie Čcheidzeová · 6 May 2023 · CC BY-SA 4.0
+Tomášská ulice Praha 2023 (1).jpg
+https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1sk%C3%A1_ulice_Praha_2023_(1).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+s4 · Marie Čcheidzeová · 6 May 2023 · CC BY-SA 4.0
+Tomášská ulice Praha 2023 (3).jpg
+https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1sk%C3%A1_ulice_Praha_2023_(3).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+v32 · Matěj Baťha · 30 March 2010 · CC BY-SA 3.0
+Praha, Malá Strana - Tomášská 24 a 25 778.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_-_Tom%C3%A1%C5%A1sk%C3%A1_24_a_25_778.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v47 · Vojtěch Dostál · 26 June 2019 · CC BY-SA 3.0
+Socha svatého Huberta ve výklenku domu 4-26 v Tomášské ulici.jpg
+https://commons.wikimedia.org/wiki/File:Socha_svat%C3%A9ho_Huberta_ve_v%C3%BDklenku_domu_4-26_v_Tom%C3%A1%C5%A1sk%C3%A9_ulici.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+v45 · Palickap · 18 November 2018, 07:52:46 · CC BY-SA 4.0
+Praha, Tomášská.jpg
+https://commons.wikimedia.org/wiki/File:Praha,_Tom%C3%A1%C5%A1sk%C3%A1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Street boundaries, old roofs, terrain and street-facing orthographic sections
+data base © IPR Praha · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+2023 scene layer
+https://tiles.arcgis.com/tiles/SBTXIEUGWbqzUecw/arcgis/rest/services/praha2023_merged_WM/SceneServer/layers/0/
+Prague building features 74871, 75125 and 75336. Praha 1 ZPS OPL 1000424566332,
+1000424566337 and 1000262664925. Pavement geometry clipped from OPL 1000424566356
+and draped onto the original terrain. The paving reuses the adjoining local
+mosaic and curb materials. See ../thomasFront/CREDITS.txt.
+
+House identification, twin portals, three unidentified busts and the group
+of St Hubert with a stag · Via Dientzenhofer, Praha – Dům U Zlatého jelena
+https://www.dientzenhofers.cz/domy/objekty/detail/29-praha-dum-u-zlateho-jelena
+The sculpture attribution is uncertain. The figures and depth profiles are
+interpretations of the photographic evidence.

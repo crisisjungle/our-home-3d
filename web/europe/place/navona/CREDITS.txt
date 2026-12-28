@@ -1,0 +1,119 @@
+罗马 · 纳沃纳广场北端 · Fontana del Nettuno
+海神与章鱼由 Antonio della Bitta 创作，周围群像由 Gregorio Zappalà 创作。
+https://www.turismoroma.it/it/luoghi/fontana-del-nettuno
+
+九组雕塑（下列同名 .bin、.webp）· CC BY-SA 4.0
+从各视角标定轮廓、特征点、比例与朝向，以体素求交、简化并按可见度融合照片。无法投影的背面、孔洞和遮挡区用同一喷泉的 n105 石面补齐，部分肢体交叠或缺失。仅为照片近似，未经实测扫描。以下编号与 navona_sources.json 对应。
+
+nettuno · 海神、章鱼与三叉戟 · n35-hi、n55-hi、n105、n104、n106、n56-hi、n16-hi、npN_6、n96
+horseSouth · 南侧海马 · n55-hi、n94-hi、n92、n61-hi、n75-hi、n67
+horseNorth · 北侧海马 · n35-hi、npN_3、n56-hi、n16-hi、n62-hi、n88、n13
+nereidWest · 西侧海仙女 · n55-hi、npN_3、n56-hi、n94-hi、n62-hi、npN_1、n91、n112
+nereidEast · 东侧海仙女 · n55-hi、n56-hi、n16-hi、n50-hi、n60-hi、n75-hi、n87、n90、n67
+maskSW · 西南角雕组 · n35-hi、n55-hi、npN_3、n61-hi、n75-hi、npN_2、n87、n141
+maskSE · 东南角雕组 · n55-hi、n176-hi、n61-hi、n75-hi、n86、n93、n58
+fishNE · 东北角雕组 · n55-hi、n56-hi、n89、n62-hi、n60-hi、n67、n142
+fishNW · 西北角雕组 · n55-hi、n56-hi、n16-hi、n88、n13、n143
+
+portasanta.webp · CC BY-SA 4.0 · n55-hi、n60-hi、n56-hi、n35-hi
+上池沿的曲面与转角，按石材各层线脚展开，校正视角与色温。未拍到的面沿用同池可见段。
+pool.webp · CC BY-SA 4.0 · n55-hi、n56-hi
+两张实拍的池水波纹按区域裁剪并调色、混合。
+spray.webp · CC0 · n106
+按水流边缘抽取亮度细节，重采样并调色。水线依落点和出水口估计，不代表现场流量。
+
+照片作者与源文件
+n35-hi · Sailko · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Antonio_della_bitta,_nettuno_in_lotta_con_una_piovra,_1878,_02.jpg
+n55-hi · Fiat 500e · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_3.jpg
+n176-hi · Fallaner · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Rome_Piazza_Navona_Fountain_of_Neptune_2020.jpg
+npN_3 · Jean-Pol GRANDMONT · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:0_Fontaine_de_Neptune_-_Piazza_Navona_-_Rome_%281%29.JPG
+n105 · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Neptune_fighting_an_octopus,_Fountain_of_Neptune,_Piazza_Navona_2.jpg
+n104 · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Neptune_fighting_an_octopus,_Fountain_of_Neptune,_Piazza_Navona_1.jpg
+n106 · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Neptune_fighting_an_octopus,_Fountain_of_Neptune,_Piazza_Navona_3.jpg
+n56-hi · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_and_Piazza_Navona,_Rome.jpg
+n16-hi · Sjaak Kempe from Groningen, The Netherlands · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:20160422_154_Roma_-_Piazza_Navona_(26682696605).jpg
+npN_6 · Jean-Pol GRANDMONT · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:0_Nettuno_-_Fontana_di_Nettuno_-_Piazza_Navona.JPG
+n96 · Diego Tirira from Quito, Ecuador · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:IT_Roma_0711_077_(17256216571).jpg
+n94-hi · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Horse_and_putto_of_the_Fountain_of_Neptune,_Piazza_Navona.jpg
+n89 · Sailko · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_04.jpg
+n92 · Sailko · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_07_cavallo_marino.jpg
+n50-hi · Jerzy Strzelecki · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_(Rome)_03_(js).jpg
+n61-hi · Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6477.jpg
+n62-hi · Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6478.jpg
+n60-hi · Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6476.jpg
+n75-hi · Ank Kumar · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Fountain_of_Neptune_(Fontana_del_Nettuno)_Piazza_Navona_Rome,_Italy_(Ank_Kumar,_Infosys_Limited)_01.jpg
+n86 · Sailko · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_01.jpg
+npN_1 · Jean-Pol GRANDMONT · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:0_Nereidi_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome.JPG
+npN_2 · Jean-Pol GRANDMONT · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_2.JPG
+n87 · Sailko · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_02.jpg
+n88 · Sailko · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_03.jpg
+n90 · Sailko · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_05.jpg
+n91 · Sailko · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_06.jpg
+n93 · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Grotesque_mask_and_putto_on_the_Fontana_del_Nettuno,_Piazza_Navona,_Rome.jpg
+n112 · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Nereid_on_the_Fontana_del_Nettuno,_Piazza_Navona,_Rome.jpg
+n58 · Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6473.jpg
+n67 · Carlo V. Mori · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno,_Piazza_Navona_-_Roma_-_panoramio.jpg
+n13 · Jakub Hałun · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:20140804_Fountain_of_Neptune,_Rome_0770.jpg
+n141 · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Putti_and_a_sea_creature_in_the_basin_of_the_Fountain_of_Neptune,_Piazza_Navona.jpg
+n142 · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Putto_riding_a_dolphin,_Fountain_of_Neptune,_Piazza_Navona.jpg
+n143 · Wilfredo Rodríguez (Wilfredor) · CC0
+https://commons.wikimedia.org/wiki/File:Putto_with_a_dolphin,_Fountain_of_Neptune,_Piazza_Navona.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+https://creativecommons.org/licenses/by/2.0/
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by-sa/2.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+site.json · © OpenStreetMap contributors · ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+围栏、上池内外沿与外池平面
+https://www.openstreetmap.org/way/661995330
+https://www.openstreetmap.org/way/262032522
+https://www.openstreetmap.org/way/1324094731
+https://www.openstreetmap.org/way/262032515
+雕组锚点
+nettuno · https://www.openstreetmap.org/node/2676800498
+horseSouth · https://www.openstreetmap.org/node/2676800448
+horseNorth · https://www.openstreetmap.org/node/2676800558
+nereidWest · https://www.openstreetmap.org/node/2676800495
+nereidEast · https://www.openstreetmap.org/node/2676800504
+maskSE · https://www.openstreetmap.org/node/6707488565
+maskSW · https://www.openstreetmap.org/node/6707488564
+fishNE · https://www.openstreetmap.org/node/6707488566
+fishNW · https://www.openstreetmap.org/node/6707488563

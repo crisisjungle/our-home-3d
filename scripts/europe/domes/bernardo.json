@@ -1,0 +1,78 @@
+[
+  {
+    "id": "nome",
+    "key": "nomein_7",
+    "source": "nomein_7-raw",
+    "index": 7,
+    "inside": true,
+    "walkable": true,
+    "size": [
+      1000,
+      1500
+    ],
+    "camera": [
+      12.386083552,
+      1.621177377,
+      3.084071374,
+      12.397488666,
+      2.743974429,
+      -8.863279659,
+      34.356919586,
+      0.0,
+      -0.00200492,
+      0.995611213,
+      0.093564378
+    ],
+    "marks": 22,
+    "rmsPx": 3.9072,
+    "title": "圣伯尔纳铎小堂的石栏",
+    "read": "沿地面的粉红石带看向白石栏，栏柱之间能看到后面两张红椅。木椅参照 2015 年的摆法，照片里被长凳挡住的几段石缝按两侧走向补齐。",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_011.JPG",
+      "title": "Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 011.JPG",
+      "author": "Mattis",
+      "license": "CC BY-SA 4.0"
+    },
+    "checks": 8,
+    "checkRmsPx": 1.623,
+    "arcSamples": 6,
+    "arcRmsPx": 2.7362
+  },
+  {
+    "id": "nome",
+    "key": "nomein_8",
+    "source": "nomein_8-raw",
+    "index": 8,
+    "inside": true,
+    "walkable": true,
+    "size": [
+      950,
+      1500
+    ],
+    "camera": [
+      12.451513765,
+      1.63453663,
+      2.944798244,
+      12.394780549,
+      3.602936514,
+      -8.89252338,
+      20.860365125,
+      0.0,
+      0.001676956,
+      0.986454407,
+      0.164027105
+    ],
+    "marks": 15,
+    "rmsPx": 4.3051,
+    "title": "圣伯尔纳铎的异象",
+    "read": "里乔利尼在 1751 年画下圣母向写作中的圣伯尔纳铎显现。画下还有一幅椭圆的圣文森特·费雷尔像。横移时，烛台会先于画框移动。",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_012.JPG",
+      "title": "Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 012.JPG",
+      "author": "Mattis",
+      "license": "CC BY-SA 4.0"
+    },
+    "bernardChecks": 6,
+    "bernardRmsPx": 6.8882
+  }
+]

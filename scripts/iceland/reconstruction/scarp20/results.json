@@ -1,0 +1,22 @@
+{
+  "source_camera": "326bb87b5aecb395f8e5d30e6417abd1805c659d8ecde7bf8012cee88901e19d",
+  "sha256": {
+    "scarp.json": "3f1e7f08da6c2573825a48d39f7534d789fc97822c56b840710a5bfa91610254",
+    "scarp.webp": "1fcded0caea414b7d96d52fb79f06cc2b19b681e02f19bab61dbf1173ae95832"
+  },
+  "checks": [
+    "步道岩台 295094 2065658 0.18899955749511754",
+    "坡脚崩积 69216 484512 0.18899909973144702",
+    "坡根与褐草 42888 300216 0.08761741638183551",
+    "perimeter 3000 samples 39000 adjoining faces 2 max exposure -0.05350265219143324 open 0",
+    "blade anchors 14296 max delta 8.583069e-06",
+    "closed 309 of 309 min 2x area 5.195697e-05 degenerate 0",
+    "exposed crowns 309 buried 309 least contact -0.046173096",
+    "road footprint 9071 min height above bank 0.11785889",
+    "flow 0 visible conflicts 0 old gap 0.18129921 dry path distance 3.5249796098701056",
+    "flow 1 visible conflicts 0 old gap 0.18129921 dry path distance 3.5249796098701056",
+    "flow 2 visible conflicts 0 old gap 0.18129921 dry path distance 3.5249796098701056",
+    "C,F extents [ 5.539 -4.814 10.746] [31.774  25.4144 20.987 ] [ 5.4    4.746 10.735] [26.541 23.368 20.106]"
+  ],
+  "cloud_enuw_f32": "25c87253d0a7220667b21fe8af030fc150695d8a677fc266e8d98c7729448c0a"
+}

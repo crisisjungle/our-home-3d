@@ -1,0 +1,332 @@
+{
+  "kaufmann": {
+    "file": "frontWork/br45-full.jpg",
+    "size": [
+      3595,
+      2724
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Primavera_a_Milano_(6929816000).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Primavera_a_Milano_%286929816000%29.jpg",
+    "sha256": "2dbae65c25b773b369717cd597fca1618c7217dcb572e4372e8c166931ba3153"
+  },
+  "salNorth": {
+    "file": "reliefCat33-full.jpg",
+    "size": [
+      4288,
+      2848
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Duomo_di_Milano%2C_dettaglio_della_facciata_2.jpg",
+    "sha256": "29f70ce553d56f8fc25dd135cb888ceed0b1dcbbe1a121ebc09b7d9052d02325"
+  },
+  "salSouth": {
+    "file": "reliefCat36-full.jpg",
+    "size": [
+      4288,
+      2848
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_5.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Duomo_di_Milano%2C_dettaglio_della_facciata_5.jpg",
+    "sha256": "0097dedfcc95dc38a2ec92872149e15126556f5cabb57dbf4deee2cb8ccb676e"
+  },
+  "portalCat17": {
+    "file": "portalCat17-full.jpg",
+    "size": [
+      3550,
+      5550
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Portale_-_Duomo_(Milano)_2022.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/37/Portale_-_Duomo_%28Milano%29_2022.jpg",
+    "sha256": "178a9757c27d4a4284df50b7382d5275d6d7153cea78a48a72b2b41737475711"
+  },
+  "dattola": {
+    "file": "frontWork/br23-full.jpg",
+    "size": [
+      3000,
+      3718
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_2024-09-29_20-07-44_004.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Milano_-_Duomo_di_Milano_-_2024-09-29_20-07-44_004.jpg",
+    "sha256": "86d13a6ff831c04a3b59bb10744b11550970386633b2d7e8dbdf3e714c4ff889"
+  },
+  "lupyan": {
+    "file": "reliefCat15-1920.jpg",
+    "size": [
+      1920,
+      2903
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Door_of_Milan_Cathedral,_2025.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Door_of_Milan_Cathedral%2C_2025.jpg/1920px-Door_of_Milan_Cathedral%2C_2025.jpg",
+    "sha256": "04fc2940d47952e8e813d7e3f293dd3e4c4e72c89131ef3849453bacc7701d33"
+  },
+  "soffit": {
+    "file": "portalCat3-full.jpg",
+    "size": [
+      1632,
+      1224
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:2491_-_Milano_-_Duomo_-_Rilievo_portone_principale_-_Foto_Giovanni_Dall%27Orto,_22-Feb-2008.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/40/2491_-_Milano_-_Duomo_-_Rilievo_portone_principale_-_Foto_Giovanni_Dall%27Orto%2C_22-Feb-2008.jpg",
+    "sha256": "243cd673e08698de7053bf86086d27405fa8857c985d9e8dea5464dfcea20dcf"
+  },
+  "con": {
+    "file": "reliefCat63-full.jpg",
+    "size": [
+      3120,
+      4160
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Hauptportal_des_Doms_zu_Mailand.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Hauptportal_des_Doms_zu_Mailand.jpg",
+    "sha256": "8bd5b15c6c2dde095b172f1f3a78a57ccb5964a6b20d3a7960e247d2e937bf24"
+  },
+  "reliefCat74": {
+    "file": "reliefCat74-1920.jpg",
+    "size": [
+      1920,
+      2778
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Fenster.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Fenster.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Fenster.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "7a9404589034f7bed2f81cc04a78cce33c6b064e789451b0e59791acaa880500"
+  },
+  "reliefCat87": {
+    "file": "reliefCat87-960.jpg",
+    "size": [
+      960,
+      1508
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Window_-_Facade_of_the_Duomo_-_Milan_2014_(2).jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Window_-_Facade_of_the_Duomo_-_Milan_2014_%282%29.jpg/960px-Window_-_Facade_of_the_Duomo_-_Milan_2014_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "6a58800cdbe18701597376fc2452b0e75d838e32b8082d93bce7c9714cb35ca1"
+  },
+  "reliefCat3": {
+    "file": "reliefCat3.jpg",
+    "size": [
+      500,
+      782
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:3200_-_Milano_-_Duomo_-_Finestrone_della_facciata_-_Foto_Giovanni_Dall%27Orto,_5-Dec-2007.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/3200_-_Milano_-_Duomo_-_Finestrone_della_facciata_-_Foto_Giovanni_Dall%27Orto%2C_5-Dec-2007.jpg/500px-3200_-_Milano_-_Duomo_-_Finestrone_della_facciata_-_Foto_Giovanni_Dall%27Orto%2C_5-Dec-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130818204946",
+    "sha256": "534ad49d9b4157657a9e7ac2abea2563dd55c3befe8cd4b902e1ef0995731298"
+  },
+  "reliefCat64": {
+    "file": "reliefCat64.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Jael_killing_Sisera-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jael_killing_Sisera-Exterior_of_the_Duomo-Milan.jpg/960px-Jael_killing_Sisera-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150516093858",
+    "sha256": "a82c1b3ab0e7e798875cbdf396e7af7d7a65182a571b7dcccef8fbf8b0e93b4a"
+  },
+  "panCat0": {
+    "file": "panCat0.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:A_relief_at_Exterior_of_the_Duomo_(Milan).jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/A_relief_at_Exterior_of_the_Duomo_%28Milan%29.jpg/960px-A_relief_at_Exterior_of_the_Duomo_%28Milan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210927105720",
+    "sha256": "c16c1da32a5ecfbebab7a73d21beccfd767b2b4d33cc4b58b2c1a3d3ac300859"
+  },
+  "panCat2": {
+    "file": "panCat2.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Cain_killing_Abel-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Cain_killing_Abel-Exterior_of_the_Duomo-Milan.jpg/960px-Cain_killing_Abel-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150422183540",
+    "sha256": "d703d77dee8e4a0816bfc7938ad3f30a810865a7ffef7cadf5d01774882e4620"
+  },
+  "panCat3": {
+    "file": "panCat3.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Daniel_in_the_lions%27_den-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Daniel_in_the_lions%27_den-Exterior_of_the_Duomo-Milan.jpg/960px-Daniel_in_the_lions%27_den-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150422133237",
+    "sha256": "11b90065edb5a3458c860cf7ce26620b2c52b9be0a1bd516bd0a9d6b864bc626"
+  },
+  "panCat4": {
+    "file": "panCat4.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:David_with_Goliath%27s_head-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/David_with_Goliath%27s_head-Exterior_of_the_Duomo-Milan.jpg/960px-David_with_Goliath%27s_head-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150422153245",
+    "sha256": "73c7e6a329a213fca5e071d166ac40ab93d860decd870d593d196a16ad3d6343"
+  },
+  "panCat11": {
+    "file": "panCat11.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg/960px-Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150423132148",
+    "sha256": "474586c9d94128d923deb54f72e5814399234ed0c1c51c65eab298234cfcf30e"
+  },
+  "panCat12": {
+    "file": "panCat12.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Expulsion_of_Adam_and_Eve-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Expulsion_of_Adam_and_Eve-Exterior_of_the_Duomo-Milan.jpg/960px-Expulsion_of_Adam_and_Eve-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150423065617",
+    "sha256": "b9b5083d4dcdccf06c28ddcfdab777e3bc7bd4e66ba8b54084648748b9447fa3"
+  },
+  "panCat13": {
+    "file": "panCat13.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Israelites_carrying_grapes_of_Canaan-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Israelites_carrying_grapes_of_Canaan-Exterior_of_the_Duomo-Milan.jpg/960px-Israelites_carrying_grapes_of_Canaan-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150422145459",
+    "sha256": "e8bdafa0ac1af8270348080290387ad0a4468b56320f748b98e16dc50763ef77"
+  },
+  "panCat20": {
+    "file": "panCat20.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Joseph,_the_Baker_and_the_Butler-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Joseph%2C_the_Baker_and_the_Butler-Exterior_of_the_Duomo-Milan.jpg/960px-Joseph%2C_the_Baker_and_the_Butler-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150516134015",
+    "sha256": "f68fa3ec04d4fe0cee6b91fba1a75948a88e7487a5989aa99401127ffa29584c"
+  },
+  "panCat21": {
+    "file": "panCat21.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Judith_Beheading_Holofernes-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Judith_Beheading_Holofernes-Exterior_of_the_Duomo-Milan.jpg/960px-Judith_Beheading_Holofernes-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150516093243",
+    "sha256": "c81d565aa1965553c3c76e572e73b210cce487764b955c9e737caef0fd60b4a1"
+  },
+  "panCat23": {
+    "file": "panCat23.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Lot_flees_as_Sodom_burns-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Lot_flees_as_Sodom_burns-Exterior_of_the_Duomo-Milan.jpg/960px-Lot_flees_as_Sodom_burns-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150423090159",
+    "sha256": "1150d3c52b8c6d591ba2dc4cb13392cb26c1f8c9781f1a962749b627a8deea39"
+  },
+  "panCat36": {
+    "file": "panCat36.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Offer_of_cain-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Offer_of_cain-Exterior_of_the_Duomo-Milan.jpg/960px-Offer_of_cain-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150508113257",
+    "sha256": "dc9242f32558d18e09c0e39f82303b5076630d7729964aba319c59493af1bc84"
+  },
+  "panCat37": {
+    "file": "panCat37.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Rebecca_at_the_well-.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rebecca_at_the_well-.jpg/960px-Rebecca_at_the_well-.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150422154717",
+    "sha256": "583c7c24dc0c39478ba3809a2ca436616a0702fa0010717eb9d4b8749d511f95"
+  },
+  "panCat38": {
+    "file": "panCat38.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Sacrifice_of_Isaac-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sacrifice_of_Isaac-Exterior_of_the_Duomo-Milan.jpg/960px-Sacrifice_of_Isaac-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150516123938",
+    "sha256": "7ba7cce86e5a22dc648032a8944a8aa3e8f818efae2fd35c7bbb7aaa2e06aae5"
+  },
+  "panCat41": {
+    "file": "panCat41.jpg",
+    "size": [
+      960,
+      720
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Samson_and_the_lion-Exterior_of_the_Duomo-Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Samson_and_the_lion-Exterior_of_the_Duomo-Milan.jpg/960px-Samson_and_the_lion-Exterior_of_the_Duomo-Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20150422151941",
+    "sha256": "8e9b153e0e9f12341ac42cbfb3825a57c8c058e02ae58ce112de226fbcbec1f2"
+  },
+  "d2": {
+    "file": "d2-1920.jpg",
+    "size": [
+      1920,
+      2560
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_%E7%B1%B3%E8%98%AD%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82_-_panoramio_%2810%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Duomo_di_Milano_%E7%B1%B3%E8%98%AD%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82_-_panoramio_%2810%29.jpg/1920px-Duomo_di_Milano_%E7%B1%B3%E8%98%AD%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82_-_panoramio_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "6e012855778a11ebcf4c2d1b1b273a886c172fbe8679101133cf3c363d2bec24"
+  },
+  "portalCat4": {
+    "file": "portalCat4-full.jpg",
+    "size": [
+      1632,
+      1224
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:2492_-_Milano_-_Duomo_-_Lunetta_portone_principale_-_Foto_Giovanni_Dall%27Orto%2C_22-Feb-2008.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/29/2492_-_Milano_-_Duomo_-_Lunetta_portone_principale_-_Foto_Giovanni_Dall%27Orto%2C_22-Feb-2008.jpg",
+    "sha256": "26839acc10f961f514812679498d79c4778468c455721580760dc303040422f3"
+  },
+  "portalCat7": {
+    "file": "portalCat7-full.jpg",
+    "size": [
+      2048,
+      1360
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:3205_-_Milano_-_Duomo_-_Timpano_sulla_facciata_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/13/3205_-_Milano_-_Duomo_-_Timpano_sulla_facciata_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "sha256": "bd1368b1e0e40def4a65768c02f9e079fd0b505308ad5fe4cbd4adc2296bda18"
+  },
+  "portalCat8": {
+    "file": "portalCat8-full.jpg",
+    "size": [
+      2048,
+      1360
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:4512_-_Milano_-_Duomo_-_Dett._portale_facciata_-_Foto_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/3e/4512_-_Milano_-_Duomo_-_Dett._portale_facciata_-_Foto_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+    "sha256": "5bb77df099e6953e48c7c5a5e7b74268032e13f516042a8730e6f3c8011c1768"
+  },
+  "portalCat9": {
+    "file": "portalCat9-full.jpg",
+    "size": [
+      3072,
+      2048
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_-_Lunetta_barocca_del_portone_-_Foto_Giovanni_Dall%27Orto_-_3-jan-2007_-_01.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Milano_-_Duomo_-_Lunetta_barocca_del_portone_-_Foto_Giovanni_Dall%27Orto_-_3-jan-2007_-_01.jpg",
+    "sha256": "36ef17d5f8723c3e2432560978de3b4ddacd62096de9dcb281f46972ca71a75e"
+  },
+  "portalCat10": {
+    "file": "portalCat10-full.jpg",
+    "size": [
+      5493,
+      4000
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_2023-09-15_19-10-22_001.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Milano_-_Duomo_di_Milano_-_2023-09-15_19-10-22_001.jpg",
+    "sha256": "1e1c7c44a0c1eeb5c6a818749f9bd82be344b6b55da0fe8cf23c68bc15d5f131"
+  },
+  "portalCat13": {
+    "file": "portalCat13-full.jpg",
+    "size": [
+      4140,
+      3311
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Tympanon.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/21/Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Tympanon.jpg",
+    "sha256": "41514488a8cbfe211d00d04408d14e4b092c8d3e0211f51b7a10dc5bec802175"
+  }
+}

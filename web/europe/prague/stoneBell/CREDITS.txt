@@ -1,0 +1,28 @@
+布拉格老城广场 605/13 · Dům U Kamenného zvonu · 石钟之家
+
+西北角塔的位置、墙角、外轮廓及屋顶以市政建筑 79642、2023 三维摄影测量为依据。保留市政模型的内院及后部。屋脊、金属节点、钟形街角标识、窗花及入口参照五幅街拍修正。被遮住的檐下、室内深度、门窗背面和小构件按可见部分推定。楼宇与市政影像的作者及许可详见布拉格章。
+data base © IPR Praha · CC BY 4.0
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://creativecommons.org/licenses/by/4.0/
+
+facade.webp、slates.webp、details.webp 使用 117、118、94 的取样。已做镜头校正、投影、拼接、明暗与色彩调整、局部去遮挡、裁切和压缩。returns.webp 使用 95 的侧墙、窗格、门牌与 118 的墙面色阶。遮挡处由同一墙面补色。四张衍生图采用 CC BY-SA 4.0。另两份资料用作定点、轮廓或平面核查。实景对照使用注明原许可的照片，经透视或镜头校正、缩小和裁切。
+117 · VitVit · 2012-09-10 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:SN_U_kamenn%C3%A9ho_zvonu_1.jpg
+118 · VitVit · 2012-09-10 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:SN_U_kamenn%C3%A9ho_zvonu_2.jpg
+94 · Tilman2007 · 2017-08-09 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_605-13_20170809_001.jpg
+95 · Tilman2007 · 2017-08-09 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_605-13_20170809_002.jpg
+115 · Jiří Novák · 2005-10-01 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha-Star%C3%A9_M%C4%9Bsto,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_%C4%8Dp._605,_d%C5%AFm_U_Kamenn%C3%A9ho_zvonu.JPG
+116 · PavelBerger · 2015-05-22 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:P%C5%AFdorysy_U_Zvonu.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+
+历史与现状参考 · Galerie hlavního města Prahy
+GHMP Zvon · https://www.ghmp.cz/budovy/ghmp-zvon/
+Dům U Kamenného zvonu · 图册中的石钟、复建前后立面及窗花，第 2–4、9 页
+https://www.ghmp.cz/wp-content/uploads/2024/08/dkz_web.pdf

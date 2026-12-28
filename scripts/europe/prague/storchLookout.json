@@ -1,0 +1,69 @@
+{
+  "key": "row90",
+  "label": "从老市政厅数石羔羊之家的瓦垄",
+  "eye": [
+    659.427542,
+    50.408877,
+    -64.922201
+  ],
+  "target": [
+    754.91473,
+    44.418999,
+    -72.816393
+  ],
+  "up": [
+    0.06119144,
+    0.99798002,
+    -0.01707322
+  ],
+  "frame": [
+    1280,
+    720
+  ],
+  "fov": 6.214191,
+  "hShift": 0.21642848,
+  "shift": 2.46061906,
+  "anchors": 13,
+  "rms": 17.02,
+  "fullRms": 19.58,
+  "cropAnchors": 8,
+  "cropRms": 17.39,
+  "photo": {
+    "file": "storch/corrected/row90.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/J21_838_Zeltnergasse%2C_Pulverturm.jpg/1920px-J21_838_Zeltnergasse%2C_Pulverturm.jpg",
+    "size": [
+      1472,
+      828
+    ],
+    "date": "2015-02-22",
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J21_838_Zeltnergasse,_Pulverturm.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "f0ff6dc1624178acadbb7ad11559ee8cf2d983c10ff453b835ab4e2e0e1860e9",
+    "original": "storch/src/v90-1920.jpg",
+    "originalSize": [
+      1920,
+      2880
+    ],
+    "originalSha256": "8a2d579eb78233133da7e1723cabb5f225fd856545dfa222ffb6f195b6adaa89",
+    "crop": [
+      383,
+      2044,
+      1472,
+      828
+    ]
+  },
+  "fly": {
+    "eye": [
+      660.830816,
+      50.131348,
+      -65.006178
+    ],
+    "target": [
+      751.747169,
+      32.150579,
+      -70.446946
+    ],
+    "fov": 31
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "before": "9a3e996cf6ff7491dd4d67d2cd6ff8aecece8ed7b68430df661cbd0f99c37f72",
+  "after": "c5ce96c5ad6260c47201f4204ef424415914cd556bab93cf12f58b4e9ae3b3f7",
+  "video_sha256": "e060c4c6781c3a997dd0e79c9d46874081adf736ba2faaf205b9a8e97e6b8956",
+  "survey": {
+    "mode": "motion",
+    "w": 1280,
+    "h": 720,
+    "fps": 30,
+    "frame": 240,
+    "info": {
+      "westTrack": {
+        "start": [
+          -456,
+          1390,
+          175,
+          46,
+          1693,
+          202,
+          53
+        ],
+        "end": [
+          -115,
+          1860,
+          251,
+          81,
+          1544,
+          288,
+          45
+        ],
+        "sky": 2,
+        "at": 0,
+        "count": 240,
+        "poses": 8
+      }
+    },
+    "errors": []
+  },
+  "same_track": true,
+  "preflight": {
+    "summit_m": 463,
+    "corrected": 75076,
+    "preserved": 1644,
+    "installed": true
+  },
+  "previous_preflight": {
+    "peak": 463.0,
+    "changed": 1644,
+    "minimum_m": -0.7400054931640625
+  },
+  "terrain": true,
+  "texture": {
+    "sha256": "54351664a01af7584136e70a99f4c5e3ed9f03575d9a7cd3579cc2e3d47b538c",
+    "same_as_reference": true
+  },
+  "same_splats": {
+    "west-test-7655-hp": true,
+    "west-film-7654-hp": true,
+    "west-test-7654-hp": true,
+    "west-film-7655-hp": true,
+    "west-film-7656-hp": true,
+    "west-test-7656-hp": true
+  },
+  "same_metrics": {
+    "bench65": true,
+    "run65": true,
+    "real65": true,
+    "real7654": true,
+    "real7717": true,
+    "real7655": true,
+    "real3639": true,
+    "controlSouth": true,
+    "controlEast": true,
+    "controlFalls": false
+  },
+  "second_run_falls": {
+    "mean": 2.6e-05,
+    "fraction_over_4": 0.0,
+    "p99_max": [
+      0.0,
+      1.0
+    ]
+  }
+}

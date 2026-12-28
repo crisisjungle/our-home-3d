@@ -1,0 +1,123 @@
+{
+  "da261-960.jpg": {
+    "photo": "milan/nord/da261-960.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:3472_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+    "frame": [
+      960,
+      1446
+    ],
+    "sha256": "bec51f2723f4978156edce58cb18193fdb035b29fb5d353ccbcd2bf67ff01127"
+  },
+  "da259-1280.jpg": {
+    "photo": "milan/nord/da259-1280.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:3356_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+    "frame": [
+      1280,
+      850
+    ],
+    "sha256": "ca2bae15d19ea74e682f87debadd7965eafc11ed454ad32d4d5b6b2fdf7a53c0"
+  },
+  "da260-1280.jpg": {
+    "photo": "milan/nord/da260-1280.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:3357_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+    "frame": [
+      1280,
+      850
+    ],
+    "sha256": "c9e0068d9fca8c81dc09999f3508741e1ea73f298fa86c85ef892076b4562b8f"
+  },
+  "arc6-1280.jpg": {
+    "photo": "milan/nord/arc6-1280.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC03091_-_Duomo_di_Milano_-_Cappella_Archinto_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "frame": [
+      1280,
+      960
+    ],
+    "sha256": "22d512f69c2e8fa044ff1de7c0b3ec130d8ffae4bce645c8e4539beda6f7f6b5"
+  },
+  "da262-1280.jpg": {
+    "photo": "milan/nord/da262-1280.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:3473_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+    "frame": [
+      1280,
+      850
+    ],
+    "sha256": "1c9849248eb86215c6a61cfc6fd4ae7587f0632a5f2647d0b9d6d34f3bfceab6"
+  },
+  "da263-960.jpg": {
+    "photo": "milan/nord/da263-960.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:3474_-_Duomo_di_Milano_-_Altare_di_S._Caterina_-_Foto_di_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+    "frame": [
+      960,
+      1446
+    ],
+    "sha256": "78405763d8dfe1d66b8d8b6bfba7034bf2403237bce0fd42e2aeca4feebf7466"
+  },
+  "arc5-1280.jpg": {
+    "photo": "milan/nord/arc5-1280.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC03090_-_Duomo_di_Milano_-_Cappella_Archinto_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "frame": [
+      1280,
+      960
+    ],
+    "sha256": "079cd799abc421f8d80c06aabb5a7ea1bbdb85c42c20413ba6d9a8a9e6c7d0ed"
+  },
+  "bur2-1280.jpg": {
+    "photo": "milan/nord/bur2-1280.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC03101_-_Duomo_di_Milano_-_Tomba_del_card._Giuseppe_Archinto_%2B_1712_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "frame": [
+      1280,
+      960
+    ],
+    "sha256": "011742e8389c94847c73a7f84cc7ad73ab0b60284afb696de4142564180ad5ff"
+  },
+  "bur3-960.jpg": {
+    "photo": "milan/nord/bur3-960.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC03102_-_Duomo_di_Milano_-_Tomba_del_card._Giuseppe_Archinto_%2B_1712_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "frame": [
+      960,
+      1280
+    ],
+    "sha256": "d26be659e67a04da56b0c5a5fb5031af5d435cbf342b3cfc5451ee8cbe0f26fb"
+  },
+  "sg63-1920.jpg": {
+    "photo": "milan/aisle/sg63-1920.jpg",
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(67).jpg",
+    "frame": [
+      1920,
+      2899
+    ],
+    "sha256": "254a7b79f83523e10310b632fdc41e811a0db0c19750dd77795c72dae69902ee"
+  },
+  "fil9.jpg": {
+    "photo": "milan/nord/fil9.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "url": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_-_Tomba_di_Filippo_Archinto_%2B_1558_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "frame": [
+      1536,
+      2048
+    ],
+    "sha256": "6e7c63b88cb6fc20a8b9d210785973932129e47c3ab7145de6901956f988cb45"
+  }
+}

@@ -1,0 +1,115 @@
+布拉格 · 十字军广场（Křižovnické náměstí）· 查理四世纪念碑
+Pomník Karla IV. · Ernst Julius Hähnel
+
+data base © IPR Praha
+Prague Institute of Planning and Development
+https://geoportalpraha.cz/en/data-and-services/open-data
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+市政正射影像和高程用于底座平面位置、转角与地面配准，未将正射图直接作为雕像纹理。
+
+图像来源为 Wikimedia Commons。下列各项标明作者、原图页面和许可。
+“材质”所列照片经裁剪、去除背景、透视校正、调色、混合和缩放，
+投射至重建雕塑、铭文、雕花与石铺地。人物隐蔽侧面和背面为近似。
+组合改编图集 figures.webp、reliefs.webp 及相应雕塑表面 figures.bin
+按 CC BY-SA 4.0 分享。 https://creativecommons.org/licenses/by-sa/4.0/
+原作与各张照片保留各自的授权。标“参照”的照片只用于观察与匹配。
+原始文件地址、SHA-256 与详细用途见 scripts/europe/cross/photographs.json。
+
+ke1L · 参照 · 正面、栏杆与石座对应点
+Ergane · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:104_Karel_IV..JPG
+
+ke8L · 材质 · 西面、王像侧影与狮纹
+Ergane · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:111_Karel_IV..JPG
+
+ke4L · 参照 · 南侧神学院与挑座
+Ergane · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:107_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m..JPG
+
+ke7L · 材质 · 西侧法学院与双拱华盖
+Ergane · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:110_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m..JPG
+
+ke9L · 材质 · 东北角、北侧题词与东侧纹章
+Ergane · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:112_Karel_IV..JPG
+
+ke11L · 材质 · 东南角人物与华盖
+Ergane · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:115_Karel_IV..JPG
+
+ke139L · 材质 · 正面鎏金铭牌
+Chabe01 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Statue_Charles_IV_Prague_4.jpg
+
+ke10L · 材质 · 西北角与背面题词
+Ergane · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:113_Karel_IV..JPG
+
+ke83L · 材质 · 王像、敕书、前额题词
+Martin Mašek · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_Karla_IV.,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Praha_-_Star%C3%A9_M%C4%9Bsto.JPG
+
+ke85L · 材质 · 东侧披风及背面纹理参照
+giggel · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Prag_-_Statue_Karl_Vl._-_Socha_Karl_Vl._-_panoramio.jpg
+
+ke101L · 材质 · 老城桥塔顶视、石铺地与基座
+Radler59 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Prague_Charles_IV_Statue-03.jpg
+
+ke48L · 材质 · 南 · 神学院
+Joker Island · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Faculty_of_Theology_(personification)-1.jpg
+
+ke46L · 材质 · 东 · 医学院
+Joker Island · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Faculty_of_Medicine_(personification)-1.jpg
+
+ke42L · 材质 · 北 · 文学院
+Joker Island · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Faculty_of_Arts_(personification)-1.jpg
+
+ke45L · 材质 · 西 · 法学院
+Joker Island · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Faculty_of_Law_(personification)-2.jpg
+
+ke28L · 材质 · 东南 · Arnošt z Pardubic
+Joker Island · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Charles_IV_statue_-_detail_3.jpg
+
+ke26L · 材质 · 东北 · 武士
+Joker Island · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Charles_IV_statue_-_detail_1.jpg
+
+ke29L · 材质 · 西北 · Matyáš z Arrasu
+Joker Island · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Charles_IV_statue_-_detail_4.jpg
+
+ke27L · 材质 · 西南 · Jan Očko z Vlašimi
+Joker Island · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Charles_IV_statue_-_detail_2.jpg
+
+ke92L · 参照 · 正面登记机位
+Xosema · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praga_-_Estatua_de_Carlos_IV_de_Luxemburgo_-_Statue_of_Charles_IV,_Holy_Roman_Emperor_-_01.jpg
+
+ke81L · 参照 · 西南面登记机位
+Michal Kmínek · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Pomn%C3%ADk_Karla_IV._(Star%C3%A9_M%C4%9Bsto),_Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m.,_Star%C3%A9_M%C4%9Bsto.JPG
+
+ke145L · 参照 · 敕书与左肩方向
+Perituss · CC0 · https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Statue_Charles_IV.jpg
+
+ks44L · 参照 · 冬日傍晚与王袍泛光分区
+Juandev · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_2021,_%C3%BAnor_(003).jpg
+
+历史及尺度参照
+https://prague.eu/cs/objevujte/socha-karla-iv/
+https://umenipromesto.eu/katalog/detail/1307/64?v=list
+https://www.archmap.cz/cs/objekt/1882
+https://www.turistika.cz/mista/pomnik-karla-iv-na-500letou-pamet-zalozeni-univerzity-v-praze/detail
+https://www.cokolivokoli.cz/79917-pomnik-karla-iv-na-krizovnickem-namesti-u-karlova-mostu-v-praze/

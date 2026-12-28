@@ -1,0 +1,290 @@
+[
+  {
+    "key": "gospelFoldStudy",
+    "index": 264,
+    "title": "左下 · 披肩与叶托",
+    "read": "贴近左侧窗脚，第一尊石像一只手横在胸前，另一只手沿披风下垂。脚下的短托向内收成一束卷叶。",
+    "photo": "milan/evangelists/figures/gospelFoldStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(19).jpg"
+    },
+    "frame": [
+      475,
+      782
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          134.36928343,
+          1.82881471,
+          11.25169207
+        ],
+        "target": [
+          141.60089303,
+          8.57033508,
+          12.75359944
+        ]
+      },
+      "roll": 0.068256641,
+      "hShift": -6.11264195,
+      "shift": 2.96573437,
+      "fov": 10.9687943,
+      "stat": "近照按原图亮度的 3.8 倍显示，便于查看背光石面。据不同视角交会估计，托板离地约 6.90 米。浮雕、背面、衣纹与五官为近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelBentStudy",
+    "index": 265,
+    "title": "左二 · 向下伸出的手",
+    "read": "从左下往上数第二层。看人物倾侧的头、伸向前方的手和一直落到脚边的衣边。",
+    "photo": "milan/evangelists/figures/gospelBentStudy.jpg",
+    "credit": {
+      "author": "Carlo Dell’Orto · 2013",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_05.JPG"
+    },
+    "frame": [
+      526,
+      790
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          137.55775154,
+          1.46920075,
+          5.84056805
+        ],
+        "target": [
+          142.96401295,
+          7.6602129,
+          11.53650573
+        ]
+      },
+      "roll": 0.0174880434,
+      "hShift": -6.19608469,
+      "shift": -1.36502746,
+      "fov": 9.9863457,
+      "stat": "近照按原图亮度的 6.2 倍显示，便于查看背光石面。据不同视角交会估计，托板离地约 10.41 米。浮雕、背面、衣纹与五官为近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelPalmsStudy",
+    "index": 266,
+    "title": "左三 · 合起的手",
+    "read": "双手在胸前相合，左侧的袖口向外拱起。石座下垂的花盖朝着下一尊像的头顶。",
+    "photo": "milan/evangelists/figures/gospelPalmsStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(19).jpg"
+    },
+    "frame": [
+      514,
+      766
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          134.36928343,
+          1.82881471,
+          11.25169207
+        ],
+        "target": [
+          141.60089303,
+          8.57033508,
+          12.75359944
+        ]
+      },
+      "roll": 0.068256641,
+      "hShift": -5.51832374,
+      "shift": -1.06846299,
+      "fov": 7.5996674,
+      "stat": "近照按原图亮度的 4.5 倍显示，便于查看背光石面。据不同视角交会估计，托板离地约 13.95 米。浮雕、背面、衣纹与五官为近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelKneeStudy",
+    "index": 267,
+    "title": "左四 · 方形物与衣摆",
+    "read": "左边第四尊托着一件方形物。顺着右侧衣摆往下看，露出一小截腿和脚尖。",
+    "photo": "milan/evangelists/figures/gospelKneeStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(19).jpg"
+    },
+    "frame": [
+      507,
+      746
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          134.36928343,
+          1.82881471,
+          11.25169207
+        ],
+        "target": [
+          141.60089303,
+          8.57033508,
+          12.75359944
+        ]
+      },
+      "roll": 0.068256641,
+      "hShift": -5.188917,
+      "shift": -3.238201,
+      "fov": 6.6818378,
+      "stat": "近照按原图亮度的 3.94 倍显示，便于查看背光石面。据不同视角交会估计，托板离地约 17.47 米。浮雕、背面、衣纹与五官为近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelTabletStudy",
+    "index": 268,
+    "title": "右下 · 斜托的方板",
+    "read": "右边最低处的人物把方板斜托在身前。衣纹从板下绕向膝边，脚边是较短的石托。",
+    "photo": "milan/evangelists/figures/gospelTabletStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(19).jpg"
+    },
+    "frame": [
+      484,
+      820
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          134.36928343,
+          1.82881471,
+          11.25169207
+        ],
+        "target": [
+          141.60089303,
+          8.57033508,
+          12.75359944
+        ]
+      },
+      "roll": 0.068256641,
+      "hShift": 5.88290269,
+      "shift": 0.3453327,
+      "fov": 12.3781712,
+      "stat": "近照按原图亮度的 3.35 倍显示，便于查看背光石面。据不同视角交会估计，托板离地约 6.99 米。浮雕、背面、衣纹与五官为近似，人物身份未定。原片右缘未收全衣袖。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelMantleStudy",
+    "index": 269,
+    "title": "右二 · 折回的披风",
+    "read": "右侧第二层的头偏向窗心。一道突出的衣褶从肩头横穿胸前，向另一侧折回。",
+    "photo": "milan/evangelists/figures/gospelMantleStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(19).jpg"
+    },
+    "frame": [
+      529,
+      811
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          134.36928343,
+          1.82881471,
+          11.25169207
+        ],
+        "target": [
+          141.60089303,
+          8.57033508,
+          12.75359944
+        ]
+      },
+      "roll": 0.068256641,
+      "hShift": 4.53416497,
+      "shift": -1.49645769,
+      "fov": 12.7484174,
+      "stat": "近照按原图亮度的 4.6 倍显示，便于查看背光石面。据不同视角交会估计，托板离地约 10.48 米。浮雕、背面、衣纹与五官为近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelRimStudy",
+    "index": 270,
+    "title": "右三 · 迎光的肩",
+    "read": "肩头一线亮边与衣袖相接，旁边深槽里的石面几乎落在阴影中。",
+    "photo": "milan/evangelists/figures/gospelRimStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(23).jpg"
+    },
+    "frame": [
+      483,
+      732
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          138.42686314,
+          1.79164514,
+          6.59911098
+        ],
+        "target": [
+          143.57532856,
+          8.64404291,
+          11.75061063
+        ]
+      },
+      "roll": 0.0427419465,
+      "hShift": 6.06958736,
+      "shift": -2.52097747,
+      "fov": 10.6781702,
+      "stat": "近照按原图亮度的 4.5 倍显示，便于查看背光石面。据不同视角交会估计，托板离地约 14.04 米。浮雕、背面、衣纹与五官为近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelShadeStudy",
+    "index": 271,
+    "title": "右四 · 逆光处的轮廓",
+    "read": "窗洞临近弯起的位置，第四尊像的肩线还能和尖拱分开。再往上只保留较粗的轮廓。",
+    "photo": "milan/evangelists/figures/gospelShadeStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(23).jpg"
+    },
+    "frame": [
+      429,
+      614
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          138.42686314,
+          1.79164514,
+          6.59911098
+        ],
+        "target": [
+          143.57532856,
+          8.64404291,
+          11.75061063
+        ]
+      },
+      "roll": 0.0427419465,
+      "hShift": 6.6411486,
+      "shift": -4.86289499,
+      "fov": 8.1804217,
+      "stat": "近照按原图亮度的 4.7 倍显示，便于查看背光石面。据不同视角交会估计，托板离地约 17.62 米。浮雕、背面、衣纹与五官为近似，人物身份未定。这张照片只足以核对高处的外形和姿势。",
+      "returnToView": true
+    }
+  }
+]

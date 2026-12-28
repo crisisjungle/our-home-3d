@@ -1,0 +1,151 @@
+{
+  "sources": {
+    "ln31": {
+      "path": "ln31-1920.jpg",
+      "author": "Miguel Hermoso Cuesta",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_01.JPG",
+      "width": 1920,
+      "height": 2880,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Duomo_nave_izquierda_01.JPG/1920px-Duomo_nave_izquierda_01.JPG",
+      "sha256": "d2e639f4da0045d89cae43a46a675e83b613b25c959795f76d697ccfcc70ec9b"
+    },
+    "ln5": {
+      "path": "ln5-500.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "CC BY-SA 2.5 it",
+      "url": "https://commons.wikimedia.org/wiki/File:3343_-_Milano,_Duomo_-_Battistero_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+      "width": 330,
+      "height": 219,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/3343_-_Milano%2C_Duomo_-_Battistero_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg/330px-3343_-_Milano%2C_Duomo_-_Battistero_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+      "sha256": "d98d477cdde43f8d0996acff103c376745eba0889d3d4092d3b06dd6f36ee60b"
+    },
+    "ln6": {
+      "path": "ln6-500.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "CC BY-SA 2.5 it",
+      "url": "https://commons.wikimedia.org/wiki/File:3344_-_Milano,_Duomo_-_Battistero_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+      "width": 330,
+      "height": 219,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/3344_-_Milano%2C_Duomo_-_Battistero_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg/330px-3344_-_Milano%2C_Duomo_-_Battistero_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+      "sha256": "f8fc0d4d6929425debabadb8bbfe323084f18e037e7183f3d67c8d7135df3ecf"
+    },
+    "fo3": {
+      "path": "fo3-3000.jpg",
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:3800_-_Milano,_Duomo_-_Battistero_-_Foto_Giovanni_Dall%27Orto_-_14-july-2007.jpg",
+      "width": 2048,
+      "height": 1360,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/3800_-_Milano%2C_Duomo_-_Battistero_-_Foto_Giovanni_Dall%27Orto_-_14-july-2007.jpg",
+      "sha256": "27bb57a9838c826ea73e513b3227bfff98455d2423df231efd2f6e2c34b05892"
+    },
+    "ln33": {
+      "path": "ln33-500.jpg",
+      "author": "Miguel Hermoso Cuesta",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_03.JPG",
+      "width": 330,
+      "height": 220,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Duomo_nave_izquierda_03.JPG/330px-Duomo_nave_izquierda_03.JPG",
+      "sha256": "541c9c0e53fa7bfb177fbefa6a19ca88b774478dfa4f8686dde7fcc3976af5f9"
+    },
+    "ln34": {
+      "path": "ln34-500.jpg",
+      "author": "Miguel Hermoso Cuesta",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_04.JPG",
+      "width": 330,
+      "height": 220,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Duomo_nave_izquierda_04.JPG/330px-Duomo_nave_izquierda_04.JPG",
+      "sha256": "0b28085ff2f9f4ed40da1016c67a8838f12e1b819ebc04aa8454dd41d687dc98"
+    },
+    "ln7": {
+      "path": "ln7-3000.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "CC BY-SA 2.5 it",
+      "url": "https://commons.wikimedia.org/wiki/File:3487_-_Milano_-_Duomo_-_Tomba_di_Giovanni,_Guido_A._e_Giovanni_Angelo_Arcimboldi_(1555)_-_Foto_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+      "width": 1144,
+      "height": 1820,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/3487_-_Milano_-_Duomo_-_Tomba_di_Giovanni%2C_Guido_A._e_Giovanni_Angelo_Arcimboldi_%281555%29_-_Foto_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+      "sha256": "aa895af9af5f4078c74f41495c2cd60dfed0109ee44bbf43491b2a16bc374d01"
+    },
+    "ln8": {
+      "path": "ln8-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "CC BY-SA 2.5 it",
+      "url": "https://commons.wikimedia.org/wiki/File:3488_-_Milano_-_Duomo_-_Tomba_di_Giovanni,_Guido_A._e_Giovanni_Angelo_Arcimboldi_(1555)_-_Foto_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+      "width": 1280,
+      "height": 850,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/3488_-_Milano_-_Duomo_-_Tomba_di_Giovanni%2C_Guido_A._e_Giovanni_Angelo_Arcimboldi_%281555%29_-_Foto_Giovanni_Dall%27Orto_6-Dec-2007.jpg/1280px-3488_-_Milano_-_Duomo_-_Tomba_di_Giovanni%2C_Guido_A._e_Giovanni_Angelo_Arcimboldi_%281555%29_-_Foto_Giovanni_Dall%27Orto_6-Dec-2007.jpg",
+      "sha256": "12d12cbf31c3d1670db20fb935c507d321fa20cf2cd82524575fbcf64764fa42"
+    },
+    "ln12": {
+      "path": "ln12-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4617_-_Milano_-_Duomo_-_Tomba_di_Giovanni,_Guido_A._e_Giovanni_Angelo_Arcimboldi_(1555)_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "width": 1280,
+      "height": 850,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/IMG_4617_-_Milano_-_Duomo_-_Tomba_di_Giovanni%2C_Guido_A._e_Giovanni_Angelo_Arcimboldi_%281555%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg/1280px-IMG_4617_-_Milano_-_Duomo_-_Tomba_di_Giovanni%2C_Guido_A._e_Giovanni_Angelo_Arcimboldi_%281555%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "sha256": "1827931229676e48d8eb960bd446926fa3d1d65c4fe2a504f39f90ad0eb6122d"
+    },
+    "floor17": {
+      "path": "floor17-1920.jpg",
+      "author": "Alaexis",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sun_beam_approaching_the_meridional_line_in_the_Duomo_(Milan).jpg",
+      "width": 1920,
+      "height": 2560,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sun_beam_approaching_the_meridional_line_in_the_Duomo_%28Milan%29.jpg/1920px-Sun_beam_approaching_the_meridional_line_in_the_Duomo_%28Milan%29.jpg",
+      "sha256": "61c7a22a2b6965c32c459b26cd15f7527dd2932775ea6520bcfa4de7af7fe5cc"
+    },
+    "da302": {
+      "path": "da302-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:6849_-_Milano_-_Duomo_-_Estremit%C3%A0_meridiana_solare_-_Foto_di_Giovanni_Dall%27Orto_-_8-march-2007.jpg",
+      "width": 1280,
+      "height": 1098,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/6849_-_Milano_-_Duomo_-_Estremit%C3%A0_meridiana_solare_-_Foto_di_Giovanni_Dall%27Orto_-_8-march-2007.jpg/1280px-6849_-_Milano_-_Duomo_-_Estremit%C3%A0_meridiana_solare_-_Foto_di_Giovanni_Dall%27Orto_-_8-march-2007.jpg",
+      "sha256": "8c4898d129a852ec9797381507e4c89e5021ddb444cd5f0aef1cb0c2c1aae47e"
+    }
+  },
+  "fittings": {
+    "38": {
+      "name": "Battistero, labrum in porfido e otto santi",
+      "source": "ln31",
+      "detail": [
+        "ln5",
+        "ln6",
+        "fo3",
+        "ln33",
+        "ln34"
+      ]
+    },
+    "37": {
+      "name": "Monumento agli arcivescovi Arcimboldi",
+      "source": "ln7",
+      "detail": [
+        "ln8",
+        "ln12"
+      ],
+      "camera": [
+        0.007075,
+        1.595203,
+        6.193296,
+        0.051337,
+        641.1582,
+        249.3509,
+        401.8995
+      ]
+    },
+    "39": {
+      "name": "Meridiana, formelle zodiacali e solstizio invernale",
+      "source": "da302",
+      "detail": [
+        "floor17"
+      ]
+    }
+  }
+}

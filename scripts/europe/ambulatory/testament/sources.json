@@ -1,0 +1,98 @@
+{
+  "64": {
+    "author": "Zairon · 2018",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg",
+    "file": "milan/choir64-full.jpg",
+    "size": [
+      3228,
+      4436
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg",
+    "sha256": "1e2d0ed0a50c23c0df9a95efda2163f7f541a291c51e7832b423c957ed69b74e"
+  },
+  "66": {
+    "author": "Zairon · 2018",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_6.jpg",
+    "file": "milan/choir66-full.jpg",
+    "size": [
+      4472,
+      3282
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_6.jpg",
+    "sha256": "d7d7513d5f4136f33601587fbca01e633c3337b5561e6c9cb567fdcc2087dbe1"
+  },
+  "40": {
+    "author": "Darafsh · 2016",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg",
+    "file": "milan/art40-full.jpg",
+    "size": [
+      3264,
+      4928
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Interior_of_the_Duomo_%2834%29.jpg",
+    "sha256": "eb7cb8f81cce97271736f637f534374c385dbc04006c3889d93e0d042cb529af"
+  },
+  "153": {
+    "author": "Picture by Giovanni Dall’Orto · 2007",
+    "license": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:4217-_Milano%2C_Duomo_-_Deambulatorio_-_Giovanni_Battista_e_Giuseppe_Bertini%2C_Vetrate_%281833-62%29_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg",
+    "file": "milan/choirWalls/da153.jpg",
+    "size": [
+      1536,
+      2048
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/4217-_Milano%2C_Duomo_-_Deambulatorio_-_Giovanni_Battista_e_Giuseppe_Bertini%2C_Vetrate_%281833-62%29_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg",
+    "sha256": "de77d52460a689f82d703d7fee0fcb64a8efcc7bc7883acdf0c0eb1bab1c799f"
+  },
+  "7": {
+    "author": "Carlo Dell’Orto · 2013",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Vecchio_Testamento,_XIX_secolo_10.JPG",
+    "file": "milan/east7.jpg",
+    "size": [
+      960,
+      494
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Milano%2C_Duomo%2CVetrate_absidali_del_Vecchio_Testamento%2C_XIX_secolo_10.JPG/960px-Milano%2C_Duomo%2CVetrate_absidali_del_Vecchio_Testamento%2C_XIX_secolo_10.JPG",
+    "sha256": "182062d1997f3f835126fdaad3d32a31c4d2d0dbd60f12759a11cc1c0936774a"
+  },
+  "54": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_5.jpg",
+    "file": "milan/choir54-1920.jpg",
+    "size": [
+      1920,
+      2806
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_5.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_5.jpg",
+    "sha256": "69f9ab88affd6bb079fd902d16d216a82b7e73e0b8ea96a930ecbf732f557bb0"
+  },
+  "55": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_6.jpg",
+    "file": "milan/choir55-1280.jpg",
+    "size": [
+      1280,
+      986
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_6.jpg/1280px-Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_6.jpg",
+    "sha256": "a0ae1fba9759f9b2213746011a36075a4031b4fa9b3e4adf1666a856cec61a71"
+  },
+  "39": {
+    "author": "Darafsh · 2016",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(33).jpg",
+    "file": "milan/art39-full.jpg",
+    "size": [
+      3264,
+      4928
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Interior_of_the_Duomo_%2833%29.jpg",
+    "sha256": "9fdf5d0a2bff7d02287a9b02a4eb44b85c66976e0bdccdfeb39703c27e0c9761"
+  }
+}

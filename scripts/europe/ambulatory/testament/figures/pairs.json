@@ -1,0 +1,290 @@
+[
+  {
+    "key": "testamentSleeveStudy",
+    "index": 272,
+    "title": "左下 · 垂手与长衣",
+    "read": "从左侧窗脚往上看。石像的手垂在衣侧，肩上的亮边与沿膝斜落的衣褶在暗处接起来。",
+    "photo": "milan/testament/figures/testamentSleeveStudy.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg"
+    },
+    "frame": [
+      340,
+      594
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          144.94769869,
+          1.52627072,
+          9.02236961
+        ],
+        "target": [
+          144.87831146,
+          6.62327638,
+          0.41913076
+        ]
+      },
+      "roll": 0.0275282701,
+      "hShift": -6.08366499,
+      "shift": 5.37480857,
+      "fov": 6.2882149,
+      "stat": "近照按原图亮度的 1.86 倍显示，便于查看背光石面。托板离地约 6.91 米，按照片和窗格估计。背面、衣褶与五官近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "testamentCuffStudy",
+    "index": 273,
+    "title": "左二 · 腰边的手",
+    "read": "第二尊穿着较短的外衣。靠窗的手收在腰边，另一边的手肘略向外张。",
+    "photo": "milan/testament/figures/testamentCuffStudy.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg"
+    },
+    "frame": [
+      317,
+      548
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          144.94769869,
+          1.52627072,
+          9.02236961
+        ],
+        "target": [
+          144.87831146,
+          6.62327638,
+          0.41913076
+        ]
+      },
+      "roll": 0.0275282701,
+      "hShift": -6.41382433,
+      "shift": 3.46555857,
+      "fov": 5.3863742,
+      "stat": "近照按原图亮度的 1.65 倍显示，便于查看背光石面。托板离地约 10.46 米，按照片和窗格估计。背面、衣褶与五官近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "testamentPagesStudy",
+    "index": 274,
+    "title": "左三 · 胸前展开的两页",
+    "read": "第三尊头顶有一道尖棱，胸前托着形似书页的物件。沿两边翘起的轮廓找中间的折线。",
+    "photo": "milan/testament/figures/testamentPagesStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      418,
+      644
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": -6.47643786,
+      "shift": -1.40793632,
+      "fov": 6.603379,
+      "stat": "近照按原图亮度的 3.7 倍显示，便于查看背光石面。托板离地约 14.02 米，按照片和窗格估计。背面、衣褶与五官近似，人物身份未定。展开处没有可辨读的文字。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "testamentCollarStudy",
+    "index": 275,
+    "title": "左四 · 领口的斜线",
+    "read": "第四尊的手臂从一侧抬到领口。外衣在膝下收住，露出一截小腿。",
+    "photo": "milan/testament/figures/testamentCollarStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      356,
+      546
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": -7.18035934,
+      "shift": -4.32171426,
+      "fov": 5.1048293,
+      "stat": "近照按原图亮度的 4.54 倍显示，便于查看背光石面。托板离地约 17.59 米，按照片和窗格估计。背面、衣褶与五官近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "testamentRodStudy",
+    "index": 276,
+    "title": "右下 · 伸手与长杆",
+    "read": "从右边最低一尊伸向窗心的手往下看。一根细杆斜向脚边，末端在石托前缘隐入阴影。",
+    "photo": "milan/testament/figures/testamentRodStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(33).jpg"
+    },
+    "frame": [
+      556,
+      826
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          141.59704177,
+          1.11836756,
+          -2.06537865
+        ],
+        "target": [
+          144.38318496,
+          6.65968021,
+          -9.90956506
+        ]
+      },
+      "roll": 0.005421716,
+      "hShift": 4.00686515,
+      "shift": -0.52018656,
+      "fov": 12.299571,
+      "stat": "近照按原图亮度的 3.52 倍显示，便于查看背光石面。托板离地约 6.97 米，按照片和窗格估计。背面、衣褶与五官近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "testamentLiftStudy",
+    "index": 277,
+    "title": "右二 · 举过头顶的手",
+    "read": "一条手臂举过头顶，在暗色的龛壁前留出弧形空隙。另一条手臂朝彩窗伸出。",
+    "photo": "milan/testament/figures/testamentLiftStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(33).jpg"
+    },
+    "frame": [
+      492,
+      753
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          141.59704177,
+          1.11836756,
+          -2.06537865
+        ],
+        "target": [
+          144.38318496,
+          6.65968021,
+          -9.90956506
+        ]
+      },
+      "roll": 0.005421716,
+      "hShift": 4.02464117,
+      "shift": -2.90711447,
+      "fov": 10.7471285,
+      "stat": "近照按原图亮度的 4.29 倍显示，便于查看背光石面。托板离地约 10.41 米，按照片和窗格估计。背面、衣褶与五官近似，人物身份未定。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "testamentPleatsStudy",
+    "index": 278,
+    "title": "右三 · 弯起的肘",
+    "read": "仰看右侧第三尊，手肘在肩下折出一个亮角。短衣的下摆向身后翻起。",
+    "photo": "milan/testament/figures/testamentPleatsStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      396,
+      564
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": 7.48102881,
+      "shift": -4.9448659,
+      "fov": 6.1635688,
+      "stat": "近照按原图亮度的 3.45 倍显示，便于查看背光石面。托板离地约 13.97 米，按照片和窗格估计。背面、衣褶与五官近似，人物身份未定。仰角和背光限制了对手部的判断。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "testamentForearmStudy",
+    "index": 279,
+    "title": "右四 · 横在胸前的衣袖",
+    "read": "最高一处能辨认姿势的石像，袖口在胸前弯成亮弧。再往上，只有石托的边线还看得清。",
+    "photo": "milan/testament/figures/testamentForearmStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      350,
+      510
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": 8.42391129,
+      "shift": -8.57446558,
+      "fov": 5.03746,
+      "stat": "近照按原图亮度的 2.65 倍显示，便于查看背光石面。托板离地约 17.50 米，按照片和窗格估计。背面、衣褶与五官近似，人物身份未定。仰角和背光限制了对手部的判断。",
+      "returnToView": true
+    }
+  }
+]

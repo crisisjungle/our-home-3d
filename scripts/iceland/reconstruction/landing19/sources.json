@@ -1,0 +1,168 @@
+{
+  "credit": "Kirkjufellsfoss, local colour and relief derivatives, CC BY-SA 4.0",
+  "photos": [
+    {
+      "number": 32,
+      "artist": "Lee Vilenski",
+      "page": "https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur_waterfall,_Iceland.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "material": true,
+      "size": [
+        4032,
+        3024
+      ],
+      "path": "refs/orbits/others-32-url.jpg",
+      "sha256": "017f80798fdb8d28e37d285d637381b313cdf953864fcc99b9640e94a6078882"
+    },
+    {
+      "number": 36,
+      "artist": "Thomas Heins",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufell_(55443825831).jpg",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "material": true,
+      "size": [
+        5439,
+        3626
+      ],
+      "path": "refs/orbits/others-36-url.jpg",
+      "sha256": "42d5f095f6874b1b59f0842deedb1b7a03c56c2256d19b2b0079c4418cc73aec"
+    },
+    {
+      "number": 68,
+      "artist": "Simon Strehl",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_2025.jpg",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "material": false,
+      "size": [
+        4608,
+        3456
+      ],
+      "path": "refs/extra/geo-68-full.jpg",
+      "sha256": "dc552996e4df4daa8ee3c408567c99b270fe7f8efe52666d7e211661d9cacf38"
+    },
+    {
+      "number": 76,
+      "artist": "Koushik C",
+      "page": "https://commons.wikimedia.org/wiki/File:Views_like_this_(Unsplash).jpg",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material": false,
+      "size": [
+        4496,
+        3000
+      ],
+      "path": "refs/air14/candidates/g076.jpg",
+      "sha256": "d8ed91e1d1adb6093fa0febeec27dc8dbb375d884f8030cd9b31343e6bdd2b43"
+    },
+    {
+      "number": 83,
+      "artist": "Joe deSousa",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(29432886018).jpg",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material": false,
+      "size": [
+        6016,
+        4016
+      ],
+      "path": "refs/native/83.jpg",
+      "sha256": "2aab2bc07ae6dede096bde8999915346ca149b729128b551caff35d8eea80989"
+    },
+    {
+      "number": 84,
+      "artist": "Joe deSousa",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(28352251847).jpg",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material": false,
+      "size": [
+        5975,
+        3989
+      ],
+      "path": "refs/native/84.jpg",
+      "sha256": "6c87b72179b0642a398c878db82d638c5864ed03742bfae7fdb205a634fd12a0"
+    },
+    {
+      "number": 99,
+      "artist": "Joe deSousa",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(45524177525).jpg",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material": true,
+      "size": [
+        6016,
+        4016
+      ],
+      "path": "refs/native/99.jpg",
+      "sha256": "68e229e3557d2b55e987cf663cb3d417cf96db0b4ff09ddcf01718e0f4fcc003"
+    },
+    {
+      "number": 106,
+      "artist": "Eric Kilby",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_from_Below.jpg",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "material": true,
+      "size": [
+        3900,
+        2598
+      ],
+      "path": "refs/air14/candidates/g106.jpg",
+      "sha256": "91446dc4073ee6c71bb2f5df674129d19c5233d3ce7da01e1a3c6c37c8ad5320"
+    },
+    {
+      "number": 114,
+      "artist": "Nicholas Kampouris",
+      "page": "https://commons.wikimedia.org/wiki/File:Waterfalls_in_Kirkjufell_(Unsplash).jpg",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "material": false,
+      "size": [
+        2448,
+        1836
+      ],
+      "path": "refs/air14/candidates/g114.jpg",
+      "sha256": "5a0a933f3a7e8b08e762d96d71ab4eb06f7c9101637a2902c5243134cc40121e"
+    },
+    {
+      "number": 135,
+      "artist": "Jakub Hałun",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss,_Iceland,_20230505_1402_5192.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "material": true,
+      "size": [
+        5874,
+        3922
+      ],
+      "path": "refs/commons/135.jpg",
+      "sha256": "391b3d5eaceaf4f34a3ef25a67ea79b22b627f413d32a77cf4d49c0f9251751f"
+    },
+    {
+      "number": 145,
+      "artist": "Manuelarosi",
+      "page": "https://commons.wikimedia.org/wiki/File:Sn%C3%A6fellsnes_2025_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "material": true,
+      "size": [
+        5712,
+        4284
+      ],
+      "path": "refs/field13/originals/g145.jpg",
+      "sha256": "507e9dc129d7033cb18d1af259db41319ad271e7a49ab9ad29ce1b60901abbb0"
+    }
+  ],
+  "aerial": {
+    "author": "Náttúrufræðistofnun",
+    "date": "2021-08-17",
+    "page": "https://gatt.natt.is/geonetwork/srv/api/records/590be035-f97b-4ee9-885e-61bd93036463?language=eng",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "path": "refs/newangles/cove-local.tif",
+    "sha256": "8eed855c2ad0e694e1c5dd2681124807d169bc69bd9e6094d0cfa89022124061"
+  }
+}

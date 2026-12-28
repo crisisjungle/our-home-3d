@@ -1,0 +1,143 @@
+布拉格小城 · Mostecká 街，查理桥小城桥塔至小城广场方向
+
+测绘与史料
+· 城市模型、地形三角网、2023 三维实景网格与正射图均沿用布拉格主模块的测绘来源和投影，data base © IPR Praha，CC BY 4.0。墙线和相邻屋面取原位数据。装饰、窗洞和路缘厚度按现场照片估算。
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://creativecommons.org/licenses/by/4.0/
+· 地址与门牌交叉核对，ČÚZK RÚIAN
+https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/1
+· 路灯登记坐标，Hlavní město Praha，Veřejné osvětlení MHMP，2026-06-30 exportVO.csv，180305–180317、180320–180327、101210–101211、106281–106286。公开目录标示该表不含受版权保护的作品、数据库特别权或个人资料。灯型与支架依照片近似，夜间亮度为模拟值。
+https://lkod.cz/catalog/praha/datasets/https%3A%2F%2Fapi.lkod.cz%2Flod%2F03bdf7d6-a255-4e22-83f9-4b17b6822602%2Fcatalog%2Fb9bcb692-cb3a-4fa8-b5fe-506fc8dbc6af
+https://opendata-storage.praha.eu/EVM_verejne_osvetleni/Verejne_osvetleni_MHMP_dokumentace.html
+https://opendata-storage.praha.eu/enoproxio/Verejne_osvetleni_MHMP.zip
+· 供灯承包商 ELTODO 对历史街区灯型的记录
+https://www.eltodo-osvetleni.cz/reference/zvysovani-atraktivity-mest-a-obci/plynove-osvetleni-historickeho-jadra-prahy/
+· Atlas české architektury，现 53/4 由原 53 与 54 两幢街屋合并，保留两幅独立门面
+https://archmap.cz/cs/objekt/588
+https://pamatkovykatalog.cz/dum-u-cerneho-medveda-15674343
+· Praha 1，街道沿革
+https://www.praha1.cz/mestska-cast/o-mestske-casti/ulicnik/
+· Stará Praha，历史街景图版
+https://www.starapraha.cz/pohlednice-praha-mostecka.php
+· Česká televize，Z metropole，Mostecká ulice 分栋记录
+https://www.ceskatelevize.cz/porady/10116288835-z-metropole/13103-mostecka-ulice/
+· Česká televize，Z metropole，Saský dům，220411058230047 第 803179 段。分别重放片头 0–11 秒、入口 35–52 秒、回望街道 289–299 秒。取 6.321 秒和 289.279 秒校准相机。未采用电视画面作纹理。
+https://www.ceskatelevize.cz/porady/10116288835-z-metropole/220411058230047/cast/803179/
+· Kino 64 U Hradeb 影院沿革及 Praha 1 资料
+https://www.kino64uhradeb.cz/
+https://www.praha1.cz/app/uploads/2019/01/KATALOG2004.pdf#page=25
+· Malostranská záložna 转角楼
+https://www.akantart.cz/dnld/katalog_AKANTART.pdf#page=20
+· 同广场另一面拱廊的照明实拍，供 106281–106286 垂灯外形类比，未使用该图像像素
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_podloub%C3%AD.jpg
+· Wanderlust Travel Videos，Prague, Castle to Charles Bridge。东行步行影像，取 15:20、15:53、16:08、16:10、16:23、16:29、16:36–16:39、16:54–16:56、17:13–17:17 校验街廓、店门、照明、巷口与桥塔，游戏路线反向。影片和史料仅供比对，没有嵌入。
+https://www.youtube.com/watch?v=u-koFF7Zps0&t=920s
+
+Mostecká · 现场照片和材质衍生物
+每项为原照片作者、原许可、衍生文件名（省略 .webp）和原图详情页面。图片分别经裁切、透视校正、调色，部分按现场立面拼接或取同处铺地样本重复使用。车辆和行人遮挡的部分沿原门框、墙脚延展，个别招牌、标杆与铺面为照片拍摄时期的外观。house2east、house3、house7、house15、lane3、house21、house26、house28 和 cafe 的多图拼接以 CC BY-SA 4.0 发布，其中 lane3、house21、house26、house28 还取用了本页所列 IPR 2023 三维实景网格，其余影像衍生物各自沿用所列原许可。U0 为 271/2 东端的实景贴图提供三层窗框、拱肩和勒脚，合成表面按 CC BY-SA 4.0 发布。所列影像许可不涵盖代码。
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/
+Public domain · https://commons.wikimedia.org/wiki/Template:PD-self
+
+· Tilman2007 · CC BY-SA 4.0 · house2east
+https://commons.wikimedia.org/wiki/File:Praha_1,_Mosteck%C3%A1_58-2,_Dra%C5%BEick%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_58-2_20170810_001.jpg
+· Michal Kmínek · CC BY-SA 3.0 · house2east
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_Panny_Marie_Pomocn%C3%A9_a_U_velk%C3%A9_velryby_(Mal%C3%A1_Strana),_Praha_1,_Mosteck%C3%A1_x_Dra%C5%BEick%C3%A9ho_n%C3%A1m._2,_Mal%C3%A1_Strana.JPG
+· Tilman2007 · CC BY-SA 4.0 · house4east
+https://commons.wikimedia.org/wiki/File:Praha_1,_Mosteck%C3%A1_53-4_20170810_001.jpg
+· Tilman2007 · CC BY-SA 4.0 · house4
+https://commons.wikimedia.org/wiki/File:Praha_1,_Mosteck%C3%A1_53-4_20170810_002.jpg
+· Tilman2007 · CC BY-SA 4.0 · house6
+https://commons.wikimedia.org/wiki/File:Praha_1,_Mosteck%C3%A1_52-6_20170810_001.jpg
+· Tilman2007 · CC BY-SA 4.0 · house10
+https://commons.wikimedia.org/wiki/File:Praha_1,_Mosteck%C3%A1_50-10_20170810_001.jpg
+· Tilman2007 · CC BY-SA 4.0 · house12
+https://commons.wikimedia.org/wiki/File:Praha_1,_Mosteck%C3%A1_49-12_20170810_001.jpg
+· Tilman2007 · CC BY-SA 4.0 · house14, setts
+https://commons.wikimedia.org/wiki/File:Praha_1,_Mosteck%C3%A1_48-14_20170810_001.jpg
+· Michal Kmínek · CC BY-SA 3.0 · house16
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_t%C5%99%C3%AD_zlat%C3%BDch_zvon%C5%AF_(Mal%C3%A1_Strana),_Praha_1,_Mosteck%C3%A1_16,_Mal%C3%A1_Strana.JPG
+· JiriMatejicek · CC BY-SA 4.0 · house18
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Mostecka_18.JPG
+· JiriMatejicek · CC BY-SA 4.0 · house20
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Mostecka_20.JPG
+· Palickap · CC BY-SA 3.0 · house22
+https://commons.wikimedia.org/wiki/File:Praha,_d%C5%AFm_U_T%C5%99%C3%AD_ber%C3%A1nk%C5%AF.jpg
+· Palickap · CC BY-SA 3.0 · house24
+https://commons.wikimedia.org/wiki/File:Praha,_d%C5%AFm_U_Zlat%C3%A9ho_orla.jpg
+· Palickap · CC BY-SA 4.0 · house3, lane3, 校准与对照 G10
+https://commons.wikimedia.org/wiki/File:Praha,_Sask%C3%BD_d%C5%AFm.jpg
+· VitVit · CC BY-SA 4.0 · house3
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_Sask%C3%BD_d%C5%AFm_2.jpg
+· VitVit · CC BY-SA 4.0 · house3
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_Sask%C3%BD_d%C5%AFm_1.JPG
+· VitVit · CC BY-SA 4.0 · house3
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_Sask%C3%BD_d%C5%AFm_3.jpg
+· VitVit · CC BY-SA 4.0 · house3
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_Sask%C3%BD_d%C5%AFm.JPG
+· Michal Kmínek · CC BY-SA 3.0 · house5, house7, lane5
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_mou%C5%99en%C3%ADna_(Mal%C3%A1_Strana),_Praha_1,_Mosteck%C3%A1_5,_Mal%C3%A1_Strana.JPG
+· Poudou99 · CC BY-SA 4.0 · house7
+https://commons.wikimedia.org/wiki/File:Prague_-_2006-08-25_-_IMG_0983.JPG
+· JiriMatejicek · CC BY-SA 4.0 · house7, house9
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Mostecka_9.JPG
+· Matěj Baťha · CC BY-SA 3.0 · house11
+https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Mostecka_11_(fasada).jpg
+· Palickap · CC BY-SA 4.0 · house13
+https://commons.wikimedia.org/wiki/File:Praha,_Mosteck%C3%A1,_d%C5%AFm_U_T%C5%99%C3%AD_%C4%8Derven%C3%BDch_srdc%C3%AD.jpg
+· VitVit · CC BY-SA 4.0 · house15
+https://commons.wikimedia.org/wiki/File:Mosteck%C3%A1_Kounic%C5%AFv_pal%C3%A1c_2.jpg
+· Palickap · CC BY-SA 4.0 · house15
+https://commons.wikimedia.org/wiki/File:Praha,_Kounick%C3%BD_pal%C3%A1c.jpg
+· VitVit · CC BY-SA 4.0 · house15
+https://commons.wikimedia.org/wiki/File:Mosteck%C3%A1_Kounic%C5%AFv_pal%C3%A1c_1.jpg
+· Michal Kmínek · CC BY-SA 3.0 · house17
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_b%C3%ADl%C3%A9_r%C5%AF%C5%BEe_(Mal%C3%A1_Strana),_Praha_1,_Mosteck%C3%A1_17,_Mal%C3%A1_Strana.JPG
+· Michal Kmínek · CC BY-SA 3.0 · house19
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_st%C5%99%C3%ADbrn%C3%A9_r%C5%AF%C5%BEe,_U_bohat%C3%A9ho_%C5%99eme_(Mal%C3%A1_Strana),_Praha_1,_Mosteck%C3%A1_19,_Mal%C3%A1_Strana.JPG
+· cs:ŠJů · CC BY-SA 3.0 · lane3
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_L%C3%A1ze%C5%88sk%C3%A1.jpg
+· Toshio · CC BY 4.0 · lane3, laneBlocks, laneLozenge, laneLight
+https://commons.wikimedia.org/wiki/File:Driving_through_Prague,_Czechia.jpg
+· Janusz Jakubowski from Warsaw, Poland · CC BY 2.0 · lane3
+https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_(43546360004).jpg
+· Paul Korecky · CC BY-SA 2.0 · bank, bankFrieze, bankStone, bankOriel, bankLantern, bankCopper
+https://commons.wikimedia.org/wiki/File:2018-08-16_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_%40_Mosteck%C3%A1,_Amorino_(50212079002).jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · house28, bankPier
+https://commons.wikimedia.org/wiki/File:Kleinseitner_Ring_24_Prag.jpg
+· Another Believer · CC BY-SA 4.0 · house28, house26
+https://commons.wikimedia.org/wiki/File:Prague,_Czech_Republic,_April_2016_-_537.jpg
+· Richard Mortel from Riyadh, Saudi Arabia · CC BY 2.0 · house26
+https://commons.wikimedia.org/wiki/File:Little_Quarter,_Prague_(105)_(26186222011).jpg
+· Falk2 · CC BY-SA 4.0 · house26, house21, cinemaTrim
+https://commons.wikimedia.org/wiki/File:J36_527_Br%C3%BCckengasse.jpg
+· Martin Strachoň (1978–) · CC BY-SA 4.0 · house21, cinemaStone, cinemaSign, plinth, soffit, petOriel, arcShop, arcBadge, gelato, signBack, road16, quarter16, 校准与对照 E2
+https://commons.wikimedia.org/wiki/File:Praha,_64_U_Hradeb_-_pohled_z_Malostransk%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_(4731).jpg
+· Michal Kmínek · CC BY-SA 3.0 · house21, pet, petRoof, arcVault, arcBoh, 272/1 屋顶瓦垄与 271/2 东端三扇窗, 校准与对照 U0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_Petr%C5%BEilk%C5%AF_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._1,_Mal%C3%A1_Strana.JPG
+· Kenyh · CC BY-SA 3.0 · cafe, arcCafe, arcEat
+https://commons.wikimedia.org/wiki/File:Malostranske_namesti_2_Praha_6198.JPG
+· cs:ŠJů · CC BY-SA 3.0 · cafe, key, arcKey
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_taxistanovi%C5%A1t%C4%9B.jpg
+· Sarah Stierch · CC BY 4.0 · petVault
+https://commons.wikimedia.org/wiki/File:D%C5%AFm_U_Petr%C5%BEilk%C5%AF_-_Sarah_Stierch_-_1.jpg
+· Matěj Baťha · CC BY-SA 3.0 · saxonGate, saxonGrid
+https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Mostecka_3,_Sasky_dum_(portal).jpg
+· Matěj Baťha · CC BY-SA 3.0 · eagleGate
+https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Mostecka_11_(portal).jpg
+· Matěj Baťha · CC BY-SA 3.0 · roseGate
+https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Mostecka_17_(dvere).jpg
+· Zákupák · Public domain · arcFloor
+https://commons.wikimedia.org/wiki/File:Taxi_Praha_ST1.jpg
+· Cristián Valenzuela Hernández · CC0 · diamond
+https://commons.wikimedia.org/wiki/File:Praha,_Mosteck%C3%A1_(2).jpg
+· Matěj Orlický · CC BY-SA 3.0 · cross
+https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%A1_mozaika_11.jpg
+· Jorge Láscar from Australia · CC BY 2.0 · kerb
+https://commons.wikimedia.org/wiki/File:Praha,_Mosteck%C3%A1_-_Lascar.jpg
+· VitVit · CC BY-SA 4.0 · 校准与对照 S55
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_Mosteck%C3%A1_ulice_1.JPG

@@ -1,0 +1,72 @@
+{
+  "baseline_1m_f32": "8bfcff99b8c7006988aff19f18fb0354648a1bad631c6a500ca982952a07e227",
+  "corrected_1m_f32": "431a4cd404740e5a6b21cc0f2970e4b8b947fbbbb4a2ab93cdfb0412c6dd53b9",
+  "sky_vectors": {
+    "day": [
+      -0.419,
+      0.742,
+      -0.523
+    ],
+    "dusk": [
+      0.76,
+      0.106,
+      0.634
+    ]
+  },
+  "source_manifest": "../north17/sources.json",
+  "cameras": "../north17/cameras.json",
+  "west_photo": "ground_photo",
+  "aerial_chips": [
+    "7654",
+    "7655",
+    "7656",
+    "7717"
+  ],
+  "aerial_holdout": {
+    "plate": 3639,
+    "date": "1959-08-07",
+    "source": "https://atlas.natt.is/loftmyndasafn/download/1959/01_img_original/DMA23-03639.tif",
+    "full_local": "original3639.tif",
+    "sha256": "91033614058fb879c04a6ddec3195f28c1a79813ae9ee29d9558ac8721753b5b",
+    "M": [
+      [
+        -7729.1444083200595,
+        -114.79774917643492,
+        -6777.558508050109,
+        25705771.940094866
+      ],
+      [
+        -150.48332208553688,
+        7728.611728298305,
+        -5942.147846666996,
+        15482863.214503255
+      ],
+      [
+        -0.002736590872574732,
+        0.0028610507910556563,
+        -0.9999921626986719,
+        4540.475996398256
+      ]
+    ]
+  },
+  "consensus_sha256": "4d497a1fa3acf0102cb3b081e4c0ac5c18a07d4ab2eacf5e3cb0103d4ef7c5c7",
+  "patch_sha256": "e040f390b8b10ec15a798b4322a87e4864e69a496076cfbec30a532bdc7e9a28",
+  "texture_sha256": "54351664a01af7584136e70a99f4c5e3ed9f03575d9a7cd3579cc2e3d47b538c",
+  "actual_payload_bytes": 2799415,
+  "texture_dimensions": [
+    2368,
+    3712
+  ],
+  "pitch_m": 0.25,
+  "unfolding": [
+    0.7,
+    0.72,
+    -105,
+    487,
+    1120,
+    2048
+  ],
+  "texture_unfolded_m2": 310497,
+  "gs_unfolded_m2": 39196,
+  "survey_samples_f32": "638885f0baec8a803137bd18b4065360fc01882396d8667fb7079210398172c1"
+}

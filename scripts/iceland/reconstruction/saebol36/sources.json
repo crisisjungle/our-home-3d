@@ -1,0 +1,506 @@
+{
+  "purpose": "Exterior measurement and visual reference only. Do not package municipal raster tiles, archived plan images, or guesthouse photos with the game.",
+  "map": "https://geo.alta.is/grundarfjordur/vefsja/",
+  "origin": [
+    2146,
+    -78
+  ],
+  "angleRadians": 0.34,
+  "aerial": {
+    "year": 2025,
+    "template": "https://storage.googleapis.com/gru_ortho2025/tiles/19/{x}/{y}.png",
+    "inclusiveXY": [
+      [
+        228253,
+        228261,
+        136693,
+        136698
+      ],
+      [
+        228255,
+        228260,
+        136699,
+        136703
+      ]
+    ],
+    "approach": [
+      [
+        228248,
+        136703
+      ],
+      [
+        228248,
+        136704
+      ],
+      [
+        228248,
+        136705
+      ],
+      [
+        228249,
+        136703
+      ],
+      [
+        228251,
+        136702
+      ],
+      [
+        228252,
+        136703
+      ],
+      [
+        228252,
+        136704
+      ],
+      [
+        228253,
+        136701
+      ],
+      [
+        228253,
+        136702
+      ],
+      [
+        228253,
+        136703
+      ],
+      [
+        228253,
+        136704
+      ],
+      [
+        228254,
+        136703
+      ],
+      [
+        228255,
+        136702
+      ],
+      [
+        228255,
+        136703
+      ]
+    ],
+    "link": "link-tiles.json",
+    "pasture": "pasture-tiles.json",
+    "lagoon": [
+      [
+        228212,
+        136705,
+        "6e5a42952a79230739876d05d379a34b4c8e67b5b5ffc0355f6ef6389e313587"
+      ],
+      [
+        228213,
+        136705,
+        "b82a597dd1ecc376ce275b3c8b1df312bbb109f094c9f0cd32334b4668a40107"
+      ],
+      [
+        228213,
+        136706,
+        "5012deb2a71c8966967423b32417f37312fd980a707d6fb042b5fbd1b9a239e5"
+      ],
+      [
+        228214,
+        136706,
+        "5ffba1ad31cd0d03f1f26cdbb8e4a6edb55f66dac5a1407e1e3ce85f74db9eb7"
+      ],
+      [
+        228215,
+        136706,
+        "dd47d0437b963bdb42a3db681bd90100a10b24a1a1a11638d28f8cf2d05f3d91"
+      ],
+      [
+        228215,
+        136707,
+        "ccb0572f4a5fed93f08cba88426b1b26cfcceda36426d9d5b72f5161c7447460"
+      ],
+      [
+        228216,
+        136707,
+        "d6a3ee68bd74f76ee357f8e1106bc958470f2d57dac194ca8deee23edd70ed9f"
+      ],
+      [
+        228216,
+        136708,
+        "26b016e2f08f82f247fef51bc75af7fb7f0e033a14d7260974bb04d4038e3eae"
+      ],
+      [
+        228217,
+        136708,
+        "91971660da2bac87e289590b5447ea91f7e44d48fe4ad9164cab58e23d869bc9"
+      ],
+      [
+        228218,
+        136708,
+        "8b05e2bca88a77c2a58f093bc3e12b5ebcb55f245f8df401b31823fcb7126943"
+      ],
+      [
+        228218,
+        136709,
+        "0f9530cc31bd33d65fb142e54400b0a3fdca2f02485db72c3d7f47104a6f50c3"
+      ],
+      [
+        228219,
+        136709,
+        "62b8d9d93ce42d9988bc0df90a31e12a533270f08390a5a58806547dd1589e03"
+      ],
+      [
+        228220,
+        136709,
+        "d115483455daa8ae0a516e043a6655d201d2f5c069a1f09c876b6f0f6885f578"
+      ],
+      [
+        228221,
+        136709,
+        "922a66d941d9987b2f13f419e63db4d9271223964aab9e26dde142d27022e3e1"
+      ],
+      [
+        228221,
+        136710,
+        "2d5a33d4e9c75a312b0935ff70bfaa5c1dc90173d28150675dbcd5403e0423a7"
+      ]
+    ]
+  },
+  "contours": {
+    "map": "https://geo.alta.is/geoserver/wms?service=WMS&version=1.1.1&request=GetMap&layers=v0131%3Ahlin_drone_1m_3857&srs=EPSG%3A3857&bbox=-2590580.617%2C9588242.716%2C-2589779.906%2C9589172.758&width=1696&height=1970&format=image%2Fpng",
+    "layer": "v0131:hlin_drone_1m_3857",
+    "usedMetres": [
+      5,
+      10
+    ],
+    "method": "Read the visible 5 and 10 m lines. The layer name alone does not establish 1 m survey accuracy.",
+    "approach": "https://geo.alta.is/geoserver/wms?service=WMS&version=1.1.1&request=GetMap&layers=v0131%3Ahlin_drone_1m_3857&srs=EPSG%3A3857&bbox=-2591216.091%2C9587925.070%2C-2590462.743%2C9588584.239&width=1920&height=1680&format=image%2Fpng",
+    "approachUsedMetres": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "east": "https://geo.alta.is/geoserver/wms?service=WMS&version=1.1.1&request=GetMap&layers=v0131%3Ahlin_drone_1m_3857&srs=EPSG%3A3857&bbox=-2590557.202%2C9588066.017%2C-2590180.507%2C9588395.575&width=1200&height=1050&format=image%2Fpng",
+    "pasture": "https://geo.alta.is/geoserver/wms?service=WMS&version=1.1.1&request=GetMap&layers=v0131%3Ahlin_drone_1m_3857&srs=EPSG%3A3857&bbox=-2592345.720%2C9587266.042%2C-2591121.764%2C9588301.940&width=2600&height=2200&format=image%2Fpng"
+  },
+  "archive": {
+    "layer": "teikningar_geom",
+    "template": "https://storage.googleapis.com/gru_teikningar/pdf/Grund_220606_{id}.pdf",
+    "saebol": {
+      "26": 21,
+      "28": 15,
+      "32": 77,
+      "34": 78,
+      "36": 65,
+      "38": 63,
+      "40": 60,
+      "42": 57
+    },
+    "notes": "Present-day site numbers matched by external shape. Older plans have different street numbers and show superseded, partial or proposed work."
+  },
+  "registered": [
+    "strip29",
+    "strip12",
+    "strip11",
+    "strip7",
+    "strip6",
+    "strip2",
+    "strip1"
+  ],
+  "excluded": [
+    "strip5"
+  ],
+  "saebol46": "https://www.visiticeland.com/things-to-do/saebol-ocean-lair/",
+  "road": "https://explorenorthblog.com/exploring-grundarfjordur-iceland/",
+  "street": "street.json",
+  "approachFrames": [
+    {
+      "sequence": 2855622,
+      "index": 394,
+      "url": "https://kartaview.org/details/2855622/394/track-info",
+      "sha256": "92ccb6a3ce89059c770b34fd46b378d379590579c07c1be9f9c918cc8ebc6bec"
+    },
+    {
+      "sequence": 2855610,
+      "index": 484,
+      "url": "https://kartaview.org/details/2855610/484/track-info",
+      "sha256": "0b6012e8f9bcecdda4810dd6c2fd66f85a7864e3f972cb30a5f92b6163e8ae47"
+    },
+    {
+      "sequence": 2855610,
+      "index": 497,
+      "url": "https://kartaview.org/details/2855610/497/track-info",
+      "sha256": "b69969a955773aae9871d3a4a8231f440b1fbe0b81cd686037e0dfed0b071ae2"
+    }
+  ],
+  "linkFrames": [
+    {
+      "sequence": 2855610,
+      "index": 395,
+      "url": "https://kartaview.org/details/2855610/395/track-info",
+      "photo": 1029550378,
+      "shotDate": "2019-06-19 18:31:02.000",
+      "sha256": "995a882b0b226986f430e25704cf7b09c2602c9636f6c6f277118ddc20b385a6"
+    },
+    {
+      "sequence": 2855610,
+      "index": 399,
+      "url": "https://kartaview.org/details/2855610/399/track-info",
+      "photo": 1029550506,
+      "shotDate": "2019-06-19 18:31:06.000",
+      "sha256": "15072aa3d27fbee38f86e360e640bd1dc2815fd9c92cadb756a7e536a926371b"
+    },
+    {
+      "sequence": 2855610,
+      "index": 402,
+      "url": "https://kartaview.org/details/2855610/402/track-info",
+      "photo": 1029550606,
+      "shotDate": "2019-06-19 18:31:09.000",
+      "sha256": "cccc216d4f338dc62566a4d469c758ee6dc02addd667ad80341f513a7d012274"
+    },
+    {
+      "sequence": 2855610,
+      "index": 405,
+      "url": "https://kartaview.org/details/2855610/405/track-info",
+      "photo": 1029550718,
+      "shotDate": "2019-06-19 18:31:12.000",
+      "sha256": "0397c5649c72d36e19aa3b789d5a2e320ed57fc99ef42f58f44affa3bcea097b"
+    },
+    {
+      "sequence": 2855610,
+      "index": 409,
+      "url": "https://kartaview.org/details/2855610/409/track-info",
+      "photo": 1029550846,
+      "shotDate": "2019-06-19 18:31:16.000",
+      "sha256": "291dcfc9eae78653701c907cb8f60f04c8c08dd14d1825d80bbbabddbef4f9a9"
+    },
+    {
+      "sequence": 2855610,
+      "index": 413,
+      "url": "https://kartaview.org/details/2855610/413/track-info",
+      "photo": 1029551002,
+      "shotDate": "2019-06-19 18:31:20.000",
+      "sha256": "d65698ae1315bf85ab93cf9c635c4e6de8d218b6d4ae42b2b316f304ccd1ef65"
+    },
+    {
+      "sequence": 2855610,
+      "index": 417,
+      "url": "https://kartaview.org/details/2855610/417/track-info",
+      "photo": 1029551186,
+      "shotDate": "2019-06-19 18:31:24.000",
+      "sha256": "e162ae3c696526cca1f5a66ab6815cf3139cc06c8b52955b26369e4d9ce17e0d"
+    },
+    {
+      "sequence": 2855610,
+      "index": 421,
+      "url": "https://kartaview.org/details/2855610/421/track-info",
+      "photo": 1029551378,
+      "shotDate": "2019-06-19 18:31:28.000",
+      "sha256": "f14fa3633ba984154e85a7738a50f6e66d8f5688205863b634e67cc68fd150c0"
+    },
+    {
+      "sequence": 2855610,
+      "index": 425,
+      "url": "https://kartaview.org/details/2855610/425/track-info",
+      "photo": 1029551558,
+      "shotDate": "2019-06-19 18:31:32.000",
+      "sha256": "0d3484640651eaaa318542cbdca6e6c9a3207fb1ba00e8accc156d5798cc6943"
+    },
+    {
+      "sequence": 2855610,
+      "index": 427,
+      "url": "https://kartaview.org/details/2855610/427/track-info",
+      "photo": 1029551654,
+      "shotDate": "2019-06-19 18:31:34.000",
+      "sha256": "a1f592fb5de2100e36effde7c5efc66e934c1d38e0e0d7254db30e4ddba8b27c"
+    },
+    {
+      "sequence": 2855610,
+      "index": 430,
+      "url": "https://kartaview.org/details/2855610/430/track-info",
+      "photo": 1029551790,
+      "shotDate": "2019-06-19 18:31:37.000",
+      "sha256": "b8ab078206ee0783469007af8c99b4eb2b37f3ff9c2b7909275beb09d60da70a"
+    },
+    {
+      "sequence": 2855610,
+      "index": 433,
+      "url": "https://kartaview.org/details/2855610/433/track-info",
+      "photo": 1029556134,
+      "shotDate": "2019-06-19 18:31:40.000",
+      "sha256": "3280fad296fe7013b1868556764dd9545b9373a8c79682474ac5c28722f7bc78"
+    },
+    {
+      "sequence": 2855610,
+      "index": 434,
+      "url": "https://kartaview.org/details/2855610/434/track-info",
+      "photo": 1029557642,
+      "shotDate": "2019-06-19 18:31:41.000",
+      "sha256": "efe53d3978b14f124472b59ab22303043eafdf11f2576cb7a967fd37f35bb145"
+    },
+    {
+      "sequence": 2855610,
+      "index": 438,
+      "url": "https://kartaview.org/details/2855610/438/track-info",
+      "photo": 1029558258,
+      "shotDate": "2019-06-19 18:31:45.000",
+      "sha256": "d82889b89bdf16f1d6e1541351201730b710a48d5a9d5663c55e97f8b5c4ccae"
+    },
+    {
+      "sequence": 2855610,
+      "index": 445,
+      "url": "https://kartaview.org/details/2855610/445/track-info",
+      "photo": 1029558546,
+      "shotDate": "2019-06-19 18:31:52.000",
+      "sha256": "f3af9c9b1eb37f8b4926ce25f1a9c01148729a351407f4cc9119d33d0c6a9238"
+    },
+    {
+      "sequence": 2855610,
+      "index": 449,
+      "url": "https://kartaview.org/details/2855610/449/track-info",
+      "photo": 1029558710,
+      "shotDate": "2019-06-19 18:31:56.000",
+      "sha256": "e460ebae7deb18929edf825e7b686f55dbb3f85eab9263710dd89bdfa4ee535b"
+    },
+    {
+      "sequence": 2855610,
+      "index": 450,
+      "url": "https://kartaview.org/details/2855610/450/track-info",
+      "photo": 1029558766,
+      "shotDate": "2019-06-19 18:31:57.000",
+      "sha256": "e7a180a0ff8f959042694c2f507daaa37c4a077a203c786b9bdf102d0ada4241"
+    },
+    {
+      "sequence": 2855610,
+      "index": 451,
+      "url": "https://kartaview.org/details/2855610/451/track-info",
+      "photo": 1029558822,
+      "shotDate": "2019-06-19 18:31:58.000",
+      "sha256": "72bd2897df2b6618629e7b8a3ea1fc03c13e9d31f53f661751022daafaa43f00"
+    },
+    {
+      "sequence": 2855610,
+      "index": 453,
+      "url": "https://kartaview.org/details/2855610/453/track-info",
+      "photo": 1029558914,
+      "shotDate": "2019-06-19 18:32:00.000",
+      "sha256": "0201b142cc30e9bd6715f4eaae7f5b2e37794cca649f4a953807d95eb8856e72"
+    },
+    {
+      "sequence": 2855610,
+      "index": 457,
+      "url": "https://kartaview.org/details/2855610/457/track-info",
+      "photo": 1029559114,
+      "shotDate": "2019-06-19 18:32:04.000",
+      "sha256": "5032fe45a88ca591ca3eb53a488747633581be6caab0847dff583f4cbc459444"
+    },
+    {
+      "sequence": 2855610,
+      "index": 458,
+      "url": "https://kartaview.org/details/2855610/458/track-info",
+      "photo": 1029559166,
+      "shotDate": "2019-06-19 18:32:05.000",
+      "sha256": "abbfa47779c597cbd55f254a273b154ac473f69f26b78d3796aa4b14973cf686"
+    },
+    {
+      "sequence": 2855610,
+      "index": 460,
+      "url": "https://kartaview.org/details/2855610/460/track-info",
+      "photo": 1029559254,
+      "shotDate": "2019-06-19 18:32:07.000",
+      "sha256": "768574d86a54d4a832aa717dbebb2f42abb6486a876e2fa3ff15ee9a2162e0de"
+    },
+    {
+      "sequence": 2855610,
+      "index": 462,
+      "url": "https://kartaview.org/details/2855610/462/track-info",
+      "photo": 1029559342,
+      "shotDate": "2019-06-19 18:32:09.000",
+      "sha256": "88925b8a5bef6d48b86e4b62ddd8d582cad66de3012d862f473500edd6d2d707"
+    },
+    {
+      "sequence": 2855610,
+      "index": 463,
+      "url": "https://kartaview.org/details/2855610/463/track-info",
+      "photo": 1029559386,
+      "shotDate": "2019-06-19 18:32:10.000",
+      "sha256": "17296185769db20977208e52691ffa2d0c3ff3e18048e02dfe65a4acab6edc42"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "faka",
+      "url": "https://www.grundarfjordur.is/static/files/Byggingarfulltrui/Ask_2019_2039/ask-grundarfj-greinargerd-vefutg.pdf",
+      "sha256": "18f4f327680a3263df3c32425e5181e412cc71a80feb833befa9b94fd4d2640b",
+      "role": "PDF 第 147 页，核对马场、马术厅、院落和环线的相对位置。",
+      "comparison_only": false
+    },
+    {
+      "id": "hallSpec",
+      "url": "https://www.landstolpi.is/is/vefverslun/hesthus-og-reidhallir/reidholl-grundarfirdi",
+      "sha256": "d3326d998793549a58f20acd1b5b92af387cf6b819a753906549ba7a074c69ca",
+      "role": "核对钢构厅墙高 3.7 米、长 30 米、宽 16 米。",
+      "comparison_only": false
+    },
+    {
+      "id": "hall1097",
+      "url": "https://www.landstolpi.is/static/store/images/product_1097.jpg",
+      "sha256": "b19f71dc83ce2d423a4918ce84768ba1c7a4348e58aeb3c36e7aa153d1e52e7a",
+      "role": "钢构厅和相邻矮厩的比例、开口和落差。",
+      "comparison_only": false
+    },
+    {
+      "id": "hall1096",
+      "url": "https://www.landstolpi.is/static/store/images/product_1096.jpg",
+      "sha256": "2df6f74291ef92ddc602fb241c8625fffc3c5eba18b8dfd3c035d68ed633d79e",
+      "role": "核对外墙立柱、卷帘门、围线和檐沟。",
+      "comparison_only": false
+    },
+    {
+      "id": "hall1642",
+      "url": "https://www.landstolpi.is/static/store/images/product_1642.jpg",
+      "sha256": "b3264a8e7141d1d2612f17f198c8c4f2e0c10b237a4bff19d56c971f22b21de7",
+      "role": "核对山墙、门框和卷门位置。",
+      "comparison_only": false
+    },
+    {
+      "id": "hallDrawing",
+      "url": "https://storage.googleapis.com/gru_teikningar/pdf/fakafell10teikn.pdf",
+      "sha256": "991a387199b68e2dfaa3c180739bb2b23040d1442b31514c5007caff15389832",
+      "role": "参考单层厩舍朝向。图纸年代较早，现有外立面另按照片校正。",
+      "comparison_only": false
+    },
+    {
+      "id": "hallSide",
+      "url": "https://storage.googleapis.com/gru_teikningar/pdf/fakasel1Ateikn.pdf",
+      "sha256": "79e86a05291e9fdd49aac164ccbd843245ef02c39f3a4a4e9982332567180d55",
+      "role": "参考旧地块和厩舍宽度，现状尺寸以厂家和航片为准。",
+      "comparison_only": false
+    },
+    {
+      "id": "hallWms",
+      "url": "https://geo.alta.is/geoserver/wms?service=WMS&version=1.1.1&request=GetMap&layers=v0131%3Ateikningar_geom&srs=EPSG%3A3857&bbox=-2591837.151%2C9587316.657%2C-2591157.817%2C9587823.365&width=2400&height=1790&format=image%2Fpng",
+      "sha256": "40b9a97e7a0ec9b93ce5bec5085ac5814c1d0959228aebe1c72a7ec361d97ee6",
+      "role": "仅检查地块与图纸的对应关系。",
+      "comparison_only": true
+    },
+    {
+      "id": "hallParcel",
+      "url": "https://geo.alta.is/geoserver/wms?service=WMS&version=1.1.1&request=GetMap&layers=v0131%3Alodir_poly&srs=EPSG%3A3857&bbox=-2591837.151%2C9587316.657%2C-2591157.817%2C9587823.365&width=2400&height=1790&format=image%2Fpng",
+      "sha256": "5ca5b1ed65a9ea259a8fb354a8b13d2eb31cf6ccbc8880631dc3d186d46490ac",
+      "role": "只核对地块走向。",
+      "comparison_only": true
+    },
+    {
+      "id": "hallFive",
+      "url": "https://storage.googleapis.com/gru_teikningar/pdf/fkafll5teikn.pdf",
+      "sha256": "ba07f0a29a0c1114caad7a7964093febeae1942c0e8e35b3a91f784aaa6af565",
+      "role": "仅对照地块长宽。",
+      "comparison_only": true
+    },
+    {
+      "id": "hallYard",
+      "url": "https://storage.googleapis.com/gru_teikningar/pdf/hellnafhesthustteikn.pdf",
+      "sha256": "2f93514071821ba72f9946e24aace08581a08005b70c4a67149fa65a57c8d77d",
+      "role": "只核对院落分区。",
+      "comparison_only": true
+    }
+  ]
+}

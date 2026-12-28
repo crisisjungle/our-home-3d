@@ -1,0 +1,65 @@
+{
+  "key": "m5_4",
+  "id": "fiore",
+  "source": "m5_4-raw",
+  "inside": false,
+  "walkable": true,
+  "title": "从南侧街面仰望穹顶与侧廊",
+  "read": "先认上方金球，再沿白石肋看向下端的两道铁箍。圆窗上方留有一排石托。原片裁切与透视有改动，金球高度和侧墙边饰仍有偏差。",
+  "credit": {
+    "title": "Duomo coté droit cathédrale.jpg",
+    "author": "Jebulon",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_cot%C3%A9_droit_cath%C3%A9drale.jpg",
+    "license": "CC0"
+  },
+  "sha256": "98acbe171e4284d38878f54c59608c13a1b4016ccc943148d1fadd1f5606b9b3",
+  "original": [
+    3120,
+    5003
+  ],
+  "crop": [
+    0,
+    0,
+    3120,
+    5000
+  ],
+  "size": [
+    780,
+    1250
+  ],
+  "camera": [
+    7.764398948,
+    1.671601849,
+    54.551370773,
+    99.749467511,
+    19.744787612,
+    -12.060243212,
+    50.322359978,
+    0.0,
+    -0.144090119,
+    0.987165589,
+    0.06886318
+  ],
+  "fov": 50.322359978,
+  "hShift": 0.4962710853071876,
+  "shift": -0.8473808029547779,
+  "fullFov": 50.348815684,
+  "marks": 19,
+  "rmsOriginalPx": 44.8835,
+  "rmsCropPx": 44.8835,
+  "rmsPx": 11.2209,
+  "holdout": 14,
+  "holdoutRmsOriginalPx": 56.5032,
+  "holdoutRmsCropPx": 56.5032,
+  "holdoutRmsPx": 14.1258,
+  "capture": {
+    "camera": "DSLR-A550",
+    "date": "2011:06:02 17:34:00",
+    "focalMm": 26.0
+  },
+  "up": [
+    -0.144090119,
+    0.987165589,
+    0.06886318
+  ]
+}

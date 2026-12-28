@@ -1,0 +1,150 @@
+[
+  {
+    "key": "ridge156",
+    "title": "从北面看红瓦和两排天窗",
+    "read": "沿着大穹顶的北侧向右看，坡瓦上清楚可辨的两排窗，一排五扇，另一排四扇。小塔在穹顶左下方，近处看学院北翼凸起的弧形气窗，沿瓦脊再看两列烟囱。",
+    "stat": "以原片宽 960 像素计，49 个定位点的拟合均方根偏差为 2.04 像素。另用北坡天窗的 7 个点复查，偏差为 2.42 像素。再核对未用来定位的 10 处烟囱顶，偏差为 3.10 像素。",
+    "frame": [
+      960,
+      640
+    ],
+    "eye": [
+      -675.5327795,
+      59.1461852,
+      -355.5567385
+    ],
+    "target": [
+      -666.6132952,
+      59.18152,
+      -337.6558572
+    ],
+    "up": [
+      -0.0128337,
+      0.99990787,
+      0.00442092
+    ],
+    "fov": 17.0020043,
+    "shift": 0.00092994,
+    "hShift": 0.00101883,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v156.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_domen_til_St._Nikolai_kirken_Church_Mala_Strana.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Øyvind Holmstad",
+      "sha256": "3b4a11ae02d08e5bd5e9965841becb9446f2dadfe35f0ddb7dfe540a10a6ad77"
+    }
+  },
+  {
+    "key": "ridge38",
+    "title": "两座小塔之间的老城桥塔",
+    "read": "近处西坡有四道眉形气窗，后面两列烟囱有高低差。沿屋脊从西门山花望向主穹顶。小铜塔的两层拱洞之外，还有河对岸的老城桥塔和圣方济各堂。",
+    "stat": "以原片宽 960 像素计，49 个定位点的拟合均方根偏差为 2.45 像素。另用北坡天窗和河对岸的 10 个点复查，偏差为 2.29 像素。再核对未用来定位的 4 处烟囱顶，偏差为 1.37 像素。",
+    "frame": [
+      960,
+      641
+    ],
+    "eye": [
+      -914.4671716,
+      69.8906743,
+      -292.3498657
+    ],
+    "target": [
+      -895.8767275,
+      69.2870487,
+      -284.9992859
+    ],
+    "up": [
+      0.02459788,
+      0.99949999,
+      0.0198676
+    ],
+    "fov": 9.8829817,
+    "shift": 0.00074588,
+    "hShift": -0.00064826,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v38.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha,_Mal%C3%A1_Strana_20170807_025.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tilman2007",
+      "sha256": "1c2f5c24c883b60ebfcf96773558119cea5f5b0092406efd3163247122ceae46"
+    }
+  },
+  {
+    "key": "ridge43",
+    "title": "铜顶小塔与西门山花",
+    "read": "看近处红瓦上的天窗、后面的铜顶小塔和远处老城桥塔的两枚尖饰。",
+    "stat": "以原片宽 960 像素计，42 个定位点的拟合均方根偏差为 2.89 像素。另用北坡天窗和河对岸的 10 个点复查，偏差为 2.98 像素。再核对未用来定位的 11 处烟囱顶，偏差为 5.41 像素。这张照片与另一张西侧长焦来自相近机位。",
+    "frame": [
+      960,
+      641
+    ],
+    "eye": [
+      -914.2023493,
+      69.6727479,
+      -292.1505487
+    ],
+    "target": [
+      -895.4039924,
+      69.3698006,
+      -285.3292582
+    ],
+    "up": [
+      0.0140876,
+      0.99988517,
+      0.00558382
+    ],
+    "fov": 7.7519804,
+    "shift": 0.00052254,
+    "hShift": -0.00010243,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v43.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha,_Mal%C3%A1_Strana_20170905_013.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tilman2007",
+      "sha256": "f3dbb3fe85375d1a3f93405767d4a17dcd34541adf04b744abcfd3a031973eb9"
+    }
+  },
+  {
+    "key": "ridge88",
+    "title": "从斯特拉霍夫方向望向南坡",
+    "read": "南面露出钟塔和整段石栏。近处被遮挡的红瓦和远处屋顶能帮助辨认高差。",
+    "stat": "以原片宽 960 像素计，43 个定位点的拟合均方根偏差为 1.63 像素。另用南坡天窗的 6 个点复查，偏差为 3.73 像素。原机位在可飞范围外，沿相同方向从较近处取景，前后景的重叠会改变。",
+    "frame": [
+      960,
+      711
+    ],
+    "eye": [
+      -1161.9999649,
+      78.6380392,
+      31.6916378
+    ],
+    "target": [
+      -1143.0336309,
+      77.8164851,
+      25.3985288
+    ],
+    "up": [
+      0.04027158,
+      0.99914765,
+      -0.00906541
+    ],
+    "fov": 7.1680542,
+    "shift": 1.223e-05,
+    "hShift": -1.79e-06,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/cupola/v88.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Malostransk%C3%BD_svat%C3%BD_Mikul%C3%A1%C5%A1,_od_Strahova.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "ŠJů ( cs:ŠJů )",
+      "sha256": "87f40d1fb771d3408feec3cdc6b92bd411bfd1de14e728cf54755cc26c5c603d"
+    }
+  }
+]

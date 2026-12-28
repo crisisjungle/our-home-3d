@@ -1,0 +1,39 @@
+米兰大教堂 · 1786 年子午线与首跨铺地
+
+子午线实测
+Carlo Monti，La meridiana nel Duomo di Milano，1976 年调查。PDF 第 43、45、46、52、54–55、57–58、60–61、65、72 页。测点 I 在六边形板中心，F 距 I 53.858 米。I、F 均为直径 1 毫米的定位孔。地面全长 55.07 米，入北墙后再上行 2.90 米。针孔距起点的高差为 23.8188 米，直径 25.2 毫米。轴线按表 2.11.1、2.11.2 的测点作分段插值。两侧离开测线后平接邻跨，未全堂逐石测量。
+https://arass-brera.org/documenti/meridiana-del-duomo.pdf
+布雷拉天文台与教堂管理方的仪器说明
+https://museoastronomico.brera.inaf.it/meridiana-duomo-di-milano/
+https://artsandculture.google.com/story/nwWRDYf_DI6XJw
+Duomo Milano TV，Luce e segni zodiacali。00:07、01:13、02:22 均为同一幅节目封面。只作为讲解入口。
+https://www.youtube.com/watch?v=Av7wuIoHr_4
+
+dialStone.webp · 彩色铺地和铜线的摄影贴图，透视校正、分区、白平衡、反光抑制、亮区修补和拼接。衍生图采用 CC BY-SA 4.0。
+https://creativecommons.org/licenses/by-sa/4.0/
+Alaexis，Sun beam approaching the meridional line in the Duomo (Milan)，2024 年 5 月 21 日 13:17:37，CC BY-SA 4.0。提取巨蟹、狮子、双子、石纹和黄铜边。双子下缘在相片中过曝，以同一石板的素色补底，未补画五官。地面的太阳光斑单独投射。按该幅照片的昼间位置和夏令时标签演示，不随设备时钟变换。
+https://commons.wikimedia.org/wiki/File:Sun_beam_approaching_the_meridional_line_in_the_Duomo_(Milan).jpg
+Dimitris Kamaras，Duomo di Milano (Basilica Cattedrale Metropolitana di Santa Maria Nascente)，2016 年 10 月 31 日，CC BY 2.0。取铜线中段、花带与金牛及室女两个石板。原片分辨率 3456 × 4608，斜视石板各仅约 116 × 51 像素，近看细线模糊。相片边界外的长石带和黑石重复使用同处的无字石纹。仪器两端的石纹方向和材质延续同条铺地。
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30188377374).jpg
+https://creativecommons.org/licenses/by/2.0/
+Zairon，Milano Cattedrale di Santa Maria Nascente Innen Langhaus Fußboden 1、2，CC BY-SA 4.0。两侧摄影范围外、反光遮蔽处和过渡带沿用中殿 intarsia.webp 的素材。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_1.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_2.jpg
+
+北墙冬至板 · aisles/north.webp
+Giovanni Dall’Orto，6849，Milano, Duomo, Estremità meridiana solare，2007 年 3 月 8 日。Attribution，按原摄影者要求署名。对照片中石框、铜线和下端折角校正透视，摩羯座刻线取自原图。石板高度与尺寸由图像推算。
+https://commons.wikimedia.org/wiki/File:6849_-_Milano_-_Duomo_-_Estremit%C3%A0_meridiana_solare_-_Foto_di_Giovanni_Dall%27Orto_-_8-march-2007.jpg
+https://commons.wikimedia.org/wiki/Template:Attribution
+
+补充几何依据
+Due passi nel mistero，米兰大教堂子午线实地照片。以 interno-meridiana-1 的六边形边角、两条石带和红色扇贝花心约束南端位置。以 interno-meridiana-3、-4、--7 核对石板错位和方向，以 -5 核对北墙走向。只使用观测数据，未复制图像。
+https://www.duepassinelmistero.com/Duomo%2Cmeridiana%20del.htm
+
+tavolette.webp · 六块大理石嵌板与南侧入口附近的扇贝拼花，衍生图采用 CC BY-SA 4.0。
+https://creativecommons.org/licenses/by-sa/4.0/
+下方扇贝区域以 Dimitris Kamaras（2016 年 10 月 31 日，CC BY 2.0）的近处石纹衔接 Alaexis（2024 年 5 月 21 日，CC BY-SA 4.0）的反向实拍。原片链接及署名见上方 dialStone.webp。按现有两张照片的地面投影校正、裁切、合色，保留拍摄边界外 Zairon 的铺地素材。没有复制画面中的人、临时柜台或日光斑。
+石材沿用以上 Alaexis 的狮子座相片，取狮尾下方的素石和躯干深色石纹，去除原照的光色差异，按各板轮廓重新镶配。仪器两侧的拼花取自以上 Zairon 两幅铺地图的 intarsia.webp，以照片中的圆点、石框和花心重新对位。
+Due passi nel mistero，La meridiana del Duomo di Milano，2006 年 12 月。以天秤与白羊的石牌角点、秤盘、羊角、日期与单侧接缝，以及射手的弓、前蹄和宝瓶倾角为轮廓与位置依据。只测量几何，未将这两张照片写入贴图。
+https://www.duepassinelmistero.com/interno-meridiana--7.jpg
+https://www.duepassinelmistero.com/interno-meridiana-4.jpg
+Carlo Monti，前引调查第 57–58 页。天蝎的节尾与双鱼交缠的姿态参考图示，缺少现状近照。六块的日期数值据图示，日期靠外侧的排法由白羊与狮子实拍推及同列石牌。未采用图中解说性的意大利文、星座名、注记或图像像素。刻字字形、局部线刻、石纹走向与实物仍有差异。

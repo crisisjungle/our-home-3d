@@ -1,0 +1,28 @@
+{
+ "samples": 6000,
+ "distances": 184,
+ "visible": 3162,
+ "order": "true blocked/lit (rows), predicted blocked/lit (columns)",
+ "new": [
+  [
+   2834,
+   4
+  ],
+  [
+   1,
+   3161
+  ]
+ ],
+ "other_sun": [
+  [
+   48,
+   2790
+  ],
+  [
+   287,
+   2875
+  ]
+ ],
+ "new_match": 0.99917,
+ "other_sun_match": 0.48717
+}

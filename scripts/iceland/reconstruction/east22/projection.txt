@@ -1,0 +1,17 @@
+south82 unchanged
+south81 unchanged
+bay168 546 0 widest columns 8 widest rows 32
+ exposure-independent px [10.5  15.   18.75] => [ 9.5  12.25 16.5 ] improved/worse 179 4
+bay170 194 0 widest columns 4 widest rows 9
+ exposure-independent px [ 9.     11.25   17.4375] => [ 8.    11.25  17.375] improved/worse 128 0
+bay97 886 0 widest columns 8 widest rows 26
+ exposure-independent px [ 9.  13.5 19.5] => [ 8.   10.75 17.5 ] improved/worse 223 36
+Vac unchanged
+Bei unchanged
+south99 unchanged
+south98 unchanged
+bay166 531 0 widest columns 8 widest rows 34
+ exposure-independent px [ 8.25 11.25 13.5 ] => [ 6.25        9.01393202 12.41789322] improved/worse 179 0
+bay172 192 0 widest columns 4 widest rows 8
+ exposure-independent px [ 6.  9. 15.] => [ 5.25  9.   14.25] improved/worse 116 0
+caio2_001 unchanged

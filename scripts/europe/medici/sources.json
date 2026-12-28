@@ -1,0 +1,134 @@
+{
+  "tr22": {
+    "photo": "reference/tr22.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:3304_-_Milano_-_Duomo_-_Altare_di_Carlo_Borromeo_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "frame": [
+      500,
+      805
+    ],
+    "sha256": "7aaf87e680e5129da431e1fa05ffb42db92061a720149c4b4e1faa2e06d9defc"
+  },
+  "tr24": {
+    "photo": "reference/tr24.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano._L%27altare_di_san_Carlo_Borromeo.JPG",
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "frame": [
+      500,
+      750
+    ],
+    "sha256": "89be6783b66d356e64ac789abcc25c2791593a0b7c42727ba6a9f6d9c4a347a0"
+  },
+  "tr31": {
+    "photo": "reference/tr31.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:IMG_6895_-_Milano_-_Duomo_-_Stemma_altare_Borromeo_-_Foto_Giovanni_Dall%27Orto_-_9-Mar-2007.jpg",
+    "author": "Giovanni Dall'Orto",
+    "license": "Attribution",
+    "frame": [
+      960,
+      1046
+    ],
+    "sha256": "8dc50861129e4921c64dfaf2bcc63ed1d57c5230c779e7cc75fee744de1b2374"
+  },
+  "tr33": {
+    "photo": "reference/tr33.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(183).jpg",
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "frame": [
+      500,
+      755
+    ],
+    "sha256": "0c85a4573cc10adcd0a1177d93fa3c20101d3ca6282e5d887998140607d80b25"
+  },
+  "tr36": {
+    "photo": "reference/tr36.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Kreuz.jpg",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "frame": [
+      500,
+      674
+    ],
+    "sha256": "83ea2426de2ed35a40c13e80317f27ca15c4d81eec90a8601bce68e22ba03d24"
+  },
+  "tr37": {
+    "photo": "reference/tr37.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Milano_katedra_21.jpg",
+    "author": "Andrzej Otrębski",
+    "license": "CC BY-SA 4.0",
+    "frame": [
+      500,
+      750
+    ],
+    "sha256": "17be99347628b84f7ce28da3c35ecfba7a73d728b2af5c6ea2c897037c3a92e3"
+  },
+  "sg24": {
+    "photo": "milan/aisle/sg24.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_%E7%B1%B3%E8%98%AD%E5%A4%A7%E6%95%99%E5%A0%82_-_panoramio_(1).jpg",
+    "author": "lienyuan lee",
+    "license": "CC BY 3.0",
+    "frame": [
+      500,
+      667
+    ],
+    "sha256": "9762a4cee280d1e9378459e0c9bf778c2827414451847ef90c05028bf5503552"
+  },
+  "ja8": {
+    "photo": "milan/aisle/ja8.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(180).jpg",
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "frame": [
+      1920,
+      2899
+    ],
+    "sha256": "d481b8162195522f6564cb4df97fb3e3104a9ddad91869b0719df028f89e1d75"
+  },
+  "ja9": {
+    "photo": "milan/aisle/ja9.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(181).jpg",
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "frame": [
+      1920,
+      2899
+    ],
+    "sha256": "4e32c100033606dfa9b94ad04ffd6979f18fa350b0e810d2dae458ce3723f21d"
+  },
+  "ja10": {
+    "photo": "milan/aisle/ja10.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(182).jpg",
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "frame": [
+      1920,
+      2899
+    ],
+    "sha256": "f6d0a3ae5c2654fc66aca79e71d07e1ec737ee3afc3b15b92829f601a44ec3f8"
+  },
+  "ja11": {
+    "photo": "milan/aisle/ja11.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(70).jpg",
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "frame": [
+      1920,
+      2899
+    ],
+    "sha256": "cfd418c56c3f54d866af257d31e4776d224383f86b9ef47cfb768bd529f68b8f"
+  },
+  "tr36L": {
+    "photo": "reference/tr36L.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Kreuz.jpg",
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "frame": [
+      1920,
+      2587
+    ],
+    "sha256": "ef99b254d06d4a951f84854e3d647bcc9904c4898a8d3f1380bfbbea99bc9fb7"
+  }
+}

@@ -1,0 +1,155 @@
+布拉格 · 克莱门特学院圣救主教堂
+Kostel Nejsvětějšího Salvátora v Klementinu · Křižovnické náměstí
+西门廊、石雕、八角鼓座、双钟楼和北邻学院入口
+
+data base © IPR Praha · Prague Institute of Planning and Development
+https://geoportalpraha.cz/en/data-and-services/open-data
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+以市政建筑 81330 和 80023 的高度和边界定位，参照 2023 年摄影测量及夏季正射。
+校正西面、檐部及屋顶构件。正射纹理沿用同一场景的 Prague 材质与图源。
+详细说明和市政图层链接另见 web/europe/prague/CREDITS.txt。
+
+Wikimedia Commons 照片与授权
+标“材质”的照片经局部裁剪、轮廓追踪、投影、色调和尺度匹配，用于
+carvings.webp、sculpted.webp、lime.webp 和 figures.bin。这四份组合改编资源依
+CC BY-SA 4.0 分享。https://creativecommons.org/licenses/by-sa/4.0/
+每张原图保留自身许可。标“参照”的照片只用于观察、形状或投影复核。
+人物背侧、遮挡面与部分重复饰件为估计。照片拍摄时间不同。
+各文件详细登记及校验值见 scripts/europe/salvator/photographs.json。
+
+ks85L · 材质 · 西面配准、台阶比例和相邻学院门的铭牌与石拱
+Radler59 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_Tower_View_East-07.jpg
+
+ks83L · 材质 · 高处配准、棋盘石铺地
+Radler59 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_Tower_View_East-04.jpg
+
+ks82L · 材质 · 八角鼓座、铜皮分块、塔顶、钟楼横断面和相邻学院的入口窗饰、红瓦与门钉
+Radler59 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_Tower_View_East-03.jpg
+
+sv98L · 材质 · 门廊小拱、拱心石、窗格、檐带与垂花
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_001.jpg
+
+sv99L · 材质 · 北端持十字杖立像
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_002.jpg
+
+sv100L · 材质 · 左翼立像
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_003.jpg
+
+sv101L · 材质 · 北侧两尊教父、牧杖与书
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_004.jpg
+
+sv102L · 材质 · 龛内圣母、贝壳、托座
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_005.jpg
+
+sv103L · 材质 · 最高处的救世主与圣球
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_006.jpg
+
+sv104L · 材质 · 山花南缘两位福音书作者
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_007.jpg
+
+sv105L · 材质 · 南侧成对教父与光环
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_008.jpg
+
+sv106L · 材质 · 右翼立像
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_009.jpg
+
+sv107L · 材质 · 南端持牧杖立像
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_010.jpg
+
+sv108L · 材质 · 山花北缘两位福音书作者、IHS、上层柱头、檐饰和壁龛
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_011.jpg
+
+sv109L · 参照 · 栏杆下照明灯具和石球位置
+Tilman2007 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Karlova,_Kostel_sv._Salv%C3%A1tora_20170809_012.jpg
+
+sv117L · 材质 · 门廊修缮后檐带的卷叶、童子与人像
+Jan Sommer · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha,_kostel_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%ADho_Salv%C3%A1tora,_Klementinum._Detail_%C5%A1tukatur_vlysu_a_%C5%99%C3%ADmsy_portiku_(20170421).jpg
+
+sv127L · 材质 · 夜间关闭的门扇、门钉、粉色石材与公告栏
+Dezidor · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Star%C3%A9_M%C4%9Bsto_0038.jpg
+
+sv129L · 材质 · 科林斯式柱头、侧向拱洞、檐部退进、柱础石材和铺地颗粒
+Lifeglider · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:The_Roman_Catholic_Academic_Parish_of_Prague_St._Salvator_Church.JPG
+
+sv134L · 材质 · 主券花环和拱顶
+Chabe01 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Sauveur_Prague_11.jpg
+
+sv135L · 材质 · 侧翼盲窗
+Chabe01 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Sauveur_Prague_12.jpg
+
+sv136L · 材质 · 壁龛卷草与墙面灰泥
+Chabe01 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Sauveur_Prague_13.jpg
+
+sv142L · 材质 · 金属花枝石瓶、铅条玻璃与窗楣
+Chabe01 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Sauveur_Prague_7.jpg
+
+sv143L · 材质 · 西面斜向复核、柱身、门楣与公告栏
+Chabe01 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Sauveur_Prague_8.jpg
+
+sv25L · 材质 · 东面百叶、檐托和绿色铜皮
+Falk2 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:J21_873_Karlsgasse,_Salvatorkirche.jpg
+
+sv26L · 参照 · 东望西的历史轮廓、小钟楼的透空和屋顶老虎窗
+Jaromír Funke (1896–1945) · Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Jarom%C3%ADr_Funke_%E2%80%93_Pra%C5%BEsk%C3%A9_kostely_%E2%80%93_kostel_sv._Salvatora_s_Vla%C5%A1skou_kapl%C3%AD_a_kostelem_sv._Klimenta.jpg
+
+sv33L · 参照 · 从 Karlova 核对钟楼比例
+ŠJů · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Karlova,_kostel_svat%C3%A9ho_Salv%C3%A1tora.jpg
+
+sv35L · 参照 · 桥塔拱下实拍复核
+VitVit · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Karl%C5%AFv_most_Salv%C3%A1tor_2.jpg
+
+sv16L · 参照 · 山墙夜灯亮度与门廊回光
+Dennis G. Jarvis · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Czech-03703_-_St._Salvator_Church_(32203327643).jpg
+
+sv128L · 参照 · 夜间门槛和双扇门的侧照
+Dezidor · CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Star%C3%A9_M%C4%9Bsto_0039.jpg
+
+sv58L · 参照 · 十字军广场入夜亮度
+Bahnfrend · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_(Prague),_2019_(02).jpg
+
+sv94L · 参照 · 石柱侧面和两侧拱腹
+Another Believer · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Prague,_Czech_Republic,_April_2016_-_26.JPG
+
+in40L · 材质 · 正门门楣、金色徽记、斜卧人像、花环、窗楣和壁柱
+Another Believer · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Prague,_Czech_Republic,_April_2016_-_392.jpg
+
+in39L · 参照 · 门廊玻璃公告栏的形制与材料
+Another Believer · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Prague,_Czech_Republic,_April_2016_-_391.jpg
+
+历史与构件参照
+https://www.farnostsalvator.cz/historie-farnosti
+https://www.archmap.cz/cs/objekt/1355
+https://prague.eu/cs/objevujte/kostel-nejsvetejsiho-salvatora/

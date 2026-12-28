@@ -1,0 +1,13 @@
+# Python 3.12. For offline reconstruction and comparison only.
+# See README.md for the optional RoMa environment and native dependencies.
+certifi==2026.11.20
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+pycolmap==4.2.1
+pyproj==3.8.0
+rasterio==1.5.2
+scikit-image==0.26.0
+scipy==1.18.1
+shapely==2.2.0
+

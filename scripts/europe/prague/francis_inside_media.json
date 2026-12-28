@@ -1,0 +1,332 @@
+{
+  "0": {
+    "file": "fri/src/i0-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kupole_2.jpg/1920px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kupole_2.jpg",
+    "size": [
+      1920,
+      1280
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kupole_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "4": {
+    "file": "fri/src/i4-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Church_of_Saint_Francis_of_Assisi_%28Prague%29_-_interior_%281%29.jpg/1920px-Church_of_Saint_Francis_of_Assisi_%28Prague%29_-_interior_%281%29.jpg",
+    "size": [
+      1920,
+      2628
+    ],
+    "author": "Radosław Botev",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague)_-_interior_(1).jpg",
+    "license": "CC BY 3.0 pl"
+  },
+  "5": {
+    "file": "fri/src/i5-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Church_of_Saint_Francis_of_Assisi_%28Prague%29_-_interior_%282%29.jpg/1920px-Church_of_Saint_Francis_of_Assisi_%28Prague%29_-_interior_%282%29.jpg",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "Radosław Botev",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague)_-_interior_(2).jpg",
+    "license": "CC BY 3.0 pl"
+  },
+  "6": {
+    "file": "fri/src/i6-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Church_of_Saint_Francis_of_Assisi_%28Prague%29_-_interior_%283%29.jpg/1920px-Church_of_Saint_Francis_of_Assisi_%28Prague%29_-_interior_%283%29.jpg",
+    "size": [
+      1920,
+      2583
+    ],
+    "author": "Radosław Botev",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague)_-_interior_(3).jpg",
+    "license": "CC BY 3.0 pl"
+  },
+  "7": {
+    "file": "fri/src/i7-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Anne%2C_S%C3%BCssner.jpg/1280px-Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Anne%2C_S%C3%BCssner.jpg",
+    "size": [
+      1280,
+      2116
+    ],
+    "author": "Ondraness",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Anne,_S%C3%BCssner.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "8": {
+    "file": "fri/src/i8-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Barbara%2C_S%C3%BCssner.jpg/1280px-Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Barbara%2C_S%C3%BCssner.jpg",
+    "size": [
+      1280,
+      2103
+    ],
+    "author": "Ondraness",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Barbara,_S%C3%BCssner.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "9": {
+    "file": "fri/src/i9-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Catharina%2C_S%C3%BCssner.jpg/960px-Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Catharina%2C_S%C3%BCssner.jpg",
+    "size": [
+      960,
+      1472
+    ],
+    "author": "Ondraness",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Catharina,_S%C3%BCssner.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "10": {
+    "file": "fri/src/i10-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_George%2C_S%C3%BCssner.jpg/1280px-Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_George%2C_S%C3%BCssner.jpg",
+    "size": [
+      1280,
+      2131
+    ],
+    "author": "Ondraness",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_George,_S%C3%BCssner.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "11": {
+    "file": "fri/src/i11-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Joachim%2C_S%C3%BCssner.jpg/1280px-Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Joachim%2C_S%C3%BCssner.jpg",
+    "size": [
+      1280,
+      2181
+    ],
+    "author": "Ondraness",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Joachim,_S%C3%BCssner.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "12": {
+    "file": "fri/src/i12-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Martin%2C_S%C3%BCssner.jpg/1280px-Church_of_Saint_Francis_of_Assisi_%28Prague%29%2C_Saint_Martin%2C_S%C3%BCssner.jpg",
+    "size": [
+      1280,
+      2107
+    ],
+    "author": "Ondraness",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Martin,_S%C3%BCssner.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "14": {
+    "file": "fri/src/i14-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Iglesia_de_San_Francisco_de_As%C3%ADs%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-03%2C_DD_02-04_HDR.jpg/3840px-Iglesia_de_San_Francisco_de_As%C3%ADs%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-03%2C_DD_02-04_HDR.jpg",
+    "size": [
+      3840,
+      4705
+    ],
+    "author": "Diego Delso (1974–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco_de_As%C3%ADs,_Praga,_Rep%C3%BAblica_Checa,_2022-07-03,_DD_02-04_HDR.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "15": {
+    "file": "fri/src/i15-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Iglesia_de_San_Francisco_de_As%C3%ADs%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-03%2C_DD_05-07_HDR.jpg/1280px-Iglesia_de_San_Francisco_de_As%C3%ADs%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-03%2C_DD_05-07_HDR.jpg",
+    "size": [
+      1280,
+      2545
+    ],
+    "author": "Diego Delso (1974–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco_de_As%C3%ADs,_Praga,_Rep%C3%BAblica_Checa,_2022-07-03,_DD_05-07_HDR.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "16": {
+    "file": "fri/src/i16-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kreuzherrenkirche_Prag.jpg/3840px-Kreuzherrenkirche_Prag.jpg",
+    "size": [
+      3840,
+      4884
+    ],
+    "author": "Ricardalovesmonuments",
+    "source": "https://commons.wikimedia.org/wiki/File:Kreuzherrenkirche_Prag.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "17": {
+    "file": "fri/src/i17-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_bo%C4%8Dn%C3%AD_olt%C3%A1%C5%99.jpg/960px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_bo%C4%8Dn%C3%AD_olt%C3%A1%C5%99.jpg",
+    "size": [
+      960,
+      1439
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_bo%C4%8Dn%C3%AD_olt%C3%A1%C5%99.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "18": {
+    "file": "fri/src/i18-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kazatelna_1.jpg/960px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kazatelna_1.jpg",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kazatelna_1.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "19": {
+    "file": "fri/src/i19-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kazatelna_2.jpg/960px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kazatelna_2.jpg",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kazatelna_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "25": {
+    "file": "fri/src/i25-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_k%C5%99%C3%AD%C5%BE.jpg/960px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_k%C5%99%C3%AD%C5%BE.jpg",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_k%C5%99%C3%AD%C5%BE.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "26": {
+    "file": "fri/src/i26-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_malba.jpg/1280px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_malba.jpg",
+    "size": [
+      1280,
+      853
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_malba.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "27": {
+    "file": "fri/src/i27-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_medailon.jpg/960px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_medailon.jpg",
+    "size": [
+      960,
+      1312
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_medailon.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "28": {
+    "file": "fri/src/i28-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_1.jpg/1920px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_1.jpg",
+    "size": [
+      1920,
+      2496
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_1.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "29": {
+    "file": "fri/src/i29-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_2.jpg/1920px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_2.jpg",
+    "size": [
+      1920,
+      2880
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "32": {
+    "file": "fri/src/i32-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_socha.jpg/960px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_socha.jpg",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_socha.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "33": {
+    "file": "fri/src/i33-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_sv._Anna_2.jpg/960px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_sv._Anna_2.jpg",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_sv._Anna_2.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "34": {
+    "file": "fri/src/i34-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_varhany.jpg/960px-K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_varhany.jpg",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "VitVit",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_varhany.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "36": {
+    "file": "fri/src/i36-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Prag_-_Innenaufnahme_Kirche_Franz_von_Assisi_-_uvnit%C5%99_Kostel_Sv._Franti%C5%A1ka_z_Assisi_-_panoramio.jpg/1920px-Prag_-_Innenaufnahme_Kirche_Franz_von_Assisi_-_uvnit%C5%99_Kostel_Sv._Franti%C5%A1ka_z_Assisi_-_panoramio.jpg",
+    "size": [
+      1920,
+      1080
+    ],
+    "author": "Edgar El",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag_-_Innenaufnahme_Kirche_Franz_von_Assisi_-_uvnit%C5%99_Kostel_Sv._Franti%C5%A1ka_z_Assisi_-_panoramio.jpg",
+    "license": "CC BY 3.0"
+  },
+  "38": {
+    "file": "fri/src/i38-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Prag_Kreuzherrenkirche_01.jpg/3840px-Prag_Kreuzherrenkirche_01.jpg",
+    "size": [
+      3840,
+      2794
+    ],
+    "author": "ErwinMeier",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_01.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "39": {
+    "file": "fri/src/i39-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Prag_Kreuzherrenkirche_02.jpg/1920px-Prag_Kreuzherrenkirche_02.jpg",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "ErwinMeier",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_02.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "40": {
+    "file": "fri/src/i40-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Prag_Kreuzherrenkirche_03.jpg/1280px-Prag_Kreuzherrenkirche_03.jpg",
+    "size": [
+      1280,
+      1580
+    ],
+    "author": "ErwinMeier",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_03.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "41": {
+    "file": "fri/src/i41-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Prag_Kreuzherrenkirche_04.jpg/1920px-Prag_Kreuzherrenkirche_04.jpg",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "ErwinMeier",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_04.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "43": {
+    "file": "fri/src/i43-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Prag_Kreuzherrenkirche_06.jpg/1920px-Prag_Kreuzherrenkirche_06.jpg",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "ErwinMeier",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_06.jpg",
+    "license": "CC BY-SA 4.0"
+  }
+}

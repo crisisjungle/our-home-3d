@@ -1,0 +1,188 @@
+{
+  "local": [
+    112.8101059,
+    0.7812532,
+    5.7846428,
+    4.4195143,
+    2.4110622,
+    0.9317467,
+    1.190555
+  ],
+  "row": [
+    115.3185017,
+    3.8056883,
+    0.3466295
+  ],
+  "photo": {
+    "camera": {
+      "eye": [
+        88.1779056,
+        1.6166977,
+        -12.6456017
+      ],
+      "target": [
+        93.1903461,
+        4.4099949,
+        -18.2199117
+      ]
+    },
+    "roll": 0.02000228,
+    "shift": -0.00342807,
+    "hShift": 0.00097065,
+    "fov": 50.5737661
+  },
+  "slide": {
+    "camera": {
+      "eye": [
+        112.2873319,
+        1.7589518,
+        -32.3190803
+      ],
+      "target": [
+        114.2285219,
+        7.8799569,
+        -37.0903567
+      ]
+    },
+    "roll": -0.05355896,
+    "shift": 0.04871136,
+    "hShift": 0.04297185,
+    "fov": 73.33591255
+  },
+  "errors": {
+    "photo": {
+      "A/iron": {
+        "observations": 28,
+        "rms": 0.662,
+        "max": 1.591
+      },
+      "A": {
+        "observations": 61,
+        "rms": 2.689,
+        "max": 12.772
+      },
+      "A/panels": {
+        "observations": 28,
+        "rms": 2.899,
+        "max": 5.922
+      },
+      "A/rose": {
+        "observations": 2,
+        "rms": 9.073,
+        "max": 12.772
+      },
+      "A/sill": {
+        "observations": 3,
+        "rms": 3.109,
+        "max": 5.184
+      },
+      "A/east": {
+        "observations": 20,
+        "rms": 1.345,
+        "max": 4.618
+      },
+      "A/shaft": {
+        "observations": 8,
+        "rms": 1.536,
+        "max": 2.622
+      },
+      "B/base": {
+        "observations": 16,
+        "rms": 1.456,
+        "max": 3.036
+      },
+      "B": {
+        "observations": 64,
+        "rms": 2.505,
+        "max": 13.128
+      },
+      "B/cross": {
+        "observations": 24,
+        "rms": 1.87,
+        "max": 4.1
+      },
+      "B/slope": {
+        "observations": 3,
+        "rms": 4.919,
+        "max": 7.439
+      },
+      "B/head": {
+        "observations": 6,
+        "rms": 5.801,
+        "max": 13.128
+      },
+      "B/shields": {
+        "observations": 15,
+        "rms": 0.777,
+        "max": 1.341
+      }
+    },
+    "projection": {
+      "A/iron": {
+        "observations": 28,
+        "rms": 0.672,
+        "max": 1.636
+      },
+      "A": {
+        "observations": 61,
+        "rms": 2.848,
+        "max": 14.426
+      },
+      "A/panels": {
+        "observations": 28,
+        "rms": 2.892,
+        "max": 5.892
+      },
+      "A/rose": {
+        "observations": 2,
+        "rms": 10.242,
+        "max": 14.426
+      },
+      "A/sill": {
+        "observations": 3,
+        "rms": 3.561,
+        "max": 5.55
+      },
+      "A/east": {
+        "observations": 20,
+        "rms": 1.155,
+        "max": 3.93
+      },
+      "A/shaft": {
+        "observations": 8,
+        "rms": 1.812,
+        "max": 3.006
+      },
+      "B/base": {
+        "observations": 16,
+        "rms": 1.56,
+        "max": 3.928
+      },
+      "B": {
+        "observations": 64,
+        "rms": 2.846,
+        "max": 12.36
+      },
+      "B/cross": {
+        "observations": 24,
+        "rms": 1.935,
+        "max": 4.49
+      },
+      "B/slope": {
+        "observations": 3,
+        "rms": 6.564,
+        "max": 10.419
+      },
+      "B/head": {
+        "observations": 6,
+        "rms": 5.509,
+        "max": 12.36
+      },
+      "B/shields": {
+        "observations": 15,
+        "rms": 2.284,
+        "max": 4.7
+      }
+    }
+  }
+}

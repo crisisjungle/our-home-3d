@@ -1,0 +1,563 @@
+{
+ "u5": {
+  "file": "refs/vitus/r5.jpg",
+  "url": "https://images.unsplash.com/photo-1598106436633-795b248b4f7a?fm=jpg&w=2200&q=94",
+  "size": [
+   2200,
+   1467
+  ],
+  "author": "Yogendra Negi",
+  "source": "https://unsplash.com/photos/people-sitting-on-bench-inside-cathedral-Jel0aBjnxZ4",
+  "license": "Unsplash License"
+ },
+ "u7": {
+  "file": "refs/vitus/7-1500.jpg",
+  "url": "https://images.unsplash.com/photo-1558370037-9fe7f8e589f1?fm=jpg&w=1500&q=92",
+  "size": [
+   1500,
+   2247
+  ],
+  "author": "Polina Podlesnaya",
+  "source": "https://unsplash.com/photos/architectural-photography-of-cathedral-82RJm8VETb8",
+  "license": "Unsplash License"
+ },
+ "u12": {
+  "file": "refs/vitus/12-1450.jpg",
+  "url": "https://images.unsplash.com/photo-1651241794711-98f7599a82d1?fm=jpg&w=1450&q=92",
+  "size": [
+   1450,
+   2175
+  ],
+  "author": "Shpëtim Ujkani",
+  "source": "https://unsplash.com/photos/a-stained-glass-window-gCpzCeDREw0",
+  "license": "Unsplash License"
+ },
+ "u32": {
+  "file": "refs/vitus/r32.jpg",
+  "url": "https://images.unsplash.com/photo-1756477287025-c51a0818a7cd?fm=jpg&w=2200&q=94",
+  "size": [
+   2200,
+   1650
+  ],
+  "author": "Greg Willson",
+  "source": "https://unsplash.com/photos/gothic-cathedral-interior-with-stained-glass-windows-A7nJHAWWISU",
+  "license": "Unsplash License"
+ },
+ "g0_3": {
+  "file": "refs/windows/g0_3-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_125-127_HDR.jpg/500px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_125-127_HDR.jpg",
+  "size": [
+   500,
+   938
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_125-127_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g1_3": {
+  "file": "refs/windows/g1_3-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_89-91_HDR.jpg/960px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_89-91_HDR.jpg",
+  "size": [
+   960,
+   1517
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_89-91_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g2_3": {
+  "file": "refs/windows/g2_3-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_122-124_HDR.jpg/500px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_122-124_HDR.jpg",
+  "size": [
+   500,
+   1170
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_122-124_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g3_6": {
+  "file": "refs/windows/g3_6-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_92-94_HDR.jpg/960px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_92-94_HDR.jpg",
+  "size": [
+   960,
+   798
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_92-94_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g3_7": {
+  "file": "refs/windows/g3_7-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_95-97_HDR.jpg/960px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_95-97_HDR.jpg",
+  "size": [
+   960,
+   1741
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_95-97_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g4_5": {
+  "file": "refs/windows/g4_5-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/St_Vitus_Prague_September_2016-33.jpg/500px-St_Vitus_Prague_September_2016-33.jpg",
+  "size": [
+   500,
+   809
+  ],
+  "author": "Alvesgaspar",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Vitus_Prague_September_2016-33.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g5_5": {
+  "file": "refs/windows/g5_5-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/PCZ827_28_Praha_St_Vitus_Cathedral_St_Sigismund_chapel_stained_glass_1_3D.jpg/500px-PCZ827_28_Praha_St_Vitus_Cathedral_St_Sigismund_chapel_stained_glass_1_3D.jpg",
+  "size": [
+   500,
+   322
+  ],
+  "author": "VasuVR",
+  "source": "https://commons.wikimedia.org/wiki/File:PCZ827_28_Praha_St_Vitus_Cathedral_St_Sigismund_chapel_stained_glass_1_3D.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g6_5": {
+  "file": "refs/windows/g6_5-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/St_Vitus_Cathedral_-_Stained_glass_%28Carschten%29.jpg/500px-St_Vitus_Cathedral_-_Stained_glass_%28Carschten%29.jpg",
+  "size": [
+   500,
+   261
+  ],
+  "author": "Pudelek, Albertus teolog, kaʁstn",
+  "source": "https://commons.wikimedia.org/wiki/File:St_Vitus_Cathedral_-_Stained_glass_(Carschten).jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g7_1": {
+  "file": "refs/windows/g7_1-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/St._Vitus_Cathedral_30.JPG/500px-St._Vitus_Cathedral_30.JPG",
+  "size": [
+   500,
+   667
+  ],
+  "author": "Interfase",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Vitus_Cathedral_30.JPG",
+  "license": "CC BY-SA 3.0"
+ },
+ "g8_1": {
+  "file": "refs/windows/g8_1-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_119-121_HDR.jpg/960px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_119-121_HDR.jpg",
+  "size": [
+   960,
+   1995
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_119-121_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g10_2": {
+  "file": "refs/windows/g10_2-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_83-85_HDR.jpg/500px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_83-85_HDR.jpg",
+  "size": [
+   500,
+   823
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_83-85_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "g11_3": {
+  "file": "refs/windows/g11_3-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_116-118_HDR.jpg/500px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_116-118_HDR.jpg",
+  "size": [
+   500,
+   988
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_116-118_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "w13": {
+  "file": "refs/windows/w13-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/2026_St_Wenceslas_Chapel_altar.jpg/500px-2026_St_Wenceslas_Chapel_altar.jpg",
+  "size": [
+   500,
+   375
+  ],
+  "author": "Qasinka",
+  "source": "https://commons.wikimedia.org/wiki/File:2026_St_Wenceslas_Chapel_altar.jpg",
+  "license": "CC0"
+ },
+ "w17": {
+  "file": "refs/windows/w17-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/2026_St_Wenceslas_Chapel_wall_legends.jpg/960px-2026_St_Wenceslas_Chapel_wall_legends.jpg",
+  "size": [
+   960,
+   1280
+  ],
+  "author": "Qasinka",
+  "source": "https://commons.wikimedia.org/wiki/File:2026_St_Wenceslas_Chapel_wall_legends.jpg",
+  "license": "CC0"
+ },
+ "w18": {
+  "file": "refs/windows/w18-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_113-115_HDR.jpg/960px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_113-115_HDR.jpg",
+  "size": [
+   960,
+   1570
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_113-115_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "w22": {
+  "file": "refs/windows/w22-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Fresco_in_Saint_Wenceslaus_Chapel.jpg/500px-Fresco_in_Saint_Wenceslaus_Chapel.jpg",
+  "size": [
+   500,
+   666
+  ],
+  "author": "Dobroš",
+  "source": "https://commons.wikimedia.org/wiki/File:Fresco_in_Saint_Wenceslaus_Chapel.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "w85": {
+  "file": "refs/windows/w85-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Wenceslas_Chapel_Crucifixion.JPG/500px-Wenceslas_Chapel_Crucifixion.JPG",
+  "size": [
+   500,
+   375
+  ],
+  "author": "Packare",
+  "source": "https://commons.wikimedia.org/wiki/File:Wenceslas_Chapel_Crucifixion.JPG",
+  "license": "CC BY-SA 4.0"
+ },
+ "w86": {
+  "file": "refs/windows/w86-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Wenceslas_Chapel_Resurrected_Christ.JPG/500px-Wenceslas_Chapel_Resurrected_Christ.JPG",
+  "size": [
+   500,
+   375
+  ],
+  "author": "Packare",
+  "source": "https://commons.wikimedia.org/wiki/File:Wenceslas_Chapel_Resurrected_Christ.JPG",
+  "license": "CC BY-SA 4.0"
+ },
+ "c2_5": {
+  "file": "refs/windows/c2_5-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_110-112_HDR.jpg/960px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_110-112_HDR.jpg",
+  "size": [
+   960,
+   1592
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_110-112_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c4_7": {
+  "file": "refs/windows/c4_7-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/KatedralaOrator.jpg/500px-KatedralaOrator.jpg",
+  "size": [
+   500,
+   375
+  ],
+  "author": "Martin Vavřík",
+  "source": "https://commons.wikimedia.org/wiki/File:KatedralaOrator.jpg",
+  "license": "Public domain"
+ },
+ "c5_13": {
+  "file": "refs/windows/c5_13-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Royal_Mausoleum_Prague.jpg/960px-Royal_Mausoleum_Prague.jpg",
+  "size": [
+   960,
+   648
+  ],
+  "author": "Packare",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_Mausoleum_Prague.jpg",
+  "license": "CC0"
+ },
+ "c5_12": {
+  "file": "refs/windows/c5_12-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Royal_Mausoleum_Prague_detail.jpg/500px-Royal_Mausoleum_Prague_detail.jpg",
+  "size": [
+   500,
+   457
+  ],
+  "author": "Packare",
+  "source": "https://commons.wikimedia.org/wiki/File:Royal_Mausoleum_Prague_detail.jpg",
+  "license": "CC0"
+ },
+ "c6_13": {
+  "file": "refs/windows/c6_13-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_101-103_HDR.jpg/960px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_101-103_HDR.jpg",
+  "size": [
+   960,
+   811
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_101-103_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c6_14": {
+  "file": "refs/windows/c6_14-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_104-106_HDR.jpg/500px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_104-106_HDR.jpg",
+  "size": [
+   500,
+   358
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_104-106_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c6_15": {
+  "file": "refs/windows/c6_15-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_107-109_HDR.jpg/500px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_107-109_HDR.jpg",
+  "size": [
+   500,
+   514
+  ],
+  "author": "Diego Delso, delso.photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_107-109_HDR.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c7_1": {
+  "file": "refs/windows/c7_1-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Karla_Vobi%C5%A1ov%C3%A1_%C5%BD%C3%A1kov%C3%A1_sv_Vojt%C4%9Bch_Radim_a_Radla.jpg/960px-Karla_Vobi%C5%A1ov%C3%A1_%C5%BD%C3%A1kov%C3%A1_sv_Vojt%C4%9Bch_Radim_a_Radla.jpg",
+  "size": [
+   960,
+   720
+  ],
+  "author": "Svenkaj",
+  "source": "https://commons.wikimedia.org/wiki/File:Karla_Vobi%C5%A1ov%C3%A1_%C5%BD%C3%A1kov%C3%A1_sv_Vojt%C4%9Bch_Radim_a_Radla.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c8_24": {
+  "file": "refs/windows/c8_24-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Grave_of_Saint_Wenceslas_%28Saint_Wenceslas_Chapel%2C_St._Vitus_Cathedral%29_02.jpg/500px-Grave_of_Saint_Wenceslas_%28Saint_Wenceslas_Chapel%2C_St._Vitus_Cathedral%29_02.jpg",
+  "size": [
+   500,
+   665
+  ],
+  "author": "Skot",
+  "source": "https://commons.wikimedia.org/wiki/File:Grave_of_Saint_Wenceslas_(Saint_Wenceslas_Chapel,_St._Vitus_Cathedral)_02.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c10_18": {
+  "file": "refs/windows/c10_18-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/20190203_St.Vitus_3387_%2846731224484%29.jpg/500px-20190203_St.Vitus_3387_%2846731224484%29.jpg",
+  "size": [
+   500,
+   750
+  ],
+  "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+  "source": "https://commons.wikimedia.org/wiki/File:20190203_St.Vitus_3387_(46731224484).jpg",
+  "license": "CC BY-SA 2.0"
+ },
+ "c0_9": {
+  "file": "refs/windows/c0_9-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Chapel_of_St._Vitus_Cathedral_Prague_triptych.jpg/500px-Chapel_of_St._Vitus_Cathedral_Prague_triptych.jpg",
+  "size": [
+   500,
+   646
+  ],
+  "author": "Janmad",
+  "source": "https://commons.wikimedia.org/wiki/File:Chapel_of_St._Vitus_Cathedral_Prague_triptych.jpg",
+  "license": "CC BY 3.0"
+ },
+ "c3_18": {
+  "file": "refs/windows/c3_18-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Bust_of_John_the_Blind_%28died_1346%29%2C_Count_of_Luxembourg%2C_King_of_Bohemia%2C_St_Vitus_Cathedral%2C_Prague.jpg/500px-Bust_of_John_the_Blind_%28died_1346%29%2C_Count_of_Luxembourg%2C_King_of_Bohemia%2C_St_Vitus_Cathedral%2C_Prague.jpg",
+  "size": [
+   500,
+   407
+  ],
+  "author": "Packare",
+  "source": "https://commons.wikimedia.org/wiki/File:Bust_of_John_the_Blind_(died_1346),_Count_of_Luxembourg,_King_of_Bohemia,_St_Vitus_Cathedral,_Prague.jpg",
+  "license": "CC0"
+ },
+ "c1_3": {
+  "file": "refs/windows/c1_3-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791603683%29.jpg/960px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791603683%29.jpg",
+  "size": [
+   960,
+   1280
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791603683).jpg",
+  "license": "CC0"
+ },
+ "c1_4": {
+  "file": "refs/windows/c1_4-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791607483%29.jpg/960px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791607483%29.jpg",
+  "size": [
+   960,
+   1280
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791607483).jpg",
+  "license": "CC0"
+ },
+ "c1_5": {
+  "file": "refs/windows/c1_5-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848792124042%29.jpg/960px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848792124042%29.jpg",
+  "size": [
+   960,
+   1280
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48792124042).jpg",
+  "license": "CC0"
+ },
+ "c1_10": {
+  "file": "refs/windows/c1_10-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Praga-katedra-prezbiterium.jpg/960px-Praga-katedra-prezbiterium.jpg",
+  "size": [
+   960,
+   636
+  ],
+  "author": "Pko at Polish Wikipedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Praga-katedra-prezbiterium.jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "c8_33": {
+  "file": "refs/windows/c8_33-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791592868%29.jpg/960px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791592868%29.jpg",
+  "size": [
+   960,
+   1280
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791592868).jpg",
+  "license": "CC0"
+ },
+ "c8_35": {
+  "file": "refs/windows/c8_35-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791941766%29.jpg/960px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791941766%29.jpg",
+  "size": [
+   960,
+   720
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791941766).jpg",
+  "license": "CC0"
+ },
+ "c8_38": {
+  "file": "refs/windows/c8_38-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848792079157%29.jpg/960px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848792079157%29.jpg",
+  "size": [
+   960,
+   1280
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48792079157).jpg",
+  "license": "CC0"
+ },
+ "c8_57": {
+  "file": "refs/windows/c8_57-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Praha%2C_Chr%C3%A1m_svat%C3%A9ho_V%C3%ADta%2C_Svatov%C3%A1clavsk%C3%A1_kaple.jpg/960px-Praha%2C_Chr%C3%A1m_svat%C3%A9ho_V%C3%ADta%2C_Svatov%C3%A1clavsk%C3%A1_kaple.jpg",
+  "size": [
+   960,
+   720
+  ],
+  "author": "Palickap",
+  "source": "https://commons.wikimedia.org/wiki/File:Praha,_Chr%C3%A1m_svat%C3%A9ho_V%C3%ADta,_Svatov%C3%A1clavsk%C3%A1_kaple.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c8_37": {
+  "file": "refs/windows/c8_37-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848792078462%29.jpg/500px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848792078462%29.jpg",
+  "size": [
+   500,
+   667
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48792078462).jpg",
+  "license": "CC0"
+ },
+ "c8_59": {
+  "file": "refs/windows/c8_59-500.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Praha%2C_Katedr%C3%A1la%2C_Svatov%C3%A1clavsk%C3%A1_kaple_03.jpg/500px-Praha%2C_Katedr%C3%A1la%2C_Svatov%C3%A1clavsk%C3%A1_kaple_03.jpg",
+  "size": [
+   500,
+   333
+  ],
+  "author": "DanielHP",
+  "source": "https://commons.wikimedia.org/wiki/File:Praha,_Katedr%C3%A1la,_Svatov%C3%A1clavsk%C3%A1_kaple_03.jpg",
+  "license": "CC BY-SA 2.0"
+ },
+ "c8_63": {
+  "file": "refs/windows/c8_63-1920.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Saint_Wenceslas_Chapel_%28St._Vitus_Cathedral%29_01.jpg/1920px-Saint_Wenceslas_Chapel_%28St._Vitus_Cathedral%29_01.jpg",
+  "size": [
+   1920,
+   2880
+  ],
+  "author": "Skot",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint_Wenceslas_Chapel_(St._Vitus_Cathedral)_01.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c8_64": {
+  "file": "refs/windows/c8_64-1920.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Saint_Wenceslas_Chapel_%28St._Vitus_Cathedral%29_02.jpg/1920px-Saint_Wenceslas_Chapel_%28St._Vitus_Cathedral%29_02.jpg",
+  "size": [
+   1920,
+   1280
+  ],
+  "author": "Skot",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint_Wenceslas_Chapel_(St._Vitus_Cathedral)_02.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "c8_65": {
+  "file": "refs/windows/c8_65-1920.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Saint_Wenceslas_Chapel_%28St._Vitus_Cathedral%29_03.jpg/1920px-Saint_Wenceslas_Chapel_%28St._Vitus_Cathedral%29_03.jpg",
+  "size": [
+   1920,
+   1280
+  ],
+  "author": "Skot",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint_Wenceslas_Chapel_(St._Vitus_Cathedral)_03.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "pu15": {
+  "file": "refs/windows/pu15-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Veitsdom_Barockkanzel.jpg/960px-Veitsdom_Barockkanzel.jpg",
+  "size": [
+   960,
+   1394
+  ],
+  "author": "Mabit1",
+  "source": "https://commons.wikimedia.org/wiki/File:Veitsdom_Barockkanzel.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "pu7": {
+  "file": "refs/windows/pu7-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791994261%29.jpg/960px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791994261%29.jpg",
+  "size": [
+   960,
+   1280
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791994261).jpg",
+  "license": "CC0"
+ },
+ "sc18": {
+  "file": "refs/windows/sc18-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Interior_of_St._Vitus_Cathedral_%281%29.jpg/960px-Interior_of_St._Vitus_Cathedral_%281%29.jpg",
+  "size": [
+   960,
+   640
+  ],
+  "author": "Przemek Pietrak",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_St._Vitus_Cathedral_(1).jpg",
+  "license": "CC BY-SA 3.0"
+ },
+ "sc34": {
+  "file": "refs/windows/sc34-960.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791997911%29.jpg/960px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791997911%29.jpg",
+  "size": [
+   960,
+   1280
+  ],
+  "author": "Warren LeMay from Cullowhee, NC, United States",
+  "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791997911).jpg",
+  "license": "CC0"
+ }
+}

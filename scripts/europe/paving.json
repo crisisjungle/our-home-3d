@@ -1,0 +1,149 @@
+{
+  "x2_4": {
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_2022-09-28_02.jpg",
+    "author": "Leonhard Lenz",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Duomo_di_Milano_2022-09-28_02.jpg/960px-Duomo_di_Milano_2022-09-28_02.jpg",
+    "sha256": "d33c9e25137cd250a5325facf563d2bf78fcf089860984a15599fa7b211c8485"
+  },
+  "fg9": {
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze,_piazza_del_duomo,_veduta_verso_il_museo_dell%27opera.jpg",
+    "author": "Francesco Bini",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Firenze%2C_piazza_del_duomo%2C_veduta_verso_il_museo_dell%27opera.jpg/960px-Firenze%2C_piazza_del_duomo%2C_veduta_verso_il_museo_dell%27opera.jpg",
+    "sha256": "88a3796ed32c5e826e9c51f22d11f050a1b47c127ca2f1894458c69ef406a95e"
+  },
+  "sc0": {
+    "page": "https://commons.wikimedia.org/wiki/File:Sampietrini.jpg",
+    "author": "Alessio Damato",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sampietrini.jpg/960px-Sampietrini.jpg",
+    "sha256": "2899bb9fd44edbee1ff7e6e772003884ec73af205da8bfb22041b1840b3d97a7"
+  },
+  "horse1": {
+    "page": "https://commons.wikimedia.org/wiki/File:Monument_Vittorio_Emanuele_II_Milan_cropped_24-11-21.jpg",
+    "author": "Jeanne Griffin",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Monument_Vittorio_Emanuele_II_Milan_cropped_24-11-21.jpg/500px-Monument_Vittorio_Emanuele_II_Milan_cropped_24-11-21.jpg",
+    "sha256": "198a4947e1d2fe6c73bdeb6664a25c0c10539953b1642731655a63f6c5318f6e"
+  },
+  "victor5": {
+    "page": "https://commons.wikimedia.org/wiki/File:20170706_MilanoDuomo_9290_(36351030290).jpg",
+    "author": "Ray Swi-hymn",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20170706_MilanoDuomo_9290_%2836351030290%29.jpg/960px-20170706_MilanoDuomo_9290_%2836351030290%29.jpg",
+    "sha256": "6aee533a60c09b431c521ab1858cb6e3c59be4f7d63c8de626308a7f5eed8483"
+  },
+  "horse1big.src": {
+    "page": "https://commons.wikimedia.org/wiki/File:Monument_Vittorio_Emanuele_II_Milan_cropped_24-11-21.jpg",
+    "author": "Jeanne Griffin",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/97/Monument_Vittorio_Emanuele_II_Milan_cropped_24-11-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "8300c39e5396c6e57426f692b943468f0258d2a1622ba32c360d91621974f4be",
+    "width": 1632
+  },
+  "victor0": {
+    "page": "https://commons.wikimedia.org/wiki/File:Lion_statue_Milano.jpg",
+    "author": "Pilgab",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Lion_statue_Milano.jpg/960px-Lion_statue_Milano.jpg",
+    "width": 960,
+    "sha256": "f542bc6eb1c7351749506017f0763ee41544d2e39c533fb7cf810b34304c4107"
+  },
+  "victor3": {
+    "page": "https://commons.wikimedia.org/wiki/File:6068MilanoDuomo.jpg",
+    "author": "Geobia",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/6068MilanoDuomo.jpg/960px-6068MilanoDuomo.jpg",
+    "width": 960,
+    "sha256": "b7392f91797a94db3fe387cf8d27439f65db6e7f375cc0847c17dc67c1e4e927"
+  },
+  "sc1": {
+    "page": "https://commons.wikimedia.org/wiki/File:Sampietrini2.jpg",
+    "author": "Stewart Butterfield",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sampietrini2.jpg/960px-Sampietrini2.jpg",
+    "sha256": "669a6e559743f141a2269ddaff31c66994de283824da117948a3cdb5eba05725"
+  },
+  "npM_7": {
+    "page": "https://commons.wikimedia.org/wiki/File:10_2023_Fontana_del_Moro_-Gian_Lorenzo_Bernini_-_Piazza_Navona%2C_Roma%2C_Italia_-_Barocco_divinit%C3%A0_marine_-_Photo_Paolo_Villa_FO232010.jpg",
+    "author": "Paolo Villa",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/10_2023_Fontana_del_Moro_-Gian_Lorenzo_Bernini_-_Piazza_Navona%2C_Roma%2C_Italia_-_Barocco_divinit%C3%A0_marine_-_Photo_Paolo_Villa_FO232010.jpg/1920px-10_2023_Fontana_del_Moro_-Gian_Lorenzo_Bernini_-_Piazza_Navona%2C_Roma%2C_Italia_-_Barocco_divinit%C3%A0_marine_-_Photo_Paolo_Villa_FO232010.jpg",
+    "sha256": "3ef4ad9e0ee77765b455dd4d20cefc28cd8bc6910410bcf3efb64c531e2e44f9"
+  },
+  "npM_3": {
+    "page": "https://commons.wikimedia.org/wiki/File:0_Triton_-_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/0_Triton_-_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG/1920px-0_Triton_-_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG",
+    "sha256": "19d5533466da38603d042ac7ca5aeb5ec9613e5fc5dac67bddab51eccf76fd59"
+  },
+  "npM_1": {
+    "page": "https://commons.wikimedia.org/wiki/File:0_Mascaron_-_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/0_Mascaron_-_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG/1920px-0_Mascaron_-_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG",
+    "sha256": "2e4cf5c7c60664147160e60396f1a07b7311fb8229a61d0072bbfef099346984"
+  },
+  "npN_6": {
+    "page": "https://commons.wikimedia.org/wiki/File:0_Nettuno_-_Fontana_di_Nettuno_-_Piazza_Navona.JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/0_Nettuno_-_Fontana_di_Nettuno_-_Piazza_Navona.JPG/1920px-0_Nettuno_-_Fontana_di_Nettuno_-_Piazza_Navona.JPG",
+    "sha256": "636f568b94ac5f99c7776bc43385b82805f09ca99e6a111ca361eaeff62abd2d"
+  },
+  "npN_1": {
+    "page": "https://commons.wikimedia.org/wiki/File:0_Nereidi_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome.JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/0_Nereidi_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome.JPG/1920px-0_Nereidi_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome.JPG",
+    "sha256": "706a58a316a9d2b944228d9c748ef17366462619ed55d9f920ef276f53ab8c9c"
+  },
+  "npN_8": {
+    "page": "https://commons.wikimedia.org/wiki/File:0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_1.JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_1.JPG/960px-0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_1.JPG",
+    "sha256": "1c4fe2ebd06d41c487f79cb3c86eeb5bbac2f48af7706cd8498dd98766910f42"
+  },
+  "npN_2": {
+    "page": "https://commons.wikimedia.org/wiki/File:0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_2.JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_2.JPG/1920px-0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_2.JPG",
+    "sha256": "38a0d8757bcf8c9ee3a5f7ba6391a3a9b900c9c26dc99103376fa8398fdc7e05"
+  },
+  "npN_3": {
+    "page": "https://commons.wikimedia.org/wiki/File:0_Fontaine_de_Neptune_-_Piazza_Navona_-_Rome_%281%29.JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/0_Fontaine_de_Neptune_-_Piazza_Navona_-_Rome_%281%29.JPG/1920px-0_Fontaine_de_Neptune_-_Piazza_Navona_-_Rome_%281%29.JPG",
+    "sha256": "9522aabfc322be0e1baef3eca7013f771ab5420dfa25cdc6296b13082fb3c43b"
+  },
+  "npM_6": {
+    "page": "https://commons.wikimedia.org/wiki/File:10_2023_Fontana_del_Moro_-Gian_Lorenzo_Bernini_-_Piazza_Navona%2C_Roma%2C_Italia_-_Barocco_divinit%C3%A0_marine_-_Photo_Paolo_Villa_FO232009.jpg",
+    "author": "Paolo Villa",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/10_2023_Fontana_del_Moro_-Gian_Lorenzo_Bernini_-_Piazza_Navona%2C_Roma%2C_Italia_-_Barocco_divinit%C3%A0_marine_-_Photo_Paolo_Villa_FO232009.jpg/1920px-10_2023_Fontana_del_Moro_-Gian_Lorenzo_Bernini_-_Piazza_Navona%2C_Roma%2C_Italia_-_Barocco_divinit%C3%A0_marine_-_Photo_Paolo_Villa_FO232009.jpg",
+    "sha256": "7fb25cce0ccc847ccc1c766d1a0e5f3b8743c10be83116c84a765423f3795059"
+  }
+}

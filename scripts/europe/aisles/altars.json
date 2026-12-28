@@ -1,0 +1,261 @@
+{
+  "sources": {
+    "rn12": {
+      "path": "rn12-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(165).jpg",
+      "width": 3264,
+      "height": 4928,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Interior_of_the_Duomo_%28165%29.jpg",
+      "sha256": "b401c24b064f842f1b8aa80dde36c6647e05288c5abb43d4e01ca0d74a009748"
+    },
+    "rn13": {
+      "path": "rn13-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(170).jpg",
+      "width": 3132,
+      "height": 4810,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Interior_of_the_Duomo_%28170%29.jpg",
+      "sha256": "cd0864636ad5945ac219faeef94a7b11fbff61e29f62ec6ff560df0a8d467cdf"
+    },
+    "rn16": {
+      "path": "rn16-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(175).jpg",
+      "width": 3264,
+      "height": 4928,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Interior_of_the_Duomo_%28175%29.jpg",
+      "sha256": "d6a9d37dd362198453ec84e5926407af293c4362e0186259ec6ad6851f441d37"
+    },
+    "sg104": {
+      "path": "sg104-3000.jpg",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Painting_and_alcove_on_right_nave_of_Il_Duomo,_Milan.jpg",
+      "width": 3808,
+      "height": 5509,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Painting_and_alcove_on_right_nave_of_Il_Duomo%2C_Milan.jpg",
+      "sha256": "fa7d2cfbcd9f85dbee3a9a50b013c2e1d795f5b6ef712c3f17b40a8dc9cb3d6d"
+    },
+    "ln28": {
+      "path": "ln28-3000.jpg",
+      "author": "Carlo Dell'Orto",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Duomo_(Milano)_Pellegrino_Tibaldi_-_Altare_di_S._Giuseppe.jpg",
+      "width": 2959,
+      "height": 4438,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Duomo_%28Milano%29_Pellegrino_Tibaldi_-_Altare_di_S._Giuseppe.jpg",
+      "sha256": "01db779fadcc00726da5d28fe413e6441cf40e314b63da9139b0c52c3d231d61"
+    },
+    "ln37": {
+      "path": "ln37-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(105).jpg",
+      "width": 3264,
+      "height": 4928,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Interior_of_the_Duomo_%28105%29.jpg",
+      "sha256": "844cc483839efb9d0019a6d0a5685bd04799d2beb1a2a81ad2d2b8e6abbbd9e6"
+    },
+    "mx0": {
+      "path": "mx0L.jpg",
+      "author": "Gerda Arendt",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral%2C_floor.jpg",
+      "width": 1920,
+      "height": 1440,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Milan_Cathedral%2C_floor.jpg/1920px-Milan_Cathedral%2C_floor.jpg",
+      "sha256": "80b19ca8e1d470b7bb49e37676ac2c85a59e464fdfc7f87d2333a058332ca4cc"
+    },
+    "me3": {
+      "path": "me3-3000.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "CC BY-SA 2.5 it",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_3713_-_Milano_-_Duomo_-_Monumento_Gian_Giacomo_Medici_-_Foto_di_Giovanni_Dall%27Orto_-_13-jan-2007.jpg",
+      "width": 1493,
+      "height": 1357,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/IMG_3713_-_Milano_-_Duomo_-_Monumento_Gian_Giacomo_Medici_-_Foto_di_Giovanni_Dall%27Orto_-_13-jan-2007.jpg",
+      "sha256": "bc689464d5128b7f3d660d450401c4b73b5811400d499873b24372d34c8183d8"
+    },
+    "me22": {
+      "path": "me22-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(184).jpg",
+      "width": 3264,
+      "height": 4928,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Interior_of_the_Duomo_%28184%29.jpg",
+      "sha256": "cf1a966d14512696ca0b373b45f9421942e108c003cb26897d466e80abb67969"
+    },
+    "me0": {
+      "path": "me0-3000.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "CC BY-SA 2.5 it",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_3714_-_Milano_-_Duomo_-_Monumento_Gian_Giacomo_Medici_-_Foto_di_Giovanni_Dall%27Orto_-_13-jan-2007.jpg",
+      "width": 2048,
+      "height": 1360,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/IMG_3714_-_Milano_-_Duomo_-_Monumento_Gian_Giacomo_Medici_-_Foto_di_Giovanni_Dall%27Orto_-_13-jan-2007.jpg",
+      "sha256": "8c869c5da0a5bead621784ad86a43b1952c77d74bfe6a3b309a4e0243cc86f0f"
+    },
+    "sg56": {
+      "path": "sg56-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(185).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Interior_of_the_Duomo_%28185%29.jpg/1920px-Interior_of_the_Duomo_%28185%29.jpg",
+      "sha256": "4d0f316adfd2d712aa4f1ca46e693dab4a2465b8d76cd5f6696ceb6adca7d79f"
+    },
+    "rn14": {
+      "path": "rn14-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(172).jpg",
+      "width": 4928,
+      "height": 3264,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Interior_of_the_Duomo_%28172%29.jpg",
+      "sha256": "2ec7d36eadbb0b65dedc145a606a889fb78450f15370e10f15546f08651fc54f"
+    },
+    "rn17": {
+      "path": "rn17-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(176).jpg",
+      "width": 4928,
+      "height": 3264,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Interior_of_the_Duomo_%28176%29.jpg",
+      "sha256": "442656d38d7b63d8349ba8e861075f1a11a77d0d2c2d804704bae0e53b6ba3eb"
+    }
+  },
+  "altars": {
+    "6": {
+      "name": "Sant’Agata",
+      "source": "rn12",
+      "width": 7.3,
+      "height": 8.75,
+      "camera": [
+        -0.085038,
+        1.780778,
+        11.943889,
+        0.262089,
+        694.689272,
+        253.171258,
+        296.91461
+      ],
+      "depth": 1.0622,
+      "column": 2.882
+    },
+    "7": {
+      "name": "Sacro Cuore",
+      "source": "rn13",
+      "width": 6.46,
+      "height": 8.75,
+      "camera": [
+        0.002861,
+        1.4954,
+        7.743841,
+        0.294885,
+        540.497061,
+        255.069717,
+        370.562542
+      ],
+      "depth": 0.9691,
+      "column": 2.5918,
+      "detail": [
+        "rn14"
+      ]
+    },
+    "8": {
+      "name": "Virgo Potens",
+      "source": "rn16",
+      "width": 6.2,
+      "height": 8.75,
+      "camera": [
+        0.451895,
+        1.781442,
+        6.84442,
+        0.534638,
+        548.96483,
+        298.317294,
+        394.64097
+      ],
+      "depth": 1.1375,
+      "column": 2.419,
+      "detail": [
+        "rn17"
+      ]
+    },
+    "32": {
+      "name": "Sant’Ambrogio",
+      "source": "sg104",
+      "width": 6.08,
+      "height": 8.75,
+      "camera": [
+        -0.222969,
+        1.444465,
+        11.567811,
+        0.173722,
+        889.729427,
+        237.747867,
+        413.019415
+      ],
+      "depth": 1.011,
+      "column": 2.3355
+    },
+    "33": {
+      "name": "San Giuseppe",
+      "source": "ln28",
+      "width": 6.52,
+      "height": 8.75,
+      "camera": [
+        0.193005,
+        1.608213,
+        8.736953,
+        0.290824,
+        633.099423,
+        257.948112,
+        398.868667
+      ],
+      "depth": 0.7319,
+      "column": 2.5291
+    },
+    "34": {
+      "name": "Crocifisso di San Carlo",
+      "source": "ln37",
+      "width": 7.18,
+      "height": 8.75,
+      "camera": [
+        0.066941,
+        1.554914,
+        11.123291,
+        0.436625,
+        520.995467,
+        253.210989,
+        377.200923
+      ],
+      "depth": 0.9544,
+      "column": 2.8113
+    },
+    "19": {
+      "name": "Stendardo della Congregazione del Rosario",
+      "source": "mx0",
+      "width": 6.55,
+      "height": 4.21
+    },
+    "9": {
+      "name": "Monumento funebre di Gian Giacomo Medici detto il Medeghino",
+      "source": "me3",
+      "detail": [
+        "me22",
+        "sg56",
+        "me0"
+      ],
+      "width": 6.02,
+      "height": 8.56
+    }
+  }
+}

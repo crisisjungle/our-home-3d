@@ -1,0 +1,53 @@
+Pražský hrad · Jižní průčelí, Vladislavský sál, Ludvíkovo křídlo, Tereziánské křídlo a kostel Všech svatých
+
+panels.webp, clay.webp and gravel.webp · 2026 view across the terrace. Perspective-rectified ashlar, sgraffito, capitals, glazing, brick, rail details, terrace flags, gravel, overlapping pantiles and patches from adjacent bays. Adaptations licensed under CC BY-SA 4.0.
+Skot · 2026-05-08 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad_-_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c,_Ludv%C3%ADkovo_k%C5%99%C3%ADdlo.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+panels.webp · Garden-side window sash, planted lower storey and wall courses, rectified
+Perituss · 2010-07-20 · CC0
+https://commons.wikimedia.org/wiki/File:Prague_Castle_Garden.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Petřín lookout, the south roof and St Vitus · camera registration and structural check
+Diego Delso · 2022-07-02 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_203.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Vladislav Hall, historic terrace and second view of the gables · comparison only
+Francesco Gasparetti · 2007-08-08 · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c_02.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+panels.webp · New Palace garden front, rustication, windows and loggia. Rectified and sampled without visitors. The 2007 ivy is not part of the present-day geometry.
+Francesco Gasparetti · 2007-08-08 · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad%2C_Nov%C3%BD_a_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c_01.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+Ludwig wing · check on the west wall and the relative position of the south windows. No texture from this photograph.
+Sarah and Jason · 2007-09-05 · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad%2C_Star%C3%BD_kr%C3%A1lovsk%C3%BD_pal%C3%A1c%2C_Ludv%C3%ADkovo_k%C5%99%C3%ADdlo_01.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+Slope signatures, axes, dormer and flue positions measured on the original city model and 2023 textured 3D survey. panels.webp includes orthographic wall samples. gravel.webp includes three material patches from the summer Prah 7-1 orthophotograph, also used to locate the garden furniture and palms. Ground faces follow the surveyed terrain.
+data base © IPR Praha · CC BY 4.0
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+https://creativecommons.org/licenses/by/4.0/
+
+The tree near the double balcony uses crown positions and RGB medians from 199 cells of the 2023 mesh, the shared Kampa leaf silhouette from IPR and an estimated trunk axis checked against the 2007 garden photograph. Hidden branch paths are approximate.
+
+The garden side shares the already credited third-courtyard materials.
+courtTile.webp · Poudou99 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Prague_-_2006-08-26_-_IMG_1038.JPG
+courtSlate.webp and courtEye.webp · BugWarp · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Prague_Castle_and_surroundings_-_BugWarp_(48).jpg
+courtDormer.webp · Andrzej Otrębski · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_Hradcany_sw_Jerzy_Obelisk.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+courtPlaster.webp · juja1811 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Tower,_st.vit,_96_m,_president_-_panoramio.jpg
+https://creativecommons.org/licenses/by-sa/3.0/

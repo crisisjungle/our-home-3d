@@ -1,0 +1,28 @@
+{
+  "t603": {
+    "author": "Ricardalovesmonuments",
+    "license": "CC BY-SA 4.0",
+    "date": "2020-09-14",
+    "file": "south/src/s7-3840.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Altst%C3%A4dter_Ring_603_Prag.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Altst%C3%A4dter_Ring_603_Prag.jpg/3840px-Altst%C3%A4dter_Ring_603_Prag.jpg",
+    "size": [
+      3840,
+      2839
+    ],
+    "sha256": "b52dc97c4d7e0cfc2ce0c6f18445d85049fa6e58bd376d541991d093dcef92d9"
+  },
+  "t603e": {
+    "author": "Palickap",
+    "license": "CC BY-SA 3.0",
+    "date": "2013-09-18",
+    "file": "south/src/s85-1920.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha%2C_Celetn%C3%A1_1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Praha%2C_Celetn%C3%A1_1.jpg/1920px-Praha%2C_Celetn%C3%A1_1.jpg",
+    "size": [
+      1920,
+      2560
+    ],
+    "sha256": "8b8e4570706a8d152015023c053cbb1fed931135202a601f75137746b2ea19be"
+  }
+}

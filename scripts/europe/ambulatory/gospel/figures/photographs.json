@@ -1,0 +1,26 @@
+{
+  "17": {
+    "author": "© José Luiz Bernardes Ribeiro · 2014",
+    "file": "milan/art17-full.jpg",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stained_glass_window_-_Duomo_-_Milan_2014.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Stained_glass_window_-_Duomo_-_Milan_2014.jpg",
+    "size": [
+      1564,
+      2560
+    ],
+    "sha256": "3de3ae6110366b3b558f2c6f2779913ad379534da21d2428a7f493771f4adfbd"
+  },
+  "18": {
+    "author": "Max_Ryazanov · 2013",
+    "file": "milan/art18-full.jpg",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_2013-09-18_(06).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Milan_Cathedral_2013-09-18_(06).jpg",
+    "size": [
+      2931,
+      4396
+    ],
+    "sha256": "35e11290625fd32150b7e063ed1758fcc3b171c6d8c9ac16cc58092acfdcf0e5"
+  }
+}

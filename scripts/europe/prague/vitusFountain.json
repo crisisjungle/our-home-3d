@@ -1,0 +1,60 @@
+{
+  "y31": {
+    "w": 960,
+    "h": 713,
+    "n": 27,
+    "rms": 5.67,
+    "eye": [
+      -788.0214984,
+      73.7032182,
+      -425.616329
+    ],
+    "target": [
+      -792.9191951,
+      74.3432468,
+      -424.8398432
+    ],
+    "up": [
+      0.12828211,
+      0.99170313,
+      -0.00828283
+    ],
+    "shift": 0.040311,
+    "fov": 46.2771001,
+    "photo": {
+      "file": "vri/src/y31-960.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Socha_svat%C3%A9ho_Ji%C5%99%C3%AD_na_Pra%C5%BEsk%C3%A9m_hrad%C4%9B_(Q12055205).jpg",
+      "author": "admin",
+      "license": "CC0"
+    }
+  },
+  "y4": {
+    "w": 487,
+    "h": 740,
+    "n": 13,
+    "rms": 4.06,
+    "eye": [
+      -777.9538305,
+      73.5539575,
+      -434.4252071
+    ],
+    "target": [
+      -782.3951031,
+      73.8176462,
+      -432.1436361
+    ],
+    "up": [
+      0.0411218,
+      0.99852839,
+      -0.03535615
+    ],
+    "shift": -0.04752803,
+    "fov": 17.806962,
+    "photo": {
+      "file": "vri/src/y4-960.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2015_Pomnik_%C5%9Bw._Jerzego_w_Pradze.jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

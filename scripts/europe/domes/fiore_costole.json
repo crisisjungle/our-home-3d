@@ -1,0 +1,38 @@
+[
+  {
+    "id": "zairon-nw",
+    "author": "Zairon",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Cupola_2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Cupola_2.jpg",
+    "frame": [
+      4431,
+      3738
+    ],
+    "sha256": "b22860564f49fb9530d0422a984a63397fc288b334ea51a1a0cf0c81f7f402cf"
+  },
+  {
+    "id": "zairon-sw",
+    "author": "Zairon",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Cupola_1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Cupola_1.jpg",
+    "frame": [
+      5172,
+      3872
+    ],
+    "sha256": "0724a4d051ab06b3a2d3e6004f9ed452bc02440d016a18d3615265bd4d0e417f"
+  },
+  {
+    "id": "sokolov",
+    "author": "Maksim Sokolov (maxergon.com)",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tip_of_Brunelleschi%E2%80%99s_dome.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tip_of_Brunelleschi%E2%80%99s_dome.jpg",
+    "frame": [
+      4032,
+      3024
+    ],
+    "sha256": "1c38ccf778a5af83db623be7743ef051420933471c3704ba6fd0019dde793daa"
+  }
+]

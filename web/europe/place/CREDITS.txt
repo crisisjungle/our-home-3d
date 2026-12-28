@@ -1,0 +1,129 @@
+米兰、罗马与佛罗伦萨广场 · 地坪
+
+灯柱与纪念像的相对位置参考 © OpenStreetMap contributors, ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://www.openstreetmap.org/way/290222578
+https://www.openstreetmap.org/way/1112397663
+Andrzej Otrębski · CC BY-SA 3.0 · 铺地平面参照
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_Duomo.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+Lasa Marmo · 建筑师 Piero Portaluppi 设计的广场铺地材料
+https://www.lasamarmo.it/en/project/detail/portaluppi-churchyard-milan-cathedral-square/
+米兰市 2024 年正射图 · 核对外沿和门前三角纹饰的走向。仅观察，未将市政影像作为纹理。
+https://gisportal.comune.milano.it/image/rest/services/Imagery_2024/Milano_ORTO_2024/ImageServer/info/iteminfo
+1896 年 6 月 26 日《意大利王国政府公报》第 3393 页 · 维托里奥·埃马努埃莱二世纪念像的基座与总高
+https://www.gazzettaufficiale.it/eli/gu/1896/06/26/150/sg/pdf#page=25
+铺装按实拍取样再按平面关系拼合。骑马像和两狮按已标定的多视角照片与 1896 年图版建模，深度、雕刻细节和局部遮挡为估算。
+
+Piazza del Duomo · 门前广场
+107 个铺地轮廓和根据正射图补绘的两组折线镶边，5 处地铁出入口、三块花坛及灯位用 © OpenStreetMap contributors 的平面记录定位。宽度、地下台阶深度、具体树位与修剪形态参照多角度街景和航拍估计。
+https://www.openstreetmap.org/way/306872165
+https://www.openstreetmap.org/way/306872166
+https://www.openstreetmap.org/way/306872167
+https://opendatacommons.org/licenses/odbl/1-0/
+Comune di Milano · Piazza Duomo 新花坛及四丛树的设计
+https://www2.comune.milano.it/-/verde.-consegnate-alla-citta-le-nuove-aiuole-di-piazza-duomo
+Oasi Zegna · 44 株香樟、18 株杜鹃
+https://www.zegna.com/it-it/oasi-zegna/salone-del-mobile/
+Mti videos · 358300405 · 仅用于镜位与平面校对，未嵌入原片
+https://www.storyblocks.com/video/stock/aerial-drone-view-of-piazza-del-duomo-in-milan-italy-358300405
+
+罗马与佛罗伦萨 · 铺地与街道设施
+© OpenStreetMap contributors，ODbL 1.0。范围、喷泉边线、石凳和路灯点位见 web/europe/domes/piazzas.json、web/europe/place/street-objects.json 与 scripts/europe/italian.ql。步道、石块规格、各段路缘和材质接缝按俯视影像与地面照片估计。
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+纳沃纳广场海神喷泉、摩尔人喷泉 · Turismo Roma
+https://www.turismoroma.it/en/node/1331
+https://turismoroma.it/en/places/fountain-moor
+两座喷泉的大轮廓按平面定位，部分雕像将独立的照相轮廓制为带厚度的浮雕。人物背面、环绕雕像的方位、岩石与水流仍为估计。
+
+纳沃纳广场南端 · 摩尔人喷泉与铸铁灯柱
+Fallaner · Rome Sant'Agnese in Agone 2020 P01 facade.jpg · CC BY-SA 4.0
+moorSouth.webp 左侧为中央石像背面，下方中间为内池两条石带。按轮廓裁切、延展边缘、调色并投射到立体表面，改编部分仍为 CC BY-SA 4.0。灯柱、石栏与水口只取相对位置和比例。
+https://commons.wikimedia.org/wiki/File:Rome_Sant%27Agnese_in_Agone_2020_P01_facade.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+Paolo Villa · CC BY-SA 4.0 · moro.webp 对应主像正面，moorSouth.webp 上方中间取北面吹螺者背影。按轮廓取材和贴图，改编部分沿用所列许可。
+https://commons.wikimedia.org/wiki/File:10_2023_Fontana_del_Moro_-Gian_Lorenzo_Bernini_-_Piazza_Navona%2C_Roma%2C_Italia_-_Barocco_divinit%C3%A0_marine_-_Photo_Paolo_Villa_FO232010.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+Jean-Pol GRANDMONT · CC BY 4.0 · tritone.webp 对应吹螺者正面。按轮廓取材和贴图，改编部分沿用所列许可。
+https://commons.wikimedia.org/wiki/File:0_Triton_-_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG
+https://creativecommons.org/licenses/by/4.0/
+Jean-Pol GRANDMONT · CC BY 4.0 · delfini.webp 对应有须面具和翼鱼。按轮廓取材和贴图，改编部分沿用所列许可。
+https://commons.wikimedia.org/wiki/File:0_Mascaron_-_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG
+https://creativecommons.org/licenses/by/4.0/
+Paolo Villa · CC BY-SA 4.0 · maschera.webp 对应另一组面具，moorSouth.webp 右端为中央脚下珊瑚、贝壳和鱼鳍。按轮廓取材和贴图，改编部分沿用所列许可。
+https://commons.wikimedia.org/wiki/File:10_2023_Fontana_del_Moro_-Gian_Lorenzo_Bernini_-_Piazza_Navona%2C_Roma%2C_Italia_-_Barocco_divinit%C3%A0_marine_-_Photo_Paolo_Villa_FO232009.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+Museo Pietro Canonica · Tritone，VB 274。馆藏为早期原作，现有池边复制品的大小由照片估算。
+https://museocanonica.it/it/node/205365
+Jean-Pol GRANDMONT · 仅比照方位与石盆界面，未用作纹理
+https://commons.wikimedia.org/wiki/File:0_Fontana_del_Moro_-_Piazza_Navona_-_Rome.JPG
+
+Via dei Fori Imperiali 与 Piazza della Madonna di Loreto
+施工前道路与绿地用 © OpenStreetMap contributors 203150441 v7（2018 年）、60616316 v1（2010 年）及各节点的同期历史坐标。其余人行道和台阶位置来自现状图，道路为跨年代组合。实拍中的石带、石阶高度、树位、信号灯与灯架根据照片估算。组合场景保留整圈绿地轮廓，北端按布拉格地形接坡。未复建地铁工地、交通与临时设施。
+https://www.openstreetmap.org/way/203150441/history/7
+https://www.openstreetmap.org/way/60616316/history/1
+https://www.openstreetmap.org/way/836548365
+Pe-Jo（2006）· View from Vittoriano (Rome)3.JPG · CC BY-SA 3.0 · 花坛草面 prato.webp 取同一处草地的两个样本，校正透视后融合和镜像，改编部分沿用原许可
+https://commons.wikimedia.org/wiki/File:View_from_Vittoriano_%28Rome%293.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+Cezar Suceveanu（2014），Wolfgang Moroder 与 Rabax63（2018）· 观察参考
+https://commons.wikimedia.org/wiki/File:Piazza_Venezia_din_Roma14.jpg
+https://commons.wikimedia.org/wiki/File:Foro_Traiano_dal_Vittoriano_Roma.jpg
+https://commons.wikimedia.org/wiki/File:Via_dei_Fori_Imperiali_2018.jpg
+Regione Lazio · IT2000NR 2005、AGEA 2008、2011、2014 · 核对旧草坪边缘以及施工前后场地变化。仅作对照，未分发原图。两株棕榈和两株伞松根据 Pe-Jo 原片树干位置反投影，枝条与冠幅按照片估计。
+https://geoportale.regione.lazio.it/geoserver/wms?SERVICE=WMS&VERSION=1.1.1&request=GetCapabilities
+https://geoportale.regione.lazio.it/catalogue/csw_to_extra_format/r_lazio%3A38dea13d-fcbb-4003-9bde-6ccd/ortofoto-agea-v-2008.html
+
+意大利片区外沿与布拉格 · 仅组合场景
+© OpenStreetMap contributors，ODbL 1.0。延续道路和过街线用 way 38605292、23158526、204004186、200248589、124808548、1544765580、1044774783、1197185096、181029793、108565603、181029797、32454221 的局部坐标。路幅由记录和同类道路估算。不同城市之间的接坡与过渡带为漫游需要制作，实际不相邻。
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Noe · CC0 1.0 · 布拉格老城广场子午线旁石缝，复用街巷模块已校正的近景铺石样本
+https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_poledn%C3%ADk_na_Starom%C4%9Bstsk%C3%A9m_n%C3%A1m%C4%9Bst%C3%AD_v_Praze_%28Q61992574%29.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+data base © IPR Praha · CC BY 4.0 · 复用地形、老城广场正射取样、建筑 71428 实测坡面和山墙图集。下方墙脚高度按地形补接，框料厚度与玻璃颜色为估计。
+https://creativecommons.org/licenses/by/4.0/
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+IPR Praha · 2009 与 2018 年历史正射图，用于核对旧洲际酒店室内泳池屋顶分格和前场轮廓。仅量测，未分发历史影像。
+植被按旧航拍的可见冠幅与花坛轮廓重建。树位、种类和树高为估计。叶形复用 IPR Praha 的坎帕岛航拍样本，草面从 Pařížská 对街未施工的小片绿地取样。树干使用 Darsie 的 Trayan column-base.JPG 局部，公有领域。
+https://commons.wikimedia.org/wiki/File:Trayan_column-base.JPG
+https://gs-pub.praha.eu/arcgis/rest/services/ort/ortofotomapa_archiv/MapServer/64
+https://gs-pub.praha.eu/arcgis/rest/services/ort/ortofotomapa_archiv/MapServer/132
+Len+k architekti s.r.o. · 酒店项目介绍，仅用于核对建筑用途
+https://world-architects.com/en/lenandk-architekti-s-r-o-prague/project/hotel-intercontinental-prague
+© ČÚZK · ZABAGED® DMR 5G · CC BY 4.0 · 用国家高程模型核对受施工影响的 288 个地形点。仅在组合场景按同一高程基准向上衔接旧前场，外围逐渐与市政地形过渡。原始激光资料跨年采集，持续更新。
+https://ags.cuzk.gov.cz/arcgis2/rest/services/dmr5g/ImageServer
+https://geoportal.cuzk.gov.cz/Default.aspx?head_tab=sekce-02-gp&menu=302&metadataID=CZ-CUZK-DMR5G-V&mode=TextMeta&side=vyskopis
+https://creativecommons.org/licenses/by/4.0/
+
+图拉真东街与佛罗伦萨南侧的布拉格邻楼
+data base © IPR Praha · Institut plánování a rozvoje hlavního města Prahy · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://geoportalpraha.cz/en/data-and-services/open-data
+· 市政楼体、立面与屋面。组合版保留 84772、86328 的主体，按街口和院落边界截取 85083、86094、86708 的外翼。74591、74835 为工艺美术博物馆和小翼，沿 17. listopadu 整体南移 11.40 米，避开佛罗伦萨街屋。原布拉格模式不移动。
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+· 2023 年市政摄影网格。原有窗面与烟道的观测部分保留。returns.webp 以 77526、79878、75563 的三处无窗墙样补未见部分，截墙及基脚按原屋面剖线与场地高度连接。局部明暗、墙色和被遮住的部分为估计。树干复用上文 Darsie 的公有领域纹理，12 组支干位置根据当地冠幅推定，分枝末端取自市政树冠采样，主干位置和粗细未经实测。
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+· 夏季正射照片 Ortofotomapa Prahy。museum.webp 将工艺美术博物馆高处屋面重投到市政测绘三角形，分出 13 片天窗、8 组烟道和中央金属屋面接缝。avenue.webp 将门前 17. listopadu 公交标记、电车轨和路面投回原地形，避开路边停车带，以同一车道相邻空段补去五处移动中的车辆，并依旧图阴影校正明暗。
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+· 历史正射图 2009、2018 年用于复核 74591 屋面改建、天窗站位及东侧 86516 平屋顶的四组共 32 个圆形风口。仅保存量测结果，不分发这两期原片。风口、烟道和天窗出屋面的高度与收边厚度为近似值。
+https://gs-pub.praha.eu/arcgis/rest/services/ort/ortofotomapa_archiv/MapServer/64
+https://gs-pub.praha.eu/arcgis/rest/services/ort/ortofotomapa_archiv/MapServer/132
+· Uměleckoprůmyslové museum v Praze，馆方位置图与历史说明。仅用于辨认建筑，未转载馆方图像。
+https://www.upm.cz/wp-content/uploads/pronajem_UPM.pdf#page=8
+https://www.upm.cz/stala_expozice_a_vyhledy/
+
+米兰北广场与杜奥莫地铁站
+© OpenStreetMap contributors · Open Database License 1.0
+站口、地面楼梯范围与街道设施采用 OpenStreetMap 的点与线，旋转平移至大教堂局部坐标。台阶露出部分、红扶手、路灯、垃圾筒和排水口对照北墙照片估计。照片出处见米兰大教堂北侧廊 ZN48、ZN49、ZN20。
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://www.openstreetmap.org/node/9346358141
+https://www.openstreetmap.org/way/1013060040
+https://www.openstreetmap.org/way/206763907
+https://www.openstreetmap.org/node/13845975301
+https://www.openstreetmap.org/node/13845975401

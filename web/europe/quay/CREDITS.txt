@@ -1,0 +1,19 @@
+布拉格 · 十字军广场 3 号
+Křižovnické náměstí · Klášter křižovníků s červenou hvězdou · Muzeum Karlova mostu
+
+data base © IPR Praha · CC BY 4.0
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://creativecommons.org/licenses/by/4.0/
+79794 号测绘外壳、地面三角网、2023 年倾斜摄影网格和正射影像用于约束屋脊、烟道、天井、花池和街面位置。
+1846 年加建层和建筑沿革见 https://archmap.cz/cs/objekt/76590
+
+quay.webp 由下列照片裁切、矫正透视、去除大尺度明暗、调色、拼合。各原图的署名、许可及链接列在“布拉格屋瓦、街面和沿街立面”中。纹理图集与相应雕饰改绘按 CC BY-SA 4.0 分享。
+https://creativecommons.org/licenses/by-sa/4.0/
+ke92L · 窗格、灰泥和烟囱红砖。ks98L · 窗帘。ks51L · 河畔翼楼位置测算。qw0L · 山花双像和盾徽。ks105L · 黄杨绿篱、春季花色、基石和铭牌。ks12L · 墙石、石板铺地方向和磨痕。qw71L · 门楣、红星、门框、编号及前厅。ks45L · 入口文字的轮廓、门洞和门柱。ks34L、ks44L、ke81L、ks11L 和 qw80L 用于几何、照明或视野复核。
+slate.webp · 原图 Ludek，屋面斜视照片经投影校正，提取灰板瓦排列和细部，沿用 CC BY-SA 2.5。
+https://commons.wikimedia.org/wiki/File:Kostel_sv_Frantiska_Serafinskeho.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+影片机位参照 Česká televize · Náš Karel IV. · 3/10 Karlův most，片段 Staroměstská mostecká věž。仅列出处和时间码，未嵌入电视台画面。
+https://www.ceskatelevize.cz/porady/11377586330-nas-karel-iv/216411033110003/cast/468604/
+
+门牌及前厅采用不同年份的影像，拍不到的立面、门洞深度、背侧细部、院内地面、铁花背面、灯具、梯级、植栽和人物分布为估算。只可抵达博物馆入口。

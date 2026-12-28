@@ -45,9 +45,9 @@ export function itemIcons(studio,items){
 export function examine(o){
  const {zone,kg}=o.userData
  const dims=[o.extent.x,o.extent.z,o.extent.y].map(n=>(n*100).toFixed(1)).join(' × ')
- const s=dialog(o.name,'<canvas id="showcase" style="width:100%;height:min(40dvh,370px);display:block;border-radius:15px;cursor:grab"></canvas><p>拖动旋转，滚轮或双指缩放</p><div class="line">所在区域 <b>'+zone+'</b></div><div class="line">当前尺寸 <b>约 '+dims+' cm</b></div><div class="line">模拟重量 <b>'+(kg?(kg>=1?kg+' kg':Math.round(kg*1000)+' g'):'固定')+'</b></div>')
+ const s=dialog(o.name,'<canvas id="showcase" aria-label="物件细节，可拖动旋转和缩放"></canvas><p>拖动旋转，滚轮或双指缩放</p><div class="line">所在区域 <b>'+zone+'</b></div><div class="line">当前尺寸 <b>约 '+dims+' cm</b></div><div class="line">模拟重量 <b>'+(kg?(kg>=1?kg+' kg':Math.round(kg*1000)+' g'):'固定')+'</b></div>')
  const canvas=$('showcase'),scene=displayScene(o),camera=new T.PerspectiveCamera(35,canvas.clientWidth/canvas.clientHeight,.001,44)
- scene.background=new T.Color('#e9e6dd')
+ scene.background=new T.Color('#2b4258')
  const renderer=new T.WebGLRenderer({canvas,antialias:true})
  renderer.setPixelRatio(Math.min(devicePixelRatio,1.8));renderer.setSize(canvas.clientWidth,canvas.clientHeight,false)
  camera.position.set(1,.74,o.name.includes('小黄鸭')?-1.48:1.48).normalize().multiplyScalar(o.extent.length()*1.4)

@@ -1,0 +1,185 @@
+Malá Strana · Kostel sv. Mikuláše, zvonice čp. 556 a východní část kostela
+市政测绘 76469、77005 · 大穹顶、钟楼、两层铜顶小塔、东墙和沿街地面
+
+data base © IPR Praha · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://geoportalpraha.cz/data-a-sluzby/225f0faf-c041-439d-a3b5-b2bada225683
+2023 年市政摄影网格的分层剖面、屋面、东侧窗墙和路面与二维道路图斑均已裁剪、重投影、分层和换算成米。可见区域使用实拍校正，遮挡面和夜间受光由模型估算。
+
+panels.webp · 近照投影、局部裁切、色调和透视校正与遮挡补色。钟楼取自 25、24、72、185。穹顶取自 191、192。小铜塔取自 38、43。东墙石像用 185 的轮廓与表面，背面厚度由侧视推定。地面铺石与标线的局部参考见 road.py。
+tiles.webp · 192 北侧两扇老虎窗之间实拍屋瓦的 13 列 10 行样本，按实测间距沿坡面平铺。
+下列原照片各按所列许可署名。上面经重制的照片图集按 CC BY-SA 4.0 许可提供。
+https://creativecommons.org/licenses/by-sa/4.0/
+
+crown25 · Petr Šmerkl, Wikipedia · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Church_of_St_Nicholas_of_Mala_Strana_in_Prague_2011.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+crown192 · JiriMatejicek · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Chram_sv_Mikulase_kopule.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+crown191 · Jiří Bernard · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha_Hrad%C4%8Dany_-_panoramio_(176).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+crown72 · VitVit · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_MS_v%C4%9B%C5%BE.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+
+crown185 · Tilman2007 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_2-25,_556-29,_Kl%C3%A1%C5%A1ter_jezuitsk%C3%BD,_s_kostelem_sv._Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_20170810_008.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+crown24 · Matěj Baťha · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Praha,_Malostranske_namesti_-_chram_sv_Mikulase_(bocni_vchod).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+ridge38 · Tilman2007 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha,_Mal%C3%A1_Strana_20170807_025.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+ridge43 · Tilman2007 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha,_Mal%C3%A1_Strana_20170905_013.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+外部核对与机位参考。原片保留作者及原许可，随页对照会缩放、转换为 WebP。S18、S20 和 G0 仅供判断侧面轮廓和前后关系，不随本组影像分发。
+
+crown10 · Jakub Hałun · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:20190817_Widok_z_Wie%C5%BCy_Ma%C5%82ostra%C5%84skiej_w_Pradze_1508_5571_DxO.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+crown157 · Jorge Franganillo · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Prague_Saint_Nicholas_Bell_Tower_(42479802632).jpg
+https://creativecommons.org/licenses/by/2.0/
+
+crown17 · Karelj · Public domain
+https://commons.wikimedia.org/wiki/File:Mikul%C3%A1%C5%A1_night_1.jpg
+
+crown16 · Ricardalovesmonuments · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Kleinseitner_Ring_52_Prag_1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+ridge156 · Øyvind Holmstad · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_domen_til_St._Nikolai_kirken_Church_Mala_Strana.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+ridge88 · ŠJů ( cs:ŠJů ) · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%BD_svat%C3%BD_Mikul%C3%A1%C5%A1,_od_Strahova.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+s18 · Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Caf%C3%A9_22_(50252287947).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+s20 · Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Svatomikul%C3%A1%C5%A1sk%C3%A1_m%C4%9Bstsk%C3%A1_zvonice,_Caf%C3%A9_22,_Gr%C3%B6mlingovsk%C3%BD_pal%C3%A1c_(50251447128).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+g0 · Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-13_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Gr%C3%B6mlingovsk%C3%BD_pal%C3%A1c_(50053692597).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+名称、建造史和尺寸参考
+https://www.stnicholas.cz/en/about-the-church/
+https://prague.eu/cs/objevujte/kostel-sv-mikulase-mala-strana/
+https://virtualni.praha.eu/veze/kostel-sv-mikulase-na-malostranskem-nam
+https://praguecitytourism.cz/co-delame/provoz-pamatkovych-objektu/svatomikulasska-mestska-zvonice/
+
+Malostranské náměstí · horní a dolní část, 75652, 75514, 77121, 77194, 74524
+data base © IPR Praha · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://geoportalpraha.cz/data-a-sluzby/225f0faf-c041-439d-a3b5-b2bada225683
+https://geoportalpraha.cz/data-a-sluzby/28a24eb4-5ee8-436e-b0bb-357025258211
+https://isdtmk.dtm-praha-sck.cz/
+© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright
+https://www.openstreetmap.org/way/30325704
+https://www.openstreetmap.org/way/409247608
+https://www.openstreetmap.org/way/409247610
+
+2010 至 2023 年不同日期的街景各自配准。房号、通往 Tržiště 的通道及北侧院门参考街道记录。门洞按测绘与照片定位，院内看不到的拱顶、灯具和墙面细部为推断。
+sightlines.bin · 2023 年 IPR 城市摄影网格。按实景视锥裁剪、压缩几何和纹理坐标，供实拍对照中远景使用。
+strahov.bin / strahov.webp · data base © IPR Praha，CC BY 4.0。V88 的东北远景来自 praha2023_merged_WM 的实测三角网和 343 个可见纹理节点。按城市坐标裁剪、分段量化并从原始三角面重采样。ŠJů 的 V88 照片仅用于取景与复核，署名见上文。
+westline.bin / westline.webp · data base © IPR Praha，CC BY 4.0。小城桥塔以西的修道院、屋顶、山坡与树冠来自 praha2023_merged_WM 的实测三角网及 285 个纹理节点，按可见面裁剪、量化和重采样，日间另按背光实拍调整墙面、瓦与树荫的亮度。对照 Uoaei1 的 2017 年桥塔全景，在市政网格保留的端点间补齐两处塔尖细杆及一处旗杆，杆径为估计。照片用于辨认和复核，未用作此远景的贴图。照片来源与许可见 ../roofline/CREDITS.txt。
+quad.json / quad.webp · 原耶稣会会院 75652 的瓦带、烟道、老虎窗和天窗。屋面剖面来自同一城市网格，瓦纹以 V38 复查。V38 的署名和许可亦见上文。
+professed.webp / seal.bin · 西、东、北面与 25 号入口，用 Q1、Q2、Q24、Q30 校正墙面与标识，裁切石材和门窗纹理，重投影至实景所在立面。徽章用轮廓、灰度与曲面估计起伏。
+lanes.bin / fan.webp / cover.webp / refuge.webp / woven.webp / inset.webp / court.webp / markings.webp · ZPS_OPL、ZPS_KR 与地形三角网相交，按 Q24、Q30 和 IPR 摄影网格校正铺装比例、盖板与导向线。车轮遮住的标线没有补齐。
+trinity.webp / fleck.webp · V133、V149 与 Q30 的石材表面、雕像轮廓、局部色彩及纹理。柱脚边界使用 ZPS_OPL 1000423761666。人物背面与铭文不是逐字扫描。
+precinct.webp / palace.webp / wing.webp / courses.webp · 以 V132、V133、V149 校正三条临街立面、门窗和阳台，屋面使用 IPR 2023 正射图的原地采样与瓦缝方向。遮挡的少量瓦面沿同坡邻排延续。
+winter-grit.webp / winter-ground.webp / winter-mirror.webp · 2010 年 1 月 13 日 V132、V133、V134。以三张照片可见路面提取积雪覆盖与冰泥纹理，凸面镜的静态反射裁自 V133。雪量、遮挡路段及标牌埋深为估计。
+veranda.js · 260/11 号前的露台按 2023 年正射图和 V112 复查。2010 年冬照隐藏露台与坐客。人物扫描的作者、许可与姿势变换见 people/CREDITS.txt。
+两盏高杆灯及沿街路灯参考 MHMP 及四张实拍，见 lamps/CREDITS.txt。
+
+改编摄影贴图以 CC BY-SA 4.0 共享，保留以下每份原图的署名和原始许可证。
+https://creativecommons.org/licenses/by-sa/4.0/
+Q1 · 圣瓦茨拉夫堂的转角 · Matěj Orlický · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Jesuit_monastery_in_Mal%C3%A1_Strana_St_Wenceslaus.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Q2 · 面向电车道的东楼 · Adam Zivner · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_profesn%C3%AD_d%C5%AFm.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Q24 · 小城广场 25 号的门廊 · JiriMatejicek · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Malostranske_nam_25_portal.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Q30 · 西广场的七列窗 · Matěj Orlický · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Profesn%C3%AD_d%C5%AFm_(Mal%C3%A1_Strana).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+V149 · 从石阶望圣三柱和城堡 · VitVit · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_horn%C3%AD.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+V132 · 从双臂路灯望向南街 · cs:ŠJů · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_horn%C3%AD_%C4%8D%C3%A1st,_ji%C5%BEn%C3%AD_strana.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+V133 · 北街回望三角方尖碑 · cs:ŠJů · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_horn%C3%AD_%C4%8D%C3%A1st.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+V134 · 沿南街望向圣尼古拉钟楼 · cs:ŠJů · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_ji%C5%BEn%C3%AD_vozovka.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+V112 · 从拱廊看三金冠之家 · Simon Legner ( User:simon04 ) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_10_(IMG_0265).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+史料、建筑名录与后期维修照片，仅供核查
+https://cs.wikipedia.org/wiki/Sloup_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_(Mal%C3%A1_Strana)
+https://www.drobnepamatky.cz/node/9725
+https://www.idnes.cz/praha/zpravy/praha-mala-strana-morovy-sloup-poskozeni-boure.A230818_082511_praha-zpravy_vich
+https://cs.wikipedia.org/wiki/Lichten%C5%A1tejnsk%C3%BD_pal%C3%A1c_%28Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%29
+https://cs.wikipedia.org/wiki/Hartigovsk%C3%BD_pal%C3%A1c
+https://cs.wikipedia.org/wiki/Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD
+
+
+小城广场南街与钟楼门前
+walk.webp / walk.json · IPR Praha 2023，逐行定位菱形中心和深色铺地的交界。三条横带的间距按影像分别测量。paving.js 在原有素材上依 V24 的近照重排台阶、格纹、石沟和排水盖。
+wet-setts.webp · 从 V112 的雨后路面透视校正后局部取样。按石缝恢复重复尺度与方向，遮挡区域沿用相邻石面。
+parking.json / coachwork.webp · 定位依据 V132、V133、V134、V111、V112、V149。少量车灯取自 V133，另从 V111、V112 分别取样车身、玻璃、轮圈和灯具，不含号牌。车型、背面轮廓和轮胎尺寸为估计。car-glass.webp 为同一城市模型在对应街位的环境反射采样。
+vine.bin / vine.webp / shop.webp · 261/10 与 262/9。V111、V112 校正停车标志、店面、橱窗、灯、坐具和藤蔓。s117 给出相邻拱洞内的灯、柜、菜单和两桌座位，s9 早年照片补充门楣。颜色和形状经重投影、裁剪、修边和降采样。遮挡处的枝叶、家具、局部背面、人员衣着姿态为推断。路人与用餐者的扫描来源见 people/CREDITS.txt。
+上述含 CC BY-SA 3.0 或 4.0 照片的改作纹理按 CC BY-SA 4.0 共享。测绘数据及其署名另见上文。
+https://creativecommons.org/licenses/by-sa/4.0/
+
+V111 · 梅采纳谢餐馆的断山花 · Simon Legner ( User:simon04 ) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_10_(IMG_0262).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+s117 · Simon Legner ( User:simon04 ) · 20 May 2019 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_9_(IMG_0263).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+s9 · Jerzy Strzelecki · 2 May 2015 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C5%BDernov%C5%AF,_U_ber%C3%A1nka,_U_Vogl%C5%AF_01(js).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+556/29 号钟楼南面 · 封檐、门道、拼石与有日期的街面
+V24 Matěj Baťha 与 V72 VitVit 的门洞、石层、折牌和白车的观光标牌经投影与遮挡补全，见本页相应来源和授权。铜面取 V25 与 V185 交叉比照，单独重建两根指针。V10、25、38、43、72、88、134、157、185 的指针角度在独立相片中取样。四面同步是推定。
+tower_street.json 和 belfryCars.js 按 V72 中两部敞篷车以及 V157 局部车侧布置。车轮、软篷、车灯可见部分以影像估计，背面和白车底盘资料不全。tour-glass.webp 是从同一模型的三处停车点渲染的反射贴图。人物素材见 people/CREDITS.txt。无车辆身份记录。

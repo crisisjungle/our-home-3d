@@ -1,0 +1,24 @@
+{
+  "key": "fiZen_11",
+  "marks": 5,
+  "rmsPx": 5.9711,
+  "lineSamples": 4,
+  "lineRmsPx": 5.5004,
+  "dimensions": [
+    1.71128,
+    5.49205
+  ],
+  "referenceOnly": {
+    "id": "fiZen_11-raw",
+    "title": "Santa Maria del Fiore 0036.jpg",
+    "author": "Arnaud 25",
+    "license": "CC BY-SA 3.0",
+    "frame": [
+      1200,
+      1600
+    ],
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_0036.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Santa_Maria_del_Fiore_0036.jpg",
+    "sha256": "623c429b6c44127b321d0b8f3ca9a76af096472614304fa3f6f3e8a93c5c51de"
+  }
+}

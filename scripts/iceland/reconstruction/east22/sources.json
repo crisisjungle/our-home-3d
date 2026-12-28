@@ -1,0 +1,597 @@
+{
+ "south82": {
+  "author": "Mustang Joe",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfjörður,_Iceland_(51636864605).jpg",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2851636864605%29.jpg",
+  "file": "work/cross11/raw82.png",
+  "size": [
+   5995,
+   4001
+  ],
+  "sha256": "958f90240c32622c6f462e47e0be81c59951b278c9b1afdcc483a4fb77cd2e81",
+  "rgb_sha256": "370bfc5b47c5e08cd89c6fccb331539a5e173fb186bb09c85cd4eeaeead2678c",
+  "original": {
+   "file": "refs/native/82.jpg",
+   "size": [
+    5995,
+    4001
+   ],
+   "sha256": "be207b346421d89db32d4da16f14856397060dc5c6b4374ffd26b55b914656e1",
+   "rgb_sha256": "da0dabde1fa4b48050b633d4d2c38bc1e6bbf08a873c28aae967ae78516449e1"
+  },
+  "usage": [
+   "bedding",
+   "stereo",
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    2712.119172281307,
+    854.7328731698419,
+    141.23280108733329,
+    -673435.3811457539
+   ],
+   [
+    -1.8557692025651342,
+    856.040496225853,
+    -2632.4993391767625,
+    206809.50301037842
+   ],
+   [
+    -0.024342517251975244,
+    0.9879595984835928,
+    0.1527850569197631,
+    214.42068889571848
+   ]
+  ],
+  "crop": [
+   0.0,
+   338.4910214171989,
+   5995.0,
+   3372.1875
+  ],
+  "lens": [
+   -0.006011480874136081,
+   0.007578971026026214
+  ]
+ },
+ "south81": {
+  "author": "Mustang Joe",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfjörður,_Iceland_(53154146167).jpg",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853154146167%29.jpg",
+  "file": "work/cross11/raw81.png",
+  "size": [
+   5983,
+   3365
+  ],
+  "sha256": "7c0496af0e07e7540092e69ff4cb24bad8b662a81829f2bb835903ed9cca7d57",
+  "rgb_sha256": "544124850b75eac106a3aaaa82321d5b0ff2c089ab59c7ee7144d31831f55a6b",
+  "original": {
+   "file": "refs/native/81.jpg",
+   "size": [
+    5983,
+    3365
+   ],
+   "sha256": "b2f6861720f8b20dfec454299f714875475fac3a1d1554c46dff08ecc51f724d",
+   "rgb_sha256": "843980d31d5f7e215991181a56802a48c34e964413183a5bf4293e3020dcd6a5"
+  },
+  "usage": [
+   "bedding",
+   "stereo",
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    1185.3225518454929,
+    1400.8059605731814,
+    84.32251621560515,
+    -365965.6517978128
+   ],
+   [
+    -252.4281681510438,
+    566.7240404652564,
+    -1597.537939429071,
+    443059.1285177251
+   ],
+   [
+    -0.405687483332097,
+    0.9080142408417756,
+    0.10453613870907785,
+    692.4115098017179
+   ]
+  ],
+  "crop": [
+   0.7777777777773736,
+   0.0,
+   5982.222222222223,
+   3365.0
+  ],
+  "lens": [
+   -0.00571937979893772,
+   0.011616613439646272
+  ]
+ },
+ "bay168": {
+  "author": "Sergei Gussev",
+  "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19390338584).jpg",
+  "license": "CC BY 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Iceland_%2819390338584%29.jpg",
+  "file": "refs/video/clips/phone/168.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "sha256": "37dc32d414566a24dac668152f2902b90983e2692992582d1c92ccf8fdcac45d",
+  "rgb_sha256": "965459e3cfe79b4e40e8abad994ac3f437976a4d5475889a7d4827337e97ff85",
+  "usage": [
+   "outline",
+   "stereo",
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    155.51178939056743,
+    1589.300792213853,
+    68.13778158872738,
+    228604.91394703864
+   ],
+   [
+    -479.97984358452914,
+    353.0056623209913,
+    -1342.8926891477593,
+    966861.6400765755
+   ],
+   [
+    -0.8114864913887827,
+    0.5795615438305906,
+    0.07482039298363467,
+    1599.5325217169093
+   ]
+  ],
+  "crop": [
+   0.0,
+   217.03578950262818,
+   3264.0,
+   1836.0
+  ]
+ },
+ "bay170": {
+  "author": "Sergei Gussev",
+  "source": "https://commons.wikimedia.org/wiki/File:Iceland_(20012980985).jpg",
+  "license": "CC BY 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Iceland_%2820012980985%29.jpg",
+  "file": "refs/video/clips/phone/170.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "sha256": "612943d25049cc84c3d80ee6fe070fa9232d5b5eb72782206d7cb3a222921b50",
+  "rgb_sha256": "f6479099fb28e888caa7750ed664e4afd33702c143f1174cfa42ff2278e11a09",
+  "usage": [
+   "outline",
+   "stereo",
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    784.7403354834546,
+    1377.423404969685,
+    134.04107694888842,
+    -367025.62862446817
+   ],
+   [
+    -321.38649456448843,
+    502.2649980837159,
+    -1283.5095567633207,
+    654277.9861809778
+   ],
+   [
+    -0.4975357450621206,
+    0.8452954369975065,
+    0.19476603034583534,
+    1027.8348247435588
+   ]
+  ],
+  "crop": [
+   0.0,
+   541.6617816724029,
+   3264.0,
+   1836.0
+  ]
+ },
+ "bay97": {
+  "author": "Joe deSousa",
+  "source": "https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42541650734).jpg",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2842541650734%29.jpg",
+  "file": "refs/video/clips/nikon/97-rectilinear-hi.jpg",
+  "size": [
+   4096,
+   1536
+  ],
+  "sha256": "087b85595ddfca71390471b4ac08285283cfd53a35cd90611256af78cce513d0",
+  "rgb_sha256": "e2adda6c98da7e566f9e906d5872bae9c29881a69a0aafb0250fb0d66ceca143",
+  "original": {
+   "file": "refs/video/clips/nikon/97-native.jpg",
+   "size": [
+    10846,
+    3353
+   ],
+   "sha256": "f21c3d840293aa08691aefe7b43c1a545d7fa5c24e18d27f6d705b1621b049e9",
+   "rgb_sha256": "5dbdc7b343f5e034a54f6202ecb3cd62982677c7a221ece44decd3b643ec84db"
+  },
+  "usage": [
+   "bedding",
+   "outline",
+   "stereo",
+   "compare"
+  ],
+  "kind": "地面全景",
+  "P": [
+   [
+    -25.399371680880027,
+    3049.53403624307,
+    81.7297111893372,
+    -1556365.6534869291
+   ],
+   [
+    -664.5407093698577,
+    211.23467273726902,
+    -2849.1861753703306,
+    2062045.9660078292
+   ],
+   [
+    -0.9494907259351913,
+    0.30181049848725705,
+    0.08589402986201551,
+    2808.83265794038
+   ]
+  ],
+  "crop": [
+   424.0760324412324,
+   0.0,
+   2730.6666666666665,
+   1536.0
+  ],
+  "cylinder": [
+   3131.477502745674,
+   535.5577650849256,
+   33.05507201011325,
+   -1.2630306628466923,
+   632.5261056597864,
+   849.9995175340465,
+   306.1596071047413,
+   0.012382520065208008
+  ]
+ },
+ "Vac": {
+  "author": "Jozef Vacval, September 2022",
+  "source": "https://vacval.com/fotoalbumy/kirkjufell/album",
+  "license": "仅作测量与对照",
+  "file": "refs/crags12/v11.jpg",
+  "size": [
+   2000,
+   1333
+  ],
+  "sha256": "72e8e0afb5a6f827c8c070f3c887efeb5d55a48f8e266d9e6ff3c5b9e5fac411",
+  "rgb_sha256": "16ecc66f878b48f99003bcce7ee29c5acce37c945ebaab66adeced38003412ac",
+  "usage": [
+   "compare"
+  ],
+  "kind": "高机位",
+  "P": [
+   [
+    1408.870069623773,
+    712.1859125751259,
+    -277.9711648909794,
+    -423752.0679538841
+   ],
+   [
+    -9.303975375450454,
+    13.923772622938795,
+    -1479.6442809131333,
+    824705.3125467938
+   ],
+   [
+    0.02559997000255268,
+    0.9414894232224779,
+    -0.336068902899501,
+    -58.759625320631045
+   ]
+  ],
+  "crop": [
+   0.0,
+   29.0,
+   2000.0,
+   1125.0
+  ]
+ },
+ "Bei": {
+  "author": "Emily Bei Cheng, July 2023",
+  "source": "https://www.peakbagger.com/peak.aspx?pid=31029",
+  "license": "仅作测量与对照",
+  "file": "refs/crest/p23205L.jpg",
+  "size": [
+   1614,
+   1058
+  ],
+  "sha256": "520cd62f4eeed5ffa2f6775927f398ae90921eb84ae81cb7c5f88a93093a81c4",
+  "rgb_sha256": "5f1e0623eed4cde2471ad2674b42cff3466de3711e5a037e00345faf4b364fa7",
+  "usage": [
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    1032.396335561084,
+    803.3700177860553,
+    -248.72372799987946,
+    -1005735.1984195387
+   ],
+   [
+    -17.641991549054353,
+    181.83760170254843,
+    -1172.4718085776833,
+    334834.6346023116
+   ],
+   [
+    -0.03907838437945006,
+    0.9535280305741155,
+    -0.29875939279584246,
+    -835.3767927445517
+   ]
+  ],
+  "crop": [
+   0.0,
+   0.0,
+   1614.0,
+   907.875
+  ]
+ },
+ "south99": {
+  "author": "Joe deSousa",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfjörður,_Iceland_(45524177525).jpg",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2845524177525%29.jpg",
+  "file": "work/cross11/raw99.png",
+  "size": [
+   6016,
+   4016
+  ],
+  "sha256": "c5870c23b47f75b29f7d30584e7ba77458c7e464d0c349daf9a21e21253383fb",
+  "rgb_sha256": "e0355deb32497dea3cf991221ac39f856c9a66dd6d2fe4e521803f0b36f00db1",
+  "original": {
+   "file": "refs/native/99.jpg",
+   "size": [
+    6016,
+    4016
+   ],
+   "sha256": "68e229e3557d2b55e987cf663cb3d417cf96db0b4ff09ddcf01718e0f4fcc003",
+   "rgb_sha256": "8ee17ec0a239480014a87b62a26c6ba27f2e8207e02d66e3cfc145c192b4ed10"
+  },
+  "usage": [
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    996.4185900930704,
+    888.6242711013334,
+    -42.53788748431136,
+    10709.549069816918
+   ],
+   [
+    -56.18881832793145,
+    491.6854554616624,
+    -1088.3943457895762,
+    39488.52976313745
+   ],
+   [
+    -0.0865569006087373,
+    0.9955800558712145,
+    -0.03644523711651087,
+    35.085878765664795
+   ]
+  ],
+  "crop": [
+   0.0,
+   0.0,
+   6016.0,
+   3384.0
+  ],
+  "lens": [
+   -0.029540695058548592,
+   0.019247153131356057
+  ]
+ },
+ "south98": {
+  "author": "Mustang Joe",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfjörður,_Iceland_(47929730436).jpg",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2847929730436%29.jpg",
+  "file": "work/cross11/raw98.png",
+  "size": [
+   6016,
+   4016
+  ],
+  "sha256": "cf31d1fc4d6b8630f9648d860114cd931ee9091e8d8310c99415b276b1a332d4",
+  "rgb_sha256": "b4f00d09f5e01bf87ce881fdca5f8c0691e090259423dc95e38ca0cf3f27d72f",
+  "original": {
+   "file": "refs/native/98.jpg",
+   "size": [
+    6016,
+    4016
+   ],
+   "sha256": "b7ade9b1c71eb7fc6a7026f90567b43de4965083afce3e9f69e3f6ffdb70de47",
+   "rgb_sha256": "11d714414c126538353eddbf07aa24c31575af80049465bd296e4b1c2662a51f"
+  },
+  "usage": [
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    1414.001550178406,
+    740.8359389216755,
+    112.34943667544458,
+    -41088.46044000869
+   ],
+   [
+    36.22784115037871,
+    657.8540897597799,
+    -1313.6416304204558,
+    94950.70796603356
+   ],
+   [
+    0.03636238801338902,
+    0.9914344420877863,
+    0.12544131608064238,
+    109.33724447570248
+   ]
+  ],
+  "crop": [
+   0.0,
+   170.29399041196348,
+   6016.0,
+   3384.0
+  ],
+  "lens": [
+   -0.021054591010539685,
+   0.03124112446684505
+  ]
+ },
+ "bay166": {
+  "author": "Sergei Gussev",
+  "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19826263149).jpg",
+  "license": "CC BY 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Iceland_%2819826263149%29.jpg",
+  "file": "refs/video/clips/phone/166.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "sha256": "2a13b2182d6e71c0573c1bdc361b029fab7b3196247059bbac99161c2830ac8e",
+  "rgb_sha256": "4ef3e2149da544d35850132f85860a3f43b280fa0d6099c92effedda0a059113",
+  "usage": [
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    589.0299150691335,
+    1460.1876744418064,
+    185.97726061007475,
+    -563400.8971257553
+   ],
+   [
+    -394.5822415287641,
+    483.3447231654709,
+    -1254.740833861869,
+    863563.4880068339
+   ],
+   [
+    -0.602682295945495,
+    0.7600170260149545,
+    0.2432039685557185,
+    1296.0233656239689
+   ]
+  ],
+  "crop": [
+   0.0,
+   612.0,
+   3264.0,
+   1836.0
+  ]
+ },
+ "bay172": {
+  "author": "Sergei Gussev",
+  "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19825057230).jpg",
+  "license": "CC BY 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Iceland_%2819825057230%29.jpg",
+  "file": "refs/video/clips/phone/172.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "sha256": "e5efd097c61b5d1c7f9fa809d012e3ab23ddb198467f13799dc9cb750771435e",
+  "rgb_sha256": "7140570ea8721ba1199ef9a4d930795008b9f23dad332911bd7df772e33f75c1",
+  "usage": [
+   "compare"
+  ],
+  "kind": "地面",
+  "P": [
+   [
+    618.8712166085589,
+    1465.1407931324013,
+    55.99786273454965,
+    -107132.17739871138
+   ],
+   [
+    -375.9659046539203,
+    475.68492332808535,
+    -1327.671711202468,
+    717624.4699497237
+   ],
+   [
+    -0.5992097950514873,
+    0.795775786518866,
+    0.08768420099786951,
+    1143.678939245217
+   ]
+  ],
+  "crop": [
+   0.0,
+   229.6934664878795,
+   3264.0,
+   1836.0
+  ]
+ },
+ "caio2_001": {
+  "author": "Caio Cezar",
+  "source": "https://www.pexels.com/zh-cn/video/4k-34476925/",
+  "license": "Pexels License",
+  "file": "work/sfm/hd/caio2_001.png",
+  "size": [
+   3840,
+   2160
+  ],
+  "sha256": "83c9b3b1bacf8433ac4ae4d7ff3b01b0ee5f845246c40ebf1c810b53478b0fb1",
+  "rgb_sha256": "f32d4458e181bce4e89b1e1879c85b078d528a6efa6c0d667f8562e7b3295d40",
+  "usage": [
+   "compare"
+  ],
+  "kind": "航拍",
+  "P": [
+   [
+    1365.609787975274,
+    612.3681918617802,
+    36.85107275155697,
+    -377126.5321140042
+   ],
+   [
+    88.60577536338499,
+    465.9010520871598,
+    -1256.5142749755016,
+    -23607.554846329214
+   ],
+   [
+    0.14148055490621989,
+    0.9897618282300403,
+    0.018835497396044745,
+    -351.62831899482853
+   ]
+  ],
+  "crop": [
+   0.0,
+   0.0,
+   3840.0,
+   2160.0
+  ]
+ }
+}

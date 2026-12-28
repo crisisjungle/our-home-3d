@@ -1,0 +1,704 @@
+{
+  "sources": {
+    "sg44": {
+      "path": "sg44-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(136).jpg",
+      "width": 3264,
+      "height": 4928,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Interior_of_the_Duomo_%28136%29.jpg",
+      "sha256": "2c3f3b4c7717241d8f694cf93f85dd8ac40d86822bbdc11012a17dfe82f6931c"
+    },
+    "sg45": {
+      "path": "sg45-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(137).jpg",
+      "width": 3264,
+      "height": 4928,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Interior_of_the_Duomo_%28137%29.jpg",
+      "sha256": "efc1081da2e56e337021b324991c19ffa933a3788487d3e41264d3aceb747b3c"
+    },
+    "sg48": {
+      "path": "sg48-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(144).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Interior_of_the_Duomo_%28144%29.jpg/1920px-Interior_of_the_Duomo_%28144%29.jpg",
+      "sha256": "205af0999a112317a95da7a7e9202ced0425c9756f7f92545c4da73f016d8ffc"
+    },
+    "sg30": {
+      "path": "sg30-960.jpg",
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4532_-_Vetrata_del_Duomo_di_Milano_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+      "width": 960,
+      "height": 1446,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/IMG_4532_-_Vetrata_del_Duomo_di_Milano_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg/960px-IMG_4532_-_Vetrata_del_Duomo_di_Milano_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+      "sha256": "ae12e238882a1f3f3dd06226f5601cced86da3e947f3dbf85f684d0b1b7b9a7e"
+    },
+    "sg85": {
+      "path": "sg85-500.jpg",
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Milano_Duomo_window3_016_3212.jpg",
+      "width": 500,
+      "height": 2649,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Milano_Duomo_window3_016_3212.jpg/500px-Milano_Duomo_window3_016_3212.jpg",
+      "sha256": "829af6d4f1332ff422141e21b387bae3434577748b476f2e824ff350ba9d71cd"
+    },
+    "sg9": {
+      "path": "sg9.jpg",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Milano_katedra_witraz_2.jpg",
+      "width": 250,
+      "height": 718,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Milano_katedra_witraz_2.jpg/250px-Milano_katedra_witraz_2.jpg",
+      "sha256": "209b8ecf2e2e632141fc487afb386227df5d22f2d4e1109903adf912363ac18c"
+    },
+    "sg12": {
+      "path": "sg12-3000.jpg",
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4586_-_Vetrata_del_Duomo_di_Milano_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+      "width": 2048,
+      "height": 1360,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/IMG_4586_-_Vetrata_del_Duomo_di_Milano_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+      "sha256": "637b9221c9810d9737f7124db52a2e8c6675b260a54b2b28104c72d8ad80777c"
+    },
+    "nt6": {
+      "path": "nt6.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(159).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Interior_of_the_Duomo_%28159%29.jpg/1920px-Interior_of_the_Duomo_%28159%29.jpg",
+      "sha256": "89539894e784d337471be6c157f8712b39aff2c357a51054e44b45922f69e82a"
+    },
+    "sg53": {
+      "path": "sg53-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(163).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Interior_of_the_Duomo_%28163%29.jpg/1920px-Interior_of_the_Duomo_%28163%29.jpg",
+      "sha256": "2d1791636835c569a728fd54c13a5f3e3ddafa8a6ad4375d75e335c84b8684d3"
+    },
+    "sg91": {
+      "path": "sg91-500.jpg",
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Milano_Duomo_window7_016_3259.jpg",
+      "width": 500,
+      "height": 2378,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Milano_Duomo_window7_016_3259.jpg/500px-Milano_Duomo_window7_016_3259.jpg",
+      "sha256": "2516835a69dcb184b970459f7a95aeccd6de4972c0788fc17b6e6294ad6be633"
+    },
+    "sg55": {
+      "path": "sg55-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(174).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Interior_of_the_Duomo_%28174%29.jpg/1920px-Interior_of_the_Duomo_%28174%29.jpg",
+      "sha256": "4098ae8a31375478f3f839def7b8a2a7440170e0fb9e212a5fcd7dcb24986ab8"
+    },
+    "sg56": {
+      "path": "sg56-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(185).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Interior_of_the_Duomo_%28185%29.jpg/1920px-Interior_of_the_Duomo_%28185%29.jpg",
+      "sha256": "4d0f316adfd2d712aa4f1ca46e693dab4a2465b8d76cd5f6696ceb6adca7d79f"
+    },
+    "sg113": {
+      "path": "sg113-1920.jpg",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%BE%A9%E5%A4%A7%E5%88%A9%E7%B1%B3%E8%98%AD%E5%A4%9A%E6%91%A9%E5%A4%A7%E6%95%99%E5%A0%82175.jpg",
+      "width": 1920,
+      "height": 2888,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%E7%BE%A9%E5%A4%A7%E5%88%A9%E7%B1%B3%E8%98%AD%E5%A4%9A%E6%91%A9%E5%A4%A7%E6%95%99%E5%A0%82175.jpg/1920px-%E7%BE%A9%E5%A4%A7%E5%88%A9%E7%B1%B3%E8%98%AD%E5%A4%9A%E6%91%A9%E5%A4%A7%E6%95%99%E5%A0%82175.jpg",
+      "sha256": "362270b4001e14c3bee4f26ce644d547e83eee6f4715344dc659ecf6714f049d"
+    },
+    "ca3": {
+      "path": "ca3.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(213).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Interior_of_the_Duomo_%28213%29.jpg/1920px-Interior_of_the_Duomo_%28213%29.jpg",
+      "sha256": "541ce79948e6d93721fbccc0f3c6c33af0e113389fb8170b3fe54bdd3530cd55"
+    },
+    "sg61": {
+      "path": "sg61-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(218).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Interior_of_the_Duomo_%28218%29.jpg/1920px-Interior_of_the_Duomo_%28218%29.jpg",
+      "sha256": "a2a88bd30a212037e20242aa465d1d3799ed51f08062a696fbc5c3a44916bdf3"
+    },
+    "im155": {
+      "path": "im155-4096.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_3.jpg",
+      "width": 4032,
+      "height": 3024,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_3.jpg",
+      "sha256": "2eb24cbcd589bf49fc75c03ef8b1f2dafee0064090be8bc1d3bc150e7eaf7eee"
+    },
+    "im143": {
+      "path": "im143-4096.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_14.jpg",
+      "width": 3024,
+      "height": 4032,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_14.jpg",
+      "sha256": "c0d38bfafda093b7f2030270c947314a1ab5f09660ebb86b5d0fd6b19e4c87c3"
+    },
+    "sg63": {
+      "path": "sg63-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(67).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Interior_of_the_Duomo_%2867%29.jpg/1920px-Interior_of_the_Duomo_%2867%29.jpg",
+      "sha256": "254a7b79f83523e10310b632fdc41e811a0db0c19750dd77795c72dae69902ee"
+    },
+    "sg81": {
+      "path": "sg81-2450.jpg",
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Milano_Duomo_Sant%27AmbrogioWindow_016_3286.jpg",
+      "width": 2373,
+      "height": 10294,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Milano_Duomo_Sant%27AmbrogioWindow_016_3286.jpg",
+      "sha256": "ff83d819fd7e4f2c5707c3d04a9be08eacf5c828514cb28449f14e7f740076ff"
+    },
+    "sg37": {
+      "path": "sg37-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(110).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Interior_of_the_Duomo_%28110%29.jpg/1920px-Interior_of_the_Duomo_%28110%29.jpg",
+      "sha256": "aa916251f4b832472621618fb966ddfbf29b0a09abe8820120c7414e38427b54"
+    },
+    "sg35": {
+      "path": "sg35-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(106).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Interior_of_the_Duomo_%28106%29.jpg/1920px-Interior_of_the_Duomo_%28106%29.jpg",
+      "sha256": "78949c8823b98b151db27d601dff533c94db29abc8236a4ae9a5b5e70f3e9e37"
+    },
+    "sg33": {
+      "path": "sg33-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(103).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Interior_of_the_Duomo_%28103%29.jpg/1920px-Interior_of_the_Duomo_%28103%29.jpg",
+      "sha256": "c5892915ecc89675b25fbed53040a48133ad3e184211a8c8b6cc682e5b801ee5"
+    },
+    "cr3": {
+      "path": "cr3.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(96).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Interior_of_the_Duomo_%2896%29.jpg/1920px-Interior_of_the_Duomo_%2896%29.jpg",
+      "sha256": "9f9696ad198cf5d5233f88b03580b4c964389567d8fde1fe474aab6140278dbc"
+    },
+    "sg70": {
+      "path": "sg70-3000.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(91).jpg",
+      "width": 3264,
+      "height": 4928,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Interior_of_the_Duomo_%2891%29.jpg",
+      "sha256": "6e1b4f1ab7b15696b8c392fe52cbd99c0ebe5c1e62fe7b94f31868653754fa77"
+    },
+    "ln32": {
+      "path": "ln32-1920.jpg",
+      "author": "Miguel Hermoso Cuesta",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_02.JPG",
+      "width": 1280,
+      "height": 853,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Duomo_nave_izquierda_02.JPG/1280px-Duomo_nave_izquierda_02.JPG",
+      "sha256": "649f2f00b073a471d45c6e6c513515950cc8969fb1ef65cd0dd7864a03c2634d"
+    }
+  },
+  "windows": {
+    "1": {
+      "name": "Storie di san Giovanni Evangelista",
+      "plates": [
+        [
+          "sg44",
+          [
+            231,
+            221,
+            286,
+            221,
+            193,
+            616,
+            288,
+            617
+          ]
+        ],
+        [
+          "sg45",
+          [
+            215,
+            -40,
+            328,
+            -38,
+            158,
+            683,
+            328,
+            689
+          ]
+        ]
+      ]
+    },
+    "2": {
+      "name": "Antico Testamento I",
+      "plates": [
+        [
+          "sg48",
+          [
+            220,
+            219,
+            287,
+            224,
+            104,
+            630,
+            311,
+            647
+          ]
+        ],
+        [
+          "sg30",
+          [
+            270,
+            -214,
+            376,
+            -202,
+            96,
+            725,
+            421,
+            747
+          ]
+        ]
+      ]
+    },
+    "3": {
+      "name": "Antico Testamento II",
+      "plates": [
+        [
+          "sg85",
+          [
+            89,
+            57,
+            432,
+            57,
+            59,
+            2594,
+            451,
+            2594
+          ]
+        ]
+      ]
+    },
+    "4": {
+      "name": "Antico Testamento III",
+      "plates": [
+        [
+          "sg9",
+          [
+            125,
+            16,
+            326,
+            12,
+            61,
+            1338,
+            455,
+            1341
+          ]
+        ],
+        [
+          "sg12",
+          [
+            143,
+            -19,
+            365,
+            -17,
+            126,
+            289,
+            425,
+            296
+          ]
+        ]
+      ]
+    },
+    "5": {
+      "name": "Nuovo Testamento",
+      "plates": [
+        [
+          "nt6",
+          [
+            215,
+            158,
+            276,
+            160,
+            134,
+            564,
+            329,
+            566
+          ]
+        ]
+      ]
+    },
+    "6": {
+      "name": "Sant’Eligio",
+      "plates": [
+        [
+          "sg53",
+          [
+            170,
+            61,
+            311,
+            62,
+            76,
+            1100,
+            394,
+            1105
+          ]
+        ]
+      ]
+    },
+    "7": {
+      "name": "I beati cardinali Schuster e Ferrari",
+      "plates": [
+        [
+          "sg91",
+          [
+            29,
+            1,
+            453,
+            1,
+            36,
+            2336,
+            481,
+            2335
+          ]
+        ]
+      ]
+    },
+    "8": {
+      "name": "Santa Tecla, Sant’Agnese e la Madonna della Neve",
+      "plates": [
+        [
+          "sg55",
+          [
+            180,
+            34,
+            317,
+            31,
+            68,
+            778,
+            358,
+            787
+          ]
+        ]
+      ]
+    },
+    "9": {
+      "name": "Gervasio e Protasio",
+      "plates": [
+        [
+          "sg56",
+          [
+            239,
+            -5,
+            335,
+            -6,
+            47,
+            839,
+            395,
+            837
+          ]
+        ]
+      ]
+    },
+    "10": {
+      "name": "San Giacomo Maggiore",
+      "plates": [
+        [
+          "sg113",
+          [
+            220,
+            44,
+            316,
+            47,
+            154,
+            711,
+            306,
+            717
+          ]
+        ]
+      ]
+    },
+    "14": {
+      "name": "Santa Caterina d’Alessandria",
+      "plates": [
+        [
+          "ca3",
+          [
+            222,
+            82,
+            314,
+            86,
+            99,
+            640,
+            450,
+            651
+          ]
+        ]
+      ]
+    },
+    "15": {
+      "name": "San Martino di Tours",
+      "plates": [
+        [
+          "sg61",
+          [
+            193,
+            -4,
+            298,
+            0,
+            115,
+            724,
+            391,
+            732
+          ]
+        ],
+        [
+          "im155",
+          [
+            266.6,
+            37.1,
+            297.1,
+            36.7,
+            262.4,
+            242.5,
+            299.2,
+            243.3
+          ]
+        ]
+      ]
+    },
+    "16": {
+      "name": "Sagrestia meridionale",
+      "plates": [
+        [
+          "im143",
+          [
+            391.3,
+            106.1,
+            460.0,
+            89.5,
+            422.6,
+            253.2,
+            490.4,
+            241.6
+          ]
+        ]
+      ]
+    },
+    "24": {
+      "name": "Sagrestia settentrionale"
+    },
+    "25": {
+      "name": "San Giovanni Damasceno"
+    },
+    "26": {
+      "name": "San Carlo Borromeo",
+      "study": "full"
+    },
+    "30": {
+      "name": "Santa Caterina da Siena e Vita della Vergine",
+      "plates": [
+        [
+          "sg63",
+          [
+            188,
+            42,
+            291,
+            43,
+            163,
+            693,
+            280,
+            694
+          ]
+        ]
+      ]
+    },
+    "31": {
+      "name": "Apostoli"
+    },
+    "32": {
+      "name": "Sant’Ambrogio",
+      "plates": [
+        [
+          "sg81",
+          [
+            38,
+            31,
+            438,
+            31,
+            42,
+            2144,
+            465,
+            2144
+          ]
+        ]
+      ]
+    },
+    "33": {
+      "name": "San Giuseppe",
+      "plates": [
+        [
+          "sg37",
+          [
+            222,
+            175,
+            298,
+            178,
+            167,
+            698,
+            325,
+            700
+          ]
+        ]
+      ]
+    },
+    "34": {
+      "name": "Sant’Elena e la Vera Croce",
+      "plates": [
+        [
+          "sg35",
+          [
+            172,
+            51,
+            291,
+            51,
+            141,
+            759,
+            339,
+            767
+          ]
+        ]
+      ]
+    },
+    "35": {
+      "name": "Glorie della Vergine",
+      "plates": [
+        [
+          "sg33",
+          [
+            207,
+            70,
+            288,
+            70,
+            173,
+            648,
+            306,
+            649
+          ]
+        ]
+      ]
+    },
+    "36": {
+      "name": "Santi Quattro Coronati",
+      "plates": [
+        [
+          "cr3",
+          [
+            210,
+            39,
+            299,
+            41,
+            172,
+            671,
+            332,
+            674
+          ]
+        ]
+      ]
+    },
+    "37": {
+      "name": "San Michele Arcangelo",
+      "plates": [
+        [
+          "sg70",
+          [
+            222,
+            114,
+            285,
+            114,
+            200,
+            536,
+            304,
+            536
+          ]
+        ]
+      ]
+    },
+    "38": {
+      "name": "Vetrata miscellanea",
+      "study": "lower",
+      "plates": [
+        [
+          "ln32",
+          [
+            106.7,
+            196.1,
+            141.3,
+            211.7,
+            43.0,
+            305.2,
+            90.9,
+            329.6
+          ]
+        ]
+      ]
+    },
+    "39": {
+      "name": "Storie di Davide",
+      "study": "full"
+    }
+  }
+}

@@ -1,6 +1,7 @@
 import * as T from 'three'
 import R from '@dimforge/rapier3d-compat'
 import {Y} from './studio.js'
+import {attachColliders,colliderBottom,contactParts,isLoose} from './contacts.js'
 import {carryPose,simplePose,suspension} from './grasp.js'
 const V=T.Vector3,Q=T.Quaternion,clamp=T.MathUtils.clamp
 const zero=new V()
@@ -10,34 +11,38 @@ export async function makeWorld(objects,send,shadow){
  world.timestep=1/90;world.maxCcdSubsteps=4
  const active=new Map(), bodies=[],fixed=R.RigidBodyType.Fixed,dynamic=R.RigidBodyType.Dynamic
  let dirty=false,carried=null,sendAt=0,step=0
- for(const o of objects){
+ function register(o){
    const d=o.userData
-   if(!d.shapes.length)continue
-   const b=world.createRigidBody(R.RigidBodyDesc.fixed().setTranslation(...o.position.toArray()).setLinearDamping(.27).setAngularDamping(1.38))
+   if(o.body||!d.shapes.length)return
+   const b=world.createRigidBody(R.RigidBodyDesc.fixed().setTranslation(...o.position.toArray()).setRotation(o.quaternion))
    o.body=b;b.userData=o
    bodies.push(o)
-   colliders(o,d.shapes)
- }
- function colliders(o,shapes){
-   const d=o.userData,b=o.body
-   while(b.numColliders())world.removeCollider(b.collider(0),false)
-   for(const [pos,sz,rot] of shapes){
-      const [x,y,z]=sz.map(v=>Math.max(.0027,v*.5))
-      let c=R.ColliderDesc.cuboid(x,y,z)
-      if(/^(橙子|番茄|鸡蛋 |薰衣草圆枕)/.test(o.name))c=R.ColliderDesc.ball(Math.min(x,y,z))
-      if(d.kg)c.setMass(Math.max(.02,d.kg)/shapes.length)
-      c.setTranslation(...pos).setRotation(new Q(...rot)).setFriction(.72).setRestitution(d.kg<1?.31:.1)
-      world.createCollider(c,b)
-   }
+   attachColliders(world,b,o)
    dirty=true
  }
+ function colliders(o,shapes){
+   const b=o.body
+   while(b.numColliders())world.removeCollider(b.collider(0),false)
+   attachColliders(world,b,o,shapes)
+   dirty=true
+ }
+ for(const o of objects)register(o)
  world.step()
+ dirty=false
  const sync=(o)=>send({['o'+o.userData.id]:[...o.position.toArray(),...o.quaternion.toArray()].map(x=>Math.round(x*100000)/100000)})
  function stop(o){
    active.delete(o)
    if(!o.body)return
    o.body.setLinvel(zero,false);o.body.setAngvel(zero,false)
    o.body.setBodyType(fixed,false)
+ }
+ function suspend(o){
+   if(carried?.pieces.some(k=>k.m===o))release(null,true)
+   stop(o);o.body?.setEnabled(false);dirty=true
+ }
+ function resume(o){
+   o.body?.setEnabled(true)
+   move(o,o.position,o.quaternion,true)
  }
  function move(o,pos,q,remote=false){
    stop(o);o.position.copy(pos);if(q)o.quaternion.copy(q).normalize()
@@ -72,9 +77,16 @@ export async function makeWorld(objects,send,shadow){
      return Math.abs(at.x)<ext.x*.49&&Math.abs(at.z)<ext.z*.49
    })
  }
+ function refreshQueries(){
+   if(!dirty)return
+   world.propagateModifiedBodyPositionsToColliders()
+   world.updateSceneQueries()
+   dirty=false
+ }
  function grasp(o,other,yaw){
    if(!movable(o))return false
    if(carried)release()
+   dirty=true
    const all=[...new Set([o,...other.filter(k=>k.body)])]
    carried={o,depth:0,yaw,grasp:suspension(o),spin:0,
      unsent:true,pieces:all.map(m=>{
@@ -133,9 +145,24 @@ export async function makeWorld(objects,send,shadow){
     const b=o.body;b.setEnabled(true);b.setBodyType(dynamic,true);b.enableCcd(true)
     b.setTranslation(o.position,true);b.setRotation(o.quaternion,true)
     b.setLinvel(velocity,true);b.setAngvel(spin,true)
-    active.set(o,{age:0,hit:new Set()})
+    active.set(o,{age:0})
  }
- function release(dir=null,cancel=false){
+ // 在下一步碰撞前唤醒散件，初速度为零。接触冲量和自转由求解器按实际
+ // 质量、接触位置和两侧材质计算，不能在碰撞后复制投掷物速度。
+ function wakeTargets(){
+   for(const [o,s] of active){
+     if(active.size>=16)break
+     const b=o.body,v=b.linvel()
+     if(s.age>4||Math.hypot(v.x,v.y,v.z)<.45)continue
+     for(let i=0;i<b.numColliders()&&active.size<16;i++){
+       const c=b.collider(i)
+       const hit=world.castShape(c.translation(),c.rotation(),v,c.shape,world.timestep,false,undefined,undefined,undefined,b)
+       const target=hit?.collider.parent()?.userData
+       if(target?.visible&&target.body.isEnabled()&&!active.has(target)&&isLoose(target))wake(target,zero,zero)
+     }
+   }
+ }
+ function release(dir=null,cancel=false,power=1){
    if(!carried)return
    const {pieces,o}=carried;carried=null
    for(const {m} of pieces){
@@ -143,31 +170,46 @@ export async function makeWorld(objects,send,shadow){
      move(m,m.position,m.quaternion,cancel)
    }
    if(cancel)return
-   const v=dir?dir.clone().multiplyScalar(8.65/(1+.175*Math.sqrt(o.userData.kg))).add(new V(0,1.58,0)):zero
-   for(const {m} of pieces)wake(m,v,dir?new V(3,4,-2):zero)
+   const strength=clamp(power,0,1)
+   const v=dir?dir.clone().multiplyScalar((2.2+strength*7.85)/(1+.175*Math.sqrt(o.userData.kg))).add(new V(0,.45+1.13*strength,0)):zero
+   for(const {m} of pieces)wake(m,v,dir?new V(3,4,-2).multiplyScalar(.3+strength*.7):zero)
  }
  function restingRotation(m){
    return carried?.o===m&&carried.dropQ?carried.dropQ:m.quaternion
  }
+ // 手持时刚体暂停，查询必须用网格的实时位姿。织物在落地前切到折叠形状。
+ function obstructed(shift,placing){
+   for(const {m} of carried.pieces){
+     const q=placing?restingRotation(m):m.quaternion
+     const parts=placing&&m.restExtent
+       ? [{offset:zero,rotation:upright,shape:new R.Cuboid(...m.restExtent.clone().multiplyScalar(.5).toArray())}]
+       : contactParts(m.body)
+     for(const {offset,rotation,shape} of parts){
+       const from=offset.clone().applyQuaternion(q).add(m.position)
+       const at=from.clone().add(shift),rot=q.clone().multiply(rotation)
+       const hit=world.intersectionWithShape(at,rot,shape,undefined,undefined,undefined,undefined,c=>{
+         const other=c.parent()?.userData
+         if(!other?.visible||!c.parent().isEnabled()||carried.pieces.some(k=>k.m===other))return false
+         if(!placing&&other.userData.role!=='wall')return false
+         const depth=c.contactShape(shape,at,rot,0)?.distance
+         // 允许几毫米模型接缝误差。贴墙转身后仍能沿墙滑动或退出来。
+         if(!(depth<-.0025))return false
+         return placing||depth<(c.contactShape(shape,from,rot,0)?.distance??0)-1e-5
+       })
+       if(hit)return true
+     }
+   }
+   return false
+ }
  function canPlace(point){
    if(!carried||Math.hypot(point.x-carried.o.position.x,point.z-carried.o.position.z)>2.3)return false
-   const shift=placementShift(point)
-   for(const {m} of carried.pieces){
-     const half=(m.restExtent||m.extent).clone().multiplyScalar(.475)
-     const q=restingRotation(m)
-     const at=m.position.clone().add(shift)
-     at.y+=.004
-     const shape=new R.Cuboid(...half.toArray())
-     if(world.intersectionWithShape(at,q,shape,undefined,undefined,undefined,undefined,c=>{
-       const other=c.parent()?.userData
-       return other?.visible&&!carried.pieces.some(k=>k.m===other)
-     }))return false
-   }
-   return true
+   refreshQueries()
+   return !obstructed(placementShift(point),true)
  }
  function placementShift(point){
-   const bottom=Math.min(...carried.pieces.map(({m})=>
-     m.position.y-(m.restExtent?m.restExtent.y/2:halfSize(m,restingRotation(m)).y)))
+   const bottom=Math.min(...carried.pieces.map(({m})=>m.restExtent
+     ? m.position.y-m.restExtent.y/2
+     : colliderBottom(m.body,m.position,restingRotation(m))))
    const shift=point.clone().sub(carried.o.position)
    if(carried.grasp?.kind==='pole'){
      const base=carried.grasp.low.clone().applyQuaternion(restingRotation(carried.o))
@@ -189,12 +231,12 @@ export async function makeWorld(objects,send,shadow){
    move(o,new V(...values),new Q(...values.slice(3)),true)
  }
  function tick(dt,time){
-   if(dirty){world.step();dirty=false}
+   refreshQueries()
    if(!active.size){step=0;return}
    step+=Math.min(dt,.09)
    let net=time>sendAt
    while(step>=world.timestep){
-      step-=world.timestep;world.step()
+      step-=world.timestep;wakeTargets();world.step()
       for(const [o,s] of active){
          const b=o.body
          s.age+=world.timestep
@@ -202,17 +244,6 @@ export async function makeWorld(objects,send,shadow){
          if(o.position.y<-.6||Math.abs(o.position.z)>7||o.position.x>6.36||o.position.x<-.6){move(o,o.initial,o.original);continue}
          const v=b.linvel()
          const speed=Math.hypot(v.x,v.y,v.z)
-         if(speed>1.8&&active.size<15&&s.age<1.4){
-           const hits=[]
-           for(let i=0;i<b.numColliders();i++)world.contactPairsWith(b.collider(i),c=>{
-             const target=c.parent()?.userData
-             if(movable(target)&&target.userData.kg<Math.min(6,o.userData.kg*5+.15)&&!active.has(target)&&!s.hit.has(target))hits.push(target)
-           })
-           for(const h of hits){
-             s.hit.add(h)
-             wake(h,new V(v.x,v.y,v.z).multiplyScalar(.52),new V(1,2,-1))
-           }
-         }
          if(b.isSleeping()||s.age>8||(s.age>.8&&speed<.014&&Math.hypot(...Object.values(b.angvel()))<.04)){
            stop(o);sync(o);shadow()
          }
@@ -221,36 +252,21 @@ export async function makeWorld(objects,send,shadow){
    if(net){for(const o of active.keys())sync(o);sendAt=time+.068;shadow()}
  }
  // Capsule query against the same furniture and wall colliders.
- const capsule=new R.Capsule(.47,.134),upright=new Q()
- const walkPoint=new V(0,.927,0)
+ // 脚下留约 12 cm 的门槛余量，低茶几和脚凳也能挡住小腿。
+ const capsule=new R.Capsule(.57,.134),upright=new Q()
+ const walkPoint=new V()
  function canStand(x,z){
-   const pt=walkPoint.set(x,.927,z)
+   refreshQueries()
+   const pt=walkPoint.set(x,.827,z)
    return x>=.13&&z<=4.94&&x<=5.31&&z>=-5.87&&!world.intersectionWithShape(pt,upright,capsule,undefined,undefined,undefined,undefined,c=>{
          const o=c.parent()?.userData
-         if(!o||o.userData.role==='decor'||(o.userData.kg>0&&o.userData.kg<2.7&&!/纱门/.test(o.name)))return false
+         if(!o?.visible||!o.body.isEnabled()||o.userData.role==='decor'||(o.userData.kg>0&&o.userData.kg<2.7&&!/纱门|圆凳|浴凳|低矮白脚踏/.test(o.name)))return false
          if(/玻璃门|帘轨/.test(o.name)&&!o.userData.kg&&o.userData.role!=='wall')return false
          return true
       })
  }
  function walk(pos,dx,dz){
-   const load=carried?.o
-   const margin=load?.extent.clone().multiplyScalar(.456)
-   const box=load?new R.Cuboid(...margin.toArray()):null
-   const blocked=(x,z)=>{
-      if(load){
-        const at=load.position.clone().add(new V(x-pos.x,0,z-pos.z))
-        const hit=world.intersectionWithShape(at,load.quaternion,box,undefined,undefined,undefined,undefined,c=>{
-          const obstacle=c.parent()?.userData
-          return obstacle?.userData.role==='wall'&&obstacle.visible&&!carried.pieces.some(k=>k.m===obstacle)
-        })
-        if(hit){
-          const contact=hit.contactShape(box,load.position,load.quaternion,0)
-          // A turn close to the wall must not prevent backing out.
-          if(!contact||hit.contactShape(box,at,load.quaternion,0)?.distance<contact.distance-1e-5)return true
-        }
-      }
-      return !canStand(x,z)
-   }
+   const blocked=(x,z)=>!canStand(x,z)||!!carried&&obstructed(new V(x-pos.x,0,z-pos.z),false)
    if(blocked(pos.x,pos.z)){
      // 从外部同步移动来的家具或切换站点进入狭小缝隙时，解除重叠。
      for(let r=.05;r<.72;r+=.055)for(let i=0;i<16;i++){
@@ -262,6 +278,6 @@ export async function makeWorld(objects,send,shadow){
    if(!blocked(pos.x+dx,pos.z))pos.x+=dx
    if(!blocked(pos.x,pos.z+dz))pos.z+=dz
  }
- return {move,grasp,setRemoved,sweep,place,canPlace,restingRotation,supportedBy,colliders,grip:()=>carried?.grip,release,rotate,offset,walk,canStand,tick,follow,remote,held:()=>carried?.o,carrying:o=>carried?.pieces.some(k=>k.m===o),world,
+ return {register,suspend,resume,move,grasp,setRemoved,sweep,place,canPlace,restingRotation,supportedBy,colliders,grip:()=>carried?.grip,release,rotate,offset,walk,canStand,tick,follow,remote,held:()=>carried?.o,carrying:o=>carried?.pieces.some(k=>k.m===o),world,
  reset(){release(null,true);for(const o of bodies)move(o,o.initial,o.original,true);world.step()}}
 }

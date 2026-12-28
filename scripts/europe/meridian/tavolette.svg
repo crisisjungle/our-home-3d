@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="208" viewBox="0 0 480 208">
+<!-- Each 160 x 104 cell faces a viewer standing to the west of the brass.
+     East signs occupy the top row. No names, explanatory labels or astronomy
+     symbols from the 1976 presentation have been put on the marble. -->
+<style>
+  text { font: 7px "Times New Roman",serif; fill:#111 }
+  .straps { stroke:#000; stroke-width:1.05; stroke-dasharray:1.5 .55; fill:none }
+  .line { fill:none; stroke:#000; stroke-linejoin:round; stroke-linecap:round }
+  .cuts { fill:none; stroke:#fff; stroke-linecap:round }
+</style>
+<rect width="480" height="208" fill="white"/>
+<!-- Due passi, photo 7. The north dish hangs lower. -->
+<g id="libra">
+  <text x="156" y="9" text-anchor="end">22 IX</text>
+  <path d="M32 35 Q49 36 76 24 L86 24 Q113 33 120 29 Q117 36 87 31 L79 39 75 31 Q33 44 32 35Z"/>
+  <path class="line" stroke-width="2.3" d="M38 43 Q34 41 34 37 Q26 35 31 30 M116 37 Q117 33 117 31 Q124 29 121 25"/>
+  <g class="line" stroke-width="1.8">
+    <ellipse cx="77" cy="22" rx="5.1" ry="5.7"/>
+    <ellipse cx="84.6" cy="24" rx="4.5" ry="4" transform="rotate(31 85 24)"/>
+  </g>
+  <path class="straps" d="M16 80 37 41 59 80 M37 42 38 78 M98 74 117 36 141 73 M117 37 119 70"/>
+  <path d="M15 80 Q24 74 59 79 Q61 97 39 98 Q15 98 15 80 M96 73 Q122 66 142 73 Q143 89 120 91 Q97 92 96 73"/>
+  <path class="cuts" stroke-width=".88" d="M16 82 Q31 90 58 81 M98 75 Q117 82 140 75"/>
+</g>
+<g id="aries" transform="translate(0 104)">
+  <text x="5" y="99">20 III</text>
+  <path d="M29 74 Q29 66 30 54 Q31 34 48 32 L83 31 Q92 31 97 27 L111 18 Q117 15 120 19 L131 37 127 41 125 39 123 43 121 40 119 44 116 40 113 55 111 51 109 59 106 56 105 63 102 59 100 67 97 65 95 70 91 67 88 71 86 68 82 72 78 69 76 73 74 69 70 74 68 70 62 74 61 70 58 72 55 66 46 54 41 54 38 64 37 58 35 65 35 72 32 77 Z"/>
+  <path d="M40 44 Q36 58 40 70 L39 77 48 90 49 95 55 96 52 90 48 86 45 77 48 64 52 60 55 65 55 73 62 79 67 88 72 90 66 79 61 71 65 61 56 48Z M90 63 94 78 94 86 98 94 105 94 99 88 99 76 102 84 107 92 113 92 106 86 104 76 105 54Z"/>
+  <path class="line" stroke-width="6" d="M110 32 Q90 38 91 21 Q93 7 106 12 Q115 16 109 22"/>
+  <path d="M111 20 104 12 116 14 115 10 125 15 120 19Z"/>
+  <path class="cuts" stroke-width="1.1" d="M42 44 43 54 M51 44 51 51 M65 45 66 48 M87 38 91 36 M89 47 94 43 M104 43 101 51 M100 54 98 58 M111 29 114 27 108 26 M118 28 119 29"/>
+</g>
+<!-- Monti p.57 only. The tail doubles back, and the fish have intertwined
+     bodies. The small Roman dates use the layout of the other floor stones. -->
+<g id="scorpio" transform="translate(160 0)">
+  <text x="156" y="9" text-anchor="end">23 X</text>
+  <path d="M34 55 44 42 57 43 67 48 70 55 65 66 52 65 46 63 38 63Z M67 48 78 52 Q82 61 74 71 L65 66 Q73 55 67 48 M79 53 88 56 Q94 64 84 75 L75 71 Q84 61 79 53 M90 57 99 61 Q102 71 93 79 L85 76 Q96 66 90 57 M100 63 108 67 Q111 76 102 81 L95 80 Q103 74 100 63 M110 69 116 72 Q118 79 111 83 L104 82 Q112 78 110 69 M118 73 125 76 Q126 82 120 83 L113 83 Q120 77 118 73"/>
+  <path class="line" stroke-width="3.3" stroke-dasharray="4 2" d="M122 80 Q152 81 148 41"/>
+  <path d="M148 44 Q136 39 143 30 L144 36 149 34 151 38Z M30 17 Q46 1 54 18 L54 27 47 24 45 17 42 20 34 19 40 14 34 15Z M10 53 Q9 63 16 65 L14 59 20 63 22 70 Q6 71 10 53"/>
+  <path class="line" stroke-width="4.2" stroke-dasharray="8 2.5" d="M50 26 51 42 M22 69 38 61"/>
+  <g class="line" stroke-width="2.2" stroke-dasharray="5.5 1.2">
+    <path d="M58 45 66 34 58 24 61 16 M65 47 78 41 76 30 M73 50 85 46 88 36 M82 52 93 52 97 39"/>
+    <path d="M48 64 41 72 30 79 M55 67 53 76 39 81 M62 68 64 79 55 88 M70 71 74 81 69 90"/>
+  </g>
+</g>
+<g id="pisces" transform="translate(160 104)">
+  <text x="5" y="99">19 II</text>
+  <path d="M76 23 Q100 9 128 33 L122 34 129 39 Q110 52 89 48 Q87 35 76 23Z M53 38 Q42 48 54 64 Q61 75 49 78 L45 71 43 75 37 71 33 77 24 80 31 86 27 89 38 89 44 85 56 88 Q69 88 73 76 L70 51Z"/>
+  <path d="M38 9 47 10 Q80 5 86 42 Q92 56 78 67 Q80 52 59 39 Q40 32 38 17 L43 18Z M61 44 Q71 57 60 70 Q48 85 60 90 Q69 95 77 89 L83 92 85 96 94 100 102 95 95 87 94 80 89 73 84 78 82 84 69 85 Q79 77 78 66 Q77 54 61 44Z"/>
+  <path class="cuts" stroke-width="1.4" d="M62 14 Q71 29 57 32 M107 25 Q99 38 107 44 M54 39 Q80 48 75 70 M62 63 Q45 96 76 88 M68 85 Q77 83 80 73 M53 39 Q43 48 54 64"/>
+  <g fill="white"><circle cx="53" cy="18" r="3.3"/><circle cx="115" cy="32" r="3.3"/></g>
+  <circle cx="53" cy="18" r="1.5"/><circle cx="115" cy="32" r="1.5"/>
+</g>
+<!-- Due passi, interno-meridiana-4. One foreleg raised, pouring vessel. -->
+<g id="sagittarius" transform="translate(320 0)">
+  <text x="156" y="9" text-anchor="end">22 XI</text>
+  <path d="M52 16 57 11 65 11 66 19 71 26 72 37 76 46 Q86 50 97 40 Q108 31 119 40 Q129 47 122 58 L116 62 109 54 Q68 84 53 61 Q49 56 55 43 L54 34 60 30 57 25 53 26Z"/>
+  <path d="M60 55 48 59 Q37 66 49 75 L63 81 57 73 52 70 56 66 67 67 73 82 67 91 75 90 78 83 73 63 Z M98 55 108 72 102 81 97 85 103 85 113 73 108 60 121 65 128 72 124 82 129 80 132 71 127 64 120 52Z"/>
+  <path d="M118 41 Q131 29 136 39 Q140 50 144 54 Q139 53 134 47 L137 59 Q134 58 131 44 Q130 56 134 61 Q124 55 127 43 L121 46Z"/>
+  <path class="line" stroke-width="3.2" d="M69 31 61 27 49 31 29 32 M63 26 69 22 74 34 60 31"/>
+  <path class="line" stroke-width="1.55" d="M36 13 Q25 25 31 36 L39 51 M36 13 52 29 39 51 M19 34 61 29"/>
+  <path d="M16 34 24 31 24 36Z"/>
+  <path class="cuts" stroke-width=".95" d="M53 16 64 13 M66 27 73 33 M56 39 62 34 68 35 M107 53 114 60"/>
+</g>
+<g id="aquarius" transform="translate(320 104)">
+  <text x="5" y="99">20 I</text>
+  <path d="M19 63 31 60 Q36 59 42 44 Q52 18 73 22 L89 27 94 25 98 33 95 39 91 39 Q91 64 62 65 Q39 65 34 76 L31 83 Q19 80 19 63Z"/>
+  <path class="line" stroke-width="2.3" d="M89 38 Q79 -3 103 15 Q110 20 111 32"/>
+  <path class="line" stroke-width="2.5" d="M93 32 Q119 29 124 51 Q127 64 137 70 M91 35 Q114 36 123 54 Q126 68 132 78 M90 37 Q106 42 115 52 Q122 73 125 78 M94 31 Q122 25 128 53 L142 74 M93 37 Q123 47 116 66 L121 74"/>
+  <path class="cuts" stroke-width="1.4" d="M38 52 Q42 61 49 65 M41 46 Q45 60 53 64 M43 43 Q48 57 59 64 M57 27 Q51 48 77 61 M62 25 Q58 49 84 57 M85 26 Q83 41 96 45"/>
+  <path class="cuts" stroke-width=".8" d="M59 30 61 33 59 36 63 39 62 43 68 46 68 50 73 51 75 55 79 56"/>
+</g>
+</svg>

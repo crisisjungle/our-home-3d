@@ -1,0 +1,292 @@
+{
+ "source": {
+  "0": {
+   "i": 0,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/6450_-_Milano_-_San_Raffaele_-_Interno_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6450_-_Milano_-_San_Raffaele_-_Interno_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "a5aca106d340642df5cdc34bb5b554ad6109e6ad7fe198b13cdcf6e7f976bb10",
+   "pose": [
+    3.07954577,
+    2.00711264,
+    -4.66290472,
+    1.30553319,
+    9.56552074,
+    -14.53936851,
+    1728.17985585,
+    680.65232039,
+    1025.60132764,
+    -0.07266811,
+    0.012473
+   ],
+   "initial": [
+    3.06456519,
+    2.04325539,
+    -4.61008272,
+    1.32321448,
+    9.39128412,
+    -14.42846322,
+    1728.17985585,
+    680.65232039,
+    1025.60132764,
+    -0.07266811,
+    0.012473
+   ]
+  },
+  "2": {
+   "i": 2,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/6451_-_Milano_-_San_Raffaele_-_Interno_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6451_-_Milano_-_San_Raffaele_-_Interno_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "6eb8fe1484ec56197e7068a0706e1d8db7781710d971573744b0468fd03f8d0c",
+   "pose": [
+    3.15684301,
+    1.67717357,
+    -4.90085929,
+    -3.04656752,
+    4.57539213,
+    -21.14049748,
+    1733.37088468,
+    679.99781826,
+    1025.7517158,
+    -0.07240888,
+    0.01248656
+   ],
+   "initial": [
+    3.33411717,
+    1.39827494,
+    -4.81351902,
+    -2.78252505,
+    5.44054321,
+    -21.63427751,
+    1733.37088468,
+    679.99781826,
+    1025.7517158,
+    -0.07240888,
+    0.01248656
+   ]
+  },
+  "6": {
+   "i": 6,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/6465_-_Milano_-_San_Raffaele_-_Altare_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6465_-_Milano_-_San_Raffaele_-_Altare_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "6adf7a87c56afd824ee1c24b5a808e106c5c8b00367ba120f24777751fa43ee9",
+   "pose": [
+    2.89715109,
+    1.89706719,
+    -13.64259888,
+    2.68149343,
+    10.51466804,
+    -26.08329486,
+    1728.06841824,
+    680.6046213,
+    1025.56628846,
+    -0.07252766,
+    0.01250383
+   ],
+   "initial": [
+    2.7137924,
+    2.01917937,
+    -13.56426673,
+    2.73328124,
+    9.96192306,
+    -25.21127711,
+    1728.06841824,
+    680.6046213,
+    1025.56628846,
+    -0.07252766,
+    0.01250383
+   ]
+  },
+  "3": {
+   "i": 3,
+   "credit": "Giovanni Dall'Orto, Unknown Lombard painter",
+   "license": [
+    "Attribution",
+    "Public domain",
+    "PDM"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/6454_-_Milano_-_San_Raffaele_-_Anonimo_lombardo_%28sec._XVII%29%2C_L%27arcangelo_e_Tobia_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6454_-_Milano_-_San_Raffaele_-_Anonimo_lombardo_%28sec._XVII%29%2C_L%27arcangelo_e_Tobia_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "00bc7738c44170dc77c22d0ecc1b41e3f59edc18a4b9dcf292b7c09eff6485dd"
+  },
+  "4": {
+   "i": 4,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/6459_-_Milano_-_San_Raffaele_-_Camillo_Procaccini_%28ca._1574-1625%29_-_San_Girolamo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008a.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6459_-_Milano_-_San_Raffaele_-_Camillo_Procaccini_%28ca._1574-1625%29_-_San_Girolamo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008a.jpg",
+   "sha256": "0f1583829ca4837e4d12570a47cf194dc521b51dab6593f7ae489e3e3aafdced"
+  },
+  "5": {
+   "i": 5,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/6460_-_Milano_-_San_Raffaele_-_Camillo_Procaccini_%28ca._1574-1625%29_-_San_Girolamo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008a.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6460_-_Milano_-_San_Raffaele_-_Camillo_Procaccini_%28ca._1574-1625%29_-_San_Girolamo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008a.jpg",
+   "sha256": "eac920725137dc79bdd8a924d1fdb4a1f99136a9d0b6b1fb53d62a4bc532de20"
+  },
+  "9": {
+   "i": 9,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/6463_-_Milano_-_San_Raffaele_-_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6463_-_Milano_-_San_Raffaele_-_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "08636fd4e81bba8b9609b00a75fc860c127f884eb060a38a0ad72d681ff7a282"
+  },
+  "10": {
+   "i": 10,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/6464_-_Milano_-_San_Raffaele_-_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6464_-_Milano_-_San_Raffaele_-_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "9e83342c570bffeeb88c8f3a8fe741e62105da3e12e79c8d396c6da0eb40b4d2"
+  },
+  "11": {
+   "i": 11,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/6465_-_Milano_-_San_Raffaele_-Altare_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:6465_-_Milano_-_San_Raffaele_-Altare_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "5890dc25ee78ac2b53a255b5cd1be7bf4f496bcf3ce795cbfc7d0a4950190e21"
+  },
+  "12": {
+   "i": 12,
+   "credit": "Michele.zanella",
+   "license": [
+    "CC BY-SA 4.0"
+   ],
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/OrganoSanRaffaeleMilano.jpg",
+   "info": "https://commons.wikimedia.org/wiki/File:OrganoSanRaffaeleMilano.jpg",
+   "sha256": "a4f3f125ecebf745e51b645c1a19c43f00b73a3ce78e5ff0b1d9d42fdc2471fe"
+  },
+  "28": {
+   "i": 28,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/6455_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Matteo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg/500px-6455_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Matteo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080515221725",
+   "info": "https://commons.wikimedia.org/wiki/File:6455_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Matteo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "32550ae1a26cdbdaeac6d4899e703f6e1d8f759c5af891ccc39ae6071d51455b"
+  },
+  "29": {
+   "i": 29,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/6456_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Matteo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg/500px-6456_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Matteo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080515221800",
+   "info": "https://commons.wikimedia.org/wiki/File:6456_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Matteo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "95ff38be212d49b4d627918dab4eb5356a091035f8b287cbc4b6f114e40c5958"
+  },
+  "30": {
+   "i": 30,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/6457_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Luca_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg/500px-6457_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Luca_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080515222016",
+   "info": "https://commons.wikimedia.org/wiki/File:6457_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Luca_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "e9d908b670936daf02a605abbcb355048cc34b7e946d30cbaa72a81d4cb262e1"
+  },
+  "31": {
+   "i": 31,
+   "credit": "Giovanni Dall'Orto",
+   "license": [
+    "Attribution"
+   ],
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/6458_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Luca_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg/500px-6458_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Luca_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20080515222035",
+   "info": "https://commons.wikimedia.org/wiki/File:6458_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Luca_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg",
+   "sha256": "f35f7b9bbd3598537ceb48c81eff7af43760fe34136a8f76327c169dbfb28554"
+  }
+ },
+ "dim": {
+  "X": 3.46322,
+  "bay": 3.59697,
+  "last": 20.10888,
+  "base": 0.95,
+  "cap": 4.22381,
+  "spring": 4.48408,
+  "arch": 1.42332,
+  "rearX": 2.40952,
+  "rearD": 26.79136,
+  "rearY": 7.91931,
+  "rearR": 2.33896,
+  "edgeX": 2.1149,
+  "edgeY": 5.56805,
+  "mouldX": 1.81641,
+  "mouldY": 7.20577,
+  "altarD": 25.89216,
+  "cross": 5.80532,
+  "corn": 4.47694,
+  "rail": 2.23146,
+  "angelX": 1.46364,
+  "angelY": 3.45971,
+  "altarX": 1.89171,
+  "step": 0.80872,
+  "pX": 2.75056,
+  "pD": 21.63023,
+  "pL": 2.76868,
+  "pTop": 5.05159,
+  "pBot": 2.47797,
+  "frontX": 0.00778,
+  "rearOff": 0.08149,
+  "capD": 0.23507
+ },
+ "axial": [
+  [
+   0.12416,
+   1.45415,
+   -3.941527,
+   -0.132416,
+   15.288733,
+   -0.509033,
+   700.351866,
+   452.591042,
+   338.430266,
+   0.041246,
+   0.008651
+  ],
+  [
+   0.133196,
+   0.739768,
+   -14.802642,
+   0.250504,
+   27.75154,
+   -0.481276,
+   485.931646,
+   225.029632,
+   297.451718,
+   0.009408,
+   -0.000129
+  ]
+ ],
+ "banks": [
+  7.21442,
+  0.95416,
+  0.91424,
+  2.87344,
+  1.90339
+ ]
+}

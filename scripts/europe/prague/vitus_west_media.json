@@ -1,0 +1,122 @@
+{
+  "g0": {
+    "file": "vri/src/g0-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_92-94_HDR.jpg/3840px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_92-94_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      3840,
+      3193
+    ],
+    "author": "Diego Delso, delso.photo",
+    "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_92-94_HDR.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "386b2c59b83b12eb05695a979e4ecc2643db71cd4b5996a23e17be1fef49d4b3"
+  },
+  "g1": {
+    "file": "vri/src/g1-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_95-97_HDR.jpg/3840px-Catedral_de_San_Vito%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_95-97_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      3840,
+      6963
+    ],
+    "author": "Diego Delso, delso.photo",
+    "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_95-97_HDR.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "d37c2732690421cff158cf8c49f954aba65c9eadc06296fe326619c137b2b9b8"
+  },
+  "o0": {
+    "file": "vri/src/o0-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta_%E2%80%93_nov%C3%A9_varhany_%282025%29_03.jpg/1920px-Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta_%E2%80%93_nov%C3%A9_varhany_%282025%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20251115172453",
+    "size": [
+      1920,
+      1280
+    ],
+    "author": "Skot",
+    "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta_%E2%80%93_nov%C3%A9_varhany_(2025)_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "856f31e5ff9ea77f43325b6b3686515df826cea35140515111cf3b4cfb2eb0c8"
+  },
+  "o2": {
+    "file": "vri/src/o2-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta_%E2%80%93_nov%C3%A9_varhany_%282025%29_02.jpg/1920px-Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta_%E2%80%93_nov%C3%A9_varhany_%282025%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20251115172453",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "Skot",
+    "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta_%E2%80%93_nov%C3%A9_varhany_(2025)_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "bbfca55140860c1b50b8496e07ac663b67288d882a25f6d0a6443d27769d87f6"
+  },
+  "o6": {
+    "file": "vri/src/o6-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Prag%2C_Veitsdom%2C_Grenzing-Orgel_%282%29.jpg/1920px-Prag%2C_Veitsdom%2C_Grenzing-Orgel_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2268
+    ],
+    "author": "Cmcmcm1",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag,_Veitsdom,_Grenzing-Orgel_(2).jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "b0b77de53e4dcb4b42ad7fd49f476f4241b68703bbd64f92829eb3d93c184f81"
+  },
+  "o7": {
+    "file": "vri/src/o7-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Prag%2C_Veitsdom%2C_Grenzing-Orgel_%283%29.jpg/1920px-Prag%2C_Veitsdom%2C_Grenzing-Orgel_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2491
+    ],
+    "author": "Cmcmcm1",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag,_Veitsdom,_Grenzing-Orgel_(3).jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "6aef6b1207fbf4db1f8d978569352fae810e9981519834b8b614b019ac02a9db"
+  },
+  "o8": {
+    "file": "vri/src/o8-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Prag%2C_Veitsdom%2C_Grenzing-Orgel_%284%29.jpg/1920px-Prag%2C_Veitsdom%2C_Grenzing-Orgel_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260328061214",
+    "size": [
+      1920,
+      1536
+    ],
+    "author": "Cmcmcm1",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag,_Veitsdom,_Grenzing-Orgel_(4).jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "b9d2a49d20f099a9138a337732c90088c2d0c82514777af43c6dc040ffaa67b3"
+  },
+  "o9": {
+    "file": "vri/src/o9-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Prag%2C_Veitsdom%2C_Grenzing-Orgel_%285%29.jpg/960px-Prag%2C_Veitsdom%2C_Grenzing-Orgel_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1276
+    ],
+    "author": "Cmcmcm1",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag,_Veitsdom,_Grenzing-Orgel_(5).jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "eca3db69a6946eb7fabc7e7d98e24ae280327dcc5ec86f02023f05cb1920691e"
+  },
+  "o13": {
+    "file": "vri/src/o13-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/St._Vitus_Cathedral_Prague%2C_new_organ_03.jpg/960px-St._Vitus_Cathedral_Prague%2C_new_organ_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20260826091751",
+    "size": [
+      960,
+      720
+    ],
+    "author": "Helena Melezínková",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Vitus_Cathedral_Prague,_new_organ_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "afb71b5c3c0882af7e81f9ff9917f5c26933f52d74d6188afad99267faba087e"
+  },
+  "o14": {
+    "file": "vri/src/o14-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/St._Vitus%27_new_main_organ.jpg/960px-St._Vitus%27_new_main_organ.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      2182
+    ],
+    "author": "VoceUmana7",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Vitus%27_new_main_organ.jpg",
+    "license": "CC0",
+    "sha256": "1956c9bb67b15d6a2d0df18bed20afd8c4cf385198e34c45e37f8b65f7388a6a"
+  }
+}

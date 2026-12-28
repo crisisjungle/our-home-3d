@@ -1,0 +1,222 @@
+Kostel sv. Františka z Assisi · Křižovnické náměstí · IPR 80666
+
+Original survey data and 2023 integrated mesh
+data base © IPR Praha · CC BY 4.0
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://creativecommons.org/licenses/by/4.0/
+
+Architecture
+Petr Sýkora (2014), Barokní kupole a křižovnický kostel sv. Františka
+z Assisi v Praze. Charles University. Description pp. 16–17, plan fig. 1
+after Neumann (1977), historical longitudinal section fig. 22.
+https://dspace.cuni.cz/handle/20.500.11956/66284
+https://prague.eu/cs/objevujte/kostel-sv-frantiska-serafinskeho-z-assisi/
+https://www.ptejteseknihovny.cz/dotazy/mathey_kupole-kostela-sv-frantiska-z-assisi-v-praze
+
+Photographs
+Derivatives include perspective correction, cropping, colour balancing,
+photographic relief, masks and completion from other views of this church.
+All newly adapted image plates and sculptural geometry are distributed under
+CC BY-SA 4.0. Original photographs retain their listed licences.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F126 · VitVit · CC BY-SA 4.0 · night lighting and landmark alignment
+https://commons.wikimedia.org/wiki/File:Praha,_kostel_sv._Franti%C5%A1ka_%C4%8Delo_noc.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F93 · Radler59 (talk) · CC BY-SA 4.0 · western cornice, end pilaster profile and returns
+https://commons.wikimedia.org/wiki/File:Prague_Charles_IV_Statue-02.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+S4 · JiriMatejicek · CC BY-SA 3.0 · west return niche, crowned figure with a child
+https://commons.wikimedia.org/wiki/File:Praha_Stare_Mesto_Kostel_sv_Frantiska_socha_1.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+S5 · JiriMatejicek · CC BY-SA 3.0 · western niche, palm and lion
+https://commons.wikimedia.org/wiki/File:Praha_Stare_Mesto_Kostel_sv_Frantiska_socha_2.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+S12 · Chabe01 · CC BY-SA 4.0 · central Francis with cross
+https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Fran%C3%A7ois_Assise_Prague_3.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+S6 · JiriMatejicek · CC BY-SA 3.0 · eastern niche, armour and standard
+https://commons.wikimedia.org/wiki/File:Praha_Stare_Mesto_Kostel_sv_Frantiska_socha_3.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+S8 · JiriMatejicek · CC BY-SA 3.0 · east return niche, veiled figure
+https://commons.wikimedia.org/wiki/File:Praha_Stare_Mesto_Kostel_sv_Frantiska_socha_4b.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+S1 · JiriMatejicek · CC BY-SA 3.0 · west pair of attic angels
+https://commons.wikimedia.org/wiki/File:Praha_Stare_Mesto_Kostel_sv_Frantiska_andele_1.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+S2 · JiriMatejicek · CC BY-SA 3.0 · east pair of attic angels
+https://commons.wikimedia.org/wiki/File:Praha_Stare_Mesto_Kostel_sv_Frantiska_andele_2a.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+F109 · Andrzej Otrębski · CC BY-SA 4.0 · western concave wall, left pilaster
+https://commons.wikimedia.org/wiki/File:Praha_kosciol_sw_Franciszka.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F148 · VitVit · CC BY-SA 4.0 · eastern concave wall and reliefs
+https://commons.wikimedia.org/wiki/File:SM_Kostel_sv._Franti%C5%A1ka_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F95 · Ludek · CC BY-SA 4.0 · blind niche and column base
+https://commons.wikimedia.org/wiki/File:Prague_the_oldest_cobblestone4.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F16 · Szczecinolog · CC BY-SA 4.0 · eastern wall on Křižovnická
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_in_Prague,_2018.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F161 · Valentin F.R. (en pause) from Nouvelle Austrasie, France · CC0 · photographic elevation, pediment, portal and pilaster details
+https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Fran%C3%A7ois_d%27Assise_et_ses_anges_Kostel_svat%C3%A9ho_Franti%C5%A1ka_z_Assisi_a_jeho_and%C4%9Bl%C3%A9_(53586633265).jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+F107 · Tilman2007 · CC BY-SA 4.0 · copper roof, Ionic capitals, drum, lantern and finial
+https://commons.wikimedia.org/wiki/File:Praha_1,_K%C5%99i%C5%BEovnick%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Kostel_svat%C3%A9ho_Franti%C5%A1ka_z_Assisi_20170809_003.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F91 · Radler59 (talk) · CC BY-SA 4.0 · upper copper courses, western wall, clerestory and glazing
+https://commons.wikimedia.org/wiki/File:Prague_Charles_Bridge_Tower_View_East-01.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F127 · VitVit · CC BY-SA 4.0 · south facade and stair dimensions
+https://commons.wikimedia.org/wiki/File:Praha,_kostel_sv._Franti%C5%A1ka_%C4%8Delo.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+
+F158 · Ferfive · CC BY 4.0 · five stair risers, stair finish and door
+https://commons.wikimedia.org/wiki/File:Visiting_Prague_13.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+F43 · Ludek · CC BY-SA 2.5 · step finish and footprint, western view
+https://commons.wikimedia.org/wiki/File:Kostel_sv_Frantiska_Serafinskeho.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+
+Interior · Kostel sv. Františka z Assisi
+The same adaptation terms apply to the following photographs.
+https://organconcerts.cz/en/church
+https://prague.eu/en/objevujte/church-of-st-francis-seraph-kostel-sv-frantiska-serafinskeho/
+
+I0 · VitVit · CC BY-SA 4.0 · four Evangelists, crossing arches and transverse vaults
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kupole_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I4 · Radosław Botev · CC BY 3.0 pl · floor joints, doctors of the Church and registration
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague)_-_interior_(1).jpg
+https://creativecommons.org/licenses/by/3.0/pl/
+
+I5 · Radosław Botev · CC BY 3.0 pl · glazing and stone reveals of the eight windows
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague)_-_interior_(2).jpg
+https://creativecommons.org/licenses/by/3.0/pl/
+
+I6 · Radosław Botev · CC BY 3.0 pl · inscription stone, marble and presbytery
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague)_-_interior_(3).jpg
+https://creativecommons.org/licenses/by/3.0/pl/
+
+I7 · Ondraness · CC BY-SA 4.0 · Saint Anne and the young Mary
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Anne,_S%C3%BCssner.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I8 · Ondraness · CC BY-SA 4.0 · Saint Barbara
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Barbara,_S%C3%BCssner.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I9 · Ondraness · CC BY-SA 4.0 · Saint Catherine of Alexandria
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Catharina,_S%C3%BCssner.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I10 · Ondraness · CC BY-SA 4.0 · Saint George
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_George,_S%C3%BCssner.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I11 · Ondraness · CC BY-SA 4.0 · Saint Joachim
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Joachim,_S%C3%BCssner.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I12 · Ondraness · CC BY-SA 4.0 · Saint Martin
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague),_Saint_Martin,_S%C3%BCssner.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I14 · Diego Delso (1974–) · CC BY-SA 4.0 · Last Judgement by V. V. Reiner, oculus, drum, lettering and gilt corbels
+https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco_de_As%C3%ADs,_Praga,_Rep%C3%BAblica_Checa,_2022-07-03,_DD_02-04_HDR.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I15 · Diego Delso (1974–) · CC BY-SA 4.0 · presbytery vault and angels, registration
+https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco_de_As%C3%ADs,_Praga,_Rep%C3%BAblica_Checa,_2022-07-03,_DD_05-07_HDR.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I16 · Ricardalovesmonuments · CC BY-SA 4.0 · marble, air grille, niches and registration
+https://commons.wikimedia.org/wiki/File:Kreuzherrenkirche_Prag.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I17 · VitVit · CC BY-SA 4.0 · left altar, Finding of the Cross and frame
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_bo%C4%8Dn%C3%AD_olt%C3%A1%C5%99.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I18 · VitVit · CC BY-SA 4.0 · canopy, carved cartouches and base of the pulpit
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kazatelna_1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I19 · VitVit · CC BY-SA 4.0 · steps and pulpit side relief
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_kazatelna_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I25 · VitVit · CC BY-SA 4.0 · glory cross and rays
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_k%C5%99%C3%AD%C5%BE.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I26 · VitVit · CC BY-SA 4.0 · right presbytery spandrel and gilded surrounds
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_malba.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I27 · VitVit · CC BY-SA 4.0 · portrait medallion
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_medailon.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I28 · VitVit · CC BY-SA 4.0 · stigmatisation, altar columns and mensa
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I29 · VitVit · CC BY-SA 4.0 · presbytery fresco, high altar and registration
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I32 · VitVit · CC BY-SA 4.0 · saint in a mitre on the high altar
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_socha.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I33 · VitVit · CC BY-SA 4.0 · uplighting at the feet of Saint Anne
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_sv._Anna_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I34 · VitVit · CC BY-SA 4.0 · organ case profile and balustrade
+https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_varhany.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I36 · Edgar El · CC BY 3.0 · locations of Catherine and Barbara, chapel doors and lamps
+https://commons.wikimedia.org/wiki/File:Prag_-_Innenaufnahme_Kirche_Franz_von_Assisi_-_uvnit%C5%99_Kostel_Sv._Franti%C5%A1ka_z_Assisi_-_panoramio.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+I38 · ErwinMeier · CC BY-SA 4.0 · right altar, pilasters, diagonal bays, windows and door placement
+https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_01.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I39 · ErwinMeier · CC BY-SA 4.0 · organ case, gilding and pipes
+https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_02.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I40 · ErwinMeier · CC BY-SA 4.0 · small positive in the right arm
+https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_03.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I41 · ErwinMeier · CC BY-SA 4.0 · carved bench ends, seat and foot board
+https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_04.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+I43 · ErwinMeier · CC BY-SA 4.0 · organ loft, parapet and soffit
+https://commons.wikimedia.org/wiki/File:Prag_Kreuzherrenkirche_06.jpg
+https://creativecommons.org/licenses/by-sa/4.0/

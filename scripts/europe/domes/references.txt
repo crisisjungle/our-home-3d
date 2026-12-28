@@ -1,0 +1,325 @@
+地图轮廓与方位
+© OpenStreetMap contributors，数据许可 ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+圣母百花大教堂 https://www.openstreetmap.org/way/43768260
+乔托钟楼 https://www.openstreetmap.org/way/251650632
+圣依搦斯堂 https://www.openstreetmap.org/way/52333460
+洛雷托圣母堂 https://www.openstreetmap.org/way/140031975
+圣母圣名堂 https://www.openstreetmap.org/relation/1892863
+
+圣若望洗礼堂 https://www.openstreetmap.org/way/166821303
+西门踏步 https://www.openstreetmap.org/way/1272890931
+乔托钟楼东门 https://www.openstreetmap.org/node/4129833605
+佛罗伦萨主教座堂广场 5r https://www.openstreetmap.org/node/4227367341
+其余入口测绘点 4129833601、4129833602、4129833603、4129833604、4129833606、4129833608、4129833609、4129833610。
+四河喷泉 https://www.openstreetmap.org/way/52332687
+阿戈纳莱方尖碑 https://www.openstreetmap.org/way/525728185
+图拉真柱 https://www.openstreetmap.org/relation/3376015
+发掘区挡墙 way 151796778、130189858、151796947、997422638、151796853、836548362、130194288、151797157、836548355、836548344。遗迹踏步 way 997422640、997422641、997422781、997422792、997422784。
+图拉真附近地块 1892857、1892870、1892871、1892872、1892873、1892875、1892877、1892878、2054952、2054953、2054958、2054960、2051650、2051660、2051696、2051718。树位取自 1434927246 至 1434927289 范围内的伞松节点。
+2026 年 12 月 19 日 Overpass 查询，街区和地面保留原始 OSM way / relation 编号。每条数据对应 https://www.openstreetmap.org/ 后接原始类型和编号。地块投影、区域裁剪与点位换算见 scripts/europe/domes/streets.py、blocks.json、piazzas.json 与 pit.js。
+
+屋面高程、坡向与色调
+© Comune di Firenze，Direzione Sistemi Informativi。2023 年 6 月 27 日 LiDAR，0.5 米 DSM / DTM。截取主教座堂广场周边，减地面标高，拟合屋脊和坡面，顶点以厘米为单位取整。
+https://opendata.comune.fi.it/page_dataset_show?id=dsm-lidar-2023
+https://opendata.comune.fi.it/page_dataset_show?id=dtm-lidar-2023
+© Regione Toscana，OFC 2023，0.20 米正射影像。仅统计坡面代表色，不发布正射底图。
+https://www502.regione.toscana.it/geonetwork/srv/api/records/r_toscan%3A66ca3807-815a-4bd1-b626-98ca240d72a2
+https://creativecommons.org/licenses/by/4.0/
+
+历史、尺寸、图纸及建筑研究
+以下文献、图纸与影片仅供参照，未将页面、图纸或影片画面嵌入程序。权利归各原作者或机构。
+
+Rijksmuseum，佛罗伦萨主教座堂平面图 RP-P-OB-39.191，CC0
+https://commons.wikimedia.org/wiki/File:Plattegrond_van_de_Santa_Maria_del_Fiore_te_Florence_Pianta_del_Tempio_de_S._Maria_del_Fiore%2C_ovvero_del_Duomo_di_Firenze_%28titel_op_object%29%2C_RP-P-OB-39.191.jpg
+G. G. De Rossi，洛雷托圣母堂剖面图，1684 年，都灵科学院档案馆，公有领域
+https://commons.wikimedia.org/wiki/File:Spaccato_della_Chiesa_di_Santa_Maria_di_Loreto%2C_1684_-_Archivio_Accademia_delle_Scienze_Torino%2C_Millon_48_13_184.jpg
+
+Opera di Santa Maria del Fiore，建筑历史、尺寸、鼓座玻璃窗和馆藏目录
+https://duomo.firenze.it/en/discover/cathedral/
+https://catalogo.duomo.firenze.it/operedarte/11099
+https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9425/pavimento-marmoreo
+https://duomo.firenze.it/it/opera-magazine/post/11098/il-coro-di-marmo-del-duomo-di-firenze
+https://duomo.firenze.it/en/discover/dome
+https://duomo.firenze.it/en/opera-magazine/post/5017/august-7-1420-the-start-of-construction-of-the-dome
+https://duomo.firenze.it/en/58/giotto-s-bell-tower
+https://duomo.firenze.it/en/opera-magazine/post/6520/the-stained-glass-windows-of-the-drum-of-the-dome-of-santa-maria-del-fiore
+https://duomo.firenze.it/it/40/cupola
+https://duomo.firenze.it/it/opera-magazine/post/11216/il-giudizio-universale-nella-cupola-di-brunelleschi
+https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9152/giorgio-vasari-e-federico-zuccari-giudizio-universale
+https://duomo.firenze.it/it/opera-magazine/post/4707/l-11-agosto-1446-michelozzo-avviava-la-costruzione-della-lanterna-della-cupola
+https://duomo.firenze.it/en/discover/cathedral/9125/
+https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9137/andrea-del-castagno-monumento-a-niccolo-da-tolentino
+https://duomo.firenze.it/it/scopri/museo-dell-opera-del-duomo/le-sale/ingresso-storico/9143/domenico-di-michelino-dante-firenze-e-i-regni-della-divina-commedia-1465
+Armin Kleiner，佛罗伦萨中殿临时座位与壁画，2021 年，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Florence_Cathedral%2C_memorial_frescoes_by_Paolo_Uccello%2C_1436%2C_and_by_Andrea_del_Castagno%2C_1456.jpg
+Zde，佛罗伦萨中殿的坐席范围，2022 年，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore%2C_Florence_Cathedral%2C_interior%2C_223756.jpg
+Zairon，佛罗伦萨中殿石饰细部，2023 年，CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Pavimento_3.jpg
+Applied Sciences 11(9), 4268 (2021)，穹顶几何
+https://www.mdpi.com/2076-3417/11/9/4268
+Museo Galileo，穹顶标高和四座盲龛外廊。Sanpaolesi，《Bollettino d’Arte》图 11。Ricci，八角形的对角线和边长差。
+https://brunelleschi.imss.fi.it/itinerari/luogo/CupolaSantaMariaFiore.html
+https://brunelleschi.imss.fi.it/itinerari/galleria/CupolaSantaMariaFiore_5119.html
+https://bollettinodarte.cultura.gov.it/wp-content/uploads/Importer/1481821448639_05_-_Sanpaolesi_11.pdf#page=8
+https://cseweb.ucsd.edu/~pasquale/mathinrome/2018/RicciPaper.pdf#page=5
+Corazzi，《Nel cuore della cupola del Brunelleschi》，上廊标高、两廊高差、圆窗双斜面与净口直径
+https://disegnarecon.univaq.it/ojs/index.php/disegnarecon/article/viewFile/24/19#page=4
+Corazzi、Bertacchi，八瓣构图与穹面摄影测量
+https://disegnarecon.univaq.it/ojs/index.php/disegnarecon/article/download/11/7#page=3
+鼓座两层内廊和圣名堂鼓座对照照片，未取作贴图
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_%28Florence%29_-_Frescos_inside_the_dome_by_Giorgio_Vasari.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_firenze%2C_affresco_vasari-zuccari%2C_0.JPG
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_cupola_fresco_central.jpg
+https://commons.wikimedia.org/wiki/File:Rome,_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_022.JPG
+The Eye of Florence，鼓座朝向比照
+https://artofguitar.me/pages/the-eye-of-florence
+
+Turismo Roma，罗马教堂建筑史
+https://www.turismoroma.it/it/luoghi/chiesa-di-santagnese-agone
+https://www.turismoroma.it/en/places/church-santa-maria-di-loreto-al-foro-traiano
+https://www.turismoroma.it/en/places/church-santissimo-nome-di-maria-al-foro-traiano
+https://www.turismoroma.it/it/luoghi/chiesa-di-santa-maria-di-loreto-al-foro-traiano
+https://www.turismoroma.it/it/luoghi/chiesa-del-santissimo-nome-di-maria-al-foro-traiano
+洛雷托正门浮雕的修复、堂区建筑与室内陈设。圣名堂的八窗鼓座和构造说明。
+https://www.acantorestauri.it/portfolio/santa-maria-di-loreto-roma/
+https://www.info.roma.it/monumenti_dettaglio.asp?ID_schede=542
+https://www.lechiesediroma.info/santa-maria-di-loreto.html
+https://chieseitaliane.chiesacattolica.it/chieseitaliane/AccessoEsterno.do?Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano__Roma=&code=86922&mode=guest&type=auto
+Piero Patacci，Cupole di Roma，高度汇编
+https://pieropatacci.wordpress.com/cupole-di-roma-2/
+Churches of Rome，平面和分区说明
+https://www.churches-of-rome.info/CoR_Info/SAA-109/SAiA109.pdf
+https://www.churches-of-rome.info/CoR_Info/SAA-109/PlanLegend.pdf
+圣依搦斯堂历史图纸、壁画归属和现场
+ETH Zürich, Baugeschichte II 2023，Barock I。94 页为 De Rossi 1684 年平面，98 页为剖面与 Borromini 圈梁，99 页为 Albertina 所藏穹顶剖面 Az Rom 59。
+https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Lehrveranstaltungen/Vorlesungen/2023_FS/Bachelor_BaugeschichteII/26_Barock.pdf#page=94
+https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Lehrveranstaltungen/Vorlesungen/2023_FS/Bachelor_BaugeschichteII/26_Barock.pdf#page=98
+Istituto Centrale per la Grafica 所藏 Venturini 雕版，S-FC131699，作品元数据
+https://www.calcografica.it/stampe/inventario.php?id=S-FC131699
+Sant’Agnese in Agone，Ciro Ferri 和 Giovanni Battista Gaulli
+https://www.santagneseinagone.org/gli-artisti-di-s-agnese-in-agone/
+Sant’Agnese in Agone，主祭坛、圣艾玛仁齐娅与圣策肋济亚两侧浮雕的教堂说明
+https://www.santagneseinagone.org/altare-maggiore/
+https://www.santagneseinagone.org/santa-emerenziana/
+https://www.santagneseinagone.org/santa-cecilia/
+纳沃纳广场东侧圣心教堂。两侧通道与中殿等高，广场一侧现为后立面。屋面分区参照下列两期 AGEA 航片，局部瓦样取自本广场 Eitch 转角，详见摄影作品署名。
+https://www.turismoroma.it/it/luoghi/chiesa-di-nostra-signora-del-sacro-cuore-piazza-navona
+https://www.churches-of-rome.info/CoR_Info/NSdSCaPN-382/NSdSC382.pdf
+https://www.churches-of-rome.info/CoR_Info/NSdSCaPN-382/PlanLegend.pdf
+Livioandronico2013，穹隅及筒拱的另一幅正仰实拍，仅供对照，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Sant%27Agnese_in_Agone_%28Rome%29_-_Dome_interior.jpg
+Churches of Rome，洛雷托圣母堂和圣母圣名堂
+https://www.churches-of-rome.info/CoR_Info/SMdL%20081/SMdLaFT.pdf
+https://www.churches-of-rome.info/CoR_Info/SNdM%20119/SNdMaFT119.pdf
+https://www.churches-of-rome.info/CoR_Info/SNdM%20119/PlanLegend.pdf
+
+图纸补充
+Rijksmuseum，乔托钟楼平面、立面与纵剖 RP-P-OB-39.205，CC0
+https://commons.wikimedia.org/wiki/File:Campanile_van_de_Santa_Maria_del_Fiore_te_Florence_Pianta%2C_et_Alzati_Esteriore%2C_et_interio_%28titel_op_object%29%2C_RP-P-OB-39.205.jpg
+Bibliothèque nationale de France，Robert de Cotte，洛林人圣尼古拉教堂图纸，公有领域
+https://commons.wikimedia.org/wiki/File:%28Rome%29_St_Nicolas_de_la_nation_%28lorraine%29_a_cost%C3%A9_de_la_place_Navon%28e%29_-_dessin_-_Robert_de_Cotte_-_btv1b55000613q.jpg
+Turismo Roma 和 Churches of Rome，洛林人圣尼古拉教堂位置、穹顶与正面
+https://www.turismoroma.it/it/luoghi/chiesa-di-san-nicola-dei-lorenesi
+https://www.churches-of-rome.info/CoR_Info/SNdL%20430/SNdLorenesi430.pdf
+SteO153，洛林人圣尼古拉堂左侧邻屋转角与层线，仅供比对
+https://commons.wikimedia.org/wiki/File:SanNicolaLorenesi-Facciata01-SteO153.JPG
+Museo di Roma，布拉斯基宫梯形街区和内院
+https://museodiroma.it/it/sede/palazzo_braschi/l_architettura_e_le_decorazioni
+
+佛罗伦萨主教座堂、教堂广场与圣若望洗礼堂
+Opera di Santa Maria del Fiore，建筑尺寸、施工史、门窗与侧立面分段
+https://duomo.firenze.it/it/38/cattedrale-di
+https://catalogo.duomo.firenze.it/beniarchitettonici/4858
+https://catalogo.duomo.firenze.it/beniarchitettonici/5290
+Repertorio delle Architetture Civili di Firenze、Hotel Duomo Firenze，主教座堂广场 1 号 Palazzo Ranieri Gondi 的沿革与临街方位
+https://www.palazzospinelli.org/architetture/stampa.asp?ID=826
+https://www.hotelduomofirenze.it/it/chi-siamo/
+Opera di Santa Maria del Fiore，洗礼堂与大门雕像
+https://duomo.firenze.it/en/discover/baptistry
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8623/lorenzo-ghiberti-porta-nord-del-battistero
+https://duomo.firenze.it/en/opera-magazine/post/4454/art-on-the-move-andrea-pisano-s-door
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/9199/andrea-sansovino-e-innocenzo-spinazzi-battesimo-di-cristo
+Frontiers in Built Environment 6:40，洗礼堂的尺寸与结构模型
+https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2020.00040/full
+Opera di Santa Maria del Fiore，雕像与人物纪念碑
+https://duomo.firenze.it/it/opera-magazine/post/4494/le-statue-dei-giganti
+https://duomo.firenze.it/en/opera-magazine/post/11586/the-cathedral-and-its-heroes
+https://catalogo.duomo.firenze.it/operedarte/6815
+Ministero della Cultura，广场沿街建筑资料
+https://catalogo.beniculturali.it/detail/ArchitecturalOrLandscapeHeritage/0900376814
+
+Opera di Santa Maria del Fiore 馆藏及教堂原位目录
+吉贝尔蒂大玫瑰窗 https://duomo.firenze.it/en/discover/cathedral/9064/
+西墙两侧圆窗 https://duomo.firenze.it/en/discover/cathedral/9135/
+保罗·乌切洛的时钟 https://duomo.firenze.it/en/discover/cathedral/9065/
+奥尔索主教墓 https://duomo.firenze.it/en/discover/cathedral/9134/
+奥托博尼石棺，身份有争议 https://duomo.firenze.it/en/discover/cathedral/9136/
+乔托纪念碑 https://duomo.firenze.it/en/discover/cathedral/9066/
+布鲁内莱斯基纪念碑 https://duomo.firenze.it/en/discover/cathedral/9069/
+阿尔诺尔福纪念碑 https://duomo.firenze.it/en/discover/cathedral/9074/
+斯夸尔恰卢皮纪念碑 https://duomo.firenze.it/en/discover/cathedral/9075/
+德法布里斯纪念碑 https://duomo.firenze.it/en/discover/cathedral/9150/
+比昂多纪念碑 https://duomo.firenze.it/en/discover/cathedral/9067/
+马尔西利纪念碑 https://duomo.firenze.it/en/discover/cathedral/9145/
+科尔西尼纪念碑 https://duomo.firenze.it/en/discover/cathedral/9147/
+唱诗班席 https://duomo.firenze.it/en/discover/cathedral/9153/
+北侧第三跨，圣弥额尔与圣保禄等 https://duomo.firenze.it/en/discover/cathedral/9146/
+北侧第四跨，圣路易与圣若望等 https://duomo.firenze.it/en/discover/cathedral/9154/
+南侧第三跨，圣泽诺比乌斯与圣雷帕拉塔等 https://duomo.firenze.it/en/discover/cathedral/9156/
+南侧第四跨，施洗者约翰与国王路易等 https://duomo.firenze.it/en/discover/cathedral/9155/
+
+广场踏步与栏杆观察照片
+Sailko，CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Veduta_di_p._del_duomo_dalla_misericordia.JPG
+Freepenguin，CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Piazza_San_Giovanni_%28Florence%29_4.JPG
+Francesco Bini，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Firenze%2C_piazza_del_duomo%2C_veduta_verso_il_museo_dell%27opera.jpg
+Zairon，CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Firenze_Battistero_di_San_Giovanni_Esterno_Portale_1.jpg
+Chabe01，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Campanile_Giotto_-_Florence_%28IT52%29_-_2022-08-31_-_8.jpg
+
+图拉真柱、乌尔皮亚大殿与街面
+Roma Capitale，图拉真柱、乌尔皮亚大殿与瓦伦蒂尼宫
+https://www.turismoroma.it/it/luoghi/colonna-traiana
+https://www.turismoroma.it/it/luoghi/basilica-ulpia-nel-foro-di-traiano
+https://www.turismoroma.it/it/luoghi/palazzo-valentini
+https://sovraintendenzaroma.it/node/109281
+拉齐奥大区地图门户，AGEA 2014、2023 年正射影像，2026-12-20 查看。仅用于目视核对瓦伦蒂尼宫庭院、纳沃纳广场屋脊和天井的分布，未将影像作为纹理或随场景发布。两期高屋面有明显视差，不能据其像素判读实际檐高。
+WMS 1.1.1 图层 geonode:2014_AGEA_25833_COG、geonode:2023_AGEA_25833_COG
+https://geoportale.regione.lazio.it/geoserver/wms?service=WMS&version=1.1.1&request=GetCapabilities
+Roger B. Ulrich，图拉真柱几何、浮雕与基座
+https://www.trajans-column.org/?page_id=100
+https://www.trajans-column.org/?page_id=208
+SAC、Artribune 与 Roma si trasforma，2023 年后复立的两层柱列、施工现场，Monkeys Video Lab
+https://www.sacspa.eu/projects/basilica-ulpia-foro-di-traiano/
+https://www.artribune.com/arti-visive/archeologia-arte-antica/2023/12/basilica-ulpia-ricostruzione-colonnato-foro-traiano-roma/
+https://www.romasitrasforma.it/en/intervento/culture/restoration-basilica-ulpia
+Archivio Centrale dello Stato，意大利忠利保险大楼的底层拱廊平面
+https://acs.cultura.gov.it/wp-content/uploads/2020/03/Quaderno-8.pdf#page=20
+
+纳沃纳广场与四河喷泉
+Roma Capitale，四河喷泉藏品 MMM1000971 与阿戈纳莱方尖碑
+https://simartweb.comune.roma.it/dettaglio-bene/-429845020
+https://www.turismoroma.it/it/node/1285
+https://www.turismoroma.it/it/page/gli-obelischi
+Rendiconti Lincei，四座河神的雕塑、方向与石材
+https://link.springer.com/article/10.1007/s12210-020-00946-2
+Turismo Roma，潘菲利宫、耶稣圣心圣母堂、洛林人圣尼古拉教堂
+https://www.turismoroma.it/it/luoghi/palazzo-pamphilj
+https://www.turismoroma.it/sites/default/files/1218_borromini_it.pdf#page=18
+https://www.turismoroma.it/it/luoghi/chiesa-di-nostra-signora-del-sacro-cuore-piazza-navona
+https://www.turismoroma.it/it/luoghi/chiesa-di-san-nicola-dei-lorenesi
+https://www.turismoroma.it/it/node/1452
+Rerum Romanarum、Museo di Roma、École française de Rome、Info Roma，广场沿街楼群
+https://www.rerumromanarum.com/2021/01/palazzo-pamphilj.html
+https://www.museodiroma.it/it/sede/palazzo_braschi/l_architettura_e_le_decorazioni
+https://www.efrome.it/place-navone/
+https://www.info.roma.it/monumenti_dettaglio.asp?ID_schede=171
+
+实拍影像
+Wknight94，2008 年佛罗伦萨主教座堂西立面与乔托钟楼，CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_facade.ogv
+Wknight94，洗礼堂与教堂立面，CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni,_Santa_Maria_del_Fiore.ogv
+Joergsam，佛罗伦萨 2003 影像，CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Florenz2003Video.ogv
+
+Storyblocks 公开预览，仅供比对，版权归原权利人
+纳沃纳广场航拍  ·  OlegBog  ·  2.21 / 13.78 / 24.81 秒
+https://www.storyblocks.com/video/stock/an-aerial-view-showcasing-the-beautiful-piazza-navona-located-in-the-heart-of-rome-italy-353255205
+圣依搦斯堂屋顶  ·  Hanna  ·  1.24 / 7.74 / 13.93 秒
+https://www.storyblocks.com/video/stock/aerial-view-of-piazza-navona-in-rome-italy-on-a-sunny-bright-day-352668520
+圣依搦斯堂夜景  ·  Hanna  ·  1.26 / 7.86 / 14.15 秒
+https://www.storyblocks.com/video/stock/aerial-view-of-piazza-navona-at-night-with-backlight-in-rome-italy-353086924
+圣依搦斯堂穹顶内景  ·  mirrorobserver  ·  1.51 / 9.44 / 16.99 秒
+https://www.storyblocks.com/video/stock/rome-italy-july-29th-2025-interior-dome-of-santagnese-in-agone-with-baroque-frescoes-golden-architectural-details-and-sacred-religious-artwork-in-historic-cathedral-352583458
+洛雷托圣母堂及图拉真柱  ·  Filipe Samora  ·  4.31 秒
+https://www.storyblocks.com/video/stock/establishing-shot-of-the-santa-maria-di-loreto-church-and-trajans-column-in-rome-italy-created-in-113-ad-by-apollodorus-of-damascus-352633874
+图拉真广场双堂街景  ·  starpikstock  ·  .92 / 5.72 / 10.30 秒
+https://www.storyblocks.com/video/stock/street-scape-of-the-ancient-centre-of-rome-italy-santa-maria-di-loreto-and-trajan-column-walking-people-old-buildings-352443172
+圣母圣名堂及图拉真柱  ·  aerocaminua  ·  1.20 / 7.48 / 13.46 秒
+https://www.storyblocks.com/video/stock/view-on-trajans-column-and-the-church-of-the-holy-of-mary-at-the-trajan-forum-rome-italy-352109178
+图拉真广场暮色  ·  aerocaminua  ·  1.15 / 7.20 / 12.96 秒
+https://www.storyblocks.com/video/stock/basilica-ulpia-ruins-and-the-trajans-column-on-a-sunny-day-rome-italy-352001682
+圣母百花大教堂穹顶  ·  Mti videos  ·  2.58 / 16.10 / 28.98 秒
+https://www.storyblocks.com/video/stock/aerial-drone-view-of-cathedral-of-santa-maria-del-fiore-in-florence-italy-showcasing-brunelleschis-iconic-dome-gothic-architecture-marble-facade-and-historic-cityscape-359136820
+佛罗伦萨钟楼与中殿  ·  Amazing Aerial  ·  1.71 / 10.70 / 19.25 秒
+https://www.storyblocks.com/video/stock/aerial-view-of-cathedral-of-santa-maria-del-fiore-a-gothic-style-church-in-florence-downtown-at-sunset-florence-tuscany-italy-348843559
+佛罗伦萨末日审判壁画  ·  Filipe Samora  ·  1.42 / 8.90 / 16.01 秒
+https://www.storyblocks.com/video/stock/florence-italy-10-march-2024-the-last-judgement-frescoes-of-the-brunelleschis-dome-covering-3600-square-meters-at-the-florence-cathedral-cattedrale-di-santa-maria-del-fiore-tuscany-italy-352653632
+
+
+佛罗伦萨第三、四跨和北侧廊
+Rijksmuseum RP-P-OB-39.191 平面图按既有 CC0 图版查读。石色、光斑与遮挡另按实景照片。
+Opera di Santa Maria del Fiore（地坪专题和馆藏图纸）
+https://duomo.firenze.it/it/opera-magazine/post/4758/il-pavimento-di-santa-maria-del-fiore-il-tappeto-di-marmo-per-la-cattedrale-del-granduca
+https://catalogo.duomo.firenze.it/disegni/5550
+https://catalogo.duomo.firenze.it/operedarte/5654
+https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9143/domenico-di-michelino-dante-firenze-e-la-divina-commedia
+只作镜头与图案比对，无影片帧打包
+Opera di Santa Maria del Fiore  ·  00:06、00:09、00:22–00:30、01:08–01:14
+https://www.youtube.com/watch?v=Z0VtWKrbVfo
+VR World 360  ·  00:29、00:40、00:42–00:54
+https://www.youtube.com/watch?v=HIc3-XP6IeU
+Arnaud 25 · Santa Maria del Fiore 0036.jpg · CC BY-SA 3.0，仅测五圆中心与相邻石缝
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_0036.jpg
+Yair Haklai（2019）与 Zde（2022）实拍优先确定木门和但丁上方窗框。Joanbanjo（2011）的临时拦绳只保留靠墙一段。其余逐块照片出处见上。
+第三跨 fiSeal 只取 Txllxt TxllxT 同幅照片中的花心与石料。第四跨 fiLace、fiRosa 的白底、条石和红石均取自 Yair Haklai 同一幅照片。各摄影者、文件页与许可见上。
+
+圣母圣名堂，圣伯尔纳铎小堂
+Churches of Rome 的平面图第 11 小堂与说明第 5 页。只作方位、题材和年代核对。
+https://www.churches-of-rome.info/CoR_Info/SNdM%20119/PlanLegend.pdf
+https://www.churches-of-rome.info/CoR_Info/SNdM%20119/SNdMaFT119.pdf#page=5
+Mattis 的 011、012 号照片均拍于 2015 年 5 月 6 日。分别用于白石栏、祭坛、大小画作、可见石材与铺地细节。照片重投影后，遮在画面前的蜡烛、十字架等窄条用相邻像素过渡。具体作者与授权链接见相应贴图条目。背面与长椅遮挡部分为估算。
+Annas Rom Guide · Leif og Anne-Birgitte Larsson。2008 年 7 月 18 日更新的图页。ssnmmidtvside073148 与 ssnmhoejalterc073149 只作旧照构件定位与铺地尺寸估计。仅保留数字参照，未随场景分发原片或贴图。座椅位置按 Mattis 2015 年的画面。
+https://www.annasromguide.dk/sevaerdigheder/forumdalbygninger/forumdalfotos/ssnomedimariafotos.html
+
+洛雷托圣母堂的四座半圆小堂
+Churches of Rome 平面第 3、5、10、12 号及 Side Chapels 段，用于方位、画题、木苦像及八个圣物盒的数量。平面仅留数字标注。
+https://www.churches-of-rome.info/CoR_Info/SMdL%20081/PlanLegend.pdf
+https://www.churches-of-rome.info/CoR_Info/SMdL%20081/SMdLaFT.pdf#page=6
+BeshevI 的两幅堂内照片按照片页与 EXIF 拍于 2023 年 3 月 30 日，文件名中的 2024 日期为原名的一部分。Fczarnowski 2012 年的苦像小堂全景配合 Lalupa 的正面近照。Diana Ringo 连拍的两张照片分别对应圣嘉禄小堂上下两段。各贴图的原片作者、文件页与授权详见上方 atlasLoretoInside.webp 条目。
+以上照片经裁切、重投影或分件处理。立体烛台后方被遮盖的窄带仅用同片相邻像素插值。三贤士的祭台纹饰从可见的一侧镜像补全。未分发参观者、前排遮挡或外部视频片段。圣加大肋纳及圣嘉禄小堂缺少完整侧壁与穹顶实拍，未挪用另一处的壁画。
+
+洛雷托主祭坛石栏与平地
+从入口向内，Livioandronico2013 近照中的横条、两道环、前排三个八角框和栏间一个八角框位于同一平面。按平面图第 6 号的狭口和两幅实拍调整石栏纵深，首级台阶在绳后。实际高度仍为估计。Fczarnowski 近照用于核对柱式、石框边数和台阶。纹理的原片、原作者与许可分别列在 atlasLoretoInside 和 laneL 条目。
+laneL 保留 Livioandronico2013 原片透视校正后的局部纹理和斜向石纹。深浅石带与几何边线按照片逐条放样，微细石纹取自 Poly Haven 的 White Marble（Dario Barresi，CC0）。平面图无标尺，部分侧边、灯具背面、被长凳挡住的石缝及礼仪布置仍简化。Rita batacchi 的入口远照用于复核中央石盘。Andreas Faessler 的 Santa maria loreto.jpg 和 Livioandronico2013 的 Santa Maria di Loreto (Rome) - Intern.jpg 用于从其他位置检查横带与石框的相对高度。尚无可确认对应角度的室内影片。
+
+圣母百花大教堂外穹、灯亭和后殿
+Opera di Santa Maria del Fiore，穹顶与灯亭。按馆藏 8639 和剖面模型 9224 对照八边形、八道卷托和开放廊道。东南段拱廊和花果饰带另核对 9215 和 9213。
+https://duomo.firenze.it/it/40/cupola
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-della-cupola/8639/filippo-brunelleschi-modello-architettonico-della-lanterna
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-della-cupola/9224/modello-della-lanterna
+https://duomo.firenze.it/it/scopri/museo-dell-opera-del-duomo/le-sale/galleria-della-cupola/9215/baccio-d-agnolo-sezione-del-fregio-del-tamburo-della-cupola-replica
+https://duomo.firenze.it/it/scopri/museo-dell-opera-del-duomo/le-sale/galleria-della-cupola/9213/baccio-d-agnolo-protomi-leonine
+Museo Galileo，双层穹壳的结构。外覆陶瓦另读实景照片。
+https://brunelleschi.imss.fi.it/itinerari/multimediale/LaStrutturaDellaCupola.html
+Dale Musselman，2003 年南侧小门位置复核，未取像素。
+https://commons.wikimedia.org/wiki/File:Firenze-cupola.jpg
+
+西坡与西南坡的瓦列、风化和圆孔取自 Dudva 的乔托钟楼视角。白肋和鼓座取自 Jebulon 的露台照片。南后殿小穹面上部、灯亭石饰、铁栅和金箔依据 Rhododendrites 的露台实拍，下部瓦列及石栏取自 Julian Lupyan 仰拍，东南廊细部取自 Zairon 的东侧照。原作归属与许可见上方各图集条目。照片经局部复正、分列重采样、亮度校正和曲面映射。未拍到的方位复用同座教堂相邻部位。未复制原片游客。顶层平台的驻足人群使用 Digital Reality Lab 的 HSRD-100（CC BY 4.0），位置与朝向按远景观感布置，同一模特会重复出现。详情见 people/CREDITS.txt。
+https://huggingface.co/datasets/digitalrealitylab/HSRD-100
+https://creativecommons.org/licenses/by/4.0/
+
+西北坡的独立影像、部分石肋与基座、灯亭外饰及鎏金铜球的新取材见 fiore/CREDITS.txt。影像复正及取样入口为 scripts/europe/domes/fiore_costole.py。外表采用陶瓦纹理，未将两层穹壳之间的结构性砖砌法画成室外瓦面。
+
+纳沃纳广场 · 圣依搦斯堂外部
+门廊、三道门、门楣天使头像、科林斯柱、阶前铁栏、塔脚和石板采样由 Wilfredo Rodríguez（Wilfredor）的 d3_0 原作裁出，遮挡部位由同一扇门或相邻石面补齐。中门为参观通行开双扇铁栅。灰色铅皮表面另用 Jebulon 与 Jean-Pol GRANDMONT 所摄的穹顶。以上取材各自许可与图集分区详见前表。
+Sant’Agnese in Agone，建筑沿革
+https://www.santagneseinagone.org/ricostruzioni-e-architettura/
+De Rossi，1684 年平面、立面与剖面，ETH Zürich 教学资料，PDF 第 94、97、98 页
+https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Lehrveranstaltungen/Vorlesungen/2023_FS/Bachelor_BaugeschichteII/26_Barock.pdf#page=94
+Albertina，AZRom 61，穹顶和灯亭剖面设计稿。历史方案不直接当作落成尺寸。
+https://sammlungenonline.albertina.at/objects/117060/rom-sant-agnese-kuppel-und-laterne-schnittschema
+Andrea Busiri Vici jr.，《La cancellata di Sant’Agnese a Piazza Navona》，Strenna dei Romanisti，1969 年，铁栏图版、实物照及 1853 年 3 月提案记述
+https://www.gruppodeiromanisti.it/wp-content/uploads/2014/10/1969-parte-1-pp.-1-175.pdf#page=51
+Barbara Buonomo，《Piazza Navona. Trasformazione e stratificazione》，第 174 页图 122。按剖面粗估广场与室内高差，未采用下一图的方案。
+https://tesidottorato.depositolegale.it/bitstream/20.500.14242/99537/4/tesi_low.pdf#page=198
+Fallaner，Rome Sant’Agnese in Agone 2020 P01 facade.jpg，CC BY-SA 4.0。广场南端侧照用于复核铁栏转角、九道踏步、钟塔开口与道路设施。
+https://commons.wikimedia.org/wiki/File:Rome_Sant%27Agnese_in_Agone_2020_P01_facade.jpg
+https://creativecommons.org/licenses/by-sa/4.0/

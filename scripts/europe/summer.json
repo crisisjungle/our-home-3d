@@ -1,0 +1,114 @@
+[
+  {
+    "id": 102,
+    "name": "HSR0015-Body-023",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0015/HSR0015-Body-023/scans/HSR0015-Body-023-Scan-LOD2.zip",
+    "walk": true,
+    "sha256": "00dca2546189fe0482897f233dbe1bc74deca634c5a3d2d10792f22503d60ed1"
+  },
+  {
+    "id": 112,
+    "name": "HSR0023-Body-042",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0023/HSR0023-Body-042/scans/HSR0023-Body-042-Scan-LOD2.zip",
+    "walk": true,
+    "sha256": "3f96ee446481ac7c300ac5057cf5da7d73f620c6397a9efd1d5ab1699b2c4547"
+  },
+  {
+    "id": 115,
+    "name": "HSR0023-Body-053",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0023/HSR0023-Body-053/scans/HSR0023-Body-053-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "d3d37ed5e523d4af86f0aa5c33ce59f8d02a881ba4d4618dcfd2d1eea8580fc8"
+  },
+  {
+    "id": 118,
+    "name": "HSR0023-Body-071",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0023/HSR0023-Body-071/scans/HSR0023-Body-071-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "43462b0447e5b1bad2ac3f24c52aa484b4c5ac9590e9a8436cf20305344c6bab"
+  },
+  {
+    "id": 123,
+    "name": "HSR0027-Body-025",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0027/HSR0027-Body-025/scans/HSR0027-Body-025-Scan-LOD2.zip",
+    "walk": true,
+    "sha256": "8f844bbd0e3a780f1b116e4aeb1d4f8aff5016a876fe3480cfe77bc8c0bd2305"
+  },
+  {
+    "id": 127,
+    "name": "HSR0027-Body-048",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0027/HSR0027-Body-048/scans/HSR0027-Body-048-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "880518bbd29509b3c45c898ae8d88ddb17b408bcd4ddbd92aba0d4c195ee699f"
+  },
+  {
+    "id": 136,
+    "name": "HSR0028-Body-055",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-055/scans/HSR0028-Body-055-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "276497619658428bf54b2dd9c73bdfc961122ab667328f702d524adc2d360004"
+  },
+  {
+    "id": 137,
+    "name": "HSR0028-Body-058",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0028/HSR0028-Body-058/scans/HSR0028-Body-058-Scan-LOD2.zip",
+    "walk": true,
+    "sha256": "a1015cd686685a252a13d6f9023b3d7aa66d0847c54f6b3a62b774b483870488"
+  },
+  {
+    "id": 148,
+    "name": "HSR0040-Body-074",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0040/HSR0040-Body-074/scans/HSR0040-Body-074-Scan-LOD2.zip",
+    "walk": true,
+    "sha256": "0b2256b81df4a957b7b1e1af4375854eb989ae64dd2872cb356e4ec633be7536"
+  },
+  {
+    "id": 167,
+    "name": "HSR0081-Body-050",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0081/HSR0081-Body-050/scans/HSR0081-Body-050-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "7d06a4dd7cdb9c59a01eb9c802ca33809c64a8abb1814f8c813403f1a6d7f597"
+  },
+  {
+    "id": 168,
+    "name": "HSR0081-Body-054",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0081/HSR0081-Body-054/scans/HSR0081-Body-054-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "a42914913aafcc1fc6da0f046426ca01da18627708cfda8d7507d84dace46ba4"
+  },
+  {
+    "id": 174,
+    "name": "HSR0102-Body-040",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0102/HSR0102-Body-040/scans/HSR0102-Body-040-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "d63a1b5008ee17942a1c0dd2a545d90c8a9331d71beba5f8f7205bd3b33a8feb"
+  },
+  {
+    "id": 175,
+    "name": "HSR0102-Body-042",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0102/HSR0102-Body-042/scans/HSR0102-Body-042-Scan-LOD2.zip",
+    "walk": true,
+    "sha256": "6f16d51165f666a777e34322ade5fd3330c8f24f4a6ad727fc23fbb6cd886698"
+  },
+  {
+    "id": 178,
+    "name": "HSR0102-Body-052",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0102/HSR0102-Body-052/scans/HSR0102-Body-052-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "8a3bc845336bdc1e7911e99f0a15e82e2ff62243829ccd95ce3d5783f757994e"
+  },
+  {
+    "id": 188,
+    "name": "HSR0112-Body-074",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0112/HSR0112-Body-074/scans/HSR0112-Body-074-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "14e6ac535bd33a76441c13ac85bd6280e03301b09530e4c14f5028a9c5ec90d7"
+  },
+  {
+    "id": 199,
+    "name": "HSR0161-Body-015",
+    "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/main/data/HSR0161/HSR0161-Body-015/scans/HSR0161-Body-015-Scan-LOD2.zip",
+    "walk": false,
+    "sha256": "1c6744858ee892bbd62822b7b470508424fe25246afeadb56e652a64df4d002b"
+  }
+]

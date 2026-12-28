@@ -1,0 +1,128 @@
+Duomo di Milano · South transept, eastern wall
+Original photographs and individual notices follow. Full image URLs,
+dimensions and SHA-256 are listed in scripts/europe/agnese/sources.json.
+Each photographic texture has been cropped, reprojected, colour balanced
+and resampled for this interior. The three relief files contain approximate
+depth fields based on the photographed areas, not survey point clouds.
+
+Sant’Agnese · martyrdom.webp, martyrdom.bin
+Giovanni Dall’Orto, 21 February 2007. Image 5873 is licensed CC BY-SA
+2.5 Italy. Image 5874 permits use and alteration with attribution to
+the photographer, as specified on its file page. Image 5873 served for proportional
+checks. The central relief uses image 5874 and is available under the
+same attribution terms.
+https://creativecommons.org/licenses/by-sa/2.5/it/
+
+tr26 · Giovanni Dall'Orto · 21 February 2007 · CC BY-SA 2.5 it
+https://commons.wikimedia.org/wiki/File:IMG_5873_-_Milano_-_Duomo_-_Altare_transetto_dx_-_Foto_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg
+
+tr27 · Giovanni Dall’Orto · 21 February 2007 · Attribution
+https://commons.wikimedia.org/wiki/File:IMG_5874_-_Milano_-_Duomo_-_Altare_transetto_dx_-_Foto_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg
+
+Sant’Agnese · marmi.webp, marmi.bin
+Chabe01, 3 September 2022. Detail 12 records the term figures flanking
+the relief and the carved underside of the cornice. View 13 supplies
+the six upper groups, the plaques of Ambrose and Satyrus, four marble
+shafts, their inlay, the marble step and the visible portions of
+Giovanni Strazza’s altar frontal. Ironwork is modelled separately.
+Occluded areas retain only a local average of the surrounding marble.
+Adapted materials licensed CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+chabe12 · Chabe01 · 3 September 2022, 11:16:19 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_12.jpg
+
+chabe13 · Chabe01 · 3 September 2022, 11:16:24 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_13.jpg
+
+Presentazione della Vergine al Tempio · presentazione.webp, presentazione.bin
+Carlo Dell’Orto, Darafsh and Dimitris Kamaras. Includes the distinct
+Natività della Vergine altar frontal, signed by Antonio Tantardini in
+1863. Its panel and signature are both taken from the Kamaras photograph.
+Adapted materials licensed CC BY-SA 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by/2.0/
+
+pr4 · Carlo Dell'Orto · 10 March 2013, 14:42:34 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Bambaia,_Presentazione_di_Maria_al_Tempio,_Duomo_di_Milano,_transetto_destro_05.JPG
+
+pr5 · Carlo Dell'Orto · 10 March 2013, 14:42:34 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Bambaia,_Presentazione_di_Maria_al_Tempio,_Duomo_di_Milano,_transetto_destro_06.JPG
+
+pr9 · Darafsh · 27 June 2016 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(211).jpg
+
+pr10 · Darafsh · 27 June 2016 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(212).jpg
+
+pr2 · Dimitris Kamaras from Athens, Greece · 31 October 2016, 17:39 · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Altare_della_Presentazione_della_Vergine,_Duomo_di_Milano_-detail-_(30185664823).jpg
+
+V15 · Storie di San Martino · martino.webp
+Lower lights, the step between the six prophets, the narrative lights
+and the crown have been registered independently. No new narrative
+panels fill the areas hidden behind the pediment.
+Adapted image licensed CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+
+sg61 · Darafsh · 27 June 2016 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(218).jpg
+
+sg21 · Carlo Dell'Orto · 24 March 2018, 10:34:05 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Duomo_(Milano)_08_Vetrata_di_San_Martino.jpg
+
+sg22 · Carlo Dell'Orto · 24 March 2018, 10:33:50 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Duomo_(Milano)_Vetrata_di_San_Martino.jpg
+
+sg101 · Carlo Dell'Orto · 6 April 2013, 14:59:21 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrata_di_san_Martino,_navata_destra,_XVI_secolo_04.JPG
+
+im155 · Chabe01 · 3 September 2022, 11:11:13 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_3.jpg
+
+V16 · Geometric glass above the southern sacristy · sacrestia.webp
+Chabe01, detail of the geometric glazing. The three low pierced wheels
+are rendered in stone in the scene and masked out of the texture.
+Adapted image licensed CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+im143 · Chabe01 · 3 September 2022, 11:17:18 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_14.jpg
+
+Additional reference photographs for proportions and comparisons.
+The imagery in the comparison album retains the indicated terms.
+
+pr1 · Dimitris Kamaras from Athens, Greece · 31 October 2016, 17:39 · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Altare_della_Presentazione_della_Vergine,_Duomo_di_Milano_(30820605225).jpg
+
+pr3 · Dimitris Kamaras from Athens, Greece · 31 October 2016, 17:39 · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Altare_della_Presentazione_della_Vergine,_Duomo_di_Milano_-detail-_(30732564461).jpg
+
+pr11 · Darafsh · 27 June 2016 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(217).jpg
+
+pr12 · Darafsh · 27 June 2016 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(219).jpg
+
+The uncarved horizontal returns reuse the separate vein.webp by
+Giovanni Dall’Orto, documented in ../tecla/CREDITS.txt.
+
+Printed architectural references
+Nuovi Annali della Veneranda Fabbrica del Duomo di Milano, 2010,
+pp. 191–192, 204–206, 234–238 and 255–259, especially p.191 n.51,
+p.192 fig.2, p.204 fig.9 and p.238 fig.6. Used for measurements and
+silhouette comparisons. No page scans are embedded as image plates.
+https://re.public.polimi.it/retrieve/e0c31c08-fbb1-4599-e053-1705fe0aef77/2011_annaliduomo_completo.pdf
+
+Il duomo di Milano, Vallardi, 1871, pp.16–17 (position of the altars
+and the two saints above their named plinths).
+https://commons.wikimedia.org/wiki/File:Il_duomo_di_Milano_rappresentato_in_sessantaquattro_tavole_illustrate_da_cenni_storici_ed_istruttivi_(IA_gri_33125015575281).pdf
+
+Dizionario Biografico degli Italiani, Antonio Tantardini, p.2
+(1863 installation of the two altar fronts).
+https://air.unimi.it/retrieve/dfa8b9a1-6dc0-748b-e053-3a05fe0a3a96/DBI_TANTARDINI%2C%20Antonio.pdf#page=2
+
+Veneranda Fabbrica del Duomo di Milano, Google Arts & Culture,
+description of the window with six prophets and the stories of Martin.
+https://artsandculture.google.com/story/2QUxOKdMTVx6Lg?hl=it

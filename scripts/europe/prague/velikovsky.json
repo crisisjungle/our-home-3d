@@ -1,0 +1,108 @@
+[
+  {
+    "key": "vel3",
+    "frame": [
+      960,
+      1290
+    ],
+    "n": 37,
+    "rms": 4.846,
+    "peak": 14.088,
+    "eye": [
+      -513.3973306,
+      11.6829203,
+      -195.7333005
+    ],
+    "target": [
+      -496.1149824,
+      16.8694613,
+      -222.160942
+    ],
+    "up": [
+      -0.0622918,
+      0.9862877,
+      0.1528276
+    ],
+    "shift": -0.11174142,
+    "fov": 31.6139265,
+    "photo": {
+      "file": "prague/v3.jpg",
+      "author": "Michal Kmínek",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._20,_Mal%C3%A1_Strana.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_%28Mal%C3%A1_Strana%29%2C_Praha_1%2C_Malostransk%C3%A9_n%C3%A1m._20%2C_Mal%C3%A1_Strana.JPG/960px-M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_%28Mal%C3%A1_Strana%29%2C_Praha_1%2C_Malostransk%C3%A9_n%C3%A1m._20%2C_Mal%C3%A1_Strana.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "date": "16 September 2012"
+    },
+    "fly": {
+      "eye": [
+        -513.3973306,
+        12.1855584,
+        -195.7333005
+      ],
+      "target": [
+        -496.1780402,
+        18.3705162,
+        -222.006235
+      ],
+      "up": [
+        -0.0622918,
+        0.9862877,
+        0.1528276
+      ],
+      "fov": 31.6139265
+    }
+  },
+  {
+    "key": "vel6",
+    "frame": [
+      960,
+      1440
+    ],
+    "n": 35,
+    "rms": 5.939,
+    "peak": 18.473,
+    "eye": [
+      -513.2775818,
+      11.5333317,
+      -204.3647582
+    ],
+    "target": [
+      -492.1885958,
+      16.1772446,
+      -227.9801926
+    ],
+    "up": [
+      -0.0915548,
+      0.9893905,
+      0.112801
+    ],
+    "shift": -0.1985447,
+    "fov": 38.6699209,
+    "photo": {
+      "file": "prague/v6.jpg",
+      "author": "Tomáš Páv",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Velikovsky_1.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Velikovsky_1.JPG/960px-Velikovsky_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "date": "2 January 2009"
+    },
+    "fly": {
+      "eye": [
+        -513.2775818,
+        12.2060252,
+        -204.3647582
+      ],
+      "target": [
+        -492.3926982,
+        19.0555793,
+        -227.728726
+      ],
+      "up": [
+        -0.0915548,
+        0.9893905,
+        0.112801
+      ],
+      "fov": 38.6699209
+    }
+  }
+]

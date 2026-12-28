@@ -8,6 +8,7 @@ const os = require('node:os');
 const {randomBytes} = require('node:crypto');
 const {execFile} = require('node:child_process');
 const { WebSocketServer } = require('ws');
+const {createCrew} = require('./crew-wire.cjs');
 
 function localIPv4() {
   const interfaces = Object.entries(os.networkInterfaces());
@@ -65,12 +66,16 @@ async function start({directory=__dirname,port=8791,localOnly=false,openBrowser=
     return true;
   }
   const sockets = new WebSocketServer({noServer:true, maxPayload:512*1024, perMessageDeflate:false});
+  function deliver(peer,bytes) {
+    if (peer?.readyState!==1) return;
+    if (peer.bufferedAmount > 5*1024*1024) peer.terminate();
+    else peer.send(bytes);
+  }
+  const crew = createCrew(peers,deliver);
   function broadcast(msg,except) {
     const bytes = JSON.stringify(msg);
     for (const [id,peer] of peers) {
-      if (id === except || peer.readyState !== 1) continue;
-      if (peer.bufferedAmount > 5*1024*1024) peer.terminate();
-      else peer.send(bytes);
+      if (id!==except) deliver(peer,bytes);
     }
   }
   sockets.on('connection', socket => {
@@ -81,11 +86,13 @@ async function start({directory=__dirname,port=8791,localOnly=false,openBrowser=
       if (other.pose) poses[otherId] = other.pose;
     }
     peers.set(id,socket);
+    const handleCrew = crew.forPeer(id);
     socket.alive = true;
     socket.on('pong', () => { socket.alive=true; });
     socket.on('error', () => socket.terminate());
     socket.on('close', () => {
       peers.delete(id);
+      crew.leave(id);
       broadcast({type:'leave',peer:id,count:peers.size});
     });
     let time = Date.now(), budget=240, quota=4*1024*1024;
@@ -98,6 +105,7 @@ async function start({directory=__dirname,port=8791,localOnly=false,openBrowser=
       try {msg=JSON.parse(bytes.toString());} catch {return socket.close(1007);}
       if (!isObject(msg) || !isObject(msg.value) || !allowed(msg)) return socket.close(1008);
       const {type,value} = msg;
+      if (type==='crew') return handleCrew(value);
       if (type === 'pose') {
         if (bytes.length>64*1024 || ![value.x,value.y,value.z,value.yaw].every(Number.isFinite)) return;
         socket.pose = value;
@@ -106,7 +114,7 @@ async function start({directory=__dirname,port=8791,localOnly=false,openBrowser=
       } else return;
       broadcast({type,peer:id,value},id);
     });
-    socket.send(JSON.stringify({type:'hello',count:peers.size,peers:poses,patch:snapshot,invite}));
+    socket.send(JSON.stringify({type:'hello',count:peers.size,peers:poses,patch:snapshot,invite,crew:crew.room(id)}));
     broadcast({type:'count',count:peers.size},id);
   });
 

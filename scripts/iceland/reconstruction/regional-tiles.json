@@ -1,0 +1,272 @@
+{
+  "metadata": "https://gatt.natt.is/geonetwork/srv/api/records/4fd787a1-5f3f-43ab-8d23-280ecbe6a3fb?language=eng",
+  "credit": "Natural Science Institute of Iceland [Náttúrufræðistofnun]. Historical aerial image orthomosaics from 1974–2000. 1991-07-22. loftmyndasja.gis.is. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Cropped, extracted grayscale and reprojected.",
+  "metadata_wfs": "https://gis.natt.is/geoserver/wfs?service=wfs&version=1.0.0&request=GetFeature&outputFormat=application%2Fjson&typeName=kortasafn%3Aloftmyndasafn_photo_points_fp&bbox=-23.42%2C64.899%2C-23.206%2C64.98%2CEPSG%3A4326&propertyName=Ar%2Cheiti%2Cground_res%2Calt_m%2Cimg_type",
+  "frame_index": [
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7692",
+      "alt_m": "5486",
+      "ground_res": 54
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7629",
+      "alt_m": "5486",
+      "ground_res": 54
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7630",
+      "alt_m": "5486",
+      "ground_res": 54
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7631",
+      "alt_m": "5486",
+      "ground_res": 52
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7632",
+      "alt_m": "5486",
+      "ground_res": 53
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7691",
+      "alt_m": "5486",
+      "ground_res": 54
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7633",
+      "alt_m": "5486",
+      "ground_res": 53
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7634",
+      "alt_m": "5486",
+      "ground_res": 52
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7635",
+      "alt_m": "5486",
+      "ground_res": 52
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7652",
+      "alt_m": "5486",
+      "ground_res": 53
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7653",
+      "alt_m": "5486",
+      "ground_res": 52
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7654",
+      "alt_m": "5486",
+      "ground_res": 52
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7655",
+      "alt_m": "5486",
+      "ground_res": 52
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7656",
+      "alt_m": "5486",
+      "ground_res": 52
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7657",
+      "alt_m": "5486",
+      "ground_res": 53
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7658",
+      "alt_m": "5486",
+      "ground_res": 53
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7690",
+      "alt_m": "5486",
+      "ground_res": 54
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7693",
+      "alt_m": "5486",
+      "ground_res": 54
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7694",
+      "alt_m": "5486",
+      "ground_res": 54
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7695",
+      "alt_m": "5486",
+      "ground_res": 54
+    },
+    {
+      "img_type": "BW",
+      "Ar": "1991",
+      "heiti": "1991-07-22, L_7696",
+      "alt_m": "5486",
+      "ground_res": 54
+    }
+  ],
+  "bbox_local_m": [
+    -5000,
+    -3000,
+    5000,
+    6000
+  ],
+  "gsd_m": 2,
+  "crs": "+proj=aeqd +lat_0=64.926214 +lon_0=-23.312376 +datum=WGS84 +units=m +no_defs +type=crs",
+  "queries": [
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=290977.39253519557%2C495866.35920984275%2C294186.63532740675%2C499075.6017003665&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        -5000,
+        -3000,
+        -2000,
+        0
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=293970.1637679417%2C495661.888630316%2C297179.4045947932%2C498871.1294094758&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        -2000,
+        -3000,
+        1000,
+        0
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=296962.9351430937%2C495457.4201598622%2C300172.17399204755%2C498666.65901037963&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        1000,
+        -3000,
+        4000,
+        0
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=299955.7066631942%2C495389.26447177154%2C301169.7638203249%2C498462.19050283625&width=608&height=1537&transparent=TRUE",
+      "local_bbox_m": [
+        4000,
+        -3000,
+        5000,
+        0
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=291181.866188001%2C498859.1294094758%2C294391.1064658907%2C502068.3696594748&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        -5000,
+        0,
+        -2000,
+        3000
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=294174.63532740675%2C498654.65901037963%2C297383.8740631359%2C501863.89773744246&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        -2000,
+        0,
+        1000,
+        3000
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=297167.4045947932%2C498450.19050283625%2C300376.6417751231%2C501659.4274889862&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        1000,
+        0,
+        4000,
+        3000
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=300160.17399204755%2C498382.0347540542%2C301374.23103816924%2C501454.9589139107&width=608&height=1537&transparent=TRUE",
+      "local_bbox_m": [
+        4000,
+        0,
+        5000,
+        3000
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=291386.3389821579%2C501851.89773744246%2C294595.5772278917%2C505061.1364338197&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        -5000,
+        3000,
+        -2000,
+        6000
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=294379.1064658907%2C501647.4274889862%2C297588.34359327494%2C504856.66485147196&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        -2000,
+        3000,
+        1000,
+        6000
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=297371.8740631359%2C501442.9589139107%2C300581.1100582287%2C504652.1947238231&width=1605&height=1605&transparent=TRUE",
+      "local_bbox_m": [
+        1000,
+        3000,
+        4000,
+        6000
+      ]
+    },
+    {
+      "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=300364.6417751231%2C501374.80309414363%2C301578.6989021114%2C504447.7260507238&width=608&height=1537&transparent=TRUE",
+      "local_bbox_m": [
+        4000,
+        3000,
+        5000,
+        6000
+      ]
+    }
+  ]
+}

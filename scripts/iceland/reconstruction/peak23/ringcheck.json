@@ -1,0 +1,1980 @@
+{
+ "duplicate": {
+  "axis0": {
+   "initial": {
+    "tiles": 26,
+    "pairs": 107,
+    "q99": 0.2157,
+    "maximum": 0.2295,
+    "nearCopies": 0,
+    "windows": [
+     [
+      484,
+      239
+     ],
+     [
+      639,
+      239
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 26,
+    "pairs": 107,
+    "q99": 0.2575,
+    "maximum": 0.3533,
+    "nearCopies": 0,
+    "windows": [
+     [
+      484,
+      239
+     ],
+     [
+      639,
+      239
+     ]
+    ]
+   }
+  },
+  "axis1": {
+   "initial": {
+    "tiles": 40,
+    "pairs": 350,
+    "q99": 0.1843,
+    "maximum": 0.229,
+    "nearCopies": 0,
+    "windows": [
+     [
+      453,
+      270
+     ],
+     [
+      701,
+      270
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 40,
+    "pairs": 350,
+    "q99": 0.2756,
+    "maximum": 0.3382,
+    "nearCopies": 0,
+    "windows": [
+     [
+      639,
+      270
+     ],
+     [
+      422,
+      301
+     ]
+    ]
+   }
+  },
+  "axis2": {
+   "initial": {
+    "tiles": 74,
+    "pairs": 1608,
+    "q99": 0.2132,
+    "maximum": 0.311,
+    "nearCopies": 0,
+    "windows": [
+     [
+      577,
+      270
+     ],
+     [
+      763,
+      270
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 74,
+    "pairs": 1608,
+    "q99": 0.2948,
+    "maximum": 0.4018,
+    "nearCopies": 0,
+    "windows": [
+     [
+      701,
+      301
+     ],
+     [
+      453,
+      363
+     ]
+    ]
+   }
+  },
+  "axis3": {
+   "initial": {
+    "tiles": 182,
+    "pairs": 12809,
+    "q99": 0.1989,
+    "maximum": 0.3074,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      487
+     ],
+     [
+      856,
+      518
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 182,
+    "pairs": 12809,
+    "q99": 0.2581,
+    "maximum": 0.4255,
+    "nearCopies": 0,
+    "windows": [
+     [
+      577,
+      208
+     ],
+     [
+      701,
+      301
+     ]
+    ]
+   }
+  },
+  "axis4": {
+   "initial": {
+    "tiles": 199,
+    "pairs": 15585,
+    "q99": 0.2004,
+    "maximum": 0.3317,
+    "nearCopies": 0,
+    "windows": [
+     [
+      732,
+      301
+     ],
+     [
+      422,
+      394
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 199,
+    "pairs": 15585,
+    "q99": 0.2544,
+    "maximum": 0.4558,
+    "nearCopies": 0,
+    "windows": [
+     [
+      577,
+      425
+     ],
+     [
+      732,
+      425
+     ]
+    ]
+   }
+  },
+  "axis5": {
+   "initial": {
+    "tiles": 167,
+    "pairs": 10571,
+    "q99": 0.1905,
+    "maximum": 0.3173,
+    "nearCopies": 0,
+    "windows": [
+     [
+      639,
+      301
+     ],
+     [
+      856,
+      456
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 167,
+    "pairs": 10571,
+    "q99": 0.2163,
+    "maximum": 0.3341,
+    "nearCopies": 0,
+    "windows": [
+     [
+      484,
+      301
+     ],
+     [
+      825,
+      394
+     ]
+    ]
+   }
+  },
+  "axis6": {
+   "initial": {
+    "tiles": 147,
+    "pairs": 7892,
+    "q99": 0.1879,
+    "maximum": 0.3183,
+    "nearCopies": 0,
+    "windows": [
+     [
+      577,
+      239
+     ],
+     [
+      701,
+      363
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 147,
+    "pairs": 7892,
+    "q99": 0.1956,
+    "maximum": 0.3279,
+    "nearCopies": 0,
+    "windows": [
+     [
+      577,
+      239
+     ],
+     [
+      701,
+      363
+     ]
+    ]
+   }
+  },
+  "west0": {
+   "initial": {
+    "tiles": 402,
+    "pairs": 71435,
+    "q99": 0.1974,
+    "maximum": 0.429,
+    "nearCopies": 0,
+    "windows": [
+     [
+      50,
+      115
+     ],
+     [
+      453,
+      115
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 402,
+    "pairs": 71435,
+    "q99": 0.2204,
+    "maximum": 0.4204,
+    "nearCopies": 0,
+    "windows": [
+     [
+      670,
+      270
+     ],
+     [
+      732,
+      456
+     ]
+    ]
+   }
+  },
+  "west1": {
+   "initial": {
+    "tiles": 416,
+    "pairs": 76753,
+    "q99": 0.198,
+    "maximum": 0.3905,
+    "nearCopies": 0,
+    "windows": [
+     [
+      949,
+      239
+     ],
+     [
+      484,
+      394
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 416,
+    "pairs": 76753,
+    "q99": 0.2273,
+    "maximum": 0.4345,
+    "nearCopies": 0,
+    "windows": [
+     [
+      763,
+      301
+     ],
+     [
+      825,
+      518
+     ]
+    ]
+   }
+  },
+  "west2": {
+   "initial": {
+    "tiles": 435,
+    "pairs": 84341,
+    "q99": 0.197,
+    "maximum": 0.3451,
+    "nearCopies": 0,
+    "windows": [
+     [
+      794,
+      270
+     ],
+     [
+      670,
+      456
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 435,
+    "pairs": 84341,
+    "q99": 0.2267,
+    "maximum": 0.4484,
+    "nearCopies": 0,
+    "windows": [
+     [
+      670,
+      301
+     ],
+     [
+      918,
+      301
+     ]
+    ]
+   }
+  },
+  "west3": {
+   "initial": {
+    "tiles": 340,
+    "pairs": 50069,
+    "q99": 0.1948,
+    "maximum": 0.3541,
+    "nearCopies": 0,
+    "windows": [
+     [
+      515,
+      115
+     ],
+     [
+      825,
+      301
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 340,
+    "pairs": 50069,
+    "q99": 0.2316,
+    "maximum": 0.4299,
+    "nearCopies": 0,
+    "windows": [
+     [
+      453,
+      270
+     ],
+     [
+      546,
+      363
+     ]
+    ]
+   }
+  },
+  "west4": {
+   "initial": {
+    "tiles": 244,
+    "pairs": 24431,
+    "q99": 0.1947,
+    "maximum": 0.3582,
+    "nearCopies": 0,
+    "windows": [
+     [
+      484,
+      239
+     ],
+     [
+      329,
+      363
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 244,
+    "pairs": 24431,
+    "q99": 0.2272,
+    "maximum": 0.4304,
+    "nearCopies": 0,
+    "windows": [
+     [
+      639,
+      332
+     ],
+     [
+      763,
+      425
+     ]
+    ]
+   }
+  },
+  "west5": {
+   "initial": {
+    "tiles": 205,
+    "pairs": 16682,
+    "q99": 0.1918,
+    "maximum": 0.3158,
+    "nearCopies": 0,
+    "windows": [
+     [
+      484,
+      208
+     ],
+     [
+      329,
+      425
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 205,
+    "pairs": 16682,
+    "q99": 0.2094,
+    "maximum": 0.3614,
+    "nearCopies": 0,
+    "windows": [
+     [
+      515,
+      363
+     ],
+     [
+      794,
+      363
+     ]
+    ]
+   }
+  },
+  "west6": {
+   "initial": {
+    "tiles": 175,
+    "pairs": 11721,
+    "q99": 0.1967,
+    "maximum": 0.3094,
+    "nearCopies": 0,
+    "windows": [
+     [
+      484,
+      332
+     ],
+     [
+      608,
+      456
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 175,
+    "pairs": 11721,
+    "q99": 0.2019,
+    "maximum": 0.3191,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      456
+     ],
+     [
+      825,
+      487
+     ]
+    ]
+   }
+  },
+  "flyover0": {
+   "initial": {
+    "tiles": 174,
+    "pairs": 11527,
+    "q99": 0.1975,
+    "maximum": 0.3555,
+    "nearCopies": 0,
+    "windows": [
+     [
+      577,
+      208
+     ],
+     [
+      825,
+      518
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 174,
+    "pairs": 11527,
+    "q99": 0.2223,
+    "maximum": 0.3798,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      363
+     ],
+     [
+      484,
+      518
+     ]
+    ]
+   }
+  },
+  "flyover1": {
+   "initial": {
+    "tiles": 156,
+    "pairs": 9063,
+    "q99": 0.1904,
+    "maximum": 0.2937,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      301
+     ],
+     [
+      422,
+      425
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 156,
+    "pairs": 9063,
+    "q99": 0.215,
+    "maximum": 0.3336,
+    "nearCopies": 0,
+    "windows": [
+     [
+      422,
+      239
+     ],
+     [
+      329,
+      394
+     ]
+    ]
+   }
+  },
+  "flyover2": {
+   "initial": {
+    "tiles": 201,
+    "pairs": 15990,
+    "q99": 0.2042,
+    "maximum": 0.3535,
+    "nearCopies": 0,
+    "windows": [
+     [
+      360,
+      270
+     ],
+     [
+      887,
+      425
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 201,
+    "pairs": 15990,
+    "q99": 0.2034,
+    "maximum": 0.3117,
+    "nearCopies": 0,
+    "windows": [
+     [
+      918,
+      456
+     ],
+     [
+      360,
+      487
+     ]
+    ]
+   }
+  },
+  "flyover3": {
+   "initial": {
+    "tiles": 268,
+    "pairs": 29965,
+    "q99": 0.1991,
+    "maximum": 0.4096,
+    "nearCopies": 0,
+    "windows": [
+     [
+      453,
+      456
+     ],
+     [
+      825,
+      487
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 268,
+    "pairs": 29965,
+    "q99": 0.1982,
+    "maximum": 0.3619,
+    "nearCopies": 0,
+    "windows": [
+     [
+      608,
+      425
+     ],
+     [
+      267,
+      487
+     ]
+    ]
+   }
+  },
+  "flyover4": {
+   "initial": {
+    "tiles": 383,
+    "pairs": 64452,
+    "q99": 0.1944,
+    "maximum": 0.3741,
+    "nearCopies": 0,
+    "windows": [
+     [
+      608,
+      146
+     ],
+     [
+      763,
+      239
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 383,
+    "pairs": 64452,
+    "q99": 0.1947,
+    "maximum": 0.3746,
+    "nearCopies": 0,
+    "windows": [
+     [
+      608,
+      146
+     ],
+     [
+      763,
+      239
+     ]
+    ]
+   }
+  },
+  "flyover5": {
+   "initial": {
+    "tiles": 344,
+    "pairs": 51230,
+    "q99": 0.1998,
+    "maximum": 0.3846,
+    "nearCopies": 0,
+    "windows": [
+     [
+      515,
+      239
+     ],
+     [
+      50,
+      487
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 344,
+    "pairs": 51230,
+    "q99": 0.2004,
+    "maximum": 0.3831,
+    "nearCopies": 0,
+    "windows": [
+     [
+      515,
+      239
+     ],
+     [
+      50,
+      487
+     ]
+    ]
+   }
+  },
+  "flyover6": {
+   "initial": {
+    "tiles": 79,
+    "pairs": 1922,
+    "q99": 0.2049,
+    "maximum": 0.3143,
+    "nearCopies": 0,
+    "windows": [
+     [
+      484,
+      270
+     ],
+     [
+      453,
+      425
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 79,
+    "pairs": 1922,
+    "q99": 0.206,
+    "maximum": 0.3172,
+    "nearCopies": 0,
+    "windows": [
+     [
+      484,
+      270
+     ],
+     [
+      453,
+      425
+     ]
+    ]
+   }
+  },
+  "skyWest0": {
+   "initial": {
+    "tiles": 194,
+    "pairs": 14912,
+    "q99": 0.2329,
+    "maximum": 0.4783,
+    "nearCopies": 0,
+    "windows": [
+     [
+      267,
+      301
+     ],
+     [
+      484,
+      363
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 194,
+    "pairs": 14912,
+    "q99": 0.2352,
+    "maximum": 0.4765,
+    "nearCopies": 0,
+    "windows": [
+     [
+      267,
+      301
+     ],
+     [
+      484,
+      363
+     ]
+    ]
+   }
+  },
+  "skyWest1": {
+   "initial": {
+    "tiles": 192,
+    "pairs": 14577,
+    "q99": 0.2075,
+    "maximum": 0.3791,
+    "nearCopies": 0,
+    "windows": [
+     [
+      298,
+      115
+     ],
+     [
+      81,
+      239
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 192,
+    "pairs": 14577,
+    "q99": 0.2064,
+    "maximum": 0.3755,
+    "nearCopies": 0,
+    "windows": [
+     [
+      298,
+      115
+     ],
+     [
+      81,
+      239
+     ]
+    ]
+   }
+  },
+  "skyWest2": {
+   "initial": {
+    "tiles": 141,
+    "pairs": 7418,
+    "q99": 0.199,
+    "maximum": 0.2767,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      363
+     ],
+     [
+      701,
+      394
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 141,
+    "pairs": 7418,
+    "q99": 0.2077,
+    "maximum": 0.292,
+    "nearCopies": 0,
+    "windows": [
+     [
+      19,
+      177
+     ],
+     [
+      825,
+      456
+     ]
+    ]
+   }
+  },
+  "skyWest3": {
+   "initial": {
+    "tiles": 127,
+    "pairs": 6011,
+    "q99": 0.1978,
+    "maximum": 0.3123,
+    "nearCopies": 0,
+    "windows": [
+     [
+      19,
+      239
+     ],
+     [
+      949,
+      425
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 127,
+    "pairs": 6011,
+    "q99": 0.216,
+    "maximum": 0.4006,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      239
+     ],
+     [
+      670,
+      301
+     ]
+    ]
+   }
+  },
+  "skyWest4": {
+   "initial": {
+    "tiles": 150,
+    "pairs": 8662,
+    "q99": 0.2071,
+    "maximum": 0.3416,
+    "nearCopies": 0,
+    "windows": [
+     [
+      19,
+      332
+     ],
+     [
+      484,
+      332
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 150,
+    "pairs": 8662,
+    "q99": 0.2542,
+    "maximum": 0.4656,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      270
+     ],
+     [
+      856,
+      332
+     ]
+    ]
+   }
+  },
+  "skyWest5": {
+   "initial": {
+    "tiles": 166,
+    "pairs": 10717,
+    "q99": 0.1995,
+    "maximum": 0.3807,
+    "nearCopies": 0,
+    "windows": [
+     [
+      639,
+      301
+     ],
+     [
+      484,
+      332
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 166,
+    "pairs": 10717,
+    "q99": 0.2713,
+    "maximum": 0.5564,
+    "nearCopies": 0,
+    "windows": [
+     [
+      887,
+      239
+     ],
+     [
+      577,
+      301
+     ]
+    ]
+   }
+  },
+  "skyWest6": {
+   "initial": {
+    "tiles": 142,
+    "pairs": 7545,
+    "q99": 0.2013,
+    "maximum": 0.4103,
+    "nearCopies": 0,
+    "windows": [
+     [
+      732,
+      239
+     ],
+     [
+      577,
+      270
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 142,
+    "pairs": 7545,
+    "q99": 0.2839,
+    "maximum": 0.4598,
+    "nearCopies": 0,
+    "windows": [
+     [
+      670,
+      146
+     ],
+     [
+      484,
+      239
+     ]
+    ]
+   }
+  },
+  "skySouth0": {
+   "initial": {
+    "tiles": 123,
+    "pairs": 5536,
+    "q99": 0.1981,
+    "maximum": 0.2967,
+    "nearCopies": 0,
+    "windows": [
+     [
+      794,
+      239
+     ],
+     [
+      515,
+      270
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 123,
+    "pairs": 5536,
+    "q99": 0.2729,
+    "maximum": 0.5108,
+    "nearCopies": 0,
+    "windows": [
+     [
+      763,
+      208
+     ],
+     [
+      453,
+      301
+     ]
+    ]
+   }
+  },
+  "skySouth1": {
+   "initial": {
+    "tiles": 105,
+    "pairs": 3873,
+    "q99": 0.2002,
+    "maximum": 0.3042,
+    "nearCopies": 0,
+    "windows": [
+     [
+      422,
+      270
+     ],
+     [
+      577,
+      270
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 105,
+    "pairs": 3873,
+    "q99": 0.2886,
+    "maximum": 0.4453,
+    "nearCopies": 0,
+    "windows": [
+     [
+      949,
+      146
+     ],
+     [
+      515,
+      301
+     ]
+    ]
+   }
+  },
+  "skySouth2": {
+   "initial": {
+    "tiles": 296,
+    "pairs": 37234,
+    "q99": 0.199,
+    "maximum": 0.3565,
+    "nearCopies": 0,
+    "windows": [
+     [
+      763,
+      301
+     ],
+     [
+      453,
+      394
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 296,
+    "pairs": 37234,
+    "q99": 0.2717,
+    "maximum": 0.5369,
+    "nearCopies": 0,
+    "windows": [
+     [
+      608,
+      146
+     ],
+     [
+      515,
+      270
+     ]
+    ]
+   }
+  },
+  "skySouth3": {
+   "initial": {
+    "tiles": 294,
+    "pairs": 36642,
+    "q99": 0.1992,
+    "maximum": 0.318,
+    "nearCopies": 0,
+    "windows": [
+     [
+      949,
+      301
+     ],
+     [
+      794,
+      363
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 294,
+    "pairs": 36642,
+    "q99": 0.2607,
+    "maximum": 0.483,
+    "nearCopies": 0,
+    "windows": [
+     [
+      577,
+      146
+     ],
+     [
+      484,
+      270
+     ]
+    ]
+   }
+  },
+  "skySouth4": {
+   "initial": {
+    "tiles": 280,
+    "pairs": 32974,
+    "q99": 0.2031,
+    "maximum": 0.3495,
+    "nearCopies": 0,
+    "windows": [
+     [
+      763,
+      53
+     ],
+     [
+      670,
+      301
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 280,
+    "pairs": 32974,
+    "q99": 0.2259,
+    "maximum": 0.4565,
+    "nearCopies": 0,
+    "windows": [
+     [
+      670,
+      84
+     ],
+     [
+      608,
+      487
+     ]
+    ]
+   }
+  },
+  "skySouth5": {
+   "initial": {
+    "tiles": 416,
+    "pairs": 76767,
+    "q99": 0.2134,
+    "maximum": 0.3675,
+    "nearCopies": 0,
+    "windows": [
+     [
+      329,
+      363
+     ],
+     [
+      856,
+      425
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 416,
+    "pairs": 76767,
+    "q99": 0.2163,
+    "maximum": 0.3685,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      425
+     ],
+     [
+      143,
+      456
+     ]
+    ]
+   }
+  },
+  "skySouth6": {
+   "initial": {
+    "tiles": 426,
+    "pairs": 80796,
+    "q99": 0.2051,
+    "maximum": 0.3882,
+    "nearCopies": 0,
+    "windows": [
+     [
+      391,
+      84
+     ],
+     [
+      546,
+      177
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 426,
+    "pairs": 80796,
+    "q99": 0.2044,
+    "maximum": 0.3866,
+    "nearCopies": 0,
+    "windows": [
+     [
+      391,
+      84
+     ],
+     [
+      546,
+      177
+     ]
+    ]
+   }
+  },
+  "skyEast0": {
+   "initial": {
+    "tiles": 170,
+    "pairs": 11473,
+    "q99": 0.2193,
+    "maximum": 0.3567,
+    "nearCopies": 0,
+    "windows": [
+     [
+      19,
+      270
+     ],
+     [
+      112,
+      394
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 170,
+    "pairs": 11473,
+    "q99": 0.2189,
+    "maximum": 0.3568,
+    "nearCopies": 0,
+    "windows": [
+     [
+      19,
+      270
+     ],
+     [
+      112,
+      394
+     ]
+    ]
+   }
+  },
+  "skyEast1": {
+   "initial": {
+    "tiles": 14,
+    "pairs": 29,
+    "q99": 0.1416,
+    "maximum": 0.1418,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      84
+     ],
+     [
+      887,
+      301
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 14,
+    "pairs": 29,
+    "q99": 0.1729,
+    "maximum": 0.1851,
+    "nearCopies": 0,
+    "windows": [
+     [
+      546,
+      84
+     ],
+     [
+      825,
+      208
+     ]
+    ]
+   }
+  },
+  "skyEast2": {
+   "initial": {
+    "tiles": 24,
+    "pairs": 154,
+    "q99": 0.2174,
+    "maximum": 0.2336,
+    "nearCopies": 0,
+    "windows": [
+     [
+      329,
+      22
+     ],
+     [
+      949,
+      208
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 24,
+    "pairs": 154,
+    "q99": 0.2155,
+    "maximum": 0.2351,
+    "nearCopies": 0,
+    "windows": [
+     [
+      329,
+      22
+     ],
+     [
+      949,
+      208
+     ]
+    ]
+   }
+  },
+  "skyEast3": {
+   "initial": {
+    "tiles": 18,
+    "pairs": 90,
+    "q99": 0.1867,
+    "maximum": 0.2296,
+    "nearCopies": 0,
+    "windows": [
+     [
+      329,
+      84
+     ],
+     [
+      763,
+      115
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 18,
+    "pairs": 90,
+    "q99": 0.1891,
+    "maximum": 0.2302,
+    "nearCopies": 0,
+    "windows": [
+     [
+      329,
+      84
+     ],
+     [
+      763,
+      115
+     ]
+    ]
+   }
+  },
+  "skyEast4": {
+   "initial": {
+    "tiles": 29,
+    "pairs": 271,
+    "q99": 0.1775,
+    "maximum": 0.1993,
+    "nearCopies": 0,
+    "windows": [
+     [
+      639,
+      84
+     ],
+     [
+      205,
+      146
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 29,
+    "pairs": 271,
+    "q99": 0.1764,
+    "maximum": 0.1951,
+    "nearCopies": 0,
+    "windows": [
+     [
+      639,
+      84
+     ],
+     [
+      205,
+      146
+     ]
+    ]
+   }
+  },
+  "skyEast5": {
+   "initial": {
+    "tiles": 24,
+    "pairs": 189,
+    "q99": 0.3314,
+    "maximum": 0.4531,
+    "nearCopies": 0,
+    "windows": [
+     [
+      670,
+      53
+     ],
+     [
+      81,
+      208
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 24,
+    "pairs": 189,
+    "q99": 0.3362,
+    "maximum": 0.4571,
+    "nearCopies": 0,
+    "windows": [
+     [
+      670,
+      53
+     ],
+     [
+      81,
+      208
+     ]
+    ]
+   }
+  },
+  "skyEast6": {
+   "initial": {
+    "tiles": 43,
+    "pairs": 547,
+    "q99": 0.2346,
+    "maximum": 0.3134,
+    "nearCopies": 0,
+    "windows": [
+     [
+      267,
+      177
+     ],
+     [
+      143,
+      239
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 43,
+    "pairs": 547,
+    "q99": 0.234,
+    "maximum": 0.3156,
+    "nearCopies": 0,
+    "windows": [
+     [
+      267,
+      177
+     ],
+     [
+      143,
+      239
+     ]
+    ]
+   }
+  },
+  "bayCrest0": {
+   "initial": {
+    "tiles": 108,
+    "pairs": 4203,
+    "q99": 0.2039,
+    "maximum": 0.4129,
+    "nearCopies": 0,
+    "windows": [
+     [
+      174,
+      239
+     ],
+     [
+      267,
+      332
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 108,
+    "pairs": 4203,
+    "q99": 0.2052,
+    "maximum": 0.4128,
+    "nearCopies": 0,
+    "windows": [
+     [
+      174,
+      239
+     ],
+     [
+      267,
+      332
+     ]
+    ]
+   }
+  },
+  "bayCrest1": {
+   "initial": {
+    "tiles": 188,
+    "pairs": 13908,
+    "q99": 0.2132,
+    "maximum": 0.3662,
+    "nearCopies": 0,
+    "windows": [
+     [
+      670,
+      53
+     ],
+     [
+      298,
+      208
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 188,
+    "pairs": 13908,
+    "q99": 0.2138,
+    "maximum": 0.3641,
+    "nearCopies": 0,
+    "windows": [
+     [
+      670,
+      53
+     ],
+     [
+      298,
+      208
+     ]
+    ]
+   }
+  },
+  "bayCrest2": {
+   "initial": {
+    "tiles": 153,
+    "pairs": 8649,
+    "q99": 0.2048,
+    "maximum": 0.3516,
+    "nearCopies": 0,
+    "windows": [
+     [
+      422,
+      208
+     ],
+     [
+      298,
+      487
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 153,
+    "pairs": 8649,
+    "q99": 0.2046,
+    "maximum": 0.3561,
+    "nearCopies": 0,
+    "windows": [
+     [
+      422,
+      208
+     ],
+     [
+      298,
+      487
+     ]
+    ]
+   }
+  },
+  "bayCrest3": {
+   "initial": {
+    "tiles": 103,
+    "pairs": 3761,
+    "q99": 0.203,
+    "maximum": 0.3265,
+    "nearCopies": 0,
+    "windows": [
+     [
+      391,
+      146
+     ],
+     [
+      143,
+      425
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 103,
+    "pairs": 3761,
+    "q99": 0.2032,
+    "maximum": 0.328,
+    "nearCopies": 0,
+    "windows": [
+     [
+      391,
+      146
+     ],
+     [
+      143,
+      425
+     ]
+    ]
+   }
+  },
+  "bayCrest4": {
+   "initial": {
+    "tiles": 90,
+    "pairs": 2664,
+    "q99": 0.2076,
+    "maximum": 0.3669,
+    "nearCopies": 0,
+    "windows": [
+     [
+      422,
+      208
+     ],
+     [
+      577,
+      456
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 90,
+    "pairs": 2664,
+    "q99": 0.2138,
+    "maximum": 0.3629,
+    "nearCopies": 0,
+    "windows": [
+     [
+      422,
+      208
+     ],
+     [
+      577,
+      456
+     ]
+    ]
+   }
+  },
+  "bayCrest5": {
+   "initial": {
+    "tiles": 188,
+    "pairs": 13790,
+    "q99": 0.2257,
+    "maximum": 0.4209,
+    "nearCopies": 0,
+    "windows": [
+     [
+      205,
+      208
+     ],
+     [
+      236,
+      363
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 188,
+    "pairs": 13790,
+    "q99": 0.2223,
+    "maximum": 0.4209,
+    "nearCopies": 0,
+    "windows": [
+     [
+      205,
+      208
+     ],
+     [
+      236,
+      363
+     ]
+    ]
+   }
+  },
+  "bayCrest6": {
+   "initial": {
+    "tiles": 282,
+    "pairs": 33538,
+    "q99": 0.2228,
+    "maximum": 0.3776,
+    "nearCopies": 0,
+    "windows": [
+     [
+      50,
+      84
+     ],
+     [
+      143,
+      301
+     ]
+    ]
+   },
+   "close": {
+    "tiles": 282,
+    "pairs": 33538,
+    "q99": 0.2241,
+    "maximum": 0.3776,
+    "nearCopies": 0,
+    "windows": [
+     [
+      50,
+      84
+     ],
+     [
+      143,
+      301
+     ]
+    ]
+   }
+  }
+ },
+ "reproject": {
+  "axis1": {
+   "points": 8421,
+   "initial": 0.97211,
+   "close": 0.97926
+  },
+  "axis2": {
+   "points": 16721,
+   "initial": 0.94586,
+   "close": 0.95871
+  },
+  "axis3": {
+   "points": 28028,
+   "initial": 0.83806,
+   "close": 0.88447
+  },
+  "axis4": {
+   "points": 45543,
+   "initial": 0.80463,
+   "close": 0.86724
+  },
+  "axis5": {
+   "points": 63141,
+   "initial": 0.90419,
+   "close": 0.91918
+  },
+  "axis6": {
+   "points": 13413,
+   "initial": 0.85261,
+   "close": 0.87226
+  },
+  "west1": {
+   "points": 383321,
+   "initial": 0.96288,
+   "close": 0.95863
+  },
+  "west2": {
+   "points": 395184,
+   "initial": 0.9775,
+   "close": 0.9687
+  },
+  "west3": {
+   "points": 409172,
+   "initial": 0.94497,
+   "close": 0.94493
+  },
+  "west4": {
+   "points": 234802,
+   "initial": 0.91314,
+   "close": 0.92799
+  },
+  "west5": {
+   "points": 149809,
+   "initial": 0.94976,
+   "close": 0.95153
+  },
+  "west6": {
+   "points": 29662,
+   "initial": 0.86272,
+   "close": 0.84886
+  },
+  "flyover1": {
+   "points": 24643,
+   "initial": 0.74361,
+   "close": 0.78667
+  },
+  "flyover2": {
+   "points": 46559,
+   "initial": 0.82178,
+   "close": 0.82821
+  },
+  "flyover3": {
+   "points": 59923,
+   "initial": 0.79099,
+   "close": 0.80697
+  },
+  "flyover4": {
+   "points": 48682,
+   "initial": 0.65728,
+   "close": 0.65916
+  },
+  "flyover5": {
+   "points": 201525,
+   "initial": 0.69978,
+   "close": 0.69641
+  },
+  "flyover6": {
+   "points": 221480,
+   "initial": 0.44555,
+   "close": 0.44546
+  },
+  "skyWest1": {
+   "points": 112199,
+   "initial": 0.93627,
+   "close": 0.93647
+  },
+  "skyWest2": {
+   "points": 110946,
+   "initial": 0.96748,
+   "close": 0.96771
+  },
+  "skyWest3": {
+   "points": 88376,
+   "initial": 0.96321,
+   "close": 0.96352
+  },
+  "skyWest4": {
+   "points": 80459,
+   "initial": 0.95969,
+   "close": 0.96021
+  },
+  "skyWest5": {
+   "points": 93524,
+   "initial": 0.94899,
+   "close": 0.95516
+  },
+  "skyWest6": {
+   "points": 95993,
+   "initial": 0.93437,
+   "close": 0.94773
+  },
+  "skySouth1": {
+   "points": 70550,
+   "initial": 0.95866,
+   "close": 0.96661
+  },
+  "skySouth2": {
+   "points": 70146,
+   "initial": 0.90994,
+   "close": 0.91776
+  },
+  "skySouth3": {
+   "points": 70169,
+   "initial": 0.91783,
+   "close": 0.92523
+  },
+  "skySouth4": {
+   "points": 103808,
+   "initial": 0.88172,
+   "close": 0.88209
+  },
+  "skySouth5": {
+   "points": 539,
+   "initial": 0.53584,
+   "close": 0.62434
+  },
+  "skySouth6": {
+   "points": 81502,
+   "initial": 0.80544,
+   "close": 0.80313
+  },
+  "skyEast1": {
+   "points": 6968,
+   "initial": 0.77371,
+   "close": 0.77269
+  },
+  "skyEast2": {
+   "points": 11642,
+   "initial": 0.94764,
+   "close": 0.94744
+  },
+  "skyEast3": {
+   "points": 13976,
+   "initial": 0.9658,
+   "close": 0.96563
+  },
+  "skyEast4": {
+   "points": 16861,
+   "initial": 0.96236,
+   "close": 0.96228
+  },
+  "skyEast5": {
+   "points": 27065,
+   "initial": 0.93838,
+   "close": 0.93827
+  },
+  "skyEast6": {
+   "points": 25583,
+   "initial": 0.86595,
+   "close": 0.86535
+  },
+  "bayCrest1": {
+   "points": 22079,
+   "initial": 0.85308,
+   "close": 0.85285
+  },
+  "bayCrest2": {
+   "points": 81551,
+   "initial": 0.90675,
+   "close": 0.90656
+  },
+  "bayCrest3": {
+   "points": 105459,
+   "initial": 0.86071,
+   "close": 0.86051
+  },
+  "bayCrest4": {
+   "points": 23176,
+   "initial": 0.92182,
+   "close": 0.92175
+  },
+  "bayCrest5": {
+   "points": 15830,
+   "initial": 0.84726,
+   "close": 0.84436
+  },
+  "bayCrest6": {
+   "points": 100071,
+   "initial": 0.92592,
+   "close": 0.92641
+  }
+ }
+}

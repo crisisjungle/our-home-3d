@@ -1,0 +1,76 @@
+[
+  {
+    "key": "trinity149",
+    "title": "从石阶望圣三柱和城堡",
+    "read": "顺着石雕上方的金色光芒向上看，左侧远处是圣维特主教座堂的塔尖。2021 年停放的车辆未逐一重建。",
+    "stat": "按 960 像素图宽计算，50 处标记的拟合均方根偏差为 3.15 像素，另取 10 处复查为 2.40 像素。柱顶轮廓与灯具高度按照片估算，人物背面和碑文未能逐处核实。",
+    "frame": [
+      960,
+      535
+    ],
+    "eye": [
+      -638.4653348,
+      18.3623062,
+      -154.0393876
+    ],
+    "target": [
+      -642.964868,
+      19.4938332,
+      -173.4937919
+    ],
+    "up": [
+      0.01586983,
+      0.99839315,
+      0.05439909
+    ],
+    "fov": 59.6004359,
+    "shift": -0.71015677,
+    "hShift": -0.03563328,
+    "sky": 0,
+    "mode": "walk",
+    "photo": {
+      "file": "prague/karmelitska/south/v149.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_horn%C3%AD.jpg",
+      "author": "VitVit",
+      "license": "CC BY-SA 4.0",
+      "sha256": "573a0ca0f037ec1356320f661bd07de9e20909dc098f38839a97eea831519698"
+    }
+  },
+  {
+    "key": "trinity133",
+    "title": "北街回望三角方尖碑",
+    "read": "看金色三角、石碑两面的凹槽和下层铭牌，再与斜对面的连拱窗比较。对比禁入牌旁的雪堆与车辙。凸面镜保留了当时照片里的倒影。",
+    "stat": "按 960 像素图宽计算，33 处标记的拟合均方根偏差为 6.01 像素，另取 7 处复查为 4.34 像素。柱顶轮廓与灯具高度按照片估算，人物背面和碑文未能逐处核实。",
+    "frame": [
+      960,
+      720
+    ],
+    "eye": [
+      -637.8726952,
+      21.0534353,
+      -234.7595926
+    ],
+    "target": [
+      -646.8321777,
+      23.2863932,
+      -217.0186351
+    ],
+    "up": [
+      0.05809337,
+      0.99371023,
+      -0.09573478
+    ],
+    "fov": 40.7762876,
+    "shift": 1.363e-05,
+    "hShift": -0.02749658,
+    "sky": 0,
+    "mode": "walk",
+    "photo": {
+      "file": "prague/karmelitska/south/v133.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_horn%C3%AD_%C4%8D%C3%A1st.jpg",
+      "author": "cs:ŠJů",
+      "license": "CC BY-SA 3.0",
+      "sha256": "8de7de6383cd85cfcef8c8ba79112215d7308f68323c84383f0bce09e83b0c4c"
+    }
+  }
+]

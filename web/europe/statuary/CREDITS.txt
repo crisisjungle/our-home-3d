@@ -1,0 +1,175 @@
+查理大桥 · 30 组雕像
+
+桥面位置、轮廓与高程来自 data base © IPR Praha，CC BY 4.0。雕像名称及对应节点参考 © OpenStreetMap contributors，ODbL。
+https://www.openstreetmap.org/copyright
+https://commons.wikimedia.org/wiki/Statues_on_Charles_Bridge
+
+依公开图像提取轮廓与正面颜色，校正裁切，用轮廓距离估计局部深度，背面简化。衍生的各图分区分别沿用原图的许可。
+编号由小城向老城，北侧为奇数、南侧为偶数。
+
+01 · svatý Salvator se svatými Kosmou a Damiánem · Zp · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Svat%C3%BD_Kosma_a_Dami%C3%A1n_se_Salv%C3%A1torem.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+https://www.openstreetmap.org/node/1326780320
+
+02 · svatý Václav · Karelj · Public domain
+https://commons.wikimedia.org/wiki/File:Sv_V%C3%A1clav.jpg
+https://commons.wikimedia.org/wiki/Commons:Public_domain
+https://www.openstreetmap.org/node/1326713041
+
+03 · svatý Vít · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Svat%C3%BD_V%C3%ADt.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1714896926
+
+04 · svatí Jan z Mathy, Felix z Valois a Ivan · Karelj · Public domain
+https://commons.wikimedia.org/wiki/File:Sv_Jan_z_Malty.jpg
+https://commons.wikimedia.org/wiki/Commons:Public_domain
+https://www.openstreetmap.org/node/1326712565
+
+05 · svatý Filip Benicius · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Svat%C3%BD_Filip_Benicius.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1714896915
+
+06 · svatý Vojtěch · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Adalbert.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1714896924
+
+07 · svatý Kajetán · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Caetan.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1714896917
+
+08 · svatá Luitgarda · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Luitgard%27s_dream.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1714896919
+
+09 · svatý Augustin · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Augustin.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1370412303
+
+10 · svatý Mikuláš Tolentinský · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Nicholas_Tolentino.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1714896921
+
+11 · svatý Juda Tadeáš · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Thadeas.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326772759
+
+12 · svatý Vincenc Ferrerský a svatý Prokop · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Vincent%26Prokop.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/4799904788
+
+13 · svatý Antonín Paduánský · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Anthony_Padova.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326770692
+
+14 · svatý František Serafinský · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Francis.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326698533
+
+15 · svatý Jan Nepomucký · Agnija Fedukovičiūtė · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:21.socha_sv._Jana_Nepomuck%C3%A9ho.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+https://www.openstreetmap.org/node/1326769332
+
+16 · svatá Ludmila · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Ludmila%26Venceslas.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326697443
+
+17 · svatí Norbert, Václav a Zikmund · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Norbert_Venceslas_Sigmund.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326752829
+
+18 · svatý František Borgia · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Francis_Borgias.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326696034
+
+19 · svatý Jan Křtitel · Zp · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Charles_Bridge-saint_John.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+https://www.openstreetmap.org/node/1326751694
+
+20 · svatý Kryštof · Zp · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Charles_Bridge-Krystof.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+https://www.openstreetmap.org/node/1326694419
+
+21 · svatí Cyril a Metoděj · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Cyril%26Methodus.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326750530
+
+22 · svatý František Xaverský · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Francis-Xavier.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326692838
+
+23 · svatá Anna · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Anna.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326748501
+
+24 · svatý Josef · Zp · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Charles_Bridge-saint_Josef.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+https://www.openstreetmap.org/node/1326691541
+
+25 · svatý Kříž s Kalvárií · Zp · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Kalv%C3%A1rie_-_svat%C3%BD_K%C5%99%C3%AD%C5%BE.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+https://www.openstreetmap.org/node/1326746379
+
+26 · Pieta · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_Pieta.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326653738
+
+27 · Madona se svatými Dominikem a Tomášem Akvinským · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_Madona%26St_Dominic%26Thomas.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326744552
+
+28 · svaté Barbora, Markéta a Alžběta · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Sv_Barbora_Marketa_Alzbeta.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326653642
+
+29 · Madona se svatým Bernardem · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Charles_Bridge_Madona%26St_Bernard.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326714464
+
+30 · svatý Ivo · Zp · CC BY-SA 2.5
+https://commons.wikimedia.org/wiki/File:Svat%C3%BD_Ivo.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://www.openstreetmap.org/node/1326652925
+
+Agnija Fedukovičiūtė · 圣若望石座题铭与浮雕，透视校正，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:22.socha_sv._Jana_Nepomuck%C3%A9ho.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Agnija Fedukovičiūtė · 圣若望石座题铭与浮雕，透视校正，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:23.socha_sv._Jana_Nepomuck%C3%A9ho.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Agnija Fedukovičiūtė · 圣若望石座题铭与浮雕，透视校正，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:25.socha_sv._Jana_Nepomuck%C3%A9ho.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+圣若望基座三视图配准与上部花果结参考，参数推算，未转载修复报告照片。Jana Křemenáková，GHMP，2018，第 4、9、10 页。
+https://www.ghmp.cz/wp-content/uploads/2022/07/priloha-c-1-podstavec-sochy-svateho-jana-nepomuckeho.pdf
+铜像高度参考 Prague City Tourism，2.5 m。
+https://prague.eu/en/objevujte/charles-bridge-karluv-most/

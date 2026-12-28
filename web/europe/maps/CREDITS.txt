@@ -1,0 +1,4 @@
+导航用正射图 · 教堂之城及布拉格原貌
+churches.webp 与 prague.webp 由 scripts/europe/chart.cjs 在本机从三维场景俯视渲染。采用 © IPR Praha 的地形和城市、桥梁、建筑数据，数据按 CC BY 4.0 提供，https://creativecommons.org/licenses/by/4.0/ 。生成范围与正射图制作记录见 docs/modules/europe.md。移植版另含米兰、佛罗伦萨与罗马的建筑。各区域纹理与建筑图源见同一份署名表的对应条目，衍生图遵循各自许可。
+
+移植版米兰北侧的街道、院落与建筑轮廓另用 © OpenStreetMap contributors 数据，ODbL 1.0。https://www.openstreetmap.org/copyright

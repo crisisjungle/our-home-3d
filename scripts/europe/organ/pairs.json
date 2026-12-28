@@ -1,0 +1,218 @@
+[
+  {
+    "key": "organAmbulatory",
+    "index": 280,
+    "title": "从南回廊望向管风琴",
+    "read": "先看白石栏板下的两张长须面孔，再抬头看两扇向外打开的画门。讲经台藏在左边的大柱前。",
+    "photo": "milan/organ/organAmbulatory.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorumgang_Orgel_1.jpg"
+    },
+    "frame": [
+      800,
+      1079
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          112.12696662,
+          1.46602103,
+          25.27089732
+        ],
+        "target": [
+          112.01959142,
+          6.23656528,
+          16.48281572
+        ]
+      },
+      "fov": 64.97926023,
+      "roll": -0.002759042,
+      "hShift": 0.00422502,
+      "shift": -0.00371344,
+      "stat": "2018 年 10 月 5 日。用三张照片估算琴箱进深，按高 24 米的柱帽和回廊铁杆校正上部。灯具位置与曝光近似。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "organRanks",
+    "index": 281,
+    "title": "镀金拱下的五组琴管",
+    "read": "两扇画门之间，五组琴管高低相间。数一数两座小拱里各有几支短管。往上看，中央管列前的金饰伸到了第二层。",
+    "photo": "milan/organ/organRanks.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorumgang_Orgel_3.jpg"
+    },
+    "frame": [
+      924,
+      686
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          112.13878556,
+          1.41462671,
+          25.48104498
+        ],
+        "target": [
+          112.26279266,
+          8.01744417,
+          17.97188898
+        ]
+      },
+      "fov": 32.1789361,
+      "roll": -0.008234436,
+      "hShift": -0.03651265,
+      "shift": -0.05211138,
+      "stat": "这张近照和前一张相隔数秒。可见管口、拱圈和柱头分开成形，背后的发声机构未建。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "organGallery",
+    "index": 282,
+    "title": "两位长者和三幅石浮雕",
+    "read": "沿白石栏板从左向右看，窄花板向后退，中间两段稍往前凸。两张长须面孔承托着左右翼，下面两位立像隔开了三幅浮雕。",
+    "photo": "milan/organ/organGallery.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorumgang_Orgelempore_1.jpg"
+    },
+    "frame": [
+      1020,
+      665
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          112.11826549,
+          1.57941635,
+          25.23858878
+        ],
+        "target": [
+          112.08405348,
+          4.9024165,
+          15.80691345
+        ]
+      },
+      "fov": 23.28922616,
+      "roll": 0.003373818,
+      "hShift": -0.00806767,
+      "shift": 0.15550065,
+      "stat": "2016 和 2018 年的照片用来估计深度。石像背面、镂空花叶深处和门内的空间没有完整记录。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "organCrown",
+    "index": 283,
+    "title": "断开的山花与顶端小像",
+    "read": "从金色琴管往上看。两道弧形山花卷成涡纹，中央露出三面有小像的壁龛，再往上才是穹顶和立像。",
+    "photo": "milan/organ/organCrown.jpg",
+    "credit": {
+      "author": "Chabe01 · 2022",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_9.jpg"
+    },
+    "frame": [
+      987,
+      1268
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          111.33112827,
+          1.50919455,
+          28.57352332
+        ],
+        "target": [
+          111.6109599,
+          8.40613386,
+          21.33792228
+        ]
+      },
+      "fov": 25.45131251,
+      "roll": -0.027735188,
+      "hShift": 0.04353667,
+      "shift": -0.03894689,
+      "stat": "2022 年的长焦照片。卷涡、三面龛和立像参考这张图。灯座与手指的形状仍为近似。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "organEclipse",
+    "index": 284,
+    "title": "画门挡住了多少花窗",
+    "read": "看画面左上方。远处是《新约》南窗，近处伸进来的是南管风琴的画门，左上角还露出另一扇的背面。横过窗花的细线是回廊铁杆。",
+    "photo": "milan/organ/organEclipse.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_5.jpg"
+    },
+    "frame": [
+      500,
+      815
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          90.53372573,
+          1.51187507,
+          16.82548631
+        ],
+        "target": [
+          100.06372254,
+          4.50949291,
+          16.38565901
+        ]
+      },
+      "fov": 25.63180905,
+      "roll": 0.007652623,
+      "hShift": -0.06495496,
+      "shift": 0.15299394,
+      "stat": "2018 年的南斜窗原片。画门的下缘也用来估算开角，玻璃反光与照片不同。画幅位置会随开合而变化。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "organAngled",
+    "index": 285,
+    "title": "从柱间斜看两扇画门",
+    "read": "在南横厅稍退几步。束柱挡住了左扇的一部分，右扇贴近了柱边。下方厚重的白石人头像接在细长的柱身上。",
+    "photo": "milan/organ/organAngled.jpg",
+    "credit": {
+      "author": "Chabe01 · 2022",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_8.jpg"
+    },
+    "frame": [
+      577,
+      665
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          111.30425844,
+          1.53197965,
+          28.20032431
+        ],
+        "target": [
+          111.61661833,
+          5.53383703,
+          19.0413086
+        ]
+      },
+      "fov": 51.68868814,
+      "roll": -0.017414847,
+      "hShift": 0.01975876,
+      "shift": -0.21279107,
+      "stat": "2022 年照片。开合角度和 2018 年不同，演示采用 2018 年可与窗前照片相互对照的状态。",
+      "returnToView": true
+    }
+  }
+]

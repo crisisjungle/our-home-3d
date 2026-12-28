@@ -1,0 +1,53 @@
+布拉格 · 街巷石材和坡屋面
+
+城市影像、高程与轮廓由 IPR Praha 提供，详见布拉格测绘资料。逐栋颜色、污迹、天窗位置以配准影像为底。近看红屋坡时，按当地帕尔菲宫照片中弧瓦的明暗补充瓦楞。小菲尔斯滕贝格宫照片作为侧面参考。覆压步距参照现代捷克小弧瓦规格估算，各楼具体瓦型、铺瓦相位与修缮年代未逐栋实测。
+Prague heritage guidance, § střešní krytina
+https://bezpecnapraha.praha.eu/documents/d/pamatky/metodika_pro_realizaci_nastaveb_pudnich_1_1013422#page=94
+Wienerberger, Tondach Malý prejz
+https://www.wienerberger.cz/content/dam/wienerberger/czech-republic/marketing/documents-magazines/technical/technical-product-info-sheet/roof/CZ_TON_TEC_Maly_prejz_010.pdf#page=1
+
+附加屋面取 IPR Praha 2023 倾斜摄影表面与建筑斜面的正高差，提取 7,988 个小型连续区域（1,555 个原始对象，含可恢复的街区）。以测得范围和屋面坡度拟合，并用斜视影像向 42,677 个近景面投影。初次拟合中 5,385,485 / 9,088,381 个样本直接命中，遮挡区域由邻近观测补色。未观测到的窗框、背光面和各类屋凸的具体用途仍有误差。
+帕尔菲宫北坡额外校准 5 扇老虎窗、1 处烟囱和檐口。中央两扇窗和烟囱用花园一侧近照拟合，其他三个窗洞在各自高程位置上沿用同一立面样式。照片出处与许可见 JiriMatejicek 条目。非逐瓦扫描。
+
+布拉格铺装范围与方向 · © OpenStreetMap contributors · ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+2026-12-19 Overpass 提取 2,982 条地物记录，含 83 个面和 90 条带宽度的中心线。另以 2026-12-21 的 1,205 条非石材记录限制铺装在交叉口的延伸。转换脚本和派生数据见 scripts/europe/streets.py、streets.json、prague/paving.py、prague/exclude.json。道路纹理分布图 streets.webp 已按市政图斑限制范围。材质仍以邻近路段和照片样本推算。石材尺寸参考 IPR Praha 《Prague Public Space Design Manual》D.1.3 第 151 页。
+https://iprpraha.cz/assets/files/files/5ac9a8696af29f7ef04813454f19fcae.pdf?v=1740486565#page=153
+布拉格市数字技术地图 DTM kraje · ZPS Sada 2 · CZ-70883858-DTMK_ZPS_sada_2
+data base © IPR Praha · datový podklad © IPR Praha · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://geoportalpraha.cz/data-a-sluzby/225f0faf-c041-439d-a3b5-b2bada225683
+2026-11-30 · Praha 1、5、6、7 · 选取地表层，去除重复记录，换算坐标并按 0.625 米登记到 plots.webp。查询号、类别、材质和位置精度等级见 plots.json。市政图斑一般没有记录每块石面的材料。
+华伦斯坦街 · Valdštejnská · Uoaei1 · 30 April 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_Cobblestone_Pattern_Vald%C5%A1tejnsk%C3%A1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+原片逐点透视校正、裁切、边缘补全和缩放。valdstejn.webp 及照片衍生部分依 CC BY-SA 4.0 提供。三排与四排方格各据 IPR 夏季正射图定向，花园门前保留断口。铺石投影在地面实测三角形上。重复花格中的确切拍摄位置与朝向不能唯一确定，门边部分取样会重复。
+
+老城广场子午线和铜牌位置参考 OSM way 340086966、IPR 影像，铜牌与邻近石面参考 Noe 照片；街道条石与马赛克样本参考 Al Silonov 和 Uoaei1，扇形铺法结合 Jorge Royan 施工照与手册推算。马赛克图案只在 Valdštejnská 对应的人行道路段完整使用。石缝、单块形状、走向与路面修补尚未逐段核对。
+https://prague.eu/en/objevujte/old-town-square-staromestske-namesti/
+
+红瓦屋脊按 IPR Praha 建筑屋面的双侧法向及正射颜色筛选。14,660 条候选凸棱中有 6,326 段的两侧均呈红陶色，来自 1,451 个测绘对象，共约 52.1 千米，含可切换显示的原街区。中心线取测绘顶点，筒瓦弧度、长度和搭接为估算。未把谷槽、铜皮、板岩或阴影难辨的坡面统一加上红色盖瓦。
+
+南侧机位 · Mixkit 44880 · 仅用作坐标观测及运动校准，不包含片段或视频贴图
+https://mixkit.co/free-stock-video/timelapse-aerial-view-of-the-old-architecture-in-prague-on-44880/
+以第 118 帧为基准，结合 IPR Praha 2023 斜摄影的逐点深度，估算 2.88 至 6.56 秒约 10.23 米的横移。前景 13 个局部平面、19 组烟囱中心的测深值及素描轮廓用于细化部分屋脊、天窗、檐口和烟囱。测不出的另一侧、瓦距和顶盖厚度为推测，不代表整栋楼的测绘精度。
+
+Křižovnické náměstí · 查理大桥东端。石块颜色及磨损细节取自 Mojmir Churavy 实拍（CC0），花纹参照 Ludek 从桥塔所拍的圣方济各堂和 IPR Praha 影像。白色铺石上的双十字与六角星按可见轮廓分区，弧边依据正射影像推算。单颗方石边长约 5.6 厘米，车行道的扇形宽约 1.60 米，属纹理估计。
+https://commons.wikimedia.org/wiki/File:Lampar_Krizovnicke_Namesti_Praha_2023_B.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Kostel_sv_Frantiska_Serafinskeho.jpg
+https://creativecommons.org/licenses/by-sa/2.5/
+https://iprpraha.cz/assets/files/files/0fe669db457bb725cc6e4a5b079fedf0.pdf#page=8
+https://iprpraha.cz/uploads/assets/manual_tvorby_verejnych_prostranstvi/pdf/D.1.pdf#page=28
+
+Staroměstské náměstí · 老城广场东侧与中央
+eastSquare.webp · Tilman2007，2017-08-09。取自石钟之家街拍的五块地面与井盖。校正透视和畸变后，裁切、拼接、亮度平衡，再配合露台几何推算的遮蔽图。原图与衍生图均为 CC BY-SA 4.0。
+https://commons.wikimedia.org/wiki/File:Praha_1,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_605-13_20170809_002.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+oldSquare.webp · data base © IPR Praha · CC BY 4.0
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://creativecommons.org/licenses/by/4.0/
+2026 年正射与 2023 年三维影像配准后，裁切、旋转、遮挡筛选、补色及压缩。两次均被遮挡的区域按同一广场附近取样。近景石缝、灰度与铺装接头按实际影像推定。

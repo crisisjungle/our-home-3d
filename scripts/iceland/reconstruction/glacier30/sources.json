@@ -1,0 +1,184 @@
+{
+ "photos":[
+  {
+   "idx":173,
+   "author":"Sergei Gussev",
+   "title":"File:Iceland (20013053155).jpg",
+   "model":"iPhone 5s",
+   "shot":"2015:06:28 13:36:38",
+   "url":"https://upload.wikimedia.org/wikipedia/commons/3/3f/Iceland_%2820013053155%29.jpg",
+   "lic":"CC BY 2.0",
+   "w":3264,
+   "h":2448,
+   "source":"https://commons.wikimedia.org/wiki/File:Iceland_(20013053155).jpg",
+   "license_url":"https://creativecommons.org/licenses/by/2.0",
+   "sha256":"4f152ff486f04ddb316288a97cfefdfe2bb373a508b6fdbdd9840641575f7180",
+   "role":"snow support and road profile",
+   "kind":"ground photo"
+  },
+  {
+   "idx":174,
+   "author":"Sergei Gussev",
+   "title":"File:Iceland (19392113113).jpg",
+   "url":"https://upload.wikimedia.org/wikipedia/commons/7/7c/Iceland_%2819392113113%29.jpg",
+   "lic":"CC BY 2.0",
+   "w":3264,
+   "h":2448,
+   "sha256":"e598ce1700baee37826d2cdf1208002ae14ea015459dd4f6f38a712942e61878",
+   "license_url":"https://creativecommons.org/licenses/by/2.0",
+   "shot":"2015:06:28 13:36:41",
+   "source":"https://commons.wikimedia.org/wiki/File:Iceland_(19392113113).jpg",
+   "model":"iPhone 5s",
+   "role":"snow support and road profile, farm building observations",
+   "kind":"ground photo"
+  },
+  {
+   "idx":175,
+   "author":"Sergei Gussev",
+   "title":"File:Iceland (19390495854).jpg",
+   "model":"iPhone 5s",
+   "shot":"2015:06:28 13:36:54",
+   "url":"https://upload.wikimedia.org/wikipedia/commons/1/1a/Iceland_%2819390495854%29.jpg",
+   "lic":"CC BY 2.0",
+   "w":3264,
+   "h":2448,
+   "source":"https://commons.wikimedia.org/wiki/File:Iceland_(19390495854).jpg",
+   "license_url":"https://creativecommons.org/licenses/by/2.0",
+   "sha256":"d1db16bb724d4f5770f0b74d9435966f2f7c14f6453e2c4901a26e3a84ba4ee4",
+   "role":"evaluation only",
+   "kind":"ground photo"
+  }
+ ],
+ "satellite":[
+  {
+   "key":"S2B_26WPT_20180620_0_L2A",
+   "visual":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/26/W/PT/2018/6/S2B_26WPT_20180620_0_L2A/TCI.tif",
+   "scl":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/26/W/PT/2018/6/S2B_26WPT_20180620_0_L2A/SCL.tif",
+   "url":"https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20180620_0_L2A",
+   "datetime":"2018-06-20T13:17:13.456000Z",
+   "product":"S2B_MSIL2A_20180620T131719_N0208_R124_T26WPT_20180620T203747.SAFE",
+   "bounds":[
+    -5200,
+    -5400,
+    0,
+    -400
+   ],
+   "credit":"Contains modified Copernicus Sentinel data 2018",
+   "legal":"https://dataspace.copernicus.eu/terms-and-conditions",
+   "shapes":{
+    "rgb":[
+     500,
+     520,
+     3
+    ],
+    "scl":[
+     250,
+     260
+    ]
+   },
+   "sha256":{
+    "rgb":"6b19b674fd466021dbf9ed3c31e5499ee15b07b95cff63c19fd46f9f612564a2",
+    "scl":"61200adff7b06a5d28ec7639edd9c85a2851b3e4b7f676bfc56b0eeb363308a3"
+   }
+  },
+  {
+   "key":"S2C_26WPT_20260613_0_L2A",
+   "visual":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/26/W/PT/2026/6/S2C_26WPT_20260613_0_L2A/TCI.tif",
+   "scl":"https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/26/W/PT/2026/6/S2C_26WPT_20260613_0_L2A/SCL.tif",
+   "url":"https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_26WPT_20260613_0_L2A",
+   "datetime":"2026-06-13T13:23:44.186000Z",
+   "product":"S2C_MSIL2A_20260613T131711_N0512_R124_T26WPT_20260613T164616.SAFE",
+   "bounds":[
+    -5200,
+    -5400,
+    0,
+    -400
+   ],
+   "credit":"Contains modified Copernicus Sentinel data 2026",
+   "legal":"https://dataspace.copernicus.eu/terms-and-conditions",
+   "shapes":{
+    "rgb":[
+     500,
+     520,
+     3
+    ],
+    "scl":[
+     250,
+     260
+    ]
+   },
+   "sha256":{
+    "rgb":"305e54c30fbe1b2cec74740599a434ac86280c3bcf2c9e6341da117277032f07",
+    "scl":"f49eef0c9e2ebfb901d476a476d46d4d26fd3f6147f2cc42015dd5d12dd04b48"
+   }
+  }
+ ],
+ "dem":[
+  {
+   "file":"arctic2.tif",
+   "url":"https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/mosaics/v4.1/2m/15_51/15_51_1_1_2m_v4.1_dem.tif",
+   "bounds":[
+    -2050,
+    -1250,
+    2000,
+    3350
+   ],
+   "shape":[
+    1,
+    2937,
+    2780
+   ],
+   "raster_sha256":"3b9c7d113f54acc62e4b16b0343333f575a571e19d30beef8acd43db6aaa1d41"
+  },
+  {
+   "file":"is10.tif",
+   "url":"https://ftp.natt.is/gisdata/raster/IslandsDEMv1.0_10x10m_isn2016_zmasl.tif",
+   "bounds":[
+    -6200,
+    -5400,
+    6200,
+    6700
+   ],
+   "shape":[
+    1,
+    1292,
+    1319
+   ],
+   "raster_sha256":"ea75e27a770bab35969f12ceb8e66df78ae6dd6c546eb8d08400c776073cf1a7"
+  }
+ ],
+ "osm":"© OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright",
+ "survey":[
+  223927463,
+  223927497,
+  64526787,
+  372165162,
+  64526788,
+  242779224,
+  242779225,
+  1433038496,
+  64526897
+ ],
+ "independent":{
+  "key":"g132",
+  "page":"https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(60746).jpg",
+  "artist":"Lee Vilenski",
+  "lic":"CC BY-SA 4.0",
+  "licurl":"https://creativecommons.org/licenses/by-sa/4.0",
+  "w":4032,
+  "h":3024,
+  "thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2860746%29.jpg/1920px-Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2860746%29.jpg",
+  "local_sha256":"593b1f0c9204c944425d16c54af14e272cc39da0a5aa8fa42fea6fa1f19513bc",
+  "date":"Taken on 18 July 2023, 12:22 (according to Exif data)",
+  "role":"evaluation only, summer 2023, approximate camera from bearings"
+ },
+ "runtime_sha256":"aa9af97bda422b6d3433ebecc5aa500bc566e5ea606ece0394b7fa9f84976661",
+ "versions":{
+  "numpy":"2.5.5",
+  "scipy":"1.18.1",
+  "opencv":"5.1.0",
+  "rasterio":"1.5.2",
+  "tifffile":"2026.12.12",
+  "zlib":"1.2.12"
+ }
+}

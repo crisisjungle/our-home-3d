@@ -1,0 +1,48 @@
+{
+  "overview": 0,
+  "window": [
+    5632,
+    13056,
+    1024,
+    1536
+  ],
+  "note": "Crest of the local rise, August 17 2021, ENU 0..13 by 31..50m, stereo checks only",
+  "parts": [
+    {
+      "file": "crest22-51.bin",
+      "length": 808406,
+      "offset": 1092631709,
+      "sha256": "202fd43e3a2e27c47777743a430870226af1a048efbb2cddbe91a3717c7941d8"
+    },
+    {
+      "file": "crest22-52.bin",
+      "length": 829884,
+      "offset": 1095983520,
+      "sha256": "900361557d94fe4d07235871cc9f98ac6c817b8ef173928754473482d769b565"
+    },
+    {
+      "file": "crest22-53.bin",
+      "length": 844032,
+      "offset": 1099353664,
+      "sha256": "500ab59b11b78fc3d92eb8f41435a1729b389087d699c41c442dab802590378d"
+    },
+    {
+      "file": "crest22-54.bin",
+      "length": 834041,
+      "offset": 1102652328,
+      "sha256": "4080b61484a21e37df6a115d1ede36171a11bb9ec28c8923f678dd133254e49e"
+    },
+    {
+      "file": "crest22-55.bin",
+      "length": 825523,
+      "offset": 1105876687,
+      "sha256": "6efb8152baa3a78134ee03922ed106c3b54cd04d69ec08aea1bd82d6cb8c3ab9"
+    },
+    {
+      "file": "crest22-56.bin",
+      "length": 822421,
+      "offset": 1109044634,
+      "sha256": "aebf8a1bf7c2fe7d1b374dec519b21110aa2321ed6e644626450fc90302df0e0"
+    }
+  ]
+}

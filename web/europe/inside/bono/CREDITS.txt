@@ -1,0 +1,69 @@
+米兰大教堂南横厅 · 圣若望礼拜堂
+Cappella di San Giovanni Bono, Duomo di Milano
+
+reliefs.webp、glass.webp、sections.bin 与其坐标表使用下列图像，已裁切、透视校正或调色，并从正面轮廓估计浮雕深度。作者保留原有权利。改编的拼图及摄影派生表面采用 CC BY-SA 4.0。
+https://creativecommons.org/licenses/by-sa/4.0/
+原出处、文件哈希和原许可证也见 scripts/europe/plates.json 及 scripts/europe/southdoor/sources.json。
+
+tr16L · Max_Ryazanov · CC BY-SA 3.0 · 上部四立像、持垫双童、弧形檐饰、题铭、徽面与双柱头
+https://commons.wikimedia.org/wiki/File:Milan_Cathedral_2013-09-18_(04).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+tr35L · Zairon · CC BY-SA 4.0 · 拱肩三组雕刻、侧边三角墙面
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Gew%C3%B6lbe.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+tr54L · Miguel Hermoso Cuesta · CC BY-SA 4.0 · 圣像座下小天使、座脚和两侧立像、镂纹饰带
+https://commons.wikimedia.org/wiki/File:Duomo_transepto_derecho_01.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+
+tr75L · Darafsh · CC BY-SA 3.0 · 祭台正面、石座、框口和石材样片
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(208).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+tr80L · Zairon · CC BY-SA 4.0 · 左右拱脚、南窗墙面石纹与西侧五层叙事雕刻
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Altar_San_Giovanni_Bono_1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+tr53L · Van Der Meulen Christofle · CC0 · 玻璃三面各列透视校正、边缘裁切与色调调整
+https://commons.wikimedia.org/wiki/File:Duomo_Milan_(Int%C3%A9rieur).jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+tr48L · Dimitris Kamaras from Athens, Greece · CC BY 2.0 · 主教圣像
+https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_-detail-_(30185690343).jpg
+https://creativecommons.org/licenses/by/2.0/
+
+tr49L · Dimitris Kamaras from Athens, Greece · CC BY 2.0 · 西侧群雕
+https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_-detail-_(30732598941).jpg
+https://creativecommons.org/licenses/by/2.0/
+
+tr50L · Dimitris Kamaras from Athens, Greece · CC BY 2.0 · 东侧群雕
+https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_-detail-_(30784027026).jpg
+https://creativecommons.org/licenses/by/2.0/
+
+tr56L · Miguel Hermoso Cuesta · CC BY-SA 4.0 · 石拱与三片拱腹
+https://commons.wikimedia.org/wiki/File:Duomo_transepto_derecho_03.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+
+tr57L · Carlo Dell'Orto · CC BY-SA 3.0 · 石柱取色与纹理
+https://commons.wikimedia.org/wiki/File:Duomo,_Altare_S._Giovanni_Bono_(1763).JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+IT25-15 · Chabe01 · CC BY-SA 4.0 · 东侧五层叙事雕刻与相邻窗间墙
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_15.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+几何核对另参考以下原件，未从这些画面制作新贴图。顶部 tr0、tr16 按主教冠、题铭和牧杖认定为南侧祭坛，采用照片所见位置。
+tr0L · Julian Lupyan · CC0
+https://commons.wikimedia.org/wiki/File:Chapel_of_the_Madonna_dell%27Albero,_Milan_Cathedral.jpg
+
+tr84L · Andrzej Otrębski · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Milano_katedra_kaplica.jpg
+
+tr45L · Neissa · CC BY-SA 3.0 es
+https://commons.wikimedia.org/wiki/File:Altar_del_Duomo_di_Milano_20130907.jpg
+
+tr47L · Dimitris Kamaras from Athens, Greece · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_(30732609991).jpg
+
+主教和两组翼侧雕像继续沿用 ../bono.webp 的图像区域，按 ../figures.bin 取样并封合背面。旧图集上其他区域的作者与许可证未改变。无背照处的厚度、背面颜色、栏杆转折和窗石深度属于推定。

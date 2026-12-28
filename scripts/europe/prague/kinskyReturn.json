@@ -1,0 +1,57 @@
+{
+  "key": "ksk86",
+  "label": "金斯基宫南窗与石钟之家的尖拱",
+  "eye": [
+    708.48736,
+    9.05182,
+    -104.16425
+  ],
+  "target": [
+    716.6618,
+    9.63891,
+    -117.90593
+  ],
+  "up": [
+    -0.0404862,
+    0.999007,
+    0.0185973
+  ],
+  "roll": 1.44901,
+  "fov": 49.911274,
+  "hShift": -0.0944702,
+  "shift": -0.50846,
+  "anchors": 76,
+  "rms": 5.38,
+  "photo": {
+    "file": "kin/corrected/k86.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Prague_-_Kinsk%C3%BD_Palace_%282022%29.jpg/1920px-Prague_-_Kinsk%C3%BD_Palace_%282022%29.jpg",
+    "size": [
+      1920,
+      1622
+    ],
+    "author": "P. Hughes",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_-_Kinsk%C3%BD_Palace_(2022).jpg",
+    "license": "CC BY 4.0",
+    "sourceSize": [
+      1920,
+      1439
+    ]
+  },
+  "frame": [
+    1200,
+    1014
+  ],
+  "walk": {
+    "eye": [
+      708.48736,
+      9.05182,
+      -104.16425
+    ],
+    "target": [
+      715.79354,
+      13.40018,
+      -118.26173
+    ],
+    "fov": 56
+  }
+}

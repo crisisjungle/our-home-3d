@@ -1,0 +1,362 @@
+[
+  {
+    "key": "northStoriesStudy",
+    "index": 240,
+    "title": "北斜窗 · 《旧约》全景",
+    "read": "从窗台起数，十二列窗画两两围成一组。外围四组中间插进小尖山，中央四列一直升到大圆花下方。",
+    "photo": "milan/testament/northStoriesStudy.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg"
+    },
+    "frame": [
+      776,
+      1440
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          144.94769869,
+          1.52627072,
+          9.02236961
+        ],
+        "target": [
+          144.87831146,
+          6.62327638,
+          0.41913076
+        ]
+      },
+      "roll": 0.0275282701,
+      "hShift": -0.04669004,
+      "shift": 0.01103451,
+      "fov": 44.9989437,
+      "stat": "2018 年的整窗原片宽 3228 像素。留出的 38 处窗框投影偏差中位数为 0.96 像素。底排最左格使用了这张原片，主体取自 2016 年实拍。实体窗梃和尖拱的进深为照片估计。"
+    }
+  },
+  {
+    "key": "northInscriptionStudy",
+    "index": 241,
+    "title": "十字架上方的十二列",
+    "read": "左边是带山尖的石碑，右边是竖排铭文。沿斜窗台上缘找出十二列玻璃的起点。较远处的窗梃看上去更密。",
+    "photo": "milan/testament/northInscriptionStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(33).jpg"
+    },
+    "frame": [
+      918,
+      1428
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          141.59704177,
+          1.11836756,
+          -2.06537865
+        ],
+        "target": [
+          144.38318496,
+          6.65968021,
+          -9.90956506
+        ]
+      },
+      "roll": 0.005421716,
+      "hShift": -0.04150109,
+      "shift": -0.04835878,
+      "fov": 64.6317729,
+      "stat": "独立对照。2016 年的另一张照片只用于量测和比较。按该片单独恢复机位，留出的 38 处窗框在 3264 像素宽原图上的偏差中位数为 1.05 像素。斜窗台厚度和墙面进深为估计。"
+    }
+  },
+  {
+    "key": "edenGlassStudy",
+    "index": 242,
+    "title": "亚当与厄娃",
+    "read": "最下面一排，从左数第四至第六格。第一幅伸手拉起亚当。向右看，蛇在树上盘起，厄娃伸出手。",
+    "photo": "milan/testament/edenGlassStudy.jpg",
+    "credit": {
+      "author": "Carlo Dell’Orto · 2013",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Vecchio_Testamento,_XIX_secolo_10.JPG"
+    },
+    "frame": [
+      946,
+      486
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          138.25585832,
+          1.90403682,
+          -9.01693849
+        ],
+        "target": [
+          144.34000233,
+          6.80125967,
+          -15.26196852
+        ]
+      },
+      "roll": -0.029142105,
+      "hShift": 0.04448872,
+      "shift": -0.68368604,
+      "fov": 7.1457013,
+      "stat": "2013 年的局部照片经透视校正。三格玻璃分别与 2016 年实拍配准，机位按图像推算。第六格近照只覆盖约 67%，右侧沿用 2016 年同一格。"
+    }
+  },
+  {
+    "key": "fieldGlassStudy",
+    "index": 243,
+    "title": "耕作和祭献",
+    "read": "最下一排右半边，持锄者身后有深色树叶。向右一格，一名紫袍男子在石台前抬起双臂。",
+    "photo": "milan/testament/fieldGlassStudy.jpg",
+    "credit": {
+      "author": "Picture by Giovanni Dall’Orto · 2007",
+      "license": "Attribution",
+      "page": "https://commons.wikimedia.org/wiki/File:4217-_Milano%2C_Duomo_-_Deambulatorio_-_Giovanni_Battista_e_Giuseppe_Bertini%2C_Vetrate_%281833-62%29_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg"
+    },
+    "frame": [
+      1174,
+      670
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          143.06556057,
+          1.90673595,
+          -5.37552113
+        ],
+        "target": [
+          146.76373776,
+          8.78376519,
+          -11.62291692
+        ]
+      },
+      "roll": 0.0175058893,
+      "hShift": 0.00564799,
+      "shift": 0.74829405,
+      "fov": 18.5356277,
+      "stat": "2007 年原片宽 1536 像素。与 2016 年照片核对同一幅玻璃，留出 590 处的偏差中位数为 1.02 像素。最右列下方四格来自本片。"
+    }
+  },
+  {
+    "key": "isaacGlassStudy",
+    "index": 244,
+    "title": "亚巴郎与依撒格",
+    "read": "从下往上数第二排。年轻人俯身在石块上，老人一手握着短刀，一手指向天空。右边一格里，门洞边站着几个人。",
+    "photo": "milan/testament/isaacGlassStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      1030,
+      720
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": -0.06517165,
+      "shift": 3.39348053,
+      "fov": 7.5633882,
+      "stat": "2016 年实拍局部，也用于玻璃纹理。原片宽 3264 像素。留出的 37 处窗框投影偏差中位数为 1.98 像素。金属横档厚度由两次不同角度的照片估算。"
+    }
+  },
+  {
+    "key": "lawGlassStudy",
+    "index": 245,
+    "title": "梅瑟与两块法版",
+    "read": "第五排中央，右边的梅瑟向上接过两块法版。向左一格，穿黄衣的梅瑟把它们举过头顶。上面一排还能找到缠上长杆的铜蛇。",
+    "photo": "milan/testament/lawGlassStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      1130,
+      774
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": -0.22782524,
+      "shift": 0.0263868,
+      "fov": 8.0208876,
+      "stat": "2016 年实拍局部，也用于玻璃纹理。原片宽 3264 像素。留出的 37 处窗框投影偏差中位数为 1.98 像素。这两格法版和上方铜蛇对照了教堂工场的《梅瑟的故事》。"
+    }
+  },
+  {
+    "key": "samsonGlassStudy",
+    "index": 246,
+    "title": "三松 · 狮子与石柱",
+    "read": "中央第七排的四格里反复出现紫色衣褶。从左边的狮子到右端两根柱子之间的身影，留意三松手臂的动作。",
+    "photo": "milan/testament/samsonGlassStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      1210,
+      660
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": 0.00983346,
+      "shift": -1.24246766,
+      "fov": 7.9084672,
+      "stat": "2016 年实拍局部，也用于玻璃纹理。原片宽 3264 像素。留出的 37 处窗框投影偏差中位数为 1.98 像素。画格位置按原窗保留，未按经文另排行列。"
+    }
+  },
+  {
+    "key": "pineGlassStudy",
+    "index": 247,
+    "title": "小尖山里的旋转花窗",
+    "read": "靠左的两座小尖山下方，弧线在四片彩色玻璃之间旋转。尖山向上穿进蓝袍人物之间，顶端各有一道十字。",
+    "photo": "milan/testament/pineGlassStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      1024,
+      1036
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": -1.53442928,
+      "shift": 0.18964915,
+      "fov": 12.4950346,
+      "stat": "2016 年实拍局部，也用于玻璃纹理。原片宽 3264 像素。留出的 37 处窗框投影偏差中位数为 1.98 像素。四座小尖山和小圆窗依据内外照片建模，未看清的枝叶只做轮廓。"
+    }
+  },
+  {
+    "key": "tipsGlassStudy",
+    "index": 248,
+    "title": "依次降低的三叶窗",
+    "read": "从左缘往中间看。每对细尖拱共托一枚三叶饰，外侧两级较高，中间两组压在圆花下方。",
+    "photo": "milan/testament/tipsGlassStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(34).jpg"
+    },
+    "frame": [
+      1300,
+      722
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          141.61207374,
+          1.09861001,
+          -1.98550438
+        ],
+        "target": [
+          143.35913952,
+          7.76484165,
+          -9.23182186
+        ]
+      },
+      "roll": 0.0578342688,
+      "hShift": -0.24542526,
+      "shift": -2.50297876,
+      "fov": 11.8691269,
+      "stat": "2016 年实拍局部，也用于玻璃纹理。原片宽 3264 像素。留出的 37 处窗框投影偏差中位数为 1.98 像素。三叶窗分成三个高度。上方大圆窗使用 2018 年另一张照片。"
+    }
+  },
+  {
+    "key": "wheelGlassStudy",
+    "index": 249,
+    "title": "八瓣窗心与旋转花叶",
+    "read": "中央的八瓣石框围着一圈金色玻璃。顺着最上方卷曲的石条向外找，末端折返，包住一枚小三叶。",
+    "photo": "milan/testament/wheelGlassStudy.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_6.jpg"
+    },
+    "frame": [
+      1240,
+      990
+    ],
+    "options": {
+      "returnToView": true,
+      "camera": {
+        "eye": [
+          145.02483024,
+          1.59301817,
+          9.08776845
+        ],
+        "target": [
+          144.74570029,
+          8.55620792,
+          1.91587366
+        ]
+      },
+      "roll": 0.0851103927,
+      "hShift": 0.01833541,
+      "shift": -0.04062783,
+      "fov": 15.8685766,
+      "stat": "2018 年照片宽 4472 像素，也用于窗心玻璃。以整窗和局部两片的相同部位校准机位，留出 259 处的偏差中位数为 1.84 像素。石条据室内外照片重建，玻璃细节受原片抖动限制。"
+    }
+  }
+]

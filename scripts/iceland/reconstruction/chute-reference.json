@@ -1,0 +1,82 @@
+{
+  "D": {
+    "author": "David Stanfield",
+    "source": "https://www.pexels.com/photo/view-of-the-mount-kirkjufell-and-kirkjufellsfoss-in-iceland-19531339/",
+    "path": "refs/shoot18/19531339.jpg",
+    "size": [
+      5407,
+      4024
+    ],
+    "sha256": "678534281b70fc79916bf2a3028bafd8d85c02caeabbf19308e76852598f66df"
+  },
+  "G": {
+    "author": "Gotta Be Worth It",
+    "source": "https://www.pexels.com/photo/kirkjufellsfoss-waterfall-with-kirkjufell-mountain-in-iceland-18529061/",
+    "path": "refs/shoot18/18529061.jpg",
+    "size": [
+      4000,
+      6000
+    ],
+    "sha256": "98facb0d43e4c8455b70fb1247e05954f0e6ee15ba6206f354f6da099d9331ae"
+  },
+  "A": {
+    "author": "Audrey Bory",
+    "source": "https://www.pexels.com/photo/kirkjufell-mountain-and-waterfall-in-iceland-36917525/",
+    "path": "refs/shoot18/36917525.jpg",
+    "size": [
+      4032,
+      3024
+    ],
+    "sha256": "8d5a22bbfae699cf5e8647388715809e09a492fdce3e14d91a21d28ba949f13e"
+  },
+  "M": {
+    "author": "Maksim Romashkin",
+    "source": "https://www.pexels.com/photo/kirkjufell-mountain-and-waterfall-at-sunset-31499025/",
+    "path": "refs/shoot18/31499025.jpg",
+    "size": [
+      6000,
+      4000
+    ],
+    "sha256": "2480675dc90c81a4fb78b2cda66a396bb9b4b8f97c0fde2fa6fbaddfb0ec0713"
+  },
+  "X": {
+    "author": "Diego HG",
+    "source": "https://www.pexels.com/photo/majestic-kirkjufell-mountain-and-waterfall-scenery-36056479/",
+    "path": "refs/shoot18/36056479.jpg",
+    "size": [
+      4160,
+      6240
+    ],
+    "sha256": "478f5976c87ad9465f465e40c060cc94fd548f59eea7018a74e152b4706c6f93"
+  },
+  "Z": {
+    "author": "X1ntao ZHOU",
+    "source": "https://www.pexels.com/photo/breathtaking-kirkjufell-mountain-and-waterfalls-in-iceland-32757281/",
+    "path": "refs/shoot18/32757281.jpg",
+    "size": [
+      6000,
+      3376
+    ],
+    "sha256": "3165e622770be8bc31f8af0ae6914705b57ff8856a534ef7c8e03c8d2a2b476d"
+  },
+  "B": {
+    "author": "Benjamin Alanis Ibarra",
+    "source": "https://www.pexels.com/photo/majestic-kirkjufellsfoss-waterfall-in-iceland-35919334/",
+    "path": "refs/shoot18/35919334.jpg",
+    "size": [
+      2950,
+      1849
+    ],
+    "sha256": "0a3dbb19b6e785db0d1872c7ccc126ec305ab7e77ee97a18fc2ea1d557aa1eb4"
+  },
+  "K": {
+    "author": "Koen Swiers",
+    "source": "https://www.pexels.com/photo/waterfalls-and-green-mountain-6186631/",
+    "path": "refs/shoot18/6186631.jpg",
+    "size": [
+      5444,
+      3629
+    ],
+    "sha256": "1d5e1535970c8b5de383427f04486cc70746de2ad03b2e1ba9935dc2b61431ec"
+  }
+}

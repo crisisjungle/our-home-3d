@@ -1,0 +1,101 @@
+Kostel sv. Tomáše · Prague 1, Malá Strana · western front and Letenská entrance
+
+detail.webp and detail.json · photographic extracts, perspective-rectified, cropped,
+resampled and adjusted for exposure. The saints, carved stonework, ironwork and
+window surrounds use only the licensed photographs below. The atlas and its
+photographic adaptations are distributed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+Reproducible source digests and coordinates in scripts/europe/prague/thomasFront/atlas.py.
+
+Gable emblem, ionic capitals and the visible part of the gilt inscription · CC BY-SA 4.0
+v5 · MikeTheBear1997 · Bell tower of Saint Thomas' Church.jpg
+https://commons.wikimedia.org/wiki/File:Bell_tower_of_Saint_Thomas%27_Church.jpg
+
+Bronze leaves, iron grille, tiara and frame on the western pier · CC BY-SA 4.0
+v28 · VitVit · Malá Strana kostel sv. Tomáše 2.jpg
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_kostel_sv._Tom%C3%A1%C5%A1e_2.jpg
+
+Limestone plinth · CC BY-SA 4.0
+v29 · VitVit · Malá Strana kostel sv. Tomáše 3.jpg
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_kostel_sv._Tom%C3%A1%C5%A1e_3.jpg
+
+Letenská frieze, upper light, red frames, plaster and IHS sunburst · CC BY-SA 4.0
+v30 · VitVit · Malá Strana kostel sv. Tomáše 4.jpg
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_kostel_sv._Tom%C3%A1%C5%A1e_4.jpg
+
+Corner memorial plaque and commemorative inlay at the foot of the cross · CC BY-SA 4.0
+v37 · VitVit · Malá Strana sv. Tomáš pam. dr. Schuberta.jpg
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_sv._Tom%C3%A1%C5%A1_pam._dr._Schuberta.jpg
+
+Letenská Renaissance entrance, embossed leaves and frame · CC BY-SA 4.0
+v46 · JiriMatejicek · Praha Mala Strana Kostel sv Tomase portal do Letenske.JPG
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Kostel_sv_Tomase_portal_do_Letenske.JPG
+
+Western high light, leaded panes, cartouche and scrolls · CC BY-SA 4.0
+v47 · JiriMatejicek · Praha Mala Strana Kostel sv Tomase pruceli.jpg
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Kostel_sv_Tomase_pruceli.jpg
+
+St Augustine with crozier, niche shell, garland, mitre and pedestal · CC BY-SA 4.0
+v48 · JiriMatejicek · Praha Mala Strana Kostel sv Tomase Sv Augustin.jpg
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Kostel_sv_Tomase_Sv_Augustin.jpg
+
+Western aisle window head and console · CC BY-SA 4.0
+v56 · VitVit · Praha, kostel sv. Tomáše čelo.JPG
+https://commons.wikimedia.org/wiki/File:Praha,_kostel_sv._Tom%C3%A1%C5%A1e_%C4%8Delo.JPG
+
+St Thomas, the scallop shell, book, lance and the two flanking volutes · CC BY 4.0
+v65 · J.Broukal · Socha sv.Tomáše nad bočním vchodem kostela.jpg
+https://commons.wikimedia.org/wiki/File:Socha_sv.Tom%C3%A1%C5%A1e_nad_bo%C4%8Dn%C3%ADm_vchodem_kostela.jpg
+
+Building ID 75601, roof vertices, street relief and entrance returns.
+IPR Praha · 3D model of Prague, ZPS Praha 1 KR, 2026-11-30.
+The measured ground segments include 100019428244–303 and 100019428316–336.
+Local coordinates in metres. The profiles above the plinths and the backs of
+the sculptures are inferred from photographs and have no survey precision.
+data base © IPR Praha · CC BY 4.0
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+https://creativecommons.org/licenses/by/4.0/
+
+Iconography and history · Prague City Tourism.
+The western portal carries St Augustine by Jeroným Kohl. St Thomas on
+the southern portal is attributed to Kohl's workshop.
+https://prague.eu/en/objevujte/church-of-st-thomas-kostel-sv-tomase/
+
+pavement.bin · OPL walk areas 1000424566357, 1000262664975, 1000417664663
+and 1000417664664. Clipped to the original terrain with the station-side
+tram reserve excluded. Kerb strip follows the 216 mm template in
+scripts/europe/prague/letenska_floor.py. Walkway pattern and stone spacing
+are estimates from the street views. Existing materials are reused.
+../boxes.webp · Tiia Monto, Tram stop Malostranské náměstí · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tram_stop_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg
+../../mostecka/kerb.webp · Jorge Láscar from Australia, Praha, Mostecká · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Praha,_Mosteck%C3%A1_-_Lascar.jpg
+https://creativecommons.org/licenses/by/2.0/
+Tram centreline checked against the existing ODbL station alignment.
+© OpenStreetMap contributors · https://www.openstreetmap.org/copyright
+
+Additional visual checks, no pixels from these views are included.
+
+v4 · Kychot · Augustiniani-svTomas-vez kostela-pohled z Malostranskeho namesti.jpg
+https://commons.wikimedia.org/wiki/File:Augustiniani-svTomas-vez_kostela-pohled_z_Malostranskeho_namesti.jpg
+v7 · Jerzy Strzelecki · Church of Saint Thomas (Malá Strana) 01(js).jpg
+https://commons.wikimedia.org/wiki/File:Church_of_Saint_Thomas_(Mal%C3%A1_Strana)_01(js).jpg
+v14 · cs:ŠJů · Josefská, kostel svatého Tomáše.jpg
+https://commons.wikimedia.org/wiki/File:Josefsk%C3%A1,_kostel_svat%C3%A9ho_Tom%C3%A1%C5%A1e.jpg
+v16 · cs:ŠJů · Josefská, směr kostel svatého Tomáše.jpg
+https://commons.wikimedia.org/wiki/File:Josefsk%C3%A1,_sm%C4%9Br_kostel_svat%C3%A9ho_Tom%C3%A1%C5%A1e.jpg
+v17 · Ludek · Kostel sv Tomase.jpg
+https://commons.wikimedia.org/wiki/File:Kostel_sv_Tomase.jpg
+v25 · VitVit · Malá Strana kostel sv. Tomáše 1.jpg
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_kostel_sv._Tom%C3%A1%C5%A1e_1.jpg
+v43 · A.Savin · Prague 07-2016 View from Lesser Town Nicholas Church img4.jpg
+https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img4.jpg
+v45 · JiriMatejicek · Praha Mala Strana Kostel sv Tomase okno do Letenske.JPG
+https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Kostel_sv_Tomase_okno_do_Letenske.JPG
+v55 · VitVit · Praha, kostel sv. Tomáše z ulice.JPG
+https://commons.wikimedia.org/wiki/File:Praha,_kostel_sv._Tom%C3%A1%C5%A1e_z_ulice.JPG
+v60 · Martin Šanda (Šandík) · PrahaSvTomas01.jpg
+https://commons.wikimedia.org/wiki/File:PrahaSvTomas01.jpg

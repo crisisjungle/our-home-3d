@@ -1,0 +1,323 @@
+{
+  "native": [
+    {
+      "id": 78,
+      "author": "Mustang Joe",
+      "lic": "CC0",
+      "file": "refs/native/78.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mount_Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2842875827204%29.jpg",
+      "size": [
+        5992,
+        4000
+      ],
+      "sha256": "9873adf820c679e691e73b79bdc403bc286ca5f4b22ffe9307859cc47319a807",
+      "purpose": "bake"
+    },
+    {
+      "id": 93,
+      "author": "Joe deSousa",
+      "lic": "CC0",
+      "file": "refs/native/93.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Kirkjufell_Mountain%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2842317168545%29.jpg",
+      "size": [
+        5168,
+        2907
+      ],
+      "sha256": "451e29abbc2580f2cfa11f116e3122c485f96afc55909737b798699977b8c5ee",
+      "purpose": "reference"
+    },
+    {
+      "id": 94,
+      "author": "Mustang Joe",
+      "lic": "CC0",
+      "file": "refs/native/94.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Kirkjufell_Mountain%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853758051713%29.jpg",
+      "size": [
+        6016,
+        4016
+      ],
+      "sha256": "890d61e55d1adacbf64fa7f2231ab72816e6a968025b215706cd9314fe7356fa",
+      "purpose": "bake"
+    }
+  ],
+  "historical": [
+    {
+      "plate": 5631,
+      "date": "1957-06-07",
+      "source": "https://atlas.natt.is/loftmyndasafn/download/1957/01_img_original/Li2-24_5631.tif",
+      "full_local": "original5631.tif",
+      "sha256": "f5788f832bf11070e6ae1189e7db2572206ab069aa3a041a7ead2c669b9db447",
+      "size": [
+        12792,
+        12061
+      ],
+      "purpose": "bake"
+    },
+    {
+      "plate": 3638,
+      "date": "1959-08-07",
+      "source": "https://atlas.natt.is/loftmyndasafn/download/1959/01_img_original/DMA23-03638.tif",
+      "full_local": "original3638.tif",
+      "sha256": "f2fe9ddbc544660ebb26f90a8b9923cb687647d449966f9f6d54a9b6b59e986a",
+      "size": [
+        12792,
+        12061
+      ],
+      "purpose": "bake"
+    },
+    {
+      "plate": 3639,
+      "date": "1959-08-07",
+      "source": "https://atlas.natt.is/loftmyndasafn/download/1959/01_img_original/DMA23-03639.tif",
+      "full_local": "original3639.tif",
+      "sha256": "91033614058fb879c04a6ddec3195f28c1a79813ae9ee29d9558ac8721753b5b",
+      "size": [
+        12792,
+        12061
+      ],
+      "purpose": "reference"
+    }
+  ],
+  "north17": "../north17/sources.json",
+  "survey_chips": {
+    "bake": [
+      7717,
+      7654
+    ],
+    "reference": [
+      7655
+    ]
+  },
+  "pgc_shift": {
+    "29": [
+      -5.350297,
+      -3.07958,
+      62.961961
+    ],
+    "12": [
+      5.358429,
+      1.989711,
+      66.433163
+    ],
+    "11": [
+      1.565612,
+      -2.701346,
+      70.014286
+    ],
+    "7": [
+      0.854918,
+      -1.40773,
+      63.240529
+    ],
+    "6": [
+      4.678062,
+      0.892774,
+      68.093867
+    ],
+    "5": [
+      3.612794,
+      -0.345114,
+      65.71999
+    ],
+    "2": [
+      -3.275597,
+      -0.498618,
+      63.860306
+    ],
+    "1": [
+      1.55177,
+      -0.112729,
+      66.191379
+    ]
+  },
+  "ortho": {
+    "19910722_ground_2m.tif": {
+      "metadata": "https://gatt.natt.is/geonetwork/srv/api/records/4fd787a1-5f3f-43ab-8d23-280ecbe6a3fb?language=eng",
+      "credit": "Natural Science Institute of Iceland [Náttúrufræðistofnun]. Historical aerial image orthomosaics from 1974–2000. 1991-07-22. loftmyndasja.gis.is. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Cropped, extracted grayscale and reprojected.",
+      "crs": "+proj=aeqd +lat_0=64.926214 +lon_0=-23.312376 +datum=WGS84 +units=m +no_defs +type=crs",
+      "queries": [
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=290977.39253519557%2C495866.35920984275%2C294186.63532740675%2C499075.6017003665&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            -5000,
+            -3000,
+            -2000,
+            0
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=293970.1637679417%2C495661.888630316%2C297179.4045947932%2C498871.1294094758&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            -2000,
+            -3000,
+            1000,
+            0
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=296962.9351430937%2C495457.4201598622%2C300172.17399204755%2C498666.65901037963&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            1000,
+            -3000,
+            4000,
+            0
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=299955.7066631942%2C495389.26447177154%2C301169.7638203249%2C498462.19050283625&width=608&height=1537&transparent=TRUE",
+          "local_bbox_m": [
+            4000,
+            -3000,
+            5000,
+            0
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=291181.866188001%2C498859.1294094758%2C294391.1064658907%2C502068.3696594748&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            -5000,
+            0,
+            -2000,
+            3000
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=294174.63532740675%2C498654.65901037963%2C297383.8740631359%2C501863.89773744246&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            -2000,
+            0,
+            1000,
+            3000
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=297167.4045947932%2C498450.19050283625%2C300376.6417751231%2C501659.4274889862&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            1000,
+            0,
+            4000,
+            3000
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=300160.17399204755%2C498382.0347540542%2C301374.23103816924%2C501454.9589139107&width=608&height=1537&transparent=TRUE",
+          "local_bbox_m": [
+            4000,
+            0,
+            5000,
+            3000
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=291386.3389821579%2C501851.89773744246%2C294595.5772278917%2C505061.1364338197&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            -5000,
+            3000,
+            -2000,
+            6000
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=294379.1064658907%2C501647.4274889862%2C297588.34359327494%2C504856.66485147196&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            -2000,
+            3000,
+            1000,
+            6000
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=297371.8740631359%2C501442.9589139107%2C300581.1100582287%2C504652.1947238231&width=1605&height=1605&transparent=TRUE",
+          "local_bbox_m": [
+            1000,
+            3000,
+            4000,
+            6000
+          ]
+        },
+        {
+          "url": "https://gis.natt.is/mapcache/loftmyndasafn/isn93/wms?service=WMS&version=1.1.1&request=GetMap&layers=aerial_photography_gallery_1991&styles=&format=image%2Fpng&srs=EPSG%3A3057&bbox=300364.6417751231%2C501374.80309414363%2C301578.6989021114%2C504447.7260507238&width=608&height=1537&transparent=TRUE",
+          "local_bbox_m": [
+            4000,
+            3000,
+            5000,
+            6000
+          ]
+        }
+      ],
+      "bbox_local_m": [
+        -5000,
+        -3000,
+        5000,
+        6000
+      ],
+      "gsd_m": 2,
+      "array_sha256": "119699c4b937c70d31c7676f2c9cbdf4be495f0b402f4f0f563313a7ae638d98",
+      "bounds": [
+        -5000.0,
+        -3000.0,
+        5000.0,
+        6000.0
+      ],
+      "shape": [
+        5000,
+        4500
+      ],
+      "count": 1
+    },
+    "20230711_visual.tif": {
+      "credit": "Contains modified Copernicus Sentinel data 2023",
+      "crs": "+proj=aeqd +lat_0=64.926214 +lon_0=-23.312376 +datum=WGS84 +units=m +no_defs +type=crs",
+      "bbox_local_m": [
+        -5000,
+        -3000,
+        5000,
+        6000
+      ],
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230711_0_L2A",
+      "product": "S2B_MSIL2A_20230711T131259_N0509_R081_T26WPT_20230711T170239.SAFE",
+      "id": "S2B_26WPT_20230711_0_L2A",
+      "legal": "https://dataspace.copernicus.eu/terms-and-conditions",
+      "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/26/W/PT/2023/7/S2B_26WPT_20230711_0_L2A/TCI.tif",
+      "array_sha256": "355b35f3b5d7687d9871ef9ee66b149eb9fdc0fa0c2e45cc6a78850125679458",
+      "bounds": [
+        -5000.0,
+        -3000.0,
+        5000.0,
+        6000.0
+      ],
+      "shape": [
+        1000,
+        900
+      ],
+      "count": 3
+    },
+    "20230813_visual.tif": {
+      "credit": "Contains modified Copernicus Sentinel data 2023",
+      "crs": "+proj=aeqd +lat_0=64.926214 +lon_0=-23.312376 +datum=WGS84 +units=m +no_defs +type=crs",
+      "bbox_local_m": [
+        -5000,
+        -3000,
+        5000,
+        6000
+      ],
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230813_0_L2A",
+      "product": "S2B_MSIL2A_20230813T131719_N0509_R124_T26WPT_20230813T171841.SAFE",
+      "id": "S2B_26WPT_20230813_0_L2A",
+      "legal": "https://dataspace.copernicus.eu/terms-and-conditions",
+      "visual": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/26/W/PT/2023/8/S2B_26WPT_20230813_0_L2A/TCI.tif",
+      "array_sha256": "fef44461dea021bcf6b25344db9ac151a38ff49b8cc75922103a393ccc1878b4",
+      "bounds": [
+        -5000.0,
+        -3000.0,
+        5000.0,
+        6000.0
+      ],
+      "shape": [
+        1000,
+        900
+      ],
+      "count": 3
+    }
+  }
+}

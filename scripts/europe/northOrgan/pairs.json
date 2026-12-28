@@ -1,0 +1,39 @@
+[
+  {
+    "key": "northCandleStudy",
+    "index": 291,
+    "title": "北琴右缘 · 透光圆窗",
+    "read": "沿圆窗的黑色横格往上看，外挑的石栏和金色柱脚在烛枝下方。右边的金色圆台是讲道台。",
+    "photo": "milan/northOrgan/northCandleStudy.jpg",
+    "credit": {
+      "author": "Giovanni Dall’Orto (G.dallorto)",
+      "license": "CC BY-SA 2.5 it",
+      "page": "https://commons.wikimedia.org/wiki/File:IMG_6849_-_Duomo_-_Menorah_Trivulzio_-_Foto_Giovanni_Dall'Orto_3-Mar-2007.jpg",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/it/"
+    },
+    "frame": [
+      467,
+      764
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          96.94444077,
+          1.8767006,
+          -32.79456136
+        ],
+        "target": [
+          98.40618114,
+          4.36909357,
+          -23.22109321
+        ]
+      },
+      "roll": 0.06539683393187623,
+      "fov": 19.4532076,
+      "hShift": -3.1017175,
+      "shift": -0.18744114,
+      "stat": "取自 2007 年烛台照片的左缘，已提亮暗部并校正镜头。只核对右端。琴箱高处、石托纹饰及遮挡处仍有估算。画门按较新的实拍开度，未复原画面。",
+      "returnToView": true
+    }
+  }
+]

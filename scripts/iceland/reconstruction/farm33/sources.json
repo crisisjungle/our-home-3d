@@ -1,0 +1,69 @@
+{
+  "A": {
+    "name": "caio",
+    "id": "34476928",
+    "artist": "Caio Cezar",
+    "page": "https://www.pexels.com/it-it/video/splendida-vista-aerea-del-monte-kirkjufell-34476928/",
+    "license": "https://www.pexels.com/license/",
+    "native": [
+      3840,
+      2160
+    ],
+    "source": "../iceland/aerial/Caio-Cezar-34476928.mp4",
+    "sha256": "95ba36861f5565335182426183b94ba0de210ab73a9a1d46ee3e276440eaaa66",
+    "fit": [
+      14,
+      164,
+      344,
+      494,
+      644,
+      794
+    ]
+  },
+  "B": {
+    "name": "caio2",
+    "id": "34476925",
+    "artist": "Caio Cezar",
+    "page": "https://www.pexels.com/zh-cn/video/4k-34476925/",
+    "license": "https://www.pexels.com/license/",
+    "native": [
+      3840,
+      2160
+    ],
+    "source": "refs/video/clips/Caio-34476925.mp4",
+    "sha256": "6cff32dfdf7d7a9965ab7e24c7911f672f4215a7229955cf0a1a6cedec8d15c1",
+    "fit": [
+      74,
+      434,
+      524
+    ]
+  },
+  "C": {
+    "name": "caio20",
+    "id": "34476920",
+    "artist": "Caio Cezar",
+    "page": "https://www.pexels.com/video/dramatic-aerial-view-of-kirkjufell-mountain-34476920/",
+    "license": "https://www.pexels.com/license/",
+    "native": [
+      3840,
+      2160
+    ],
+    "source": "refs/air14/clips/Caio-34476920.mp4",
+    "sha256": "7e53f91dee6a6b7575979b72041c0f1125993ae6d0e6e1289eb3eab49c26793d",
+    "fit": []
+  },
+  "D": {
+    "name": "caio24",
+    "id": "34476924",
+    "artist": "Caio Cezar",
+    "page": "https://www.pexels.com/video/drone-footage-of-kirkjufell-mountain-in-iceland-34476924/",
+    "license": "https://www.pexels.com/license/",
+    "native": [
+      3840,
+      2160
+    ],
+    "source": "refs/air14/clips/Caio-34476924.mp4",
+    "sha256": "83df301b1e6ca8716966ba6a5a0c0eded36df83ad667709fd53001aeca535d0f",
+    "fit": []
+  }
+}

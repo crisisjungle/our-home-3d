@@ -1,0 +1,855 @@
+{
+ "anchor_count": 425,
+ "anchor_error": 0,
+ "changed_vertices": 7789,
+ "min": -1.334991455078125,
+ "max": 0.0,
+ "layout_error": 0.0,
+ "max_cast_error": 1.46484375000977e-05,
+ "base": {
+  "hardware": {
+   "fragment": 16,
+   "vertex": 16,
+   "combined": 32
+  },
+  "variants": [
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "BANK_GRID",
+    "samplers": [
+     "grain",
+     "bankDepth",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "KIRKJUFELL_WEST",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "KIRKJUFELL_NORTH",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "northPhoto",
+     "turf",
+     "joints"
+    ],
+    "count": 14
+   },
+   {
+    "flags": "KIRKJUFELL_WEST KIRKJUFELL_NORTH",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "northPhoto",
+     "turf",
+     "joints"
+    ],
+    "count": 14
+   },
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "tidalDepth"
+    ],
+    "count": 14
+   },
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "bankDepth",
+     "covePhoto",
+     "waves",
+     "basalt",
+     "lichen",
+     "joints",
+     "bankPhoto",
+     "brink",
+     "spillPhoto",
+     "turf",
+     "elbowPhoto",
+     "pierPhoto",
+     "nosePhoto",
+     "fissures",
+     "rimMap"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "bankDepth",
+     "alcovePhoto",
+     "basalt",
+     "lichen",
+     "turf",
+     "joints",
+     "bankPhoto",
+     "sill",
+     "fissures",
+     "rimMap"
+    ],
+    "count": 11
+   },
+   {
+    "flags": "MYRARHYRNA",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints"
+    ],
+    "count": 13
+   }
+  ],
+  "meshes": {
+   "教会山 · 草沟 HAYFIELD": {
+    "tiles": 12,
+    "verts": 191488,
+    "triangles": 377056
+   },
+   "教会山 · 草沟 · 2 m HAYFIELD": {
+    "tiles": 12,
+    "verts": 191488,
+    "triangles": 132772
+   },
+   "教会山 · 草沟 · 4 m HAYFIELD": {
+    "tiles": 12,
+    "verts": 191488,
+    "triangles": 82518
+   },
+   "教会山 ": {
+    "tiles": 28,
+    "verts": 208726,
+    "triangles": 400110
+   },
+   "教会山 KIRKJUFELL_NORTH": {
+    "tiles": 6,
+    "verts": 42880,
+    "triangles": 82405
+   },
+   "教会山 · 北角 KIRKJUFELL_NORTH": {
+    "tiles": 5,
+    "verts": 38967,
+    "triangles": 75872
+   },
+   "教会山河口 · 砾滩 ": {
+    "tiles": 10,
+    "verts": 73914,
+    "triangles": 100724
+   },
+   "教会山顶 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+    "tiles": 2,
+    "verts": 11078,
+    "triangles": 21372
+   },
+   "教会山顶 KIRKJUFELL_NORTH": {
+    "tiles": 2,
+    "verts": 9478,
+    "triangles": 17920
+   },
+   "教会山顶 KIRKJUFELL_WEST": {
+    "tiles": 3,
+    "verts": 18904,
+    "triangles": 36508
+   },
+   "教会山顶 ": {
+    "tiles": 11,
+    "verts": 39739,
+    "triangles": 74298
+   },
+   "教会山 · 断崖 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+    "tiles": 6,
+    "verts": 82896,
+    "triangles": 162558
+   },
+   "教会山 · 断崖 KIRKJUFELL_NORTH": {
+    "tiles": 4,
+    "verts": 36598,
+    "triangles": 71478
+   },
+   "教会山 · 断崖 KIRKJUFELL_WEST": {
+    "tiles": 12,
+    "verts": 124608,
+    "triangles": 243456
+   },
+   "教会山 · 断崖 ": {
+    "tiles": 8,
+    "verts": 60152,
+    "triangles": 116452
+   },
+   "教会山 · 岩台 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+    "tiles": 2,
+    "verts": 33282,
+    "triangles": 65536
+   },
+   "教会山 · 岩台 · 远 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+    "tiles": 2,
+    "verts": 33282,
+    "triangles": 17904
+   },
+   "教会山 · 岩台 KIRKJUFELL_NORTH": {
+    "tiles": 6,
+    "verts": 97782,
+    "triangles": 192512
+   },
+   "教会山 · 岩台 · 远 KIRKJUFELL_NORTH": {
+    "tiles": 6,
+    "verts": 97782,
+    "triangles": 52640
+   },
+   "教会山 · 岩台 KIRKJUFELL_WEST": {
+    "tiles": 24,
+    "verts": 399384,
+    "triangles": 786432
+   },
+   "教会山 · 岩台 · 远 KIRKJUFELL_WEST": {
+    "tiles": 24,
+    "verts": 399384,
+    "triangles": 214848
+   },
+   "教会山 · 岩台 ": {
+    "tiles": 80,
+    "verts": 1206912,
+    "triangles": 2374656
+   },
+   "教会山 · 岩台 · 远 ": {
+    "tiles": 80,
+    "verts": 1206912,
+    "triangles": 651536
+   },
+   "教会山 · 南坡岩坎 ": {
+    "tiles": 70,
+    "verts": 1089270,
+    "triangles": 2143744
+   },
+   "教会山 · 南坡岩坎 · 远 ": {
+    "tiles": 70,
+    "verts": 1089270,
+    "triangles": 587360
+   },
+   "教会山 · 上游谷地 ": {
+    "tiles": 1,
+    "verts": 19914,
+    "triangles": 39220
+   },
+   "教会山 · 牧场裸石 ": {
+    "tiles": 1,
+    "verts": 10175,
+    "triangles": 16500
+   },
+   "教会山瀑布 · 停车场与巴士 ": {
+    "tiles": 1,
+    "verts": 62714,
+    "triangles": 31056
+   }
+  },
+  "check": {
+   "check": 16900,
+   "repeated": 259,
+   "faces": 32768,
+   "maxHeight": 0,
+   "maxCentre": 9.663381206337363e-13,
+   "maxNormal": 0,
+   "worst": [
+    null,
+    {
+     "x": 288.8333333333333,
+     "y": 1194.6666666666667,
+     "z": 325.54665120442706,
+     "d": 9.663381206337363e-13,
+     "owner": "教会山 · 岩台"
+    }
+   ],
+   "open": 0,
+   "examples": []
+  },
+  "clearance": {
+   "ridgeArc": {
+    "min": 125.36703886809173,
+    "worst": {
+     "e": 335.6666666666667,
+     "n": 1059,
+     "z": 345.037037037037,
+     "h": 219.66999816894528
+    }
+   },
+   "eastPass": {
+    "min": 74.81271804809575,
+    "worst": {
+     "e": 391.687,
+     "n": 1240.3055,
+     "z": 326.967,
+     "h": 252.15428195190424
+    }
+   },
+   "shelfLift": {
+    "min": 112.1908106689454,
+    "worst": {
+     "e": 462.66400000000004,
+     "n": 1271.6799999999998,
+     "z": 297.336,
+     "h": 185.1451893310546
+    }
+   }
+  },
+  "summit": 463
+ },
+ "trial": {
+  "hardware": {
+   "fragment": 16,
+   "vertex": 16,
+   "combined": 32
+  },
+  "variants": [
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "BANK_GRID",
+    "samplers": [
+     "grain",
+     "bankDepth",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "KIRKJUFELL_WEST",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "KIRKJUFELL_NORTH",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "northPhoto",
+     "turf",
+     "joints"
+    ],
+    "count": 14
+   },
+   {
+    "flags": "KIRKJUFELL_WEST KIRKJUFELL_NORTH",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "northPhoto",
+     "turf",
+     "joints"
+    ],
+    "count": 14
+   },
+   {
+    "flags": "KIRKJUFELL_EAST",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "tidalDepth"
+    ],
+    "count": 14
+   },
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints",
+     "farm",
+     "houseShade",
+     "yardPaths"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "bankDepth",
+     "covePhoto",
+     "waves",
+     "basalt",
+     "lichen",
+     "joints",
+     "bankPhoto",
+     "brink",
+     "spillPhoto",
+     "turf",
+     "elbowPhoto",
+     "pierPhoto",
+     "nosePhoto",
+     "fissures",
+     "rimMap"
+    ],
+    "count": 16
+   },
+   {
+    "flags": "",
+    "samplers": [
+     "grain",
+     "bankDepth",
+     "alcovePhoto",
+     "basalt",
+     "lichen",
+     "turf",
+     "joints",
+     "bankPhoto",
+     "sill",
+     "fissures",
+     "rimMap"
+    ],
+    "count": 11
+   },
+   {
+    "flags": "MYRARHYRNA",
+    "samplers": [
+     "grain",
+     "exposure",
+     "cliffAtlas",
+     "cover",
+     "crags",
+     "grass",
+     "basalt",
+     "lichen",
+     "reliefShade",
+     "slopePhoto",
+     "bankPhoto",
+     "turf",
+     "joints"
+    ],
+    "count": 13
+   }
+  ],
+  "meshes": {
+   "教会山 · 草沟 HAYFIELD": {
+    "tiles": 12,
+    "verts": 191488,
+    "triangles": 377056
+   },
+   "教会山 · 草沟 · 2 m HAYFIELD": {
+    "tiles": 12,
+    "verts": 191488,
+    "triangles": 132772
+   },
+   "教会山 · 草沟 · 4 m HAYFIELD": {
+    "tiles": 12,
+    "verts": 191488,
+    "triangles": 82518
+   },
+   "教会山 ": {
+    "tiles": 28,
+    "verts": 208726,
+    "triangles": 400110
+   },
+   "教会山 KIRKJUFELL_NORTH": {
+    "tiles": 6,
+    "verts": 42880,
+    "triangles": 82405
+   },
+   "教会山 · 北角 KIRKJUFELL_NORTH": {
+    "tiles": 5,
+    "verts": 38967,
+    "triangles": 75872
+   },
+   "教会山河口 · 砾滩 ": {
+    "tiles": 10,
+    "verts": 73914,
+    "triangles": 100724
+   },
+   "教会山顶 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+    "tiles": 2,
+    "verts": 11078,
+    "triangles": 21372
+   },
+   "教会山顶 KIRKJUFELL_NORTH": {
+    "tiles": 2,
+    "verts": 9478,
+    "triangles": 17920
+   },
+   "教会山顶 KIRKJUFELL_WEST": {
+    "tiles": 3,
+    "verts": 18904,
+    "triangles": 36508
+   },
+   "教会山顶 ": {
+    "tiles": 11,
+    "verts": 39739,
+    "triangles": 74298
+   },
+   "教会山 · 断崖 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+    "tiles": 6,
+    "verts": 82896,
+    "triangles": 162558
+   },
+   "教会山 · 断崖 KIRKJUFELL_NORTH": {
+    "tiles": 4,
+    "verts": 36598,
+    "triangles": 71478
+   },
+   "教会山 · 断崖 KIRKJUFELL_WEST": {
+    "tiles": 12,
+    "verts": 124608,
+    "triangles": 243456
+   },
+   "教会山 · 断崖 ": {
+    "tiles": 8,
+    "verts": 60152,
+    "triangles": 116452
+   },
+   "教会山 · 岩台 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+    "tiles": 2,
+    "verts": 33282,
+    "triangles": 65536
+   },
+   "教会山 · 岩台 · 远 KIRKJUFELL_WEST KIRKJUFELL_NORTH": {
+    "tiles": 2,
+    "verts": 33282,
+    "triangles": 17904
+   },
+   "教会山 · 岩台 KIRKJUFELL_NORTH": {
+    "tiles": 6,
+    "verts": 97782,
+    "triangles": 192512
+   },
+   "教会山 · 岩台 · 远 KIRKJUFELL_NORTH": {
+    "tiles": 6,
+    "verts": 97782,
+    "triangles": 52640
+   },
+   "教会山 · 岩台 KIRKJUFELL_WEST": {
+    "tiles": 24,
+    "verts": 399384,
+    "triangles": 786432
+   },
+   "教会山 · 岩台 · 远 KIRKJUFELL_WEST": {
+    "tiles": 24,
+    "verts": 399384,
+    "triangles": 214848
+   },
+   "教会山 · 岩台 ": {
+    "tiles": 71,
+    "verts": 1057143,
+    "triangles": 2079744
+   },
+   "教会山 · 岩台 · 远 ": {
+    "tiles": 71,
+    "verts": 1057143,
+    "triangles": 570968
+   },
+   "教会山 · 岩台 KIRKJUFELL_EAST": {
+    "tiles": 9,
+    "verts": 149769,
+    "triangles": 294912
+   },
+   "教会山 · 岩台 · 远 KIRKJUFELL_EAST": {
+    "tiles": 9,
+    "verts": 149769,
+    "triangles": 80568
+   },
+   "教会山 · 南坡岩坎 ": {
+    "tiles": 70,
+    "verts": 1089270,
+    "triangles": 2143744
+   },
+   "教会山 · 南坡岩坎 · 远 ": {
+    "tiles": 70,
+    "verts": 1089270,
+    "triangles": 587360
+   },
+   "教会山 · 上游谷地 ": {
+    "tiles": 1,
+    "verts": 19914,
+    "triangles": 39220
+   },
+   "教会山 · 牧场裸石 ": {
+    "tiles": 1,
+    "verts": 10175,
+    "triangles": 16500
+   },
+   "教会山瀑布 · 停车场与巴士 ": {
+    "tiles": 1,
+    "verts": 62714,
+    "triangles": 31056
+   }
+  },
+  "check": {
+   "check": 16900,
+   "repeated": 259,
+   "faces": 32768,
+   "maxHeight": 0,
+   "maxCentre": 9.663381206337363e-13,
+   "maxNormal": 0,
+   "worst": [
+    null,
+    {
+     "x": 289.1666666666667,
+     "y": 1194.8333333333333,
+     "z": 327.8924967447917,
+     "d": 9.663381206337363e-13,
+     "owner": "教会山 · 岩台"
+    }
+   ],
+   "open": 0,
+   "examples": []
+  },
+  "clearance": {
+   "ridgeArc": {
+    "min": 125.36703886809173,
+    "worst": {
+     "e": 335.6666666666667,
+     "n": 1059,
+     "z": 345.037037037037,
+     "h": 219.66999816894528
+    }
+   },
+   "eastPass": {
+    "min": 74.81271804809575,
+    "worst": {
+     "e": 391.687,
+     "n": 1240.3055,
+     "z": 326.967,
+     "h": 252.15428195190424
+    }
+   },
+   "shelfLift": {
+    "min": 112.1908106689454,
+    "worst": {
+     "e": 462.66400000000004,
+     "n": 1271.6799999999998,
+     "z": 297.336,
+     "h": 185.1451893310546
+    }
+   }
+  },
+  "summit": 463
+ }
+}

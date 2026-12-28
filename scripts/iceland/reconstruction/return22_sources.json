@@ -1,0 +1,141 @@
+{
+  "originals": {
+    "83": {
+      "file": "refs/native/83.jpg",
+      "sha256": "2aab2bc07ae6dede096bde8999915346ca149b729128b551caff35d8eea80989",
+      "author": "Joe deSousa",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(29432886018).jpg"
+    },
+    "84": {
+      "file": "refs/native/84.jpg",
+      "sha256": "6c87b72179b0642a398c878db82d638c5864ed03742bfae7fdb205a634fd12a0",
+      "author": "Joe deSousa",
+      "license": "CC0 1.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(28352251847).jpg"
+    },
+    "106": {
+      "file": "refs/air14/candidates/g106.jpg",
+      "sha256": "91446dc4073ee6c71bb2f5df674129d19c5233d3ce7da01e1a3c6c37c8ad5320",
+      "author": "Eric Kilby",
+      "license": "CC BY-SA 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_from_Below.jpg"
+    },
+    "114": {
+      "file": "refs/air14/candidates/g114.jpg",
+      "sha256": "5a0a933f3a7e8b08e762d96d71ab4eb06f7c9101637a2902c5243134cc40121e",
+      "author": "Nicholas Kampouris nicholaskampouris",
+      "license": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Waterfalls_in_Kirkjufell_(Unsplash).jpg"
+    },
+    "35": {
+      "file": "refs/orbits/others-35-url.jpg",
+      "sha256": "2bec4bfc590fc35078d2f7df1a918bc9ee60895facc64508c0dd0edcb4240b75",
+      "author": "Thomas Heins",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss1.jpg"
+    },
+    "68": {
+      "file": "refs/extra/geo-68-full.jpg",
+      "sha256": "dc552996e4df4daa8ee3c408567c99b270fe7f8efe52666d7e211661d9cacf38",
+      "author": "Simon Strehl",
+      "license": "CC BY 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_2025.jpg"
+    },
+    "23": {
+      "file": "refs/air14/candidates/g023.jpg",
+      "sha256": "44270ff4453d38566bf15c59b5a443900a127663d712727d46a06a14adbe2cb8",
+      "author": "Waitblock \n\n\n\n\n\n\nThis  is a retouched picture, which means that it has been digitally altered from its original version. Modifications: Removed people in background.",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss.jpg"
+    }
+  },
+  "textureCameras": [
+    83,
+    84,
+    106
+  ],
+  "depthPairs": [
+    [
+      83,
+      84
+    ],
+    [
+      83,
+      114
+    ],
+    [
+      84,
+      114
+    ],
+    [
+      83,
+      106
+    ],
+    [
+      106,
+      114
+    ]
+  ],
+  "comparisonPairs": [
+    [
+      35,
+      68
+    ],
+    [
+      83,
+      68
+    ],
+    [
+      35,
+      23
+    ]
+  ],
+  "orthomosaic": {
+    "author": "Náttúrufræðistofnun",
+    "date": "2021-08-17",
+    "license": "CC BY 4.0",
+    "layers": [
+      "refs/newangles/valley-local.tif",
+      "refs/newangles/falls-probe-local.tif",
+      "refs/newangles/lower-probe-local.tif",
+      "refs/newangles/lower-detail-local.tif",
+      "refs/newangles/lower-local.tif"
+    ],
+    "recipe": "natt/layers.json",
+    "page": "https://gatt.natt.is/geonetwork/srv/api/records/590be035-f97b-4ee9-885e-61bd93036463?language=eng"
+  },
+  "derivedInputs": {
+    "models/cliff-pair/layer.npz": "6c10a50fb87b5848973237f949b90003efa70379962c9e4c605f69af20052201",
+    "work/basin15/chart.npz": "e35acf6c0a391425884a7705632f526a4605f9f567f7372ea59b7bdc7b287cf5",
+    "work/basin15/rig.json": "9f2925df42ea91734067a0f13f074e2b0c30b1ca3c35d7b95f4840269cf353a7",
+    "work/basin15/support.npz": "0ac80163b0260f5680fbdc506d8f232a7b58c6d2a7533c99193ac8da9c10b9cb",
+    "work/cataract/metric.npz": "025ea7a1cf6b02873a5ced033de9e1429811edf94cb7176b0578b00f9c48c3eb",
+    "work/cataract/surface.npz": "d8b65cb304ac277e947cc98c2620408ec366871f26d91759f0889b309b1aab73",
+    "refs/newangles/valley-local.tif": "f97e29814694c34c3fd2c454328969c102c64df57eaa123e7e5d7a6cffe14672",
+    "refs/newangles/falls-probe-local.tif": "2ccde27edd1ec11d080e2b301a63bf79169886402945533837957a0f79ae9765",
+    "refs/newangles/lower-probe-local.tif": "43c726827c078c34d85985a38181e364190cc08416057453ef2fd20daf8a0409",
+    "refs/newangles/lower-detail-local.tif": "5573392376a7890a5b3465b7c9d3a9cb854525b2ac85010d8a343dbfbba6dee4",
+    "refs/newangles/lower-local.tif": "0515c1579d09177cc759df17d381de9c1f635c3f1b53ce697cac988052554bc7"
+  },
+  "modelInputs": {
+    "work/match13/roma_outdoor.pth": "c7a45c80d41ad788a63c641d1b686d7cb3f297f40097c6f4e75039889e5cc8ba",
+    "work/match13/dinov2_vitl14_pretrain.pth": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428"
+  },
+  "referenceOnly": {
+    "file": "refs/air14/clips/Glenn-13295821.mp4",
+    "sha256": "9e53340e8698d7d15e714a7649f40fa5997c9812282ea582290f6d0a35ae37c1",
+    "author": "Glenn Langhorst",
+    "page": "https://www.pexels.com/video/waterfalls-falling-into-lake-13295821/"
+  },
+  "outputCheck": {
+    "controls.json": "4c6bcc924172cc981d1cf338219a44cdf82c04f0cd8f232f8ca6a94216197322",
+    "evidence.json": "74707ebe9554f0c65b79bc495c51dc758a10683882ba907f38450cd36b15ca37",
+    "evidence.npy": "2f7fecd65262eb383559765517c7167a40e7882d6b84f7e2d2a22a56633d48a9"
+  },
+  "gameAssets": {
+    "sill.json": "a9ac51528b4a7229b6dc63b0d5b5ec03d9f94b90d1d5290c77f0772f5496079e",
+    "sill.webp": "da1456dd98816fc64dcb561e56786af85faa8f23964d1f026991aa17d837ccf4",
+    "piers.webp": "b1d4390076a391b9af10daf3b6fd4cd3f0759984919cef69a6b19a38e1b12a1d"
+  }
+}

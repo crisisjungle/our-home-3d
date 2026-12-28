@@ -1,0 +1,254 @@
+{
+  "scope": "Kirkjufell · southeast bight. Roles below are local to bight.js and bight.json. Wider uses of some photographs are credited separately.",
+  "datum": "Metres ENU with the game zero fixed. No survey of the instantaneous water level.",
+  "extent": {
+    "e": [
+      380,
+      790
+    ],
+    "n": [
+      326,
+      940
+    ],
+    "h": [
+      -1,
+      18
+    ]
+  },
+  "height": [
+    {
+      "id": "strip29",
+      "title": "ArcticDEM · 2019-07-22 · WV02",
+      "author": "Porter, C., et al., Polar Geospatial Center, University of Minnesota",
+      "source": "https://doi.org/10.7910/DVN/C98DVS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "strip_id": "SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2",
+      "original_url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20190722_10300100962E6E00_10300100979BAF00_2m_lsf_seg2_dem.tif",
+      "translation_m": [
+        -5.350297,
+        -3.07958,
+        62.961961
+      ]
+    },
+    {
+      "id": "strip12",
+      "title": "ArcticDEM · 2022-09-15 · WV01",
+      "author": "Porter, C., et al., Polar Geospatial Center, University of Minnesota",
+      "source": "https://doi.org/10.7910/DVN/C98DVS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "strip_id": "SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1",
+      "original_url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20220915_10200100CB46C500_10200100CDBC7800_2m_lsf_seg1_dem.tif",
+      "translation_m": [
+        5.358429,
+        1.989711,
+        66.433163
+      ]
+    },
+    {
+      "id": "strip11",
+      "title": "ArcticDEM · 2022-10-17 · WV02",
+      "author": "Porter, C., et al., Polar Geospatial Center, University of Minnesota",
+      "source": "https://doi.org/10.7910/DVN/C98DVS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "strip_id": "SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1",
+      "original_url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20221017_10300100DA99BC00_10300100DC09FC00_2m_seg1_dem.tif",
+      "translation_m": [
+        1.565612,
+        -2.701346,
+        70.014286
+      ]
+    },
+    {
+      "id": "strip7",
+      "title": "ArcticDEM · 2023-07-12 · WV02",
+      "author": "Porter, C., et al., Polar Geospatial Center, University of Minnesota",
+      "source": "https://doi.org/10.7910/DVN/C98DVS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "strip_id": "SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1",
+      "original_url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20230712_10300100E954B200_10300100E95C1500_2m_seg1_dem.tif",
+      "translation_m": [
+        0.854918,
+        -1.40773,
+        63.240529
+      ]
+    },
+    {
+      "id": "strip6",
+      "title": "ArcticDEM · 2023-07-18 · WV01",
+      "author": "Porter, C., et al., Polar Geospatial Center, University of Minnesota",
+      "source": "https://doi.org/10.7910/DVN/C98DVS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "strip_id": "SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1",
+      "original_url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230718_10200100DC594800_10200100DCCA4000_2m_seg1_dem.tif",
+      "translation_m": [
+        4.678062,
+        0.892774,
+        68.093867
+      ]
+    },
+    {
+      "id": "strip5",
+      "title": "ArcticDEM · 2023-08-13 · WV01",
+      "author": "Porter, C., et al., Polar Geospatial Center, University of Minnesota",
+      "source": "https://doi.org/10.7910/DVN/C98DVS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "strip_id": "SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1",
+      "original_url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV01_20230813_10200100DD306F00_10200100DEE17500_2m_seg1_dem.tif",
+      "translation_m": [
+        3.612794,
+        -0.345114,
+        65.71999
+      ]
+    },
+    {
+      "id": "strip2",
+      "title": "ArcticDEM · 2024-09-11 · WV03",
+      "author": "Porter, C., et al., Polar Geospatial Center, University of Minnesota",
+      "source": "https://doi.org/10.7910/DVN/C98DVS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "strip_id": "SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1",
+      "original_url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV03_20240911_104001009C1A6D00_104001009E50DF00_2m_seg1_dem.tif",
+      "translation_m": [
+        -3.275597,
+        -0.498618,
+        63.860306
+      ]
+    },
+    {
+      "id": "strip1",
+      "title": "ArcticDEM · 2024-09-12 · WV02",
+      "author": "Porter, C., et al., Polar Geospatial Center, University of Minnesota",
+      "source": "https://doi.org/10.7910/DVN/C98DVS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "strip_id": "SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2",
+      "original_url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/strips/s2s041/2m/n64w024/SETSM_s2s041_WV02_20240912_1030010104628000_103001010472B300_2m_seg2_dem.tif",
+      "translation_m": [
+        1.55177,
+        -0.112729,
+        66.191379
+      ]
+    }
+  ],
+  "satelliteRedBandMasks": [
+    {
+      "id": "sen",
+      "author": "Copernicus Sentinel",
+      "title": "Contains modified Copernicus Sentinel data (2023). Sentinel-2B L2A, 26WPT, 2023-07-11",
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230711_0_L2A",
+      "license": "Copernicus Sentinel data",
+      "license_url": "https://dataspace.copernicus.eu/terms-and-conditions"
+    },
+    {
+      "id": "sen8",
+      "title": "Contains modified Copernicus Sentinel data (2023) · S2B 26WPT 2023-08-13",
+      "author": "Copernicus Sentinel",
+      "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230813_0_L2A",
+      "license": "Copernicus Sentinel data",
+      "license_url": "https://dataspace.copernicus.eu/terms-and-conditions"
+    }
+  ],
+  "projectedLocalContrast": [
+    {
+      "id": "n7654",
+      "title": "1991-07-22, L_7654",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7654.tif"
+    },
+    {
+      "id": "n7655",
+      "title": "1991-07-22, L_7655",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1991/01_img_original/L28-L-7655.tif"
+    }
+  ],
+  "vergeAlignment": {
+    "id": "osm",
+    "author": "© OpenStreetMap contributors",
+    "title": "OpenStreetMap, 2026-12-19 UTC",
+    "source": "https://www.openstreetmap.org/copyright",
+    "license": "ODbL 1.0",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "way": "https://www.openstreetmap.org/way/174192948"
+  },
+  "comparisonOnly": [
+    {
+      "id": "n7726",
+      "title": "1975-09-04, D_7726",
+      "author": "Náttúrufræðistofnun (Natural Science Institute of Iceland)",
+      "source": "https://www.natt.is/en/resources/open-data/aerial-photos",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "original_url": "https://atlas.natt.is/loftmyndasafn/download/1975/01_img_original/D26-D-7726.tif"
+    },
+    {
+      "id": 166,
+      "author": "Sergei Gussev",
+      "title": "Iceland (19826263149).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19826263149).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 168,
+      "author": "Sergei Gussev",
+      "title": "Iceland (19390338584).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19390338584).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 170,
+      "author": "Sergei Gussev",
+      "title": "Iceland (20012980985).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(20012980985).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 172,
+      "author": "Sergei Gussev",
+      "title": "Iceland (19825057230).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19825057230).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 178,
+      "title": "Iceland (19986871296).jpg",
+      "author": "Sergei Gussev",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19986871296).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 97,
+      "author": "Joe deSousa",
+      "title": "Grundarfjörður, Iceland (42541650734).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42541650734).jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "modelled": "Waves, moisture, the apparent colours and the individual cobbles are inferred. No photographic background or new Gaussian splats.",
+  "references": [
+    "../north17/cameras.json",
+    "../north17/sources.json",
+    "../north19/sources.json",
+    "../cloud29/native29.json",
+    "../east22/sources.json"
+  ]
+}

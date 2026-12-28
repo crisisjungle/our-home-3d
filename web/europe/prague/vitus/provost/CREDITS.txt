@@ -1,0 +1,67 @@
+Pražský hrad · Staré proboštství, III. nádvoří
+Rectified, cropped and tonally adjusted from the listed sources. Individual licences retained.
+
+provRoof.webp · Clay tiles on the hipped roof, remapped from the Prague 2023 mesh
+data base © IPR Praha · CC BY 4.0
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://creativecommons.org/licenses/by/4.0/
+
+provWest.webp · West wall, seven bays, two blind windows and stone basement
+Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Pra%C5%BEsk%C3%BD_hrad,_Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta,_V%C3%A1clava_a_Vojt%C4%9Bcha_(50271070891).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+provSouth.webp · South wall and plaque, fourth bay registered from Q52 listed below
+Daniel Baránek · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha,_Hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+provEast.webp · Masonry remnants, blind pier and two tiers facing the archaeological enclosure
+Francesco Gasparetti · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD,_shora_01.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+leanTo.webp · Three-slope roof projecting above the archaeological enclosure
+Francesco Gasparetti · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD,_shora_01.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+portal.webp · Portal, broken pediment, cherubs, crest and Latin dedication
+Chabe01 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Ancien_pr%C3%A9v%C3%B4t_Ch%C3%A2teau_Prague_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+treadStone.webp · Twelve treads and their risers, separated by the individual nosing lines
+Tilman2007 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Pra%C5%BEsk%C3%BD_hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD_(Hrad_III._n%C3%A1dvo%C5%99%C3%AD_48-2)_20170807_002.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+arms.webp · Entrance mitre, cherubs, arms and Latin dedication
+Chabe01 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Ancien_pr%C3%A9v%C3%B4t_Ch%C3%A2teau_Prague_5.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+bracket.webp · Niche, upper point and lower ornament of the corner statue
+Daniel Baránek · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha,_Hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+buttress.webp · Stonework, tiled cap, two faces and rendered base of the short south buttress
+admin · CC0
+https://commons.wikimedia.org/wiki/File:Socha_svat%C3%A9ho_Ji%C5%99%C3%AD_na_Pra%C5%BEsk%C3%A9m_hrad%C4%9B_(Q12055205).jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+wenceslas.webp · St Wenceslas on the south-west corner, detail of the figure and niche
+Daniel Baránek · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha,_Hrad,_Star%C3%A9_probo%C5%A1tstv%C3%AD,_socha.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+provRoof.webp · east hip registered to the tower view M72, CC BY 2.0. See provEast.webp above for attribution and source.
+
+provEast.webp · upper and lower bays from IPR 2023, CC BY 4.0
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+
+provSouth.webp · fourth bay behind the obelisk
+ktanaka · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Prague_Castle_-_panoramio_(4).jpg
+https://creativecommons.org/licenses/by/3.0/

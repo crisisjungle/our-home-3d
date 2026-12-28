@@ -1,0 +1,362 @@
+[
+  {
+    "key": "southGospelStudy",
+    "index": 250,
+    "title": "南斜窗 · 《新约》全景",
+    "read": "从十二列画格往上看，两边各有两座小尖山。再往上，六对细长的尖拱托住大圆窗。",
+    "photo": "milan/evangelists/southGospelStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(19).jpg"
+    },
+    "frame": [
+      944,
+      1390
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          134.36928343,
+          1.82881471,
+          11.25169207
+        ],
+        "target": [
+          141.60089303,
+          8.57033508,
+          12.75359944
+        ]
+      },
+      "roll": 0.068256641,
+      "hShift": 0.03374225,
+      "shift": -0.02013608,
+      "fov": 64.4969727,
+      "stat": "2016 年从侧面拍摄，独立校对，不作玻璃材质。左右两组小尖山都在画面内。原片宽 3264 像素。留出的 32 处框线投影偏差中位数为 1.44 像素。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelRowsStudy",
+    "index": 251,
+    "title": "从底排读起",
+    "read": "贝尔蒂尼工场从 1838 年起重做这组彩窗。堂内面向南斜窗时，从左下角开始，向右读完一排再看上一层。",
+    "photo": "milan/evangelists/gospelRowsStudy.jpg",
+    "credit": {
+      "author": "Carlo Dell’Orto · 2013",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_05.JPG"
+    },
+    "frame": [
+      1440,
+      958
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          137.55775154,
+          1.46920075,
+          5.84056805
+        ],
+        "target": [
+          142.96401295,
+          7.6602129,
+          11.53650573
+        ]
+      },
+      "roll": 0.0174880434,
+      "hShift": 0.033858,
+      "shift": -0.01759355,
+      "fov": 34.9643224,
+      "stat": "2013 年照片，也用于下部画格。以铁档和石条交点为准，玻璃颜色受自然光和曝光影响。原片宽 4608 像素。留出的 25 处框线投影偏差中位数为 2.76 像素。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelCribStudy",
+    "index": 252,
+    "title": "报喜、往见和诞生",
+    "read": "底排第二格，天使面对跪着的圣母。第三格是相迎的两位女子。第四格的马槽上方，天使从云间探身。",
+    "photo": "milan/evangelists/gospelCribStudy.jpg",
+    "credit": {
+      "author": "Carlo Dell’Orto · 2013",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_05.JPG"
+    },
+    "frame": [
+      1310,
+      620
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          137.55775154,
+          1.46920075,
+          5.84056805
+        ],
+        "target": [
+          142.96401295,
+          7.6602129,
+          11.53650573
+        ]
+      },
+      "roll": 0.0174880434,
+      "hShift": -1.75622842,
+      "shift": 2.82450006,
+      "fov": 8.5982987,
+      "stat": "同一格在 2013、2016 和 2018 年实拍里都透出彩绘。走拍到 36 分 36 秒时呈白色，原因未确定。原片宽 4608 像素。留出的 25 处框线投影偏差中位数为 2.76 像素。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelStarStudy",
+    "index": 253,
+    "title": "牧人与奉献圣婴",
+    "read": "第四格右边，牧人抬头望向空中的天使。再往右，襁褓和白发老人的衣袖几乎连成一片。",
+    "photo": "milan/evangelists/gospelStarStudy.jpg",
+    "credit": {
+      "author": "Carlo Dell’Orto · 2013",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_05.JPG"
+    },
+    "frame": [
+      1310,
+      610
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          137.55775154,
+          1.46920075,
+          5.84056805
+        ],
+        "target": [
+          142.96401295,
+          7.6602129,
+          11.53650573
+        ]
+      },
+      "roll": 0.0174880434,
+      "hShift": -0.00278289,
+      "shift": 2.67681337,
+      "fov": 9.0619857,
+      "stat": "取自 2013 年照片。深色画格的内容按实拍保留，没有用其他格子的图案填补。原片宽 4608 像素。留出的 25 处框线投影偏差中位数为 2.76 像素。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelRiverStudy",
+    "index": 254,
+    "title": "约旦河边",
+    "read": "从左下角往上数第二层，左起第二格。耶稣低头站在水里，身旁一人抬手，白光从上方照进来。",
+    "photo": "milan/evangelists/gospelRiverStudy.jpg",
+    "credit": {
+      "author": "Carlo Dell’Orto · 2013",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_05.JPG"
+    },
+    "frame": [
+      1296,
+      647
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          137.55775154,
+          1.46920075,
+          5.84056805
+        ],
+        "target": [
+          142.96401295,
+          7.6602129,
+          11.53650573
+        ]
+      },
+      "roll": 0.0174880434,
+      "hShift": -1.54548278,
+      "shift": 1.43227235,
+      "fov": 9.6538714,
+      "stat": "受洗题材参考米兰大教堂工场的《新约》下部图录，画格取自 2013 年实拍。原片宽 4608 像素。留出的 25 处框线投影偏差中位数为 2.76 像素。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelReturnStudy",
+    "index": 255,
+    "title": "归来的儿子",
+    "read": "看上排中间的白发老人。他俯身扶住一个跪着的年轻人。左边一格，年轻人坐在猪群旁，手掌撑着额头。",
+    "photo": "milan/evangelists/gospelReturnStudy.jpg",
+    "credit": {
+      "author": "Carlo Dell’Orto · 2013",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_06.JPG"
+    },
+    "frame": [
+      1300,
+      966
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          141.64611066,
+          2.97847607,
+          5.92718945
+        ],
+        "target": [
+          147.98564199,
+          7.75343944,
+          12.01077944
+        ]
+      },
+      "roll": 0.0254690894,
+      "hShift": -0.10110285,
+      "shift": -2.3597923,
+      "fov": 10.8358246,
+      "stat": "2013 年 105 毫米特写，原片宽 4608 像素。近处廊柱会挡住推算的长焦机位，改从柱外投影到同一玻璃面。两种投影的中位差约 0.52 像素，机位高度为估计。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelCenturionStudy",
+    "index": 256,
+    "title": "红袍与头盔",
+    "read": "第三层左起第二格。红袍人物的指尖抬到胸前，一名戴头盔的人在蓝色衣褶前低下头。黑色铅条绕过两张脸。",
+    "photo": "milan/evangelists/gospelCenturionStudy.jpg",
+    "credit": {
+      "author": "Carlo Dell’Orto · 2013",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_06.JPG"
+    },
+    "frame": [
+      930,
+      1162
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          141.64611066,
+          2.97847607,
+          5.92718945
+        ],
+        "target": [
+          147.98564199,
+          7.75343944,
+          12.01077944
+        ]
+      },
+      "roll": 0.0254690894,
+      "hShift": -0.39079451,
+      "shift": -3.3698521,
+      "fov": 6.0765543,
+      "stat": "2013 年 105 毫米特写，原片宽 4608 像素。近处廊柱会挡住推算的长焦机位，改从柱外投影到同一玻璃面。两种投影的中位差约 0.52 像素，机位高度为估计。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelSpiralsStudy",
+    "index": 257,
+    "title": "小尖山内的四叶花",
+    "read": "两个旋转的小圆花嵌在相邻尖山里。向上找十字形花顶，竖向窗梃从这里重新出现。",
+    "photo": "milan/evangelists/gospelSpiralsStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(23).jpg"
+    },
+    "frame": [
+      1080,
+      1118
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          138.42686314,
+          1.79164514,
+          6.59911098
+        ],
+        "target": [
+          143.57532856,
+          8.64404291,
+          11.75061063
+        ]
+      },
+      "roll": 0.0427419465,
+      "hShift": 1.70298071,
+      "shift": -0.71314519,
+      "fov": 18.8561392,
+      "stat": "根据 2018 年外立面照片定位小尖山和花饰。2016 年室内照片记录了玻璃和横档上方的透光。原片宽 3264 像素。留出的 30 处框线投影偏差中位数为 3.52 像素。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelCrossStudy",
+    "index": 258,
+    "title": "十字架与山坡",
+    "read": "沿中央四列向上，在几顶高帽下方找到十字架。中间浅色的身影与左右两侧的人物分别占着细长的画格。",
+    "photo": "milan/evangelists/gospelCrossStudy.jpg",
+    "credit": {
+      "author": "Darafsh · 2016",
+      "license": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(23).jpg"
+    },
+    "frame": [
+      1080,
+      662
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          138.42686314,
+          1.79164514,
+          6.59911098
+        ],
+        "target": [
+          143.57532856,
+          8.64404291,
+          11.75061063
+        ]
+      },
+      "roll": 0.0427419465,
+      "hShift": 0.29266357,
+      "shift": -3.17790523,
+      "fov": 10.4988364,
+      "stat": "2016 年上部画格。六组尖拱的高度从两边向中间降低，画格保留原先的位置。原片宽 3264 像素。留出的 30 处框线投影偏差中位数为 3.52 像素。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "gospelWheelStudy",
+    "index": 259,
+    "title": "红金窗心与八组卷叶",
+    "read": "八道细辐条穿过红金色小花。每瓣外侧都有一枚心形的石环，顺着边缘还能找到折回来的卷叶。",
+    "photo": "milan/evangelists/gospelWheelStudy.jpg",
+    "credit": {
+      "author": "Zairon · 2018",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_5.jpg"
+    },
+    "frame": [
+      969,
+      1260
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          90.24394418,
+          1.51187507,
+          13.78388087
+        ],
+        "target": [
+          99.78357739,
+          4.50949291,
+          13.6854652
+        ]
+      },
+      "roll": 0.007652623,
+      "hShift": 0.07751856,
+      "shift": -1.15578392,
+      "fov": 8.0139911,
+      "stat": "2018 年从远处拍摄，左上方的管风琴画门与横跨回廊的铁杆遮住部分玻璃。同一扇窗在 2012 年拍到的画面用于补足遮挡。原片宽 2772 像素。留出的 34 处框线投影偏差中位数为 1.47 像素。",
+      "returnToView": true
+    }
+  }
+]

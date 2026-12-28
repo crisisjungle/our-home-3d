@@ -1,0 +1,28 @@
+{
+ "g108": {
+  "page": "https://commons.wikimedia.org/wiki/File:Kirkjufell_6-2023.jpg",
+  "local_size": "1920 × 1280",
+  "local_sha256": "b25b2bc1516771e9463d56d9c9a18a9e2c397c655af6f0af71a0cab66e41b500",
+  "title": "File:Kirkjufell 6-2023.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Kirkjufell_6-2023.jpg",
+  "local": "refs/field13/preview/g108.jpg",
+  "w": 7837,
+  "h": 5225,
+  "artist": "Eric Kilby",
+  "terms": "CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/",
+  "usage": "Photogrammetry and validation. Original photo colours and pixels are not in the game."
+ },
+ "g141": {
+  "page": "https://commons.wikimedia.org/wiki/File:Monte_Kirkjufell_(Luglio_2024).jpg",
+  "local_size": "4032 × 3024",
+  "local_sha256": "ff5e910087a4188e257220efddc79c03db7350ae89df32a0608ceb5299b2fe6e",
+  "title": "File:Monte Kirkjufell (Luglio 2024).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Monte_Kirkjufell_%28Luglio_2024%29.jpg",
+  "local": "refs/field13/originals/g141.jpg",
+  "w": 4032,
+  "h": 3024,
+  "artist": "Paolova97",
+  "terms": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+  "usage": "Photogrammetry and validation. Original photo colours and pixels are not in the game."
+ }
+}

@@ -1,0 +1,67 @@
+{
+  "67": {
+    "file": "hall/src/cat67-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/J36_310_Altst%C3%A4dter_Rathaus.jpg/1280px-J36_310_Altst%C3%A4dter_Rathaus.jpg",
+    "size": [
+      1280,
+      2169
+    ],
+    "date": "2019-06-28",
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J36_310_Altst%C3%A4dter_Rathaus.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "6de8544b88cbf2bb2e62d4dbfad070f6ee8825abdf837d6c2b5b8c77aecd1666"
+  },
+  "116": {
+    "file": "hall/src/cat116-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Old_Town_Square_in_2019.12.jpg/1920px-Old_Town_Square_in_2019.12.jpg",
+    "size": [
+      1920,
+      2880
+    ],
+    "date": "2019-03-13",
+    "author": "CAPTAIN RAJU",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Town_Square_in_2019.12.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "d0f0d6232c45ef5ce004d656414e5f93e818c68410e48fc8bbb941827504c605"
+  },
+  "62": {
+    "file": "hall/src/goth62-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Prague_Praha_2014_Holmstad_R%C3%A5dhust%C3%A5rnet_City_hall_Tower.JPG/1920px-Prague_Praha_2014_Holmstad_R%C3%A5dhust%C3%A5rnet_City_hall_Tower.JPG",
+    "size": [
+      1920,
+      2880
+    ],
+    "date": "2014-05-01",
+    "author": "Øyvind Holmstad",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_R%C3%A5dhust%C3%A5rnet_City_hall_Tower.JPG",
+    "license": "CC BY-SA 3.0",
+    "sha256": "01ecc3388dca92a99599e1b83f97d290e966f714d5239b98c7dcd038e4f7966e"
+  },
+  "65": {
+    "file": "hall/src/cat65-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/J21_858_Altst%C3%A4dter_Rathaus.jpg/1920px-J21_858_Altst%C3%A4dter_Rathaus.jpg",
+    "size": [
+      1920,
+      2879
+    ],
+    "date": "2015-02-23",
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J21_858_Altst%C3%A4dter_Rathaus.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "88dc75b97bcc374f1e3bb147d75c6e28fbcf724bbb929c9d4fef68c7c3db257b"
+  },
+  "97": {
+    "file": "hall/src/cat97-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Old_Town_Hall%27s_Tower_at_night_-_Prague%2C_Czech_Republic_-_May_16%2C_2019.jpg/1280px-Old_Town_Hall%27s_Tower_at_night_-_Prague%2C_Czech_Republic_-_May_16%2C_2019.jpg",
+    "size": [
+      1280,
+      1280
+    ],
+    "date": "2019-05-16",
+    "author": "Giorgio Galeotti",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Town_Hall%27s_Tower_at_night_-_Prague,_Czech_Republic_-_May_16,_2019.jpg",
+    "license": "CC BY 4.0",
+    "sha256": "fafe6aa547412269367d38214121a2a417f224dd64681df2148789a64da27ea2"
+  }
+}

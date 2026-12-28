@@ -1,0 +1,12 @@
+[
+  {"key":"d2_3","id":"loreto","source":"d2_3-full","inside":false,"size":[960,640],"camera":[-459.4002564,19.2406314,114.2160255,-419.6045374,20.3928763,110.1786075,5.5914592],"marks":24,"rmsPx":5.3558,"auxiliary":{"nominal":{"fPx":4666.6667,"churchRmsPx":7.9697,"columnsRmsPx":6.4872,"cornerRmsPx":28.4853},"fit":{"fPx":6552.8855,"churchRmsPx":5.3558,"columnsRmsPx":2.3604,"cornerRmsPx":10.3176},"asBuilt":{"profileRmsPx":7.7009,"windowSamples":8,"windowRmsPx":8.8512}},"nearClip":320},
+  {"key":"m6_4","id":"loreto","source":"m6_4-full","inside":false,"size":[960,640],"camera":[-37.4318949,1.45,91.9040581,-7.3725161,25.0295441,65.5140268,43.2822775],"marks":22,"rmsPx":12.7612},
+  {"key":"nomein_2","id":"nome","source":"nomein_2-full","inside":true,"size":[500,750],"camera":[4.3007411,1.85,-0.4512081,44.2843425,6.9309258,0.6940507,28.2106274],"marks":22,"rmsPx":13.0983},
+  {"key":"nomein_1","id":"nome","source":"nomein_1-full","inside":true,"size":[500,750],"camera":[1.84,1.6399177,0.0299554,41.839965,13.4946265,-0.0229877,37.0224037],"marks":19,"rmsPx":16.1726},
+  {"key":"nomein_0","id":"nome","source":"nomein_0-full","inside":true,"size":[1000,1333],"camera":[1.84,1.85,-0.3661776,41.8347918,9.26819,0.2792893,40.4667232],"marks":26,"rmsPx":28.309},
+  {"key":"loretoin_5","id":"loreto","source":"loretoin_5-full","inside":true,"size":[818,684],"camera":[9.670395,1.358023,0.0413773,49.6698986,6.5313194,0.2406503,46.3043865],"marks":24,"rmsPx":3.097},
+  {"key":"loretoin_0","id":"loreto","source":"loretoin_0","inside":true,"size":[960,720],"camera":[2.8457967,1.5347831,-0.1611182,42.8343081,1.5972759,0.7975044,48.1670779],"marks":20,"rmsPx":4.5459,"floorRadii":[1.26161,1.09456,0.81896,0.64639],"edgeSamples":32,"edgeRmsPx":0.9984},
+  {"key":"m0_1","id":"agnese","source":"m0_1-full","inside":true,"size":[500,750],"camera":[13.2852844,2.06,-0.0911446,53.2848136,12.38401,0.1029232,49.2003989],"marks":24,"rmsPx":7.4741},
+  {"key":"agmaster_7","id":"agnese","source":"agmaster_7-full","inside":true,"size":[960,720],"camera":[3.28,1.85,0.0151697,43.2791741,13.2973917,-0.2418776,43.9298448],"marks":21,"rmsPx":25.2201},
+  {"key":"agmaster_44","id":"agnese","source":"agmaster_44-full","inside":true,"size":[870,760],"camera":[3.28,1.85,-0.0344941,43.2795545,13.2484501,-0.2232721,55.558156],"marks":25,"rmsPx":26.6823}
+]

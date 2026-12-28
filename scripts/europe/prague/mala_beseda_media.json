@@ -1,0 +1,67 @@
+{
+  "b22": {
+    "file": "grading/refs/b22-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Praha_1%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_35-21_20170809_001.jpg/1920px-Praha_1%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_35-21_20170809_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2877
+    ],
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_35-21_20170809_001.jpg",
+    "license": "CC BY-SA 4.0",
+    "date": "2017-08-09",
+    "remarks": "35/21 · lane.webp, beseda.webp, hallParts.webp · Perspective-rectified east road setts, upper façades, glazing and tower profile."
+  },
+  "b32": {
+    "file": "grading/refs/b32-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Praha%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_Malostransk%C3%A1_beseda_%281%29.jpg/1920px-Praha%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_Malostransk%C3%A1_beseda_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2348
+    ],
+    "author": "Jan Polák",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Malostransk%C3%A1_beseda_(1).jpg",
+    "license": "CC BY-SA 3.0",
+    "date": "2014-09-03",
+    "remarks": "35/21 · beseda.webp · Northern control for upper façade, window reveals, crests and towers."
+  },
+  "b11": {
+    "file": "grading/refs/b11-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_podloub%C3%AD.jpg/1280px-Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_podloub%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1280,
+      960
+    ],
+    "author": "ŠJů (cs:ŠJů)",
+    "source": "https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_podloub%C3%AD.jpg",
+    "license": "CC BY-SA 3.0",
+    "date": "",
+    "remarks": "35/21 · passage.webp · Cropped view of shop window beneath the arcade. Rear openings extrapolated from one photograph."
+  },
+  "f1": {
+    "file": "grading/refs/f1-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Freska_Korunov%C3%A1n%C3%AD_Panny_Marie_na_dom%C4%9B_U_Flav%C3%ADn%C5%AF.jpg/960px-Freska_Korunov%C3%A1n%C3%AD_Panny_Marie_na_dom%C4%9B_U_Flav%C3%ADn%C5%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1440
+    ],
+    "author": "J.Broukal",
+    "source": "https://commons.wikimedia.org/wiki/File:Freska_Korunov%C3%A1n%C3%AD_Panny_Marie_na_dom%C4%9B_U_Flav%C3%ADn%C5%AF.jpg",
+    "license": "CC BY 4.0",
+    "date": "2025-02-03",
+    "remarks": "36/22 · koruna.webp · Close detail of Korunování Panny Marie, cropped, aligned and colour-adjusted. CC BY 4.0."
+  },
+  "f5": {
+    "file": "grading/refs/f5-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Praha_1%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_36-22_20170809_001.jpg/1920px-Praha_1%2C_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_36-22_20170809_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20171215133356",
+    "size": [
+      1920,
+      1282
+    ],
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_36-22_20170809_001.jpg",
+    "license": "CC BY-SA 4.0",
+    "date": "2017-08-09",
+    "remarks": "36/22 · flavin.webp, hallParts.webp · Upper façade, roof and dormer isolated by perspective projection."
+  }
+}

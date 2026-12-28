@@ -1,0 +1,81 @@
+#modal:has(.atlas){width:min(560px,94vw);padding:23px;max-height:91dvh}
+#modal:has(.atlas) header{margin-bottom:14px}
+.atlas .world-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.atlas button[data-view=iceland]{grid-column:1/-1}
+.iceland-cover{display:block;width:100%;height:138px;object-fit:cover;object-position:50% 39%;background:#143433}
+.flight-art .iceland-cover{height:183px}
+.atlas .world-cards button{display:grid;grid-template-columns:1fr;gap:0;background:var(--wash);padding:0;overflow:hidden;border-radius:7px;text-align:left;box-shadow:inset 0 0 0 1px #40473513;white-space:normal}
+.atlas .world-cards svg{width:100%;height:auto;max-height:105px;display:block;stroke:none}
+.atlas .world-cards strong{padding:9px 12px 0;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.atlas .world-cards [aria-pressed=true] strong:after{content:'✓';color:var(--gold)}
+.atlas .world-cards small{padding:2px 12px 10px;font-weight:400;color:var(--muted)}
+#modal .atlas p{font-size:13px;margin:8px 0 12px;line-height:1.65}
+.atlas .at-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
+.atlas .at-row>*{flex:1}
+.atlas button.soft,.atlas .segment button{background:var(--wash);color:var(--paper);min-height:41px}
+.atlas .segment{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0}
+.atlas .segment button{flex:1;padding:8px 10px}
+.atlas details{border-top:1px solid var(--rule);margin-top:12px;padding-top:11px}
+.atlas summary{cursor:pointer;color:var(--gold);font-weight:550}
+.atlas a{color:var(--gold)}
+.atlas label{display:block;font-size:13px;font-weight:550}
+#modal .atlas input{display:block;margin:6px 0 0;min-width:0}
+#modal .atlas .at-row label{min-width:90px}
+.atlas .inset{padding:10px 0;border-block:1px solid var(--rule);margin:12px 0}
+.atlas .inset strong{font-size:16px;color:var(--gold)}
+#modal .atlas .inset p{margin:5px 0 0;color:var(--muted)}
+.atlas .at-map{display:block;width:100%;height:auto;touch-action:manipulation;cursor:crosshair;border-radius:7px;background:#e2eddf;margin-top:10px}
+.atlas .fine{display:block;color:var(--muted);font-size:12px}
+.atlas .flight-art{background:#dce7df;border-radius:7px;overflow:hidden}
+.atlas .flight-art svg{width:100%;height:auto;stroke:none;display:block}
+.atlas .safety-source{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin:12px 0}
+
+.atlas a.soft{display:flex;align-items:center;text-decoration:none;justify-content:center;min-height:38px;line-height:1.5;font-size:13px;letter-spacing:.03em}
+.atlas a.soft:hover{text-decoration:underline;text-underline-offset:4px}
+#modal .atlas .segment [aria-pressed=true],#modal .chart-places [aria-pressed=true]{background:#ffdc9017;color:var(--gold);box-shadow:inset 0 -1px var(--gold)}
+#modal .atlas .world-cards [aria-pressed=true]{box-shadow:0 0 0 1.5px var(--gold);color:var(--gold);background:#ffdc9012}
+#modal .atlas .world-cards button:hover{box-shadow:0 0 0 1px var(--gold)}
+#modal .atlas details summary{min-height:28px}
+#modal .atlas .at-row:first-child{margin-top:0;margin-bottom:10px}
+#guidance{bottom:var(--base);left:50%;transform:translateX(-50%);width:min(620px,96vw);line-height:1.55;text-align:center;isolation:isolate}
+#guidance:before{content:"";position:absolute;inset:-52px -50vw calc(-1 * var(--base));z-index:-1;background:linear-gradient(transparent,#041323cb 32%,#041323eb)}
+#guidance strong{color:var(--gold);font:650 19px/1.5 var(--serif);letter-spacing:.04em}
+#guidance .advice{margin:6px 0;font-size:13px}
+#guidance progress{width:100%;accent-color:var(--gold);height:5px;display:block;margin:8px 0}
+#guidance .gold{color:var(--gold)}
+.at-flex{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+body.tremor #mapCredit{top:var(--top);bottom:auto}
+@media(max-width:680px){
+ #modal .atlas .at-row button{padding:9px 7px;font-size:13px}
+ #modal .atlas input{font-size:16px}
+ #modal:has(.atlas){padding:16px}
+ .atlas .world-cards small{font-size:11px;padding:2px 9px 9px}
+ .atlas .world-cards strong{font-size:14px;padding:9px 9px 0}
+ .atlas a.soft{font-size:12px;text-align:center}
+ #guidance{bottom:max(12px,env(safe-area-inset-bottom))}
+ body.aftermath #stick{bottom:auto;top:54px}
+}
+@media(max-height:520px){
+ #guidance{left:auto;right:12px;transform:none;width:calc(100vw - 155px)}
+ body.aftermath #stick{top:auto;bottom:18px}
+}
+
+/* 地震演练 */
+#modal .seismic .inset{margin:10px 0 14px;padding:12px 15px}
+#modal .seismic .inset p{font-variant-numeric:tabular-nums;margin-top:2px}
+.seismic .q-scale{margin:10px 0 3px;height:6px;position:relative;border-radius:5px;background:linear-gradient(90deg,#bed6df,#72b59d 30%,#dcca72 55%,#ed985a 75%,#b44433)}
+.seismic .q-scale i{position:absolute;top:50%;transform:translate(-50%,-50%);width:13px;height:13px;border-radius:50%;background:#173f37;border:2px solid white;box-shadow:0 0 0 1px #173f3766}
+.seismic output{float:right;font-weight:650;color:var(--gold);font-variant-numeric:tabular-nums}
+#modal .seismic input[type=range]{display:block;accent-color:var(--gold);margin:0 0 5px;padding:0;min-height:29px;background:none;border:none;cursor:pointer}
+.seismic .q-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.seismic .segment{margin:4px 0 10px}
+.seismic .segment button{font-size:13px;padding:7px 5px;min-height:36px}
+.seismic .q-place{font-size:13px;line-height:1.6;margin:8px 0;color:var(--muted)}
+.seismic .q-place b{color:var(--gold);margin-right:6px}
+.seismic .line{font-size:14px;gap:12px;overflow-wrap:anywhere}
+.seismic .line small{display:block;margin-top:3px;color:var(--muted)}
+.seismic .line b{white-space:nowrap;font-weight:550;font-variant-numeric:tabular-nums;color:var(--gold)}
+@media(max-width:475px){.seismic .q-pair{display:block}}
+#modal .seismic button.line{width:100%;border-radius:0;white-space:normal;justify-content:space-between;text-align:left;font-weight:400}
+#modal .seismic button.line:hover{background:var(--wash)}
+#modal .seismic .line[hidden]{display:none}

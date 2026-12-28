@@ -1,0 +1,47 @@
+布拉格老城广场 · Palác Kinských / Kinský Palace
+Staroměstské náměstí 606/11–12 · IPR Praha 78900
+
+测绘与历史
+· 建筑外壳、地形、屋顶和 2023 三维实景，data base © IPR Praha，CC BY 4.0。north 图版由北面实景重新取样，现场投影校正，局部补足遮挡。
+· 西面及南北山墙进深、反曲檐、两排屋窗和四处烟囱重核。前排屋窗及烟道口参考 K36，背面屋窗只见于俯拍，其窗内明暗与板缝为近似。K28、K36、K86 标定和原像素读数见 scripts/europe/prague/kinsky_roof.py。
+· 东后翼采用同一 78900 测绘四个原坡面、十组烟道和两面各四个阁窗。五个白色碟面以 K36 影像定位，支架和俯仰角为估算。后坡窗格、排气栅细节和被遮挡处依据 K36 可见部分近似。参见 scripts/europe/prague/kinsky_court.py。
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://creativecommons.org/licenses/by/4.0/
+· Národní galerie Praha，宫殿历史及开放情况。Palac_Kinskych_NG_Slavik_007 晚景只用于检验明暗关系，未取用像素。
+https://www.ngprague.cz/en/about/buildings/kinsky-palace
+· 摄影史料及战后雕塑修复
+https://sudekproject.cz/palac-kinskych
+· Česká televize，Z metropole《Výstava v Paláci Kinských》，2011-02-12，在分段播放的 4 至 16 秒核对北门、底层窗与栏杆。未取用电视画面。
+https://www.ceskatelevize.cz/porady/10116288835-z-metropole/211411058230006/cast/147102/
+
+摄影原作与衍生物
+部分实拍经裁切、逆投影、曝光和透视校正，立面以同址其他角度补足遮挡，柱材、瓦片等部分以同栋实拍重用。轮廓据三角度照片估出，雕塑背面、深度、细部及灯光均非扫描实测。图版与雕塑几何的合成衍生物按 CC BY-SA 4.0 提供。原始照片各沿用原许可，代码不在此范围内。
+https://creativecommons.org/licenses/by-sa/4.0/
+
+K3 · Enfo · CC BY-SA 3.0 · west, ornament, relief.bin (Madonna)
+https://commons.wikimedia.org/wiki/File:051_Palau_Golz-Kinsk%C3%BD,_mareded%C3%A9u.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+K22 · Chabe01 · CC BY-SA 4.0 · figures, figures.bin
+https://commons.wikimedia.org/wiki/File:Galerie_nationale_Prague_11.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+K28 · Chabe01 · CC BY-SA 4.0 · west, ornament, foot, stone, figures.bin, relief.bin
+https://commons.wikimedia.org/wiki/File:Galerie_nationale_Prague_7.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+K36 · Falk2 · CC BY-SA 4.0 · west, ornament（南端烟道灰泥、压顶及天窗，tiles 主坡瓦片和 court 后院两坡瓦格校准与反投影，天线旁烟囱及可见窗扇）, NÁRODNÍ GALERIE 字形, figures.bin
+https://commons.wikimedia.org/wiki/File:J21_836_Kinsk%C3%BD-Palais,_%C2%BBZur_steinernen_Glocke%C2%AB.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+K86 · P. Hughes · CC BY 4.0 · south、与石钟之家的并列对照（仅统一纵向比例）
+https://commons.wikimedia.org/wiki/File:Prague_-_Kinsk%C3%BD_Palace_(2022).jpg
+https://creativecommons.org/licenses/by/4.0/
+
+K120 · Tilman2007 · CC BY-SA 4.0 · west, ornament, tiles, stone, figures, relief.bin
+https://commons.wikimedia.org/wiki/File:Praha_1,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_606-11%2B12,_T%C3%BDnsk%C3%A1_uli%C4%8Dka_606-3,_Pal%C3%A1c_Kinsk%C3%BDch_20170809_001.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+K158 · Radim Holiš · CC BY-SA 3.0 cz · 夜间对照
+https://commons.wikimedia.org/wiki/File:V%C3%A1no%C4%8Dn%C3%AD_Praha_2011_(15).jpg
+https://creativecommons.org/licenses/by-sa/3.0/cz/

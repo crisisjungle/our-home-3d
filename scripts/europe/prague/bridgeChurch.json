@@ -1,0 +1,66 @@
+[
+  {
+    "eye": [
+      190.7316,
+      11.77694,
+      47.20961
+    ],
+    "target": [
+      194.49718,
+      15.92447,
+      32.22234
+    ],
+    "up": [
+      -0.0699274,
+      0.9657947,
+      0.2497014
+    ],
+    "fov": 61.361278,
+    "key": "f161",
+    "label": "十字星骑士团的圣方济各堂",
+    "marks": 52,
+    "rms": 12.04,
+    "photo": {
+      "file": "fri/src/f161-1920.jpg",
+      "size": [
+        1920,
+        2560
+      ],
+      "author": "Valentin F.R. (en pause) from Nouvelle Austrasie, France",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Fran%C3%A7ois_d%27Assise_et_ses_anges_Kostel_svat%C3%A9ho_Franti%C5%A1ka_z_Assisi_a_jeho_and%C4%9Bl%C3%A9_(53586633265).jpg",
+      "license": "CC0"
+    }
+  },
+  {
+    "eye": [
+      151.87116,
+      36.93653,
+      30.33612
+    ],
+    "target": [
+      165.83862,
+      33.17847,
+      23.496
+    ],
+    "up": [
+      0.2113071,
+      0.9720243,
+      -0.1025576
+    ],
+    "fov": 61.006646,
+    "key": "f43",
+    "label": "从桥塔看铜穹顶与门阶",
+    "marks": 67,
+    "rms": 11.3,
+    "photo": {
+      "file": "fri/src/f43-960.jpg",
+      "size": [
+        960,
+        1469
+      ],
+      "author": "Ludek",
+      "source": "https://commons.wikimedia.org/wiki/File:Kostel_sv_Frantiska_Serafinskeho.jpg",
+      "license": "CC BY-SA 2.5"
+    }
+  }
+]

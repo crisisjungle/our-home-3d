@@ -1,0 +1,89 @@
+{
+  "w14": {
+    "w": 918,
+    "h": 1298,
+    "n": 16,
+    "rms": 5.86,
+    "eye": [
+      -796.4824571,
+      130.98324504,
+      -457.69851669
+    ],
+    "target": [
+      -874.96713079,
+      132.88858627,
+      -473.07790781
+    ],
+    "up": [
+      0.01941407,
+      0.99950506,
+      0.02475332
+    ],
+    "shift": 0.00152322,
+    "fov": 70.74015807,
+    "photo": {
+      "file": "vri/w14left.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:PCZ827_55_Praha_St_Vitus_Cathedral_Towers_from_top_1.jpg",
+      "author": "VasuVR",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "v19": {
+    "w": 960,
+    "h": 640,
+    "n": 15,
+    "rms": 3.18,
+    "eye": [
+      -778.78548732,
+      130.34058892,
+      -459.35309718
+    ],
+    "target": [
+      -711.73095712,
+      98.60229765,
+      -489.2925502
+    ],
+    "up": [
+      0.36051749,
+      0.91792759,
+      -0.16563837
+    ],
+    "shift": -0.00779198,
+    "fov": 54.00456746,
+    "photo": {
+      "file": "vri/src/v19-3840.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:J22_053_Georgskloster.jpg",
+      "author": "Falk2",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  "v60": {
+    "w": 960,
+    "h": 638,
+    "n": 39,
+    "rms": 0.92,
+    "eye": [
+      -788.53892048,
+      130.36543077,
+      -453.99753278
+    ],
+    "target": [
+      -783.88416068,
+      56.73022723,
+      -423.07521057
+    ],
+    "up": [
+      0.29698202,
+      0.38561464,
+      0.87355769
+    ],
+    "shift": 0.12503061,
+    "fov": 36.85344736,
+    "photo": {
+      "file": "vri/src/v60-3840.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:St._Vitus_Cathedral,_Prague,_Czechia_(Unsplash).jpg",
+      "author": "Stijn te Strake stijntestrake",
+      "license": "CC0"
+    }
+  }
+}

@@ -1,0 +1,392 @@
+{
+ "south82":{
+  "author":"Mustang Joe",
+  "source":"https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(51636864605).jpg",
+  "license":"CC0",
+  "kind":"地面",
+  "file":"work/cross11/raw82.png",
+  "size":[
+   5995,
+   4001
+  ],
+  "sha256":"958f90240c32622c6f462e47e0be81c59951b278c9b1afdcc483a4fb77cd2e81",
+  "usage":"局部取样",
+  "original":{
+   "file":"refs/native/82.jpg",
+   "size":[
+    5995,
+    4001
+   ],
+   "sha256":"be207b346421d89db32d4da16f14856397060dc5c6b4374ffd26b55b914656e1",
+   "rgb_sha256":"da0dabde1fa4b48050b633d4d2c38bc1e6bbf08a873c28aae967ae78516449e1"
+  },
+  "url":"https://upload.wikimedia.org/wikipedia/commons/4/40/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2851636864605%29.jpg",
+  "reference_sha256":"4fd3168928095bd7757e23eb1b2089589584b9ba12e1d241c15c9e4bd9405f31"
+ },
+ "south99":{
+  "author":"Joe deSousa",
+  "source":"https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(45524177525).jpg",
+  "license":"CC0",
+  "kind":"地面",
+  "file":"work/cross11/raw99.png",
+  "size":[
+   6016,
+   4016
+  ],
+  "sha256":"c5870c23b47f75b29f7d30584e7ba77458c7e464d0c349daf9a21e21253383fb",
+  "usage":"局部取样",
+  "original":{
+   "file":"refs/native/99.jpg",
+   "size":[
+    6016,
+    4016
+   ],
+   "sha256":"68e229e3557d2b55e987cf663cb3d417cf96db0b4ff09ddcf01718e0f4fcc003",
+   "rgb_sha256":"8ee17ec0a239480014a87b62a26c6ba27f2e8207e02d66e3cfc145c192b4ed10"
+  },
+  "url":"https://upload.wikimedia.org/wikipedia/commons/0/08/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2845524177525%29.jpg",
+  "reference_sha256":"2f70762dc2663e74a0cba3e41f4e6b0de6dd6a8dee63cc83fa3cd7829f8bf1c8"
+ },
+ "south98":{
+  "author":"Mustang Joe",
+  "source":"https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(47929730436).jpg",
+  "license":"CC0",
+  "kind":"地面",
+  "file":"work/cross11/raw98.png",
+  "size":[
+   6016,
+   4016
+  ],
+  "sha256":"cf31d1fc4d6b8630f9648d860114cd931ee9091e8d8310c99415b276b1a332d4",
+  "usage":"校核",
+  "reference_sha256":"3c3357cc661562055e39456b0e27a9e4d259f0d2e6fdc5b615759ef269fff206"
+ },
+ "south100":{
+  "author":"Joe deSousa",
+  "source":"https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(43195361691).jpg",
+  "license":"CC0",
+  "kind":"地面",
+  "file":"work/cross11/raw100.png",
+  "size":[
+   5938,
+   3965
+  ],
+  "sha256":"8d495dcfac830a0294834a066cf14226fbe317176b81f5a5ab858e717bbda9c5",
+  "usage":"校核",
+  "reference_sha256":"139746c4605861bdbd2fd203ac6c9fb718c26d5e95a5a48557f9dcba8a00fc9c"
+ },
+ "south81":{
+  "author":"Mustang Joe",
+  "source":"https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(53154146167).jpg",
+  "license":"CC0",
+  "kind":"地面",
+  "file":"work/cross11/raw81.png",
+  "size":[
+   5983,
+   3365
+  ],
+  "sha256":"7c0496af0e07e7540092e69ff4cb24bad8b662a81829f2bb835903ed9cca7d57",
+  "usage":"局部取样",
+  "original":{
+   "file":"refs/native/81.jpg",
+   "size":[
+    5983,
+    3365
+   ],
+   "sha256":"b2f6861720f8b20dfec454299f714875475fac3a1d1554c46dff08ecc51f724d",
+   "rgb_sha256":"843980d31d5f7e215991181a56802a48c34e964413183a5bf4293e3020dcd6a5"
+  },
+  "url":"https://upload.wikimedia.org/wikipedia/commons/2/20/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853154146167%29.jpg",
+  "reference_sha256":"95b2bd761d4d61e11592480a02535627afe5718ea9831ca39d18c7c4fa2f8a4e"
+ },
+ "bay168":{
+  "author":"Sergei Gussev",
+  "source":"https://commons.wikimedia.org/wiki/File:Iceland_(19390338584).jpg",
+  "license":"CC BY 2.0",
+  "kind":"地面",
+  "file":"refs/video/clips/phone/168.jpg",
+  "size":[
+   3264,
+   2448
+  ],
+  "sha256":"37dc32d414566a24dac668152f2902b90983e2692992582d1c92ccf8fdcac45d",
+  "usage":"校核",
+  "reference_sha256":"f3e39ee25bbc6e21cc45d53c3f6522d8bb082dd53d84780e16b839b55ba79f14"
+ },
+ "bay170":{
+  "author":"Sergei Gussev",
+  "source":"https://commons.wikimedia.org/wiki/File:Iceland_(20012980985).jpg",
+  "license":"CC BY 2.0",
+  "kind":"地面",
+  "file":"refs/video/clips/phone/170.jpg",
+  "size":[
+   3264,
+   2448
+  ],
+  "sha256":"612943d25049cc84c3d80ee6fe070fa9232d5b5eb72782206d7cb3a222921b50",
+  "usage":"校核",
+  "reference_sha256":"5f2b0d4c8ac437dd656fe0ad6016a9f93756bb8e25a6dc72b8d546e72b1d0e43"
+ },
+ "bay166":{
+  "author":"Sergei Gussev",
+  "source":"https://commons.wikimedia.org/wiki/File:Iceland_(19826263149).jpg",
+  "license":"CC BY 2.0",
+  "kind":"地面",
+  "file":"refs/video/clips/phone/166.jpg",
+  "size":[
+   3264,
+   2448
+  ],
+  "sha256":"2a13b2182d6e71c0573c1bdc361b029fab7b3196247059bbac99161c2830ac8e",
+  "usage":"校核",
+  "reference_sha256":"d8a1e699e5b4da59de9d2d2b4c291c91a88cb69f62b0c3519419a454714663ec"
+ },
+ "bay172":{
+  "author":"Sergei Gussev",
+  "source":"https://commons.wikimedia.org/wiki/File:Iceland_(19825057230).jpg",
+  "license":"CC BY 2.0",
+  "kind":"地面",
+  "file":"refs/video/clips/phone/172.jpg",
+  "size":[
+   3264,
+   2448
+  ],
+  "sha256":"e5efd097c61b5d1c7f9fa809d012e3ab23ddb198467f13799dc9cb750771435e",
+  "usage":"校核",
+  "reference_sha256":"4302780759621c2382618f79d525c649c699eb863aebe4c3ab63535482f6535d"
+ },
+ "Yar":{
+  "author":"David Yarian, July 2021",
+  "source":"https://www.exploringtherockies.com/2021/08/21/kirkjufell-trip-report-an-icelandic-adventure/",
+  "license":"仅作测量与对照",
+  "kind":"地面",
+  "file":"refs/crags12/y06.jpg",
+  "size":[
+   2048,
+   1536
+  ],
+  "sha256":"c19bea8db61153c9ec83a68eccf1603e7662f8e423cb4eb8034bdc4a12d8cc3f",
+  "usage":"校核",
+  "reference_sha256":"c5abc63b08e102b234ad4b887ca7e4dd9dd0928c6473cbfbf2325cdba70c02de"
+ },
+ "Bei":{
+  "author":"Emily Bei Cheng, July 2023",
+  "source":"https://www.peakbagger.com/peak.aspx?pid=31029",
+  "license":"仅作测量与对照",
+  "kind":"地面",
+  "file":"refs/crest/p23205L.jpg",
+  "size":[
+   1614,
+   1058
+  ],
+  "sha256":"520cd62f4eeed5ffa2f6775927f398ae90921eb84ae81cb7c5f88a93093a81c4",
+  "usage":"校核",
+  "reference_sha256":"807d1a279fea23bedfe731ba562aab7f12d9320b6d40cf26c0fb1fe0232feca4"
+ },
+ "ship78":{
+  "author":"Mustang Joe",
+  "source":"https://commons.wikimedia.org/wiki/File:Mount_Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42875827204).jpg",
+  "license":"CC0",
+  "kind":"近海",
+  "file":"refs/native/78.jpg",
+  "size":[
+   5992,
+   4000
+  ],
+  "sha256":"9873adf820c679e691e73b79bdc403bc286ca5f4b22ffe9307859cc47319a807",
+  "usage":"校核",
+  "reference_sha256":"21b25e5624419c4bdd6d138bb350a77af635ddee1e353d1a399e685a274772a3"
+ },
+ "ship94":{
+  "author":"Mustang Joe",
+  "source":"https://commons.wikimedia.org/wiki/File:Kirkjufell_Mountain,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(53758051713).jpg",
+  "license":"CC0",
+  "kind":"近海",
+  "file":"refs/native/94.jpg",
+  "size":[
+   6016,
+   4016
+  ],
+  "sha256":"890d61e55d1adacbf64fa7f2231ab72816e6a968025b215706cd9314fe7356fa",
+  "usage":"校核",
+  "reference_sha256":"28287e1888f2d42784d5fb28bfd470b2e4c76c5cb9a651ba2f97c23da95489d8"
+ },
+ "ship93":{
+  "author":"Joe deSousa",
+  "source":"https://commons.wikimedia.org/wiki/File:Kirkjufell_Mountain,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42317168545).jpg",
+  "license":"CC0",
+  "kind":"近海",
+  "file":"refs/native/93.jpg",
+  "size":[
+   5168,
+   2907
+  ],
+  "sha256":"451e29abbc2580f2cfa11f116e3122c485f96afc55909737b798699977b8c5ee",
+  "usage":"校核",
+  "reference_sha256":"2e30917c40c0ca521f06ffcaef5f13255030065d91f1a85a4608c858e546f55f"
+ },
+ "west65":{
+  "author":"salomon10",
+  "source":"https://commons.wikimedia.org/wiki/File:Kirkjufell_-_35315960722.jpg",
+  "license":"CC BY 2.0",
+  "kind":"地面",
+  "file":"refs/north17/west/65.jpg",
+  "size":[
+   7561,
+   5037
+  ],
+  "sha256":"50b5651110daa4444feda2345e5275f5ce3418783ae537ed4e5962bf5cbcd3f0",
+  "usage":"校核",
+  "reference_sha256":"11c8d0dc193560bd3f70c7182eeddd24532d520a1948670d6d97c5eae4bf469a"
+ },
+ "Vac":{
+  "author":"Jozef Vacval, September 2022",
+  "source":"https://vacval.com/fotoalbumy/kirkjufell/album",
+  "license":"仅作测量与对照",
+  "kind":"高机位",
+  "file":"refs/crags12/v11.jpg",
+  "size":[
+   2000,
+   1333
+  ],
+  "sha256":"72e8e0afb5a6f827c8c070f3c887efeb5d55a48f8e266d9e6ff3c5b9e5fac411",
+  "usage":"校核",
+  "reference_sha256":"47043a3c732d6d3603f808402790fdfd98aac9df4909610299c9d928cbdfdc76"
+ },
+ "caio_027":{
+  "author":"Caio Cezar",
+  "source":"https://www.pexels.com/it-it/video/splendida-vista-aerea-del-monte-kirkjufell-34476928/",
+  "license":"Pexels License",
+  "kind":"航拍",
+  "file":"work/sfm/hd/caio_027.png",
+  "size":[
+   3840,
+   2160
+  ],
+  "sha256":"da137e493097192b54982026b3f9d2625eaee148b8aeac867e0086766b69340d",
+  "usage":"校核",
+  "reference_sha256":"58b46a2d99304df15f21de45179245ff006e179f3ab0fa0d1a245241690d5601"
+ },
+ "caio2_001":{
+  "author":"Caio Cezar",
+  "source":"https://www.pexels.com/zh-cn/video/4k-34476925/",
+  "license":"Pexels License",
+  "kind":"航拍",
+  "file":"work/sfm/hd/caio2_001.png",
+  "size":[
+   3840,
+   2160
+  ],
+  "sha256":"83c9b3b1bacf8433ac4ae4d7ff3b01b0ee5f845246c40ebf1c810b53478b0fb1",
+  "usage":"校核",
+  "reference_sha256":"c7fc6e72db0f398a750e8ae9d4ee368c7c45625de054a273806d2d67551acdbb"
+ },
+ "caio20_001":{
+  "author":"Caio Cezar",
+  "source":"https://www.pexels.com/video/dramatic-aerial-view-of-kirkjufell-mountain-34476920/",
+  "license":"Pexels License",
+  "kind":"航拍",
+  "file":"refs/air14/frames/caio20/001.jpg",
+  "size":[
+   2400,
+   1350
+  ],
+  "sha256":"6d8adbbf7c1a1af3a78054c89555b35277d3e0ce25f9222c67a5994c68c860e2",
+  "usage":"校核",
+  "reference_sha256":"98a6284fdc2c31b9d106ca89226f41eb32505adcc819d41a389ddb280915db75"
+ },
+ "caio24_012":{
+  "author":"Caio Cezar",
+  "source":"https://www.pexels.com/video/drone-footage-of-kirkjufell-mountain-in-iceland-34476924/",
+  "license":"Pexels License",
+  "kind":"航拍",
+  "file":"refs/air14/frames/caio24/012.jpg",
+  "size":[
+   2400,
+   1350
+  ],
+  "sha256":"11427304a467f1e692cb8fccca8ac4374b49a363da8b9b4301207f2adf81cb49",
+  "usage":"校核",
+  "reference_sha256":"df2e56475e4b3fc5489333d4bd8de2fcd82d4c5a3048bb7ddfa4a09c32798169"
+ },
+ "bay97":{
+  "author":"Joe deSousa",
+  "source":"https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42541650734).jpg",
+  "license":"CC0",
+  "kind":"地面全景",
+  "file":"refs/video/clips/nikon/97-rectilinear-hi.jpg",
+  "size":[
+   4096,
+   1536
+  ],
+  "sha256":"087b85595ddfca71390471b4ac08285283cfd53a35cd90611256af78cce513d0",
+  "usage":"校核",
+  "reference_sha256":"dd0c8777c8a2dce084a3f8b3b871792f52f5e51dda97750bf359a6f5d2864690"
+ },
+ "pub6":{
+  "author":"Arctic Adventures",
+  "source":"https://cn.adventures.is/iceland/attractions/kirkjufell/",
+  "license":"仅作测量与对照",
+  "kind":"高机位",
+  "file":"north19/ridge/pub6.jpg",
+  "size":[
+   970,
+   645
+  ],
+  "sha256":"217a1a5a095644a4a283cdc845da115ea2e448df24ba61515d8acd532279793d",
+  "usage":"校核",
+  "reference_sha256":"9b331f5dd3580955175920f37ca25ebc2d209175c24e861c38601b222c518ef1"
+ },
+ "caio_001":{
+  "author":"Caio Cezar",
+  "source":"https://www.pexels.com/it-it/video/splendida-vista-aerea-del-monte-kirkjufell-34476928/",
+  "license":"Pexels License",
+  "kind":"航拍",
+  "file":"work/sfm/hd/caio_001.png",
+  "size":[
+   3840,
+   2160
+  ],
+  "sha256":"f8d674de75396af7a39e7cf682f8ce1023f7273839407bc34d99744882cc1884",
+  "usage":"校核"
+ },
+ "caio2_018":{
+  "author":"Caio Cezar",
+  "source":"https://www.pexels.com/zh-cn/video/4k-34476925/",
+  "license":"Pexels License",
+  "kind":"航拍",
+  "file":"work/sfm/hd/caio2_018.png",
+  "size":[
+   3840,
+   2160
+  ],
+  "sha256":"ce42725d86fb76b18935f0c84ee44879cd4cb824ede7a41ef4d4042663694aed",
+  "usage":"校核"
+ },
+ "caio20_009":{
+  "author":"Caio Cezar",
+  "source":"https://www.pexels.com/video/dramatic-aerial-view-of-kirkjufell-mountain-34476920/",
+  "license":"Pexels License",
+  "kind":"航拍",
+  "file":"refs/air14/frames/caio20/009.jpg",
+  "size":[
+   2400,
+   1350
+  ],
+  "sha256":"2e895bc4cd95f21b7ec11bb081fe7957c404deed0573a77ef432c128d01816ff",
+  "usage":"校核"
+ },
+ "caio24_001":{
+  "author":"Caio Cezar",
+  "source":"https://www.pexels.com/video/drone-footage-of-kirkjufell-mountain-in-iceland-34476924/",
+  "license":"Pexels License",
+  "kind":"航拍",
+  "file":"refs/air14/frames/caio24/001.jpg",
+  "size":[
+   2400,
+   1350
+  ],
+  "sha256":"608c53719c25e24f37786c5b9eb6325302a1cb677cbf00efbe31575783029301",
+  "usage":"校核"
+ }
+}

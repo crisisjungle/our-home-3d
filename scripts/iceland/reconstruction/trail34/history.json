@@ -1,0 +1,150 @@
+{
+ "credit": "© OpenStreetMap contributors",
+ "license": "https://www.openstreetmap.org/copyright",
+ "ways": [
+  {
+   "id": 496973188,
+   "source": "https://api.openstreetmap.org/api/0.6/way/496973188/history.json",
+   "history": [
+    {
+     "version": 1,
+     "timestamp": "2017-05-30T18:46:36Z",
+     "tags": {
+      "highway": "path"
+     },
+     "nodes": [
+      1804496334,
+      4886159885,
+      4886159886,
+      4886159887
+     ]
+    },
+    {
+     "version": 2,
+     "timestamp": "2018-05-03T06:47:43Z",
+     "tags": {
+      "highway": "path"
+     },
+     "nodes": [
+      1804496334,
+      4886159885,
+      5593825284,
+      4886159886,
+      4886159887
+     ]
+    },
+    {
+     "version": 3,
+     "timestamp": "2020-02-08T09:53:40Z",
+     "tags": {
+      "highway": "path"
+     },
+     "nodes": [
+      1804496334,
+      7194922600,
+      4886159885,
+      5593825284,
+      4886159886,
+      4886159887
+     ]
+    },
+    {
+     "version": 4,
+     "timestamp": "2024-05-09T16:44:16Z",
+     "tags": {
+      "highway": "path"
+     },
+     "nodes": [
+      1804496334,
+      7194922600,
+      4886159885,
+      5593825284,
+      4886159886,
+      11891831541,
+      11891831540,
+      11891831542
+     ]
+    },
+    {
+     "version": 5,
+     "timestamp": "2024-10-11T17:16:01Z",
+     "tags": {
+      "highway": "path",
+      "surface": "gravel"
+     },
+     "nodes": [
+      1804496334,
+      7194922600,
+      4886159885,
+      5593825284,
+      4886159886,
+      11891831541,
+      11891831540,
+      11891831542
+     ]
+    },
+    {
+     "version": 6,
+     "timestamp": "2024-10-11T17:16:03Z",
+     "tags": {
+      "highway": "path",
+      "lit": "no",
+      "surface": "gravel"
+     },
+     "nodes": [
+      1804496334,
+      7194922600,
+      4886159885,
+      5593825284,
+      4886159886,
+      11891831541,
+      11891831540,
+      11891831542
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1281226697,
+   "source": "https://api.openstreetmap.org/api/0.6/way/1281226697/history.json",
+   "history": [
+    {
+     "version": 1,
+     "timestamp": "2024-05-09T16:44:16Z",
+     "tags": {
+      "handrail": "no",
+      "highway": "steps",
+      "incline": "down",
+      "ramp": "no",
+      "step_count": "9",
+      "stroller": "no",
+      "tactile_paving": "no",
+      "wheelchair": "no"
+     },
+     "nodes": [
+      11891831542,
+      11891831539
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1281226696,
+   "source": "https://api.openstreetmap.org/api/0.6/way/1281226696/history.json",
+   "history": [
+    {
+     "version": 1,
+     "timestamp": "2024-05-09T16:44:16Z",
+     "tags": {
+      "highway": "path",
+      "surface": "fine_gravel"
+     },
+     "nodes": [
+      11891831539,
+      4886159887
+     ]
+    }
+   ]
+  }
+ ]
+}

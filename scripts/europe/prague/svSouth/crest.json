@@ -1,0 +1,104 @@
+{
+  "38": {
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha,_Mal%C3%A1_Strana_20170807_025.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha%2C_Mal%C3%A1_Strana_20170807_025.jpg",
+    "sha256": "74393659784d4010ecd205c6a47aa81c9f51b466c8da271bfc0e9d7542f1ea33",
+    "size": [
+      6016,
+      4016
+    ],
+    "license": "CC BY-SA 4.0",
+    "use": "surface",
+    "pose": {
+      "eye": [
+        -913.5585176,
+        69.4991497,
+        -292.33542
+      ],
+      "target": [
+        -894.9747953,
+        68.9119828,
+        -284.9665328
+      ],
+      "up": [
+        0.02621671,
+        0.99956471,
+        0.01353084
+      ],
+      "fov": 9.9501953,
+      "shift": 0.00024771,
+      "hShift": -0.00011164,
+      "w": 960,
+      "h": 641
+    }
+  },
+  "43": {
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha,_Mal%C3%A1_Strana_20170905_013.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Jezuitsk%C3%BD_kl%C3%A1%C5%A1ter_s_kostelem_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_a_zvonic%C3%AD_Praha%2C_Mal%C3%A1_Strana_20170905_013.jpg",
+    "sha256": "a8f0a7117f842481b359155f59e58c99bef1c654e517bcbf3872379e87c13fdb",
+    "size": [
+      6016,
+      4016
+    ],
+    "license": "CC BY-SA 4.0",
+    "use": "surface",
+    "pose": {
+      "eye": [
+        -914.2023493,
+        69.6727479,
+        -292.1505487
+      ],
+      "target": [
+        -895.4039924,
+        69.3698006,
+        -285.3292582
+      ],
+      "up": [
+        0.0140876,
+        0.99988517,
+        0.00558382
+      ],
+      "fov": 7.7519804,
+      "shift": 0.00052254,
+      "hShift": -0.00010243,
+      "w": 960,
+      "h": 641
+    }
+  },
+  "88": {
+    "author": "ŠJů ( cs:ŠJů )",
+    "source": "https://commons.wikimedia.org/wiki/File:Malostransk%C3%BD_svat%C3%BD_Mikul%C3%A1%C5%A1,_od_Strahova.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Malostransk%C3%BD_svat%C3%BD_Mikul%C3%A1%C5%A1%2C_od_Strahova.jpg/960px-Malostransk%C3%BD_svat%C3%BD_Mikul%C3%A1%C5%A1%2C_od_Strahova.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20121021004618",
+    "sha256": "87f40d1fb771d3408feec3cdc6b92bd411bfd1de14e728cf54755cc26c5c603d",
+    "size": [
+      960,
+      711
+    ],
+    "license": "CC BY-SA 3.0",
+    "use": "validation",
+    "pose": {
+      "eye": [
+        -1161.9999649,
+        78.6380392,
+        31.6916378
+      ],
+      "target": [
+        -1143.0336309,
+        77.8164851,
+        25.3985288
+      ],
+      "up": [
+        0.04027158,
+        0.99914765,
+        -0.00906541
+      ],
+      "fov": 7.1680542,
+      "shift": 1.223e-05,
+      "hShift": -1.79e-06,
+      "w": 960,
+      "h": 711
+    }
+  }
+}

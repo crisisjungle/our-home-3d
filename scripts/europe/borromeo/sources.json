@@ -1,0 +1,60 @@
+{
+  "63": {
+    "path": "surveyLights/q63.jpg",
+    "page": "https://emporium.sns.it/galleria/pagine.php?volume=XXXIII&pagina=XXXIII_193_063.jpg",
+    "sha256": "721fd50fe503968271f776ea1eb4cedcc5e4fbb4372e2f2a369cdbc2ad3b2559",
+    "rotate": true
+  },
+  "65": {
+    "path": "surveyLights/q65.jpg",
+    "page": "https://emporium.sns.it/galleria/pagine.php?volume=XXXIII&pagina=XXXIII_193_065.jpg",
+    "sha256": "4cc798386a4bc2f8e48b17ced6d8077239266ab703c8671654d3c0a20de04cc9",
+    "rotate": false
+  },
+  "67": {
+    "path": "surveyLights/q67.jpg",
+    "page": "https://emporium.sns.it/galleria/pagine.php?volume=XXXIII&pagina=XXXIII_193_067.jpg",
+    "sha256": "816f8c5cdf9e01900e044a2f07f7eb126e6e7693ffe2b6829a280f04ab976624",
+    "rotate": false
+  },
+  "69": {
+    "path": "surveyLights/q69.jpg",
+    "page": "https://emporium.sns.it/galleria/pagine.php?volume=XXXIII&pagina=XXXIII_193_069.jpg",
+    "sha256": "9c55c7db61302c76b2c4a9a4dbceab0be995213245c736494b8bf52f8e37cbb4",
+    "rotate": true
+  },
+  "71": {
+    "path": "surveyLights/q71.jpg",
+    "page": "https://emporium.sns.it/galleria/pagine.php?volume=XXXIII&pagina=XXXIII_193_071.jpg",
+    "sha256": "78c0e66d591b0864a6cda19852493b02b1300499a9eb96ff0899e0e6465b186a",
+    "rotate": true
+  },
+  "73": {
+    "path": "surveyLights/q73.jpg",
+    "page": "https://emporium.sns.it/galleria/pagine.php?volume=XXXIII&pagina=XXXIII_193_073.jpg",
+    "sha256": "621c10e589e7f15eace1071af386048f3b5007381eae7c1b4b7311ac910c5750",
+    "rotate": false
+  },
+  "75": {
+    "path": "surveyLights/q75.jpg",
+    "page": "https://emporium.sns.it/galleria/pagine.php?volume=XXXIII&pagina=XXXIII_193_075.jpg",
+    "sha256": "b305a7c835a87a569bbda4a4ff393889ff0a99dc2bf43a6a4d288ef61736017c",
+    "rotate": true
+  },
+  "77": {
+    "path": "surveyLights/q77.jpg",
+    "page": "https://emporium.sns.it/galleria/pagine.php?volume=XXXIII&pagina=XXXIII_193_077.jpg",
+    "sha256": "77fb0e93cd10e4cd61191908e793ccf85da15d6e963611e301e3e67a98a65b1b",
+    "rotate": true
+  },
+  "current": {
+    "path": "aisle/of26.jpg",
+    "page": "https://artsandculture.google.com/story/vita-di-san-carlo-borromeo/wQWxHhJrYhhtLA?hl=it",
+    "sha256": "d70341a6fb049ec26f5d306797bd4224b0d74b50341c72cf7260d098324c86f8"
+  },
+  "himetop": {
+    "path": "tecla/hime-1.jpg",
+    "page": "https://himetop.wikidot.com/six-physicians-portraits",
+    "sha256": "808b55bff7770d0d0f1f1f55aa4b273b6e17b4d7f8c782f4848a600a21d946bc"
+  }
+}

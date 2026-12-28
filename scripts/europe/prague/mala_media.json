@@ -1,0 +1,26 @@
+{
+  "mT35": {
+    "file": "grading/refs/t35-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tram_stop_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg/1920px-Tram_stop_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2673
+    ],
+    "author": "Tiia Monto",
+    "source": "https://commons.wikimedia.org/wiki/File:Tram_stop_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+    "license": "CC BY-SA 4.0",
+    "date": "2014-07-28"
+  },
+  "mT9": {
+    "file": "grading/refs/t9-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_2023.jpg/960px-Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1280
+    ],
+    "author": "Marie Čcheidzeová",
+    "source": "https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "date": "2023-05-06"
+  }
+}

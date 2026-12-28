@@ -1,0 +1,110 @@
+{
+  "c9": {
+    "file": "vri/src/c9-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/20190203_St.Vitus_3444_%2846539133915%29.jpg/1920px-20190203_St.Vitus_3444_%2846539133915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190731120144",
+    "size": [
+      1920,
+      1281
+    ],
+    "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "source": "https://commons.wikimedia.org/wiki/File:20190203_St.Vitus_3444_(46539133915).jpg",
+    "license": "CC BY-SA 2.0",
+    "sha256": "fca765d1b027f0c293242a6a7bb64c84365a0802a0e3cbdd955e2fd4878cf311"
+  },
+  "c10": {
+    "file": "vri/src/c10-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/20190203_St.Vitus_3445_%2847454281221%29.jpg/1920px-20190203_St.Vitus_3445_%2847454281221%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2879
+    ],
+    "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "source": "https://commons.wikimedia.org/wiki/File:20190203_St.Vitus_3445_(47454281221).jpg",
+    "license": "CC BY-SA 2.0",
+    "sha256": "32bb259603dd348421dca10afbfc34db714025f28b213e8472a6f1195dd9702f"
+  },
+  "c11": {
+    "file": "vri/src/c11-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/20190203_St.Vitus_3446_%2832512589067%29.jpg/3840px-20190203_St.Vitus_3446_%2832512589067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      3840,
+      5757
+    ],
+    "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "source": "https://commons.wikimedia.org/wiki/File:20190203_St.Vitus_3446_(32512589067).jpg",
+    "license": "CC BY-SA 2.0",
+    "sha256": "e60e5c9b9c1566c750b6529d478e40863829c567cd1537f10d6649966cde9e95"
+  },
+  "c12": {
+    "file": "vri/src/c12-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/20190203_St.Vitus_3447_%2847454279931%29.jpg/1920px-20190203_St.Vitus_3447_%2847454279931%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2879
+    ],
+    "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "source": "https://commons.wikimedia.org/wiki/File:20190203_St.Vitus_3447_(47454279931).jpg",
+    "license": "CC BY-SA 2.0",
+    "sha256": "cd3c7b1d34f9f7f2abcbb4541e1d9f3123f677fe7018455ff4ef9f222817589c"
+  },
+  "n7": {
+    "file": "vri/src/n7-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791569378%29.jpg/1920px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791569378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2562
+    ],
+    "author": "Warren LeMay from Cullowhee, NC, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791569378).jpg",
+    "license": "CC0",
+    "sha256": "e5905af225fac76f03b7a7636645022af7854b0a8eaab6c3eda13c13ba65ff1f"
+  },
+  "n10": {
+    "file": "vri/src/n10-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791584913%29.jpg/3840px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848791584913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      3840,
+      2880
+    ],
+    "author": "Warren LeMay from Cullowhee, NC, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791584913).jpg",
+    "license": "CC0",
+    "sha256": "0c0a08da41bc8c8b0da519a398b661269cf3a76865d8e29b6507cc2c3121a636"
+  },
+  "d1": {
+    "file": "vri/src/d1-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Interior_of_St._Vitus_Cathedral_-_BugWarp_02.jpg/1920px-Interior_of_St._Vitus_Cathedral_-_BugWarp_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2550
+    ],
+    "author": "BugWarp",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_St._Vitus_Cathedral_-_BugWarp_02.jpg",
+    "license": "CC0",
+    "sha256": "306287ba3feb6630c2a58e500c03372571373de20d61ae738c684955c1c10a4a"
+  },
+  "d6": {
+    "file": "vri/src/d6-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848792076977%29.jpg/1920px-Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848792076977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20191020172411",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "Warren LeMay from Cullowhee, NC, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48792076977).jpg",
+    "license": "CC0",
+    "sha256": "267f64d2766d01be701473994dbef5fb8f56f6a93f6edce7a63b03b351139fa3"
+  },
+  "c15": {
+    "file": "vri/src/c15-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/20190203_St.Vitus_3450_%2847454278421%29.jpg/1920px-20190203_St.Vitus_3450_%2847454278421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2879
+    ],
+    "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "source": "https://commons.wikimedia.org/wiki/File:20190203_St.Vitus_3450_(47454278421).jpg",
+    "license": "CC BY-SA 2.0",
+    "sha256": "8293935d4e33e41c9014fa045c71e6d281631bf90098547bb6647f639c4c3a3c"
+  }
+}

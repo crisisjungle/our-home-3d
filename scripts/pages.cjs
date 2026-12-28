@@ -7,6 +7,7 @@ if (!dir || url.protocol !== 'https:') throw new Error('需要站点目录和 HT
 const file = path.join(dir, 'index.html')
 const source = fs.readFileSync(file, 'utf8')
 if (!source.includes('id="model"') || !source.includes('id="invite"')) throw new Error('请使用打包好的网页')
+if (source.includes('id="localView"') && !source.includes('id="localView" type="application/json">null</script>')) throw new Error('请改用不含私人街区的公开版网页')
 const meta = `<meta name="description" content="走进我们的 3D 小家，去卧室找小黄鸭，或在窗边听一张黑胶。">
 <meta property="og:title" content="我们的家">
 <meta property="og:description" content="进来坐坐，听一张黑胶，看看窗外。">
@@ -14,10 +15,7 @@ const meta = `<meta name="description" content="走进我们的 3D 小家，去�
 <meta property="og:url" content="${url.href}">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<style>
-@media(max-width:384px){#dock .caption{display:none}}
-@media(max-width:349px){#dock button{padding-inline:6px}}
-</style> `
+`
 const share = `<script>
 (() => {
   const video = document.createElement('button')
@@ -37,6 +35,7 @@ const share = `<script>
   setCaption()
   btn.addEventListener('click',async e=>{
     e.stopImmediatePropagation()
+    btn.closest('dialog')?.close()
     const url = new URL('.',location.href).href
     if(navigator.share) {
       try { await navigator.share({title:'我们的家',url}); return }
@@ -54,4 +53,8 @@ const share = `<script>
   },true)
 })()
 </script>`
-fs.writeFileSync(file,source.replace('</head>',()=>meta+'</head>').replace('</body>',()=>share+'</body>'))
+// The flight bundle contains its own HTML string for the underwater view.
+// Only insert the menu script at the end of the outer document.
+const head=source.indexOf('</head>'),body=source.lastIndexOf('</body>')
+if(head<0||body<=head)throw new Error('未找到完整的主页结构')
+fs.writeFileSync(file,source.slice(0,head)+meta+source.slice(head,body)+share+source.slice(body))

@@ -250,3 +250,617 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 face-api.js and bundled weights · see web/portrait-net.js and the in-app credits.
+
+Map data © OpenStreetMap contributors, licensed under the Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+The modified public neighbourhood database in web/town.json is also offered under ODbL 1.0.
+Access it offline in the public version via 窗外 → 实景街区 → 窗外 → 下载街区数据.
+The converter is scripts/street.mjs and web/street-data.mjs. Heights may be estimated.
+The scenery, traffic and simulated building details do not represent live conditions.
+
+ICELAND / KIRKJUFELL
+The landscape bundles cropped, aligned, resampled and simplified geographic data.
+Simulated water, sky, rock faces, vegetation and architecture are interpretive.
+The bundled browser game makes no external imagery or map requests for Iceland.
+
+Grundarfjarðarbær, western Sæból and Route 54
+https://geo.alta.is/grundarfjordur/vefsja/
+2025 municipal orthophoto, drone contour layer v0131:hlin_drone_1m_3857
+and historical building records in teikningar_geom. Exterior reference,
+roof outlines, cross sections, heights and road positions. No municipal
+tiles, drawings or personal records are bundled with the game.
+https://www.visiticeland.com/things-to-do/saebol-ocean-lair/
+https://explorenorthblog.com/exploring-grundarfjordur-iceland/
+Used for the yellow exterior and western road approach, respectively.
+
+Fákafell riding grounds and the western approach, Grundarfjörður
+https://geo.alta.is/grundarfjordur/vefsja/
+https://www.grundarfjordur.is/static/files/Byggingarfulltrui/Ask_2019_2039/ask-grundarfj-greinargerd-vefutg.pdf
+The local plan, plot outlines, exterior drawings and 2025 aerial
+imagery informed the positions of the yards, track edges and sheds.
+Landstólpi, Reiðhöll Grundarfirði
+https://www.landstolpi.is/is/vefverslun/hesthus-og-reidhallir/reidholl-grundarfirdi
+Manufacturer's dimensions and three exterior views, used for scale,
+openings, walls and the distinction between the two roof heights.
+The game uses its own geometry and finishes.
+
+Street-level reference photos by Kjarrval via KartaView, 19 June 2019.
+https://kartaview.org/details/2855622/139/track-info
+https://kartaview.org/details/2855610/479/track-info
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://kartaview.org/landing/open-imagery
+The separate local comparison gallery includes scaled copies of 31
+processed frames under the same terms. Each links to its own source.
+See scripts/iceland/reconstruction/saebol36/street.json for identifiers,
+timestamps, file hashes and approximate camera poses. The game does not
+contain KartaView photographs or street image textures.
+
+Street surface detail, Poly Haven, CC0. Grayscale diffuse channels
+resampled and packed in street.webp.
+Rob Tuytel  https://polyhaven.com/a/asphalt_02
+Jenelle van Heerden and Sergej Majboroda  https://polyhaven.com/a/asphalt_04
+Amal Kumar  https://polyhaven.com/a/painted_plaster_wall
+Rob Tuytel  https://polyhaven.com/a/aerial_asphalt_01
+
+Porter, Claire, et al., 2023. ArcticDEM, Version 4.1, Harvard Dataverse, V1.
+https://doi.org/10.7910/DVN/3VDC4W (accessed 2026-12-19 UTC, 2 m mosaic 15_51_1_1).
+Thanks to the Polar Geospatial Center and the Byrd Polar and Climate Research Center
+for the elevation data, funded under NSF-OPP awards 1043681, 1542736, 1543501,
+1559691, 1810976, and 2129685. https://www.pgc.umn.edu/data/arcticdem/
+CC BY 4.0. Local height offset, coastline, peak, rock ledges and river bed adjusted.
+
+Náttúrufræðistofnun (Natural Science Institute of Iceland). ÍslandsDEM v1.0
+(10 m and 50 m) and aerial photograph mosaic (1991-07-22, Snæfellsnes).
+CC BY 4.0. Geographic subsets reprojected, filtered and combined with the above.
+https://gatt.natt.is/geonetwork/srv/api/records/e6712430-a63c-4ae5-9158-c89d16da6361
+https://gatt.natt.is/geonetwork/srv/api/records/4fd787a1-5f3f-43ab-8d23-280ecbe6a3fb
+https://creativecommons.org/licenses/by/4.0/
+
+Contains modified Copernicus Sentinel data (2023).
+Sentinel-2B L2A, 26WPT, 2023-07-11 and 2023-08-13, via Earth Search and Sentinel COGs.
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230711_0_L2A
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20230813_0_L2A
+
+Iceland roads, coastline and building footprints © OpenStreetMap contributors,
+ODbL 1.0, 2026-12-19 UTC. See OpenStreetMap attribution and licence links above.
+Modified data under ODbL 1.0 in web/iceland/map.json. Use the scene's 窗外 menu,
+then 实景来源与署名 → 下载道路与房屋数据. Rebuild script in scripts/iceland/terrain.py.
+The watercourses were fitted to the national survey and DEM. They are approximate.
+
+Materials and skies from Poly Haven. CC0 https://polyhaven.com/license
+Rob Tuytel: https://polyhaven.com/a/aerial_rocks_01 and https://polyhaven.com/a/aerial_rocks_04
+Dimitrios Savva: https://polyhaven.com/a/rock_face_04
+Greg Zaal and Jarod Guest: https://polyhaven.com/a/kloppenheim_07_puresky
+and https://polyhaven.com/a/kloppenheim_03_puresky
+Dimitrios Savva, Greg Zaal and Jarod Guest: https://polyhaven.com/a/belfast_sunset_puresky
+
+ICELAND / ADDITIONAL PHOTOGRAPHY AND RECONSTRUCTION
+
+Náttúrufræðistofnun (Natural Science Institute of Iceland), CC BY 4.0.
+Historic aerial archive, northern faces, falls and fields. Cropped, registered,
+stereo matched, high-frequency detail resampled and blended into local terrain.
+1957-06-07 LÍ2 5631/5632, 1959-08-07 DMA23 3638/3639,
+1975-09-04 D26 7717/7724/7725/7726, 1991-07-22 L28 7654/7655/7656,
+1978-07-21 F16 2983/2984/2990/2991/2992, 1983-09-06 H04 949/950,
+1993-07-31 M16 3374/3375/3376/3390/3391/3392. Includes comparison views.
+Southern valley: three stereo pairs, local Gaussian radiance and terrain
+checks. Monochrome detail is relative to the surrounding rendered surface.
+Frame URLs and checksums in scripts/iceland/reconstruction/south36/negatives.json.
+https://www.natt.is/en/resources/open-data/aerial-photos
+Drone imagery – nature monitoring, Kirkjufellsfoss, 2021-08-17.
+Fourteen local windows reprojected and interpreted for the river, banks,
+paths and soil/vegetation cover. All windows come from the same survey.
+https://gatt.natt.is/geonetwork/srv/api/records/590be035-f97b-4ee9-885e-61bd93036463?language=eng
+https://creativecommons.org/licenses/by/4.0/
+
+Mountain, farm and waterfall photographs, Wikimedia Commons.
+Individual source licences are listed with their original titles below.
+Common processing includes crops, lens correction, registration, cross-view
+matching, triangulation, occlusion masks, colour correction, texture fusion
+and compression. Hidden terrain and water are modelled. Locations are estimates.
+
+Mountain and valley
+Mustang Joe · Mt. Kirkjufell, Grundarfjörður, Iceland (53154146167).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(53154146167).jpg
+Mustang Joe · Mt. Kirkjufell, Grundarfjörður, Iceland (51636864605).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(51636864605).jpg
+Joe deSousa · Mt. Kirkjufell, Grundarfjörður, Iceland (45524177525).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(45524177525).jpg
+Joe deSousa · Mt. Kirkjufell, Grundarfjörður, Iceland (43195361691).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(43195361691).jpg
+Mustang Joe · Mount Kirkjufell, Grundarfjörður, Iceland (42875827204).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Mount_Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42875827204).jpg
+Mustang Joe · Kirkjufell Mountain, Grundarfjörður, Iceland (53758051713).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Kirkjufell_Mountain,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(53758051713).jpg
+Joe deSousa · Grundarfjörður, Iceland (42541650734).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42541650734).jpg
+salomon10 · Kirkjufell - 35315960722.jpg (CC BY 2.0)
+https://commons.wikimedia.org/wiki/File:Kirkjufell_-_35315960722.jpg
+Sergei Gussev · Iceland (19390338584).jpg (CC BY 2.0)
+https://commons.wikimedia.org/wiki/File:Iceland_(19390338584).jpg
+Sergei Gussev · Iceland (20012980985).jpg (CC BY 2.0)
+https://commons.wikimedia.org/wiki/File:Iceland_(20012980985).jpg
+Sergei Gussev · Iceland (20013053155).jpg (CC BY 2.0)
+https://commons.wikimedia.org/wiki/File:Iceland_(20013053155).jpg
+Sergei Gussev · Iceland (19390495854).jpg (CC BY 2.0)
+https://commons.wikimedia.org/wiki/File:Iceland_(19390495854).jpg
+
+Waterfall and rocky banks
+Joe deSousa · Kirkjufellsfoss Waterfall (29432886018).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(29432886018).jpg
+Joe deSousa · Kirkjufellsfoss Waterfall (28352251847).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_Waterfall_(28352251847).jpg
+Lee Vilenski · Grundarfjörður waterfall, Iceland.jpg (CC BY-SA 4.0)
+https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur_waterfall,_Iceland.jpg
+Thomas Heins · Kirkjufell (55443825831).jpg (CC BY 4.0)
+https://commons.wikimedia.org/wiki/File:Kirkjufell_(55443825831).jpg
+Jeremy Bishop · The one and only Kirkjufellfoss (Unsplash).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:The_one_and_only_Kirkjufellfoss_(Unsplash).jpg
+Koushik C · Views like this (Unsplash).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Views_like_this_(Unsplash).jpg
+Jakub Hałun · Kirkjufellsfoss, Iceland, 20230505 1402 5192.jpg (CC BY-SA 4.0)
+https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss,_Iceland,_20230505_1402_5192.jpg
+Manuelarosi · Snæfellsnes 2025 02.jpg (CC BY-SA 4.0)
+https://commons.wikimedia.org/wiki/File:Sn%C3%A6fellsnes_2025_02.jpg
+Eric Kilby · Kirkjufellsfoss from Below.jpg (CC BY-SA 2.0)
+https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_from_Below.jpg
+Waitblock · Kirkjufellsfoss.jpg (CC BY-SA 4.0)
+https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss.jpg
+Thomas Heins · Kirkjufellsfoss1.jpg (CC BY 4.0)
+https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss1.jpg
+Nicholas Kampouris · Waterfalls in Kirkjufell (Unsplash).jpg (CC0)
+https://commons.wikimedia.org/wiki/File:Waterfalls_in_Kirkjufell_(Unsplash).jpg
+Simon Strehl · Kirkjufellsfoss 2025.jpg (CC BY 4.0)
+https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss_2025.jpg
+Waitblock removed people in the background before publication.
+The cropped static rock measurements exclude moving water and visitors.
+Lee Vilenski contributes geometry to the north bank of the upper pool.
+The pigments in cove.webp are from Thomas Heins and Joe deSousa.
+The south bank of the upper pool uses Koushik C, Joe deSousa, Jakub
+Hałun and Manuelarosi. Jeremy Bishop supplies a check view there.
+
+Island below the bridge and mossy shoulder of the upper falls
+Jeremy Bishop, Koushik C, Joe deSousa (both waterfall photographs) and
+Eric Kilby contributed the five views for the island's triangulated
+surface, colour and anisotropic 3D Gaussians. Thomas Heins and Waitblock
+provided comparison views for depth, with Simon Strehl for appearance.
+Waitblock's image also provided a separate score for the island colours.
+The combined nose.webp atlas allocates seven ninths of its width to
+this surface and two ninths to the mossy shoulder in the lower half.
+The upper half shows the adjacent north wall of the upper drop.
+The shoulder draws its colours from Lee Vilenski, Eric Kilby and Thomas
+Heins (Kirkjufell (55443825831)). Those three provide stereo observations,
+with Jeremy Bishop and Manuelarosi contributing additional silhouettes.
+The three side cameras were registered locally against the adjacent
+south bank (Koushik C, Jakub Hałun and Joe deSousa) and island (five views
+above). Joe deSousa (45524177525), Koushik C and Simon Strehl supplied
+silhouette checks. No separate Gaussian field was trained for the shoulder.
+Unseen surfaces and submerged rock are estimates.
+The lower piers use Joe deSousa, Thomas Heins, Waitblock, Eric Kilby and
+Nicholas Kampouris, with the 2021 orthomosaic for the top surface.
+Simon Strehl's photograph helped check the lower falls and estimate the path.
+No endorsement by any creator is implied.
+
+NEW VIEWS OF KIRKJUFELLSFOSS
+
+The north wall at the first step is reconstructed from the listed
+Lee Vilenski, Eric Kilby, Thomas Heins, Jeremy Bishop, Koushik C and
+Joe deSousa views. The south ledge uses local camera fitting, stereo
+and colour from dry patches of Lee Vilenski's photograph. The dry tops
+and the curved lip were registered to the 2021 monitoring orthomosaic.
+The scan on the right edge of brink.webp supplies tangent slopes and
+fine contrast only. AmbientCG Moss 001 CC0 by Lennart Demes.
+https://ambientcg.com/view?id=Moss001
+https://docs.ambientcg.com/license/
+The bridge landings use Lee Vilenski, Manuelarosi, Jakub Hałun,
+Thomas Heins, Simon Strehl, Eric Kilby, Koushik C, Joe deSousa,
+Nicholas Kampouris and the 2021 monitoring survey. The peat banks
+use Manuelarosi, Lee Vilenski, Thomas Heins, Joe deSousa,
+Jeremy Bishop, Koushik C and the same survey.
+PGC elevation strip list, coverage, original imagery and registration
+for changes around the north and west slopes are described in
+scripts/iceland/reconstruction/north17/sources.json, west18 and north19.
+The southern terrain uses the PGC mosaic and seven registered stereo strips.
+See scripts/iceland/reconstruction/south36 and scripts/iceland/compare/sources.json.
+
+Additional Pexels photographs used for local alignment, feature
+correspondences or visual checks. No Pexels photographs are bundled.
+David Stanfield
+https://www.pexels.com/photo/view-of-the-mount-kirkjufell-and-kirkjufellsfoss-in-iceland-19531339/
+Gotta Be Worth It
+https://www.pexels.com/photo/kirkjufellsfoss-waterfall-with-kirkjufell-mountain-in-iceland-18529061/
+Audrey Bory
+https://www.pexels.com/photo/kirkjufell-mountain-and-waterfall-in-iceland-36917525/
+Maksim Romashkin
+https://www.pexels.com/photo/kirkjufell-mountain-and-waterfall-at-sunset-31499025/
+Diego HG
+https://www.pexels.com/photo/majestic-kirkjufell-mountain-and-waterfall-scenery-36056479/
+X1ntao ZHOU
+https://www.pexels.com/photo/breathtaking-kirkjufell-mountain-and-waterfalls-in-iceland-32757281/
+Benjamin Alanis Ibarra
+https://www.pexels.com/photo/majestic-kirkjufellsfoss-waterfall-in-iceland-35919334/
+Koen Swiers
+https://www.pexels.com/photo/waterfalls-and-green-mountain-6186631/
+
+The following adapted files are supplied under Creative Commons
+Attribution-ShareAlike 4.0 International.
+
+In web/iceland
+  cove-wall.json
+  alcove.json, alcove.webp, elbow.json, elbow.webp
+  elbow-field.json, fissures.webp
+  piers.json, piers.webp, pier-field.json, sill.json, sill.webp
+  nose.json, nose.webp, nose-field.json
+  throat.json, throat-field.json, chute-caps.json, brink.webp, brink-current.json
+  landing.json, landing.webp, peat.json, peat.webp
+  scarp.json, scarp.webp, bank-moss.json, forebank.json
+
+In scripts/iceland/reconstruction
+  tooth-profile.json, throat-profile.json
+
+These include surface and material estimates, packed anisotropic Gaussians
+and inferred geometry. The licence statement covers those assets.
+https://creativecommons.org/licenses/by-sa/4.0/
+Original source licences
+CC BY-SA 2.0   https://creativecommons.org/licenses/by-sa/2.0/
+CC BY 4.0      https://creativecommons.org/licenses/by/4.0/
+CC BY 2.0      https://creativecommons.org/licenses/by/2.0/
+CC0 1.0        https://creativecommons.org/publicdomain/zero/1.0/
+
+Poly Haven · CC0 1.0   https://polyhaven.com/license
+Dario Barresi, Dimitrios Savva · https://polyhaven.com/a/weathered_planks
+Dimitrios Savva · https://polyhaven.com/a/gravel
+Rob Tuytel · https://polyhaven.com/a/aerial_ground_rock
+Amal Kumar · https://polyhaven.com/a/sparse_grass
+Charlotte Baglioni · https://polyhaven.com/a/withered_grass
+Amal Kumar · https://polyhaven.com/a/dark_rock_02
+James Ray Cock, Jenelle van Heerden, Dario Barresi · https://polyhaven.com/a/cliff_side
+Dario Barresi, Rico Cilliers · https://polyhaven.com/a/rock_face_03
+Rico Cilliers · https://polyhaven.com/a/lichen_rock
+Dario Barresi, Dimitrios Savva · https://polyhaven.com/a/rocky_gravel
+Sergey Rudavin, Jarod Guest · https://polyhaven.com/a/mud_road_puresky
+Greg Zaal, Jarod Guest · https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Measurement, appearance and motion references
+Caio Cezar · Pexels 34476928 and 34476925. Multi-view registration, structure
+from motion, terrain and local intensity estimates, cottage alignment.
+These two flights also informed the estimated optical depth and apparent
+motion of autumn clouds. Flights 34476920 and 34476924 provided checks
+for this cloud layer. No original video frames are displayed as the sky.
+https://www.pexels.com/it-it/video/splendida-vista-aerea-del-monte-kirkjufell-34476928/
+https://www.pexels.com/zh-cn/video/4k-34476925/
+Caio Cezar · 34476920 and 34476924. Additional views for registration
+and comparison. Frames 14, 74, 134 and 224 of 34476920 were used to
+estimate the Hálsaból entrance and the curve off Route 54. The entrance
+joins OpenStreetMap ways 1197736446 and 585323712.
+Frames 14 and 44 of 34476920 also show six paint marks and one
+give-way sign at the separate car park exit (OSM way 818169507).
+Frame 74 provides a partial view of the sign. See exit29/survey.py.
+https://www.pexels.com/video/dramatic-aerial-view-of-kirkjufell-mountain-34476920/
+https://www.pexels.com/video/drone-footage-of-kirkjufell-mountain-in-iceland-34476924/
+Filippo V · Upper falls and Glenn Langhorst · Lower falls.
+https://www.pexels.com/video/breathtaking-view-of-kirkjufell-mountain-32153148/
+https://www.pexels.com/video/waterfalls-falling-into-lake-13295821/
+Donal Ruane · Mountain and waterfalls.
+https://www.pexels.com/video/mountain-and-waterfalls-5254508/
+Pexels License   https://www.pexels.com/license/
+Terms            https://www.pexels.com/terms-of-service/
+The browser game uses the resulting terrain and observations. The original
+video files are kept outside the game.
+
+Grundarfjarðarbær, aerials dated 2026-01-09, DJI 0806/0809/0822/0828.
+DJI 0806 also shows the entrance to Hálsaból. The municipality is the
+source of the meeting documents. Individual photographer unconfirmed.
+Landslag, drawing U-100. Used to estimate the viewing decks, paths and parking.
+https://www.grundarfjordur.is/is/stjornsysla/baejarstjorn/fundargerdir/allar-fundargerdir/skipulags-og-umhverfisnefnd/724#2610005
+Hálsaból · Cottage details, observed in the guesthouse gallery.
+https://www.halsabol.is/gallery.php
+Summit viewpoints and dimensions, no photographic textures or splat colours
+from these three sources.
+Jozef Vacval · https://vacval.com/fotoalbumy/kirkjufell/album
+Emily Bei Cheng · 2023-07-13 summit drone photograph. Hand observations
+of ledges, ground wear and blocks were projected to the terrain.
+https://www.peakbagger.com/peak.aspx?pid=31029
+David Yarian · Trail approach, fence, gate positions and rock skyline.
+https://www.exploringtherockies.com/2021/08/21/kirkjufell-trip-report-an-icelandic-adventure/
+The south crest refinement uses skyline coordinates from the Cheng and
+Yarian images, seven other ground views and Caio Cezar's four aerial
+sequences. The Vacval view helps distinguish the rear plateau from the lip.
+See scripts/iceland/reconstruction/south36/summit-sections.json.
+
+KIRKJUFELL / EASTERN SLOPES, FORESHORE, CLOUDS AND APPROACH
+
+Sergei Gussev, Iceland, 28 June 2015. Wikimedia Commons. CC BY 2.0.
+https://creativecommons.org/licenses/by/2.0/
+The local photo numbers below identify views in cloud29/sources.json.
+166–169 informed the western breakwater. Views 168 and 170 informed
+the upper eastern ledge, 166 and 170 the lower slope. Views 170 and 172
+supplied local stereo and contrast for the gravel bars at the town edge.
+Cloud opacity was estimated from sky masks in 168, 171, 173, 174 and 175.
+Other views supported camera registration and checks. No source sky
+photograph is used as a backdrop. Processing included cropping,
+reprojection, geometric fitting and local contrast normalization.
+166  https://commons.wikimedia.org/wiki/File:Iceland_(19826263149).jpg
+167  https://commons.wikimedia.org/wiki/File:Iceland_(19824950260).jpg
+168  https://commons.wikimedia.org/wiki/File:Iceland_(19390338584).jpg
+169  https://commons.wikimedia.org/wiki/File:Iceland_(19824985770).jpg
+170  https://commons.wikimedia.org/wiki/File:Iceland_(20012980985).jpg
+171  https://commons.wikimedia.org/wiki/File:Iceland_(20005250002).jpg
+172  https://commons.wikimedia.org/wiki/File:Iceland_(19825057230).jpg
+173  https://commons.wikimedia.org/wiki/File:Iceland_(20013053155).jpg
+174  https://commons.wikimedia.org/wiki/File:Iceland_(19392113113).jpg
+175  https://commons.wikimedia.org/wiki/File:Iceland_(19390495854).jpg
+176  https://commons.wikimedia.org/wiki/File:Iceland_(20013088635).jpg
+177  https://commons.wikimedia.org/wiki/File:Iceland_(45876991612).jpg
+178  https://commons.wikimedia.org/wiki/File:Iceland_(19986871296).jpg
+
+Joe deSousa · Mt. Kirkjufell (29324423858). CC0. Sky comparison only.
+https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(29324423858).jpg
+Eric Kilby · Kirkjufell 6-2023. CC BY-SA 2.0. A 1920 px preview was
+used for registration and visual checks, without copying its colours.
+https://commons.wikimedia.org/wiki/File:Kirkjufell_6-2023.jpg
+Paolova97 · Monte Kirkjufell (Luglio 2024). CC BY-SA 4.0. Silhouette,
+terrain and fence observations. Solar position estimated from capture
+time and location. The July sky and shadows are rendered in the scene.
+https://commons.wikimedia.org/wiki/File:Monte_Kirkjufell_(Luglio_2024).jpg
+Arctic Adventures · High viewpoint for comparison. Photographer unconfirmed.
+https://cn.adventures.is/iceland/attractions/kirkjufell/
+
+The path escarpment reuses calibrated views by Jeremy Bishop, Lee
+Vilenski, Thomas Heins, Koushik C and Joe deSousa with the 2021 survey.
+Additional dry colours came from Lee Vilenski, Koushik C and Joe deSousa.
+The south-bank Gaussian and colour pass uses Lee Vilenski, Joe deSousa
+(two views), Koushik C, Manuelarosi and Jakub Hałun. Thomas Heins
+also contributes geometry and spray-edge material observations.
+Jeremy Bishop's view was held aside for the local colour evaluation.
+The wet rock cover uses selected dry patches, local depth and surface
+detail from the Moss 001 scan credited above. The lower eastern return
+combines stereo from Joe deSousa, Eric Kilby and Nicholas Kampouris
+with the 2021 survey and observations of the existing cliff surface.
+The upper flow field is a model based on an estimated bed and lip.
+The shelf uses fine relief and contrast from Mossy Rock, Rob Tuytel,
+Poly Haven, CC0. Resampled diffuse, normal, height and occlusion channels.
+https://polyhaven.com/a/mossy_rock
+
+ArcticDEM Strips v4.1 · Claire Porter et al., Polar Geospatial Center.
+Eight of ten inspected 2 m strips (2019–2024) supported height estimates.
+Local subsets, quality filtering, translation and multi-date combination.
+CC BY 4.0. See north17/sources.json and north17/survey.json for strip IDs.
+https://creativecommons.org/licenses/by/4.0/
+https://doi.org/10.7910/DVN/C98DVS
+DEMs provided by the Polar Geospatial Center under NSF-OPP awards
+1043681, 1559691, 1542736, 1810976, and 2129685.
+Additional data access support from NSF-OPP awards 1043681, 1559691,
+2129685 and 2434541. https://www.pgc.umn.edu/guides/user-services/acknowledgement-policy/
+
+The north coast uses both July and August 2023 Sentinel-2 observations.
+The south walk uses film from Náttúrufræðistofnun, CC BY 4.0. Local
+contrast, relative relief and depressions were estimated from F16
+2983/2990/2991/2992 (1978), H04 949/950 (1983) and M16 3390/3391
+(1993). F16 2984 was set aside for checks. Frames from Caio Cezar's
+34476920 and 34476928 helped estimate seasonal cover, the verge and
+the roadside panel. For the eastern verge, frames 14, 74, 104, 134,
+164, 224 and 254 of 34476920 (zero-based) constrain the relative relief
+and broken patches of frost in web/iceland/rill.json. Frames 44 and 194
+were held out of that fit and used for comparison. Individual grass
+blades are procedural. Seasonal patches are not live weather observations.
+See scripts/iceland/reconstruction/rill30/README.md for the image checks.
+OpenStreetMap contributors · ODbL 1.0. The ascent retains alignments
+from ways 169284109 and 1197736446. Other references include 203731710
+at the breakwater and 372165161 at the Kirkjufellsá road bridge.
+https://www.openstreetmap.org/way/169284109
+https://www.openstreetmap.org/way/1197736446
+https://www.openstreetmap.org/way/203731710
+https://www.openstreetmap.org/way/372165161
+
+Icelandic Road and Coastal Administration (Vegagerðin). Bridge record
+54-12-1 Kirkjufellsá and construction abbreviations. Dimensions only.
+https://www.vegagerdin.is/media/2023/06/bruaskra_a_-tjodvegum.pdf#page=19
+https://www.vegagerdin.is/media/2025/04/bruaskra-skyringar.pdf
+Historic trail panel · Nature Classic, Ulli & Erich Haderer.
+https://www.nature-classic.at/tourenbuch/archiv-bergsteigen/1432-kirkjufell-snaefellsnes-island.html
+Earlier white sign · Grundarfjarðarbær, landowners' notice, November 2022.
+https://www.grundarfjordur.is/is/frettir-og-tilkynningar/kirkjufell-yfirlysing-landeigenda
+The two publishers are credited as sources. Individual photographers
+unconfirmed. The sign is a redrawn scene detail based on dated references.
+Neither photograph is included in the game. The historic signs do not
+describe current access conditions.
+
+KIRKJUFELLSFOSS / LOWER GRAVEL BAR
+
+Forebank survey, estimated multi-view geometry of the pointed boulder.
+Waitblock (Kirkjufellsfoss.jpg, CC BY-SA 4.0), Simon Strehl (CC BY 4.0)
+and Joe deSousa (28352251847, CC0) are credited and linked above.
+Additional view by Jakub Hałun, CC BY-SA 4.0.
+Kirkjufellsfoss, Iceland, 20230505 1405 5205.jpg
+https://commons.wikimedia.org/wiki/File:Kirkjufellsfoss,_Iceland,_20230505_1405_5205.jpg
+Only Joe deSousa's image supplied the 544 valid east-face luminance
+samples. Strehl's photograph informed the eroded lip and gravel channel.
+The hidden side and scattered gravel are inferred. Glenn Langhorst's
+video 13295821 was used for comparison only in this measurement.
+See scripts/iceland/reconstruction/bar30 for camera and point records.
+
+KIRKJUFELL / WESTERN SNOW AND FELLSENDI
+
+Contains modified Copernicus Sentinel data (2018, 2026).
+Sentinel-2 L2A, 26WPT. Earth Search and Sentinel COGs.
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_26WPT_20180620_0_L2A
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_26WPT_20260613_0_L2A
+https://dataspace.copernicus.eu/terms-and-conditions
+The June 2018 and June 2026 observations provide 10 m RGB and 20 m
+classification samples. The snow masks are estimates quantised to 5 bits.
+Sergei Gussev, images 173 and 174 above, CC BY 2.0. Fitted cameras,
+snow-gully masks and Route 54 height estimates. The rooflines, outbuilding
+and white fence were inferred from view 174. No original photo is bundled.
+The road grade also uses ArcticDEM 4.1 and ÍslandsDEM v1.0 credited above.
+© OpenStreetMap contributors, ODbL 1.0. Building plans and road alignment.
+https://www.openstreetmap.org/way/223927463
+https://www.openstreetmap.org/way/223927497
+https://www.openstreetmap.org/way/372165162
+Additional checks only. No colour samples, geometry or Gaussian training.
+Lee Vilenski, Grundarfjörður, Iceland (60746). CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(60746).jpg
+Chensiyuan, Grundarfjörður 2017 aerial panorama. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:1_grundarfj%C3%B6r%C3%B0ur_2017_aerial_pano.jpg
+
+KIRKJUFELL / SOUTHEAST BIGHT
+
+bight.json combines the eight ArcticDEM strips credited above with
+Náttúrufræðistofnun L28 frames 7654 and 7655 (22 July 1991), CC BY 4.0.
+The two monochrome scans provide local contrast and cut-bank boundaries.
+Contains modified Copernicus Sentinel data (2023). The July and August
+scenes listed above are used to filter wet ground and estimate exposure.
+Trail alignment © OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/way/174192948
+The 1975 frame 7726, Sergei Gussev's views 166, 168, 170, 172 and 178
+(CC BY 2.0) and Joe deSousa's view 97 (CC0) support visual checks only
+for this shore. See scripts/iceland/reconstruction/bight31/sources.json.
+The waves, individual stones and wet sheen are inferred.
+
+Kirkjufell, southeast meadow building · kirkjufell-stead.js
+The L-shaped plan uses © OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/way/792217631
+https://www.openstreetmap.org/copyright
+Roof heights were estimated from marks on Sergei Gussev’s Iceland
+168, 170, 172 and 178 (CC BY 2.0, linked above) and the 0806 oblique
+view from Grundarfjarðarbær. Joe deSousa’s Grundarfjörður, Iceland
+(42541650734), CC0, informed the visual check and weathered appearance.
+https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42541650734).jpg
+The dark wall, pale wing, weathering and openings are approximations.
+No municipal photo or sampled image texture is included in the model.
+See scripts/iceland/reconstruction/stead31/sources.json.
+
+Northwest coastal meadow · coastal-meadow.json, coastal-houses.js
+Building outlines © OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
+Ways 242779393, 242779398, 250746412, 487956074, 487956077, 487956078,
+487956083, 543879875 and 1503781673 were fitted as twenty volumes.
+Roof heights, wall details, doors and windows are inferred.
+The field uses the Náttúrufræðistofnun 1991-07-22 orthomosaic, CC BY 4.0,
+and the eight ArcticDEM strips credited above. Grayscale residuals and
+surface agreement inform the pattern and contrast, not new terrain.
+Contains modified Copernicus Sentinel data 2023, 2026.
+Sentinel-2 L2A 26WPT · Earth Search / Sentinel COGs. The 2023-07-11,
+2023-08-13 and 2026-06-13 scenes above are combined with 2026-09-08.
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_26WPT_20260908_0_L2A
+https://dataspace.copernicus.eu/terms-and-conditions
+Caio Cezar (Pexels 34476925 and 34476924), Emily Bei Cheng, Jozef Vacval
+and Joe deSousa (42317168545, CC0) provided the comparison views.
+No camera image from these authors is included in this meadow model.
+See scripts/iceland/reconstruction/meadow33/{sources,footprints}.json.
+
+Hóp · western marsh and seasonal shoreline, web/iceland/hop.json
+Lake outline © OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/way/472800203
+https://www.openstreetmap.org/copyright
+The projected outline bounds both stages on the existing terrain.
+Náttúrufræðistofnun, CC BY 4.0. Local shoreline contrast from 1975-09-04
+D26 7725/7726 and the 1991-07-22 orthomosaic, supported by ÍslandsDEM v1.0
+and the eight ArcticDEM strips credited above. These inputs shape the
+wet ground and open water masks. No absolute water level was surveyed.
+Contains modified Copernicus Sentinel data 2018, 2019, 2020, 2021, 2022,
+2023, 2024, 2025, 2026. Sentinel-2 L2A 26WPT, Earth Search / Sentinel COGs.
+Five existing scenes define the low stage. The clearer-day preset adds the
+connected part of an estimate from 58 dates, with a three-date minimum.
+Green and near-infrared reflectance supplement the classifications on
+2023-07-31, 2026-05-19 and 2026-08-31. One vote per observation date.
+https://dataspace.copernicus.eu/terms-and-conditions
+Comparison only · Emily Bei Cheng, Jozef Vacval and Caio Cezar.
+Sources, product links and the original lake outline are listed in
+scripts/iceland/reconstruction/hop33/{sources,prior}.json.
+
+Kirkjufell, east slope and southern rock bands
+In detail.json, eastern-gullies uses six 2019–2023 ArcticDEM strips
+and four stereo pairs from Náttúrufræðistofnun (CC BY 4.0), DMA23
+3638/3639, D26 7725/7726 and L28 7654/7655, 7655/7656. Two 2024 strips
+were used for checks. The 1957 pair was excluded. eastern-cover.json
+uses local contrast from these photos except 7654, with rock colour
+and positions from Joe deSousa (42541650734, CC0) and Sergei Gussev
+(166, 170, CC BY 2.0). See scripts/iceland/reconstruction/east31.
+The nine aerial views in bench.json come from Caio Cezar, Pexels
+34476928 and 34476925. Registration also uses the photographs by
+Mustang Joe (51636864605) and Joe deSousa (45524177525), both CC0.
+The images constrain local contrast on the south face. Comparisons
+include Mustang Joe (47929730436, CC0) and flights 34476920 and
+34476924. See scripts/iceland/reconstruction/bench32.
+The simulated upper lip and recirculating foam in water-crest.js use
+motion cues from Filippo V, Pexels 32153148. See scripts/iceland/reconstruction/wash32.
+
+Breiðafjörður and Hálsaból
+headland.json uses a 50 m subset of ÍslandsDEM v1.0, Náttúrufræðistofnun
+(CC BY 4.0). Distant ridges were simplified and projected with estimated
+curvature and refraction. east-ridge.json uses a 10 m subset and local
+lighting estimates from nine aerial views by Caio Cezar (Pexels
+34476928 and 34476925). See scripts/iceland/reconstruction/horizon33.
+halsabol.json uses frames 14, 164, 344, 494, 644, 794 of 34476928 and
+74, 434, 524 of 34476925 for alignment and autumn pasture contrast.
+The lower channel in pasture-bands.js uses 14, 374 and 794 of 34476928.
+Frame indices start at zero. Buildings and roads use the existing
+OpenStreetMap masks. Flights 34476920, 34476924, Paolova97's July 2024
+view and the municipal aerial views 0806 and 0809 provided comparison
+views for this work. See scripts/iceland/reconstruction/farm33.
+
+Kirkjufellsfoss, lower south bank and eastern approach
+sod.json uses the two photographs by Joe deSousa (29432886018 and
+28352251847, CC0), Thomas Heins (Kirkjufellsfoss1, CC BY 4.0) and
+Simon Strehl (Kirkjufellsfoss 2025, CC BY 4.0), linked above.
+Joe deSousa and Simon Strehl supplied the three colour views used
+for the registered texture sod.webp, the moss mask in sod-cover.json
+and the local anisotropic Gaussians in sod-field.json. Thomas Heins
+supplied geometry only. Jakub Hałun (20230505 1405 5205, CC BY-SA 4.0)
+supplied a comparison view for this part of the bank. The dry turf
+texture in sod-ground.webp and the ground mask in sod-cover.json use
+a resampled, graded crop of the 2021-08-17 monitoring orthomosaic
+by Náttúrufræðistofnun (CC BY 4.0). See scripts/iceland/reconstruction/southbank34.
+The split turf and basalt edges in sod-return.js use the deSousa and
+Strehl views for shape, the shared camera solution and an existing
+2021 ground cover map. The orthomosaic also locates the transverse
+edges of nine steps, the adjoining shoulders and guide ropes in
+east-steps.js. Step heights, timber, gravel and hidden surfaces are
+inferred. Footpath, step count and fine gravel path © OpenStreetMap
+contributors (ODbL 1.0). Source records and cropped image measurements
+are described in scripts/iceland/reconstruction/trail34.
+The turning-loop.json gravel edge and adjacent patch of bank.webp
+use the same 2021 monitoring orthomosaic. The terrace35.json grass ridge
+uses stereo matches from the deSousa, Heins and Nicholas Kampouris
+(Waterfalls in Kirkjufell, CC0) photographs. The Strehl view contributes
+to registration. Its surface colours and mask (terrace35.webp, terrace35.json)
+use reprojected deSousa images and a separate resampled crop of the
+Náttúrufræðistofnun orthomosaic. See shelves35 for the measured areas.
+The upper south channel was also checked against Donal Ruane's 5254508.
+The northern rock rib in detail.json and local surface variations in
+head-grain.json are aligned to 1957, 1959 and 1991 aerial imagery.
+Material coverage also uses Mustang Joe 42875827204 and 53758051713
+(CC0) and Sergei Gussev 19826263149 and 20012980985 (CC BY 2.0).
+Photographs were projected, masked and reduced to surface statistics.
+Source links and licenses are listed above and in north35/sources.json.
+https://www.openstreetmap.org/way/496973188
+https://www.openstreetmap.org/way/1281226697
+https://www.openstreetmap.org/way/1281226696
+https://www.openstreetmap.org/copyright
+
+Additional views of the mountain and coastal farms
+pjt56 · Grundarfjördur Panorama-pjt1.jpg (CC BY-SA 3.0).
+East face comparison only. https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6rdur_Panorama-pjt1.jpg
+Mustang Joe · Mt. Kirkjufell, Grundarfjörður, Iceland (47929730436).jpg
+South face comparison only (CC0).
+https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_%2847929730436%29.jpg
+Joe deSousa · Kirkjufell Mountain, Grundarfjörður, Iceland (42317168545).jpg
+North face comparison and a visual guide to the northwest farm roofs (CC0).
+https://commons.wikimedia.org/wiki/File:Kirkjufell_Mountain,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42317168545).jpg
+
+潜水小屋 / Submarine journey
+The marine animals, reefs, seafloor and underwater ambience are generated
+in the application. The observation window and flying cottage reuse the
+home project's geometry. The reference links open YouTube's player.
+No YouTube recordings, frames, thumbnails or audio are included.
+
+遨游深海 · 旧版自由潜游 / Ocean dive (classic route only)
+Underwater recording of humpback whales and snapping shrimp in American Samoa
+National Park. NOAA PMEL Acoustics Program, https://www.pmel.noaa.gov/acoustics/multimedia.html
+HB-ship-AMSNP.wav converted to mono MP3. Synthetic ambient sound added separately.
+Diffuse and OpenGL normal maps converted to WebP. Poly Haven, CC0.
+Rob Tuytel: https://polyhaven.com/a/coast_sand_rocks_02
+Dimitrios Savva and Rico Cilliers: https://polyhaven.com/a/rock_boulder_dry

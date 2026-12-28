@@ -1,0 +1,253 @@
+{
+ "poses": 40,
+ "bitIdentical": 23,
+ "maxMean": 0.1582445,
+ "columns": [
+  "mean",
+  "max",
+  "P99.9",
+  "identical"
+ ],
+ "difference": {
+  "close141x0": [
+   0.1582445,
+   31,
+   5,
+   false
+  ],
+  "summer108x0": [
+   0.0005329,
+   4,
+   0,
+   false
+  ],
+  "bay170x0": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "verandax0": [
+   0.0002945,
+   2,
+   0,
+   false
+  ],
+  "abovex0": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ship78x0": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ridgex0": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "cabinx0": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "close141x1": [
+   0.0345886,
+   38,
+   3,
+   false
+  ],
+  "summer108x1": [
+   0.0008112,
+   12,
+   0,
+   false
+  ],
+  "bay170x1": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "verandax1": [
+   0.0003624,
+   4,
+   0,
+   false
+  ],
+  "abovex1": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ship78x1": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ridgex1": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "cabinx1": [
+   0.0001506,
+   2,
+   0,
+   false
+  ],
+  "close141x2": [
+   0.0349415,
+   79,
+   3,
+   false
+  ],
+  "summer108x2": [
+   0.001477,
+   13,
+   1,
+   false
+  ],
+  "bay170x2": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "verandax2": [
+   0.0007935,
+   5,
+   0,
+   false
+  ],
+  "abovex2": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ship78x2": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ridgex2": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "cabinx2": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "close141x3": [
+   0.0140498,
+   23,
+   2,
+   false
+  ],
+  "summer108x3": [
+   0.0001631,
+   2,
+   0,
+   false
+  ],
+  "bay170x3": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "verandax3": [
+   0.0004244,
+   2,
+   0,
+   false
+  ],
+  "abovex3": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ship78x3": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ridgex3": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "cabinx3": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "close141x4": [
+   0.0341037,
+   82,
+   3,
+   false
+  ],
+  "summer108x4": [
+   0.0010017,
+   17,
+   0,
+   false
+  ],
+  "bay170x4": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "verandax4": [
+   0.0005972,
+   4,
+   0,
+   false
+  ],
+  "abovex4": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ship78x4": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "ridgex4": [
+   0.0,
+   0,
+   0,
+   true
+  ],
+  "cabinx4": [
+   2.21e-05,
+   1,
+   0,
+   false
+  ]
+ }
+}

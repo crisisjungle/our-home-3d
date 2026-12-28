@@ -1,0 +1,292 @@
+[
+ {
+  "id": 65,
+  "file": "refs/video/clips/sony/65.jpg",
+  "P": [
+   [
+    1440.6864244580506,
+    -7742.120238653305,
+    144.2793383306669,
+    19360277.470755298
+   ],
+   [
+    1328.173594751937,
+    -212.17369359229994,
+    -7627.397847025097,
+    4976000.552297109
+   ],
+   [
+    0.9980373804547731,
+    -0.0621290900962548,
+    0.00783347807718955,
+    3495.353298753836
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Kirkjufell_-_35315960722.jpg",
+  "author": "salomon10",
+  "license": "CC BY 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kirkjufell_-_35315960722.jpg",
+  "gain": 0.71
+ },
+ {
+  "id": 78,
+  "file": "refs/video/clips/nikon/78.jpg",
+  "P": [
+   [
+    -3670.8053470788454,
+    368.01281451309285,
+    473.3161036151878,
+    3909265.948284723
+   ],
+   [
+    -1191.7522537542923,
+    -1628.3126064843239,
+    -2778.208115488425,
+    7353097.714870832
+   ],
+   [
+    -0.570340673153118,
+    -0.7845716029607289,
+    0.2432260602297389,
+    3486.6567377611345
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42875827204).jpg",
+  "author": "Mustang Joe",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mount_Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2842875827204%29.jpg",
+  "gain": 1.08
+ },
+ {
+  "id": 94,
+  "file": "refs/video/clips/nikon/94.jpg",
+  "P": [
+   [
+    -8534.300721230013,
+    -268.1606123039011,
+    131.60465367892715,
+    9198670.428481197
+   ],
+   [
+    -344.09119081537125,
+    -2208.1273801269044,
+    -8116.9659155860345,
+    11979766.085322725
+   ],
+   [
+    -0.19257578376288648,
+    -0.9744753457595501,
+    0.11537923563152643,
+    5200.878144192148
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Kirkjufell_Mountain,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(53758051713).jpg",
+  "author": "Mustang Joe",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Kirkjufell_Mountain%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853758051713%29.jpg",
+  "gain": 1.42
+ },
+ {
+  "id": 168,
+  "file": "refs/video/clips/phone/168.jpg",
+  "P": [
+   [
+    317.24405035675755,
+    3242.17361611626,
+    139.00107444100385,
+    466354.02445195883
+   ],
+   [
+    -1155.2804922417215,
+    845.9171483654566,
+    -2723.262382799329,
+    2319553.549442173
+   ],
+   [
+    -0.8114864913887827,
+    0.5795615438305906,
+    0.07482039298363467,
+    1599.5325217169093
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Iceland_(19390338584).jpg",
+  "author": "Sergei Gussev",
+  "license": "CC BY 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Iceland_%2819390338584%29.jpg",
+  "gain": 0.69
+ },
+ {
+  "id": 170,
+  "file": "refs/video/clips/phone/170.jpg",
+  "P": [
+   [
+    1600.8702843862475,
+    2809.9437461381576,
+    273.44379697573237,
+    -748732.2823939151
+   ],
+   [
+    -925.1245470276111,
+    1482.4848285344021,
+    -2512.862180790788,
+    1891465.9342447328
+   ],
+   [
+    -0.4975357450621206,
+    0.8452954369975065,
+    0.19476603034583534,
+    1027.8348247435588
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Iceland_(20012980985).jpg",
+  "author": "Sergei Gussev",
+  "license": "CC BY 2.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Iceland_%2820012980985%29.jpg",
+  "gain": 0.81
+ },
+ {
+  "id": 81,
+  "file": "refs/video/clips/nikon/81.jpg",
+  "P": [
+   [
+    2918.6589470490776,
+    3372.931578120274,
+    207.32361366466847,
+    -879069.1272223343
+   ],
+   [
+    -595.421308786778,
+    1369.5532281694268,
+    -3897.1807734446797,
+    1073831.6397648766
+   ],
+   [
+    -0.40124363437777044,
+    0.9100491855092846,
+    0.1039905083418955,
+    701.4451554542612
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(53154146167).jpg",
+  "author": "Mustang Joe",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2853154146167%29.jpg",
+  "gain": 0.53
+ },
+ {
+  "id": 82,
+  "file": "refs/video/clips/nikon/82.jpg",
+  "P": [
+   [
+    6785.989076354305,
+    2147.4586901374705,
+    304.22100977860816,
+    -1725106.9369362458
+   ],
+   [
+    -60.98443422081062,
+    2273.234997477675,
+    -6598.356067086941,
+    684820.3787619229
+   ],
+   [
+    -0.03645917145492747,
+    0.9885119428839567,
+    0.14667947229454187,
+    264.6053573984798
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(51636864605).jpg",
+  "author": "Mustang Joe",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2851636864605%29.jpg",
+  "gain": 1.32
+ },
+ {
+  "id": 99,
+  "file": "refs/video/clips/nikon/99.jpg",
+  "P": [
+   [
+    2431.420996649237,
+    2141.136007695222,
+    -106.97999757667554,
+    20129.05432022055
+   ],
+   [
+    -146.56245715295404,
+    1182.9851643495133,
+    -2653.794261686379,
+    98413.71492930416
+   ],
+   [
+    -0.08848344474671961,
+    0.9954887521868101,
+    -0.034246522090602964,
+    37.778539276918416
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(45524177525).jpg",
+  "author": "Joe deSousa",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2845524177525%29.jpg",
+  "gain": 0.86
+ },
+ {
+  "id": 100,
+  "file": "refs/video/clips/nikon/100.jpg",
+  "P": [
+   [
+    2753.5949975780986,
+    2316.0466446177707,
+    -188.75533159747098,
+    -55164.20410146458
+   ],
+   [
+    -218.37174064976801,
+    1067.9098410345448,
+    -3122.6579063749523,
+    104576.45115977248
+   ],
+   [
+    -0.13836767811821854,
+    0.9883842648172142,
+    -0.06285642937606274,
+    41.044818755203664
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(43195361691).jpg",
+  "author": "Joe deSousa",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mt._Kirkjufell%2C_Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2843195361691%29.jpg",
+  "gain": 0.5
+ },
+ {
+  "id": 97,
+  "file": "refs/video/clips/nikon/97-rectilinear-hi.jpg",
+  "P": [
+   [
+    -446.0045208963768,
+    5332.528687269093,
+    175.91097315740777,
+    -1465038.772580308
+   ],
+   [
+    -1134.1494773245572,
+    360.50717480493915,
+    -4862.611072632031,
+    3519225.1153200283
+   ],
+   [
+    -0.9494907259351913,
+    0.30181049848725705,
+    0.08589402986201551,
+    2808.83265794038
+   ]
+  ],
+  "source": "https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur,_Iceland_(42541650734).jpg",
+  "author": "Joe deSousa",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Grundarfj%C3%B6r%C3%B0ur%2C_Iceland_%2842541650734%29.jpg",
+  "gain": 1.13
+ }
+]

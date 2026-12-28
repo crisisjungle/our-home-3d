@@ -1,0 +1,212 @@
+.sky-cover{width:100%;aspect-ratio:1.9;height:auto;background:#609fc5;background-size:cover;background-position:center}
+.sky-cover.cliffs{background-color:#936146}
+.boarding .world-cards button{display:flex;flex-direction:column}
+.boarding .world-cards .sky-cover{height:auto;aspect-ratio:1.9}
+.boarding #crew-offer{display:flex;gap:12px;align-items:center;padding:12px 0;margin:12px 0 8px;border-block:1px solid var(--rule);font-size:13px;color:var(--muted)}
+.boarding #crew-offer button{white-space:nowrap;color:var(--gold);background:var(--wash)}
+.boarding #current-flight button{font-weight:500}
+#voyage.crew-waiting{color:var(--gold)}
+#voyage.crew-waiting:after{content:"同飞";color:#ffe4ab}
+/* In flight the heading and readouts let clicks pass through to the physical yoke. */
+#journey{inset:0;display:block;background:linear-gradient(#02112470,transparent 20%,transparent 72%,#020d1d94)}
+#journey>div:where(:not(.heading,.logbook)){display:flex;align-items:center;position:absolute}
+#journey output{padding:0}
+.balloon-flight #crew-role{padding-left:9px;color:var(--gold);border-left:1px solid #fffa}
+#journey :is(.helm,.lens){right:calc(var(--edge) - 8px);top:var(--top)}
+#journey .lens{top:calc(var(--top) + var(--tap) + 4px)}
+#journey :is(.helm,.lens) button{width:var(--cell);padding:0}
+#journey :is(.helm,.lens) button[aria-pressed=true]::after{
+ content:"";position:absolute;bottom:1px;left:50%;width:10px;height:1px;background:var(--gold);transform:translateX(-50%)
+}
+#journey :is(.helm,.lens) [data-caption]{display:none}
+#journey :is(#skim,#submerge){width:auto;min-width:calc(var(--cell) * 1.74);gap:4px;font-size:12px}
+#journey :is(#skim,#submerge) svg{width:17px}
+#journey :is(#skim,#submerge) [data-caption]{display:inline}
+.airborne:not(.cabin) #next-window,.airborne #park[aria-pressed=false] svg+svg,
+.airborne #park[aria-pressed=true] svg:first-child{display:none}
+#journey #park:after{display:none}
+#journey #roof-view{display:none}
+.airborne.cabin #journey:not(.delegated) #roof-view,.airborne.at-helm #journey #roof-view{
+ display:block;position:absolute;right:var(--edge);top:calc(var(--top) + var(--tap) * 2 + 13px);
+ padding:0;min-height:32px;transform:none;color:var(--paper)
+}
+.balloon-flight #roof-view span{display:flex;gap:5px;align-items:center;font-size:11.5px;letter-spacing:.1em}
+#journey #roof-view svg{width:15px}
+.balloon-flight #roof-view span:after{content:"＋";color:var(--gold)}
+#journey #roof-view[aria-pressed=true]{
+ width:clamp(140px,15vw,240px);aspect-ratio:1.43;border:1px solid #fff9;
+ box-shadow:0 1px 6px #0005,inset 0 -42px 36px -30px #041629cd
+}
+.balloon-flight #roof-view[aria-pressed=true] span{position:absolute;left:8px;bottom:3px}
+.balloon-flight #roof-view[aria-pressed=true] span:after{content:"−"}
+
+/* The two instrument faces are pointer-transparent. Only the small controls
+   below them can intercept a gesture aimed at the moving yoke. */
+#journey :is(.airspeed,.altimeter){
+ flex-direction:column;align-items:flex-start;bottom:calc(var(--base) + var(--hands) + 8px);
+ gap:6px;white-space:nowrap
+}
+#journey .airspeed{left:var(--edge)}
+#journey .altimeter{right:var(--edge);align-items:flex-end}
+@media(min-width:946px) and (min-height:576px) and (pointer:fine){
+ #journey .altimeter{display:grid;grid-template-columns:auto auto;align-items:center;justify-items:end;column-gap:15px}
+ #journey .altimeter :is(.caption,.lift-dial){grid-column:1 / -1}
+ #journey .altimeter .reading{grid-area:2 / 2}
+ #journey #gas{grid-area:2 / 1}
+}
+#journey .lift-dial{display:flex;gap:3px}
+#journey .lift-dial i{flex:1;background:#e3f1ff6e}
+#journey .lift-dial i.full{background:var(--gold)}
+#journey #gas{font-size:11.5px;letter-spacing:.05em}
+.balloon-flight #lift-event{
+ position:absolute;opacity:0;bottom:calc(100% + 13px);right:0;
+ font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--gold)
+}
+#journey :is(.steer,.winch){bottom:var(--base);gap:0}
+#journey .steer{left:calc(var(--edge) - 8px)}
+#journey .winch{right:calc(var(--edge) - 8px);gap:12px}
+#journey .steer button{min-height:var(--hands);min-width:34px;touch-action:none}
+#journey .steer [data-key=KeyS] svg{transform:rotate(180deg)}
+#journey .steer [data-key=KeyD] svg{transform:scaleX(-1)}
+#journey #boost{margin-left:6px;gap:4px;letter-spacing:.12em}
+#journey .winch button{min-height:var(--hands);touch-action:none;-webkit-touch-callout:none}
+#journey .winch svg{width:19px}
+#journey.operator .steer,#journey.delegated .winch{display:none}
+#journey #pilotHint{
+ display:flex;align-items:center;justify-content:center;gap:18px;opacity:1;position:absolute;
+ left:50%;transform:translateX(-50%);bottom:var(--base);height:var(--hands);margin:0;
+ font-size:12px;font-weight:550;letter-spacing:.07em;white-space:nowrap
+}
+.airborne.at-helm #journey #pilotHint{bottom:auto;top:calc(var(--top) + 36px);font-size:11px;height:25px}
+body.airborne :is(#note,#route-alert){
+ position:fixed;top:calc(var(--top) + 66px);bottom:auto;left:var(--edge);transform:none;
+ color:var(--paper);background:none;text-align:left;font-size:13px;line-height:1.6;
+ font-weight:550;text-shadow:var(--shadow);letter-spacing:.06em;
+ border-radius:0;box-shadow:none;padding:0;max-width:min(27vw,330px);white-space:normal
+}
+body.airborne :is(#note,#route-alert):before{content:"◇";color:var(--gold);margin-right:6px}
+.balloon-flight #route-alert:empty,.balloon-flight #journey:has(~ #note:not([hidden])) #route-alert{display:none}
+.balloon-flight.scenic #journey{background:none}
+.balloon-flight.scenic #journey>:not(.lens),.balloon-flight.scenic :is(#weather,#guide,#wind-sound,#skim,#submerge),
+.balloon-flight.scenic :is(#stick,#note,#bar,#tip,#actions){display:none!important}
+.balloon-flight.scenic #journey .lens{opacity:0;top:var(--top);transition:opacity .15s}
+.balloon-flight.scenic #journey .lens:is(:hover,:focus-within){opacity:.9}
+
+@media(max-width:1080px),(max-height:620px){
+ body.airborne{--edge:max(20px,env(safe-area-inset-left),env(safe-area-inset-right));--base:max(15px,env(safe-area-inset-bottom));--top:max(16px,env(safe-area-inset-top))}
+ #journey .heading{width:26vw}
+ #journey #pilotHint{gap:12px;font-size:11.5px}
+}
+@media(max-width:945px),(max-height:575px){
+ #journey #pilotHint{display:none}
+ #journey .logbook{gap:7px}
+ #journey .wings{width:39px;height:36px}
+ #journey .miles{font-size:10.5px}
+ #journey .scene-title{font-size:17px}
+ #journey :is(#skim,#submerge){min-width:calc(var(--cell) * 1.54)}
+ #journey .airspeed{bottom:calc(var(--base) + var(--hands) + 29px)}
+ #journey #gas{position:static;font-size:11px}
+}
+@media(pointer:coarse),(max-width:740px){
+ body.airborne{--hands:43px}
+ #journey #pilotHint{display:none}
+ .balloon-flight.scenic #journey .lens{opacity:.45}
+ #journey .steer{display:grid;grid-template-columns:repeat(3,var(--hands))}
+ #journey .steer button{padding:0}
+ #journey :is(.steer,.winch) button:active{background:#ffdc901f}
+ #journey .steer [data-key=KeyS]{grid-column:2;grid-row:2}
+ #journey #boost{margin:0;grid-column:1;grid-row:2;display:flex;flex-direction:column;font-size:10px;gap:0}
+ #journey :is(.airspeed,.altimeter){bottom:calc(var(--base) + var(--hands) * 2 + 8px);gap:4px}
+ #journey .airspeed{bottom:calc(var(--base) + var(--hands) * 2 + 27px)}
+ #journey .winch{gap:5px}
+ #journey .winch button{min-width:50px;min-height:calc(var(--hands) * 2);flex-direction:column;gap:5px}
+ #journey .winch svg{height:22px;width:22px}
+ #journey #gas{position:static;font-size:11px}
+ .airborne.cabin #journey .airspeed{bottom:max(155px,calc(var(--base) + 128px))}
+ .airborne.cabin #journey .steer{bottom:calc(var(--base) + var(--hands) * 2 + 6px);left:auto;right:calc(var(--edge) - 5px)}
+ .airborne.cabin #journey:not(.operator) .altimeter{bottom:calc(var(--base) + var(--hands) * 4 + 16px)}
+}
+@media(max-width:790px),(max-height:495px){
+ body.airborne{
+  --cell:32px;--tap:34px;--hands:40px;--meter:113px;
+  --edge:max(14px,env(safe-area-inset-left),env(safe-area-inset-right));--base:max(10px,env(safe-area-inset-bottom));
+  --top:max(10px,env(safe-area-inset-top))
+ }
+ #journey .heading{width:24vw}
+ #journey :is(.helm,.lens) svg{width:18px;height:18px}
+ #journey :is(#skim,#submerge){gap:3px;min-width:48px;font-size:11px}
+ #journey :is(#skim,#submerge) svg{width:15px}
+ #journey .caption{font-size:11px;gap:3px}
+ #journey #climb{font-size:10px}
+ #journey .reading output{font-size:29px}
+ #journey #roof-view[aria-pressed=true]{width:122px}
+ #journey .miles:has(#crew-role:not([hidden])) #mileage{display:none}
+ #journey #crew-role{padding:0;border:none}
+}
+@media(max-width:640px) and (min-height:521px){
+ body.airborne{
+  --cell:clamp(31px,9.5vw,41px);--tap:clamp(34px,9.5vw,42px);
+  --top:max(13px,env(safe-area-inset-top));--base:max(13px,env(safe-area-inset-bottom));
+  --hands:clamp(40px,11.6vw,46px);--meter:clamp(98px,28vw,126px)
+ }
+ #journey .logbook{gap:5px}
+ #journey .wings{width:32px;height:33px}
+ #journey .scene-title{font-size:15px;max-width:25vw;letter-spacing:.05em}
+ #journey .miles{margin-top:1px;letter-spacing:.03em;gap:5px;font-size:10px}
+ #journey .miles:before{height:4px;width:4px}
+ #journey .heading{top:calc(var(--top) + var(--tap) * 2 + 11px);width:min(235px,57vw)}
+ #journey .lens{top:calc(var(--top) + var(--tap) + 2px)}
+ #journey :is(#skim,#submerge){min-width:calc(var(--cell) * 1.55)}
+ .airborne.cabin #journey:not(.delegated) #roof-view,.airborne.at-helm #journey #roof-view{
+  top:calc(var(--top) + var(--tap) * 2 + 53px)
+ }
+ #journey .winch{gap:2px}
+ #journey .winch button{min-width:56px;font-size:12px}
+ #journey #gas{font-size:10.5px}
+ #journey #lift-event{font-size:11px}
+ body.airborne :is(#note,#route-alert){top:calc(var(--top) + var(--tap) * 2 + 55px);max-width:47vw;font-size:11.5px}
+}
+@media(max-aspect-ratio:3/2) and (min-height:521px){
+ .airborne.at-helm #journey .altimeter{bottom:35%}
+ .airborne.at-helm #journey .airspeed{bottom:calc(35% + 18px)}
+}
+@media(max-width:380px){
+ #journey .wings{width:26px}
+ #journey .scene-title{font-size:14px;max-width:22vw;letter-spacing:.03em}
+ #journey #crew-role{max-width:78px;text-overflow:ellipsis;overflow:hidden}
+ .boarding #crew-offer span{font-size:11px}
+}
+/* Short landscape screens keep all flying inputs on one row. The cabin's
+   walking stick is independent and remains in the lower left corner. */
+@media(max-height:520px){
+ body.airborne{--base:max(7px,env(safe-area-inset-bottom));--hands:37px;--top:max(7px,env(safe-area-inset-top))}
+ #journey :is(.airspeed,.altimeter){bottom:calc(var(--base) + var(--hands) + 3px);gap:3px}
+ #journey .airspeed{bottom:calc(var(--base) + var(--hands) + 21px)}
+ #journey :is(.steer,.winch){display:flex;gap:0}
+ #journey .steer button{min-width:33px;padding:0}
+ #journey .winch button{min-height:var(--hands);flex-direction:row;font-size:11.5px}
+ #journey :is(.steer,.winch) svg{width:17px;height:17px}
+ #journey #boost{margin:0;gap:0;font-size:10px;flex-direction:column}
+ #journey #roof-view[aria-pressed=true]{width:110px}
+ #journey #lift-event{right:calc(100% + 5px);bottom:9px}
+ #journey #gas{font-size:10.5px}
+ .airborne.cabin #journey .steer{left:auto;right:calc(var(--edge) + 127px);bottom:var(--base)}
+ .airborne.cabin #journey .airspeed{bottom:calc(var(--base) + 62px);left:calc(var(--edge) + 130px)}
+ .airborne.cabin #journey:not(.operator) .altimeter{bottom:calc(var(--base) + var(--hands) + 3px)}
+}
+@media(prefers-reduced-motion:reduce){
+ #journey button,.balloon-flight.scenic #journey .lens{transition:none}
+ #journey button:active{transform:none}
+}
+/* Keep the live sea at the flight viewport size while it loads. */
+body:has(> #boarding-sea[open]) :is(#journey,#guidance,#note,#stick,#dot,#tip){display:none!important}
+#boarding-sea{--sea-fade:.24s;padding:0;border:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:transparent;color:white;overflow:hidden}
+#boarding-sea::backdrop{background:transparent}
+/* Return input immediately. Keep only the last sea frame visible as it fades. */
+#boarding-sea:not([open]){display:block;position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:10;transition:visibility 0s var(--sea-fade)}
+#boarding-sea iframe{border:0;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity var(--sea-fade) ease-out}
+#boarding-sea[open] iframe.ready{opacity:1}
+@media(prefers-reduced-motion:reduce){#boarding-sea{--sea-fade:0s}}
+body.at-helm #journey #next-window{display:flex}
+body.at-helm.over-yoke #view{cursor:grab}
+body.at-helm.drag-yoke #view{cursor:grabbing}

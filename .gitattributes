@@ -1,2 +1,4 @@
 *.csv text eol=crlf
 *.command text eol=lf
+web/**/*.webp filter=lfs diff=lfs merge=lfs -text
+web/**/*.bin filter=lfs diff=lfs merge=lfs -text

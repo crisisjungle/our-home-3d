@@ -1,0 +1,556 @@
+米兰圣母诞生主教座堂 · 外部与屋顶
+
+场景按米制建模。图纸用来确定尺度和结构。摄影测量发表图版、照片和视频用来核对外形。原始照片中仅下列单独列出的纹理衍生品随作品分发，保留各自许可。本节屋面与飞扶壁由项目生成，未引入视频或第三方网格。模型仍有推算与简化，尤其雕像并非逐尊扫描。
+
+随附纹理 · 制作过程见 scripts/europe/milan/ 下的 photos.py、detail.py、glass.py、apse.py、facade.py、west-lights.py、attic.py、screen_assets.py 和 north-slabs.py
+
+attic.webp · 1536 × 2048 和 terrace-relief.json · 按 CC BY-SA 4.0 分发。以下照片经透视校正、裁切与光照归一化，五组花饰按轮廓与明暗估算浮雕起伏。
+Josef Moser · 2018-03-26 · Dachaufgang b 的穿廊门楣上方砌块与披风正面衣褶，遮挡处借相邻石材补齐，衣褶仅保留灰度。Dachaufgang c 提供短披巾的衣褶、北侧走道暗带及两排各 12 块石板，第二排远端边界为推算。Dachaufgang d 的斜墙保留局部雨痕，并用于下层垂叶。
+https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Dachaufgang_b.jpg
+https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Dachaufgang_c.jpg
+https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Dachaufgang_d.jpg
+north-stones.webp、north-reveals.webp · Josef Moser，2018-03-26，见上列 Dachaufgang c。依据原图重新投影北侧第七跨的石板、扶壁墙和券腹，调平曝光，避开支架与强烈阴影。两排各 12 块，第二排超出画面的部分用相邻石料补齐。只应用于这一跨，纹理衍生品沿用 CC BY-SA 4.0。
+https://creativecommons.org/licenses/by-sa/4.0/
+
+北侧尖塔与人物 · 造型参考米兰大教堂管理局的尖塔目录。G52 的转头和右手姿态、G53 的左手提衣和右手按胸依据目录图文建模。塔身截面与标高根据露台照片估计。下廊三尊像按下列 Zairon 与上列 Moser 的照片核对轮廓，其余位置复用姿态，未据此认定身份。
+https://www.duomomilano.it/spire/santo-della-borea/
+https://www.duomomilano.it/en/spire/st-cyprien-de-genouillac/
+
+Zairon · 2018-10-04 · Strebewek 10 朝南坡面下部，四排分别 12、11、11、12 块。30 块取全板，15 块从可见部分延展，1 块完全挡住，借同排邻板。仅此一跨采用这组逐板纹理，未投印行人或设备。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Strebewek_10.jpg
+下层飞扶壁中档的拱圈交线、三叶尖、拱脚及压顶按同一张 Strebewek 10 与 Josef Moser 的阁道 c、d 参照精细档简化。靠拱券一侧的四叶孔以三角截面保存厚度，厚度来自已有近景模型，未新增图像纹理。南侧原机位为同一跨两边的近似投影，其余各跨复用同组结构，未逐跨实测。原片许可与上文相同。复核见 scripts/europe/milan/terrace-arch-check.mjs 及 terrace-switch.mjs。
+Zairon · Falconatura 2 的北侧下层石栏托座、裙板与两侧人物衣褶，3 的十字卷饰与侧芽，5、6 分别取高处棕叶冠的两面。两面的参考物未证实为同一朵冠饰。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_2.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_3.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_5.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_6.jpg
+北栏近景另用 Zairon 的 Falconatura 2 和 Josef Moser 的 Dachaufgang c。以两张原图的花孔、石柱、衣边和龛托轮廓调整立体构造，按石面小块的灰度中位数区分两跨山花的左右两面。原图与人物背景未贴入场景。取样、相机和标记见 scripts/europe/milan/rail-check.py 与 lowerGallery.json。轮廓与灰度衍生数据沿用下列许可。
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+west.webp 取自 Skarkkai 的 Milan-duomo-front-facade.jpg。矫正西立面透视，裁切、局部遮挡修补，按门窗墙面分别投影。
+https://commons.wikimedia.org/wiki/File:Milan-duomo-front-facade.jpg
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+
+west-lights.webp、west-lights.json、西窗与阳台雕刻的分区
+© José Luiz Bernardes Ribeiro · 2014-02-21，以下三张照片各自的衍生分区沿用 CC BY-SA 3.0。中央窗龛双像另与 Zairon 的照片合成，许可见下。裁取 960 像素宽的公开缩图，以灰度、手工标记和外轮廓分出石花孔、拱边石纹、托头像及日光下的铅条，在孔边作滤色延展。中央与北侧用各自照片，南侧仅参照北侧八臂花窗的窗心和三座尖山，原有南侧窗框和人物未替换。窗龛立像进深及背面、挑台人物背面按可见正面估计。
+Wrose · grill1.jpg · 中央花窗、两侧立像和四个窗台托头像
+https://commons.wikimedia.org/wiki/File:Window_-_Facade_of_the_Duomo_-_Milan_2014.jpg
+Wwheel · reliefCat87-960.jpg、Wwheel-1920.jpg · 北窗及窗台托头像。两侧立像、座托的轮廓和衣纹另从同一张照片的 1920 像素宽缩放版取样。原片宽 1635 像素，放大后的取样不增加原始细节。
+https://commons.wikimedia.org/wiki/File:Window_-_Facade_of_the_Duomo_-_Milan_2014_(2).jpg
+Wglass · glass2.jpg · 下部双像截面、衣褶、阳台栏杆与中央圆拱格栅。仅取下部两尊雕像作为贴图，未取上部花窗纹理。
+https://commons.wikimedia.org/wiki/File:Windows_-_Facade_of_the_Duomo_-_Milan_2014.jpg
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+W74 · W74-3840.jpg · Zairon，2018-10-04，Milano Cattedrale di Santa Maria Nascente Fassade Fenster
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Fenster.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+中央窗龛两尊立像、各自的石座和下部托雕从 W74（原片 3128 × 4526，采用 3840 像素宽公开缩放版）描轮廓、衣褶和手部。以 Wrose 左 18 点、右 15 点校正透视和局部色调，保留 W74 的细部，压低阳光投下的硬阴影。合成纹理、人物截面和轮廓按 CC BY-SA 4.0 共享。四尊身后按同一窗框的相邻石纹延展，手臂后的遮挡区作局部补色。人物进深、背部和贴墙方式为估计，未据面貌推断身份。窗边 82 枚卵形石饰的中心和节距取自 Wrose 与 Wwheel。
+复现时将上述五张图按所列文件名放入同一目录。scripts/europe/milan/west-lights.py 调用 west_jambs.py 检查原图散列、生成分区和截面。west-jambs-check.mjs 检查几何连接，west-jambs-fit.py 按原取景对照立像、衣摆和座托。Wglass 上半幅的中央窗区仅用来复查，两边的侧垛取样见 west-returns。
+west-arcade.webp、west-arcade.json · 西面高窗上的镂空石栏与托座
+中央上檐从左到右的八个头像、反弯拱内的百合卷纹和托座间的两条横饰取自上列 Zairon 的 W74。使用 W74-3840.jpg 逐个截取、描出正面宽度，按 CC BY-SA 4.0 共享。另用 José Luiz Bernardes Ribeiro 的 Wrose 核对头像节距和下缘。北段五个头像、不同的卷纹及横饰取自同作者的 Wwheel-1920.jpg，衍生分区和轮廓沿用 CC BY-SA 3.0。作者、日期、链接及许可见上。两段分别作灰度归一、局部明暗校正、滤色留边和曲面投影。同组的连续卷纹和横饰各取一格复用，各个头像分别取样。Wglass 上部的中央石栏用作跨机位对照，未用于这些纹理。
+南段石栏对照上列 Skarkkai 的 Milan-duomo-front-facade.jpg（1920 × 1280 缩图，CC0）。五个托座分别只有约 5 × 8 像素，保留各自的低频明暗、拱饰和横纹，未补画五官。檐口进深、叶片背面、铁格粗细及楼梯侧遮挡处按相邻结构估计。前栏九、六、六格包含收进立柱的两端半格，栏后仍保留可见的退墙与凹口。
+scripts/europe/milan/west-arcade.py PLATES --front front.jpg --check 复核三张来源与现有 west.webp 底图的散列、2312 × 176 石雕分区和截面数据。运行时拼在现有两张西面图上方，不改动原有窗玻璃的像素坐标。west-lights-check.mjs 同时运行 west-arcade-check.mjs。west-arcade-fit.py --views FILE 导出复查机位，--plates PLATES --render DIR 对照同宽原取景下的托座、花叶和反弯拱。
+
+west-gables.js 与 west-arcade.js 还原上方二十一座镂空山花。中央九座、侧翼各六座，每座尖拱上有一处水滴孔和两处侧孔，合计六十三处。两端有侧垛遮挡。石肋、叶钩、花顶与盲拱的可见轮廓参照 Wglass、Wwheel、Skarkkai 及下列广角，孔壁厚度、细叶背面和金属连接按照片估计。柱心、孔心与花顶分开量取，上层侧翼轴线取 ±13.816 米，柱距 1.3564 米。下层窗心及室内外玻璃位置沿用原测值。
+北窗外石缝另取 Wwheel-1920.jpg，对应 960 宽的 x=159–851、y=464–1495 内两侧墙面和上拱，避开玻璃。下檐外缘两窄条另取约 x=0–105、863–959，y=1097–1495。按墙面和两侧前突石垛分别校正透视、阴影、白平衡，接边处用原 west.webp 过渡。六小块放在 west-arcade.webp 余区，按原有西墙每米 34 像素拼合。Wwheel 衍生部分沿用 CC BY-SA 3.0。
+
+west-returns.webp、west-returns.json · 西立面中央石栏的两座双垛与两侧单垛
+José Luiz Bernardes Ribeiro，2014-02-21。上列 Wglass（glass2.jpg，960 × 1533）中 y=54–1193、左至 x=234 和右自 x=704 两条侧带用于上、下两层八尊立像、四个下排花托、双垛石纹及各层卷叶。上列 Wwheel（Wwheel-1920.jpg）用于北窗两个转角，在等宽 960 视图中约为 x=6–120、849–934，y=109–1072。正面轮廓、分区贴图和切面沿用 CC BY-SA 3.0，原片链接及许可见上。中央石栏、中央高窗的复查区域与这些侧带分开。另以上列 Saptarshi Pal 和 Pequod76 两幅核对转角与壁龛，仅作目视参考。
+Skarkkai 的 Milan-duomo-front-facade.jpg（front.jpg，1920 × 1280，CC0）提供两座单垛、上端封闭三角面，以及 Wglass 画幅外同一双垛的窄边。后者包括北侧外排两尊被画面截断的轮廓。两座单垛的人像各约 36 像素高，单用各自可辨的外轮廓及明暗。未补绘五官和文字。Wglass 轮廓与同一立面 CC0 照片衔接的部分也按 CC BY-SA 3.0 共享。
+Wwheel 北窗外侧还有一处后退的转角，另取约 x=117–196、y=141–1100 的返叶与花纹带。近照可见一侧，未将其镜像用于另一侧。Wglass 下排南北两侧在图上的脚高相差约 11 像素，邻近下檐也相差约 15 像素。按各自上下石缝量取，脚高分别占该段 30.3% 与 30.6%，因此分别校正石纹，保留同高的支座。原图按各自高度和轴线分段校正透视，转为灰阶后调整局部阴影并留边。遮挡处沿用同垛相邻未遮挡石面。模型内三道花檐约在 23.655–25.325、30.636–32.415、45.244–47.286 米。立像轮廓、三叶壁龛、花托与转角卷叶按照片正面描取，背部、进深、被遮住的手臂和托座连接均为估计。石材表面与人物颜色受照片曝光影响。
+scripts/europe/milan/west-returns.py PLATES --front front.jpg --check 校验三张来源的散列与 2312 × 600 图集中的原 27 块分区及 4 块侧塔立像分区。运行时接到同一份西立面纹理顶部。west-lights-check.mjs 同时执行 west-returns-check.mjs，复核两侧凹龛、十个承托位置、立像部件相交及纹理范围。check.mjs 检查两座登顶梯。west-returns-fit.py --plates PLATES --front front.jpg --render DIR 在原角度比较两侧 56 块区域与全景中间两列的四尊立像。局部相似度受光影与遮挡影响，不能换算为建筑精度。
+
+以下两幅广角用来核对南侧八臂窗心及上部山花。Saptarshi Pal（Pa8，glass8.jpg，1920 × 2560）只作复核，未参与山花尺寸拟合。Pequod76（Pe5，glass5.jpg，1920 × 1440）用于斜角量测。仅记录测点，未取两图像素制作材质。
+scripts/europe/milan/west-gables-fit.py --views FILE --plates WIDE --close PLATES --render DIR 复算机位与轮廓。两张广角的机位由窗框及托座求得，花顶未参与机位拟合。原照片与同尺寸渲染分别比较固定列最上缘和局部灰度。另列排除三处屋顶尖塔重叠的统计。west-gables-occlusion.mjs FILE 从这两台机位向实模发射光线。初版修正后，Pa8 画面约 (403,679) 与 (1601,713) 落在 86、59 号塔身，Pe5 的 (1321,760) 则落在 59 号塔上立像。Pe5 其余十个花顶仍比照片低 17–37 像素，南端偏差较大。广角照片在侧翼给出每格 1.34–1.45 米的不同升高量，现有机位和照片不足以将镜头偏差与绝对高程完全分开。同一 59 号像顶在 Pa8、Pe5 两条视线之间仍有约 30 与 28 像素的投影差，不适合单凭某一张去平移塔身。照片镜头畸变、尖塔重叠、光线与天空明暗差异都会影响结果。
+https://commons.wikimedia.org/wiki/File:Duomo_Di_Milano,_Front_Facade,_Milan,_Italy.jpg
+https://commons.wikimedia.org/wiki/File:Facciata_del_Duomo_(MI)_(part.).JPG
+
+西侧首跨 G59、G86 尖塔及立像 · west-needles.js
+以 Skarkkai 的 Milan-duomo-front-facade.jpg（Sk19，front.jpg，1920 × 1280）分别量出南、北像顶至脚面约 23、20 像素，两排塔身转折分别在 383、426 和 380、423 行。南立像手臂的悬空轮廓也见于上列 Pequod76 斜照 Pe5。另有本地西北斜照（Ob6，glass6.jpg，1920 × 1440，SHA-256 6dfa68f9632d98109c2f0dfe420852e21f223b6b518711659bb35536e40cf342），作者与许可信息未能从缓存确认，只量取位置，不随项目分发照片或其图块。上列 Saptarshi Pal 的 Pa8 在本次拟合中仍只作复核。除沿用原有石材外，本组未增加照片材质。
+从四个塔顶标记估算模型内像顶标高，保留原平面柱网和下层塔座。立像的衣褶、面部、手部与背面沿用通用石雕近似，未推断人物身份或道具。直棱、转折和窄颈按可见轮廓估计，背面叶片按周向重复。
+scripts/europe/milan/west-needles-fit.py --views FILE 从测点重建四个核验机位，另加 --plates WIDE 可校验四份原照。west-needles-check.mjs FILE 检查三档塔身连续高度、立像与石座相交、首跨两塔和山花在取样框内各自的三角面投影。west-gables-occlusion.mjs FILE 保留上述同点射线，Pe5 的 (1321,760) 与 Pa8 的 (1601,713) 现已透空，Pa8 的 (403,679) 仍落在 G86 立像。Pe5 南像投影偏差仍约 59 像素，详见米兰模块说明。
+
+前排侧塔 G12、G17 · west-aisle-towers.js
+仍用 Skarkkai 的 Milan-duomo-front-facade.jpg（front.jpg，CC0，1920 × 1280）。两座侧塔的封闭三角面按原图 x=527–583、1242–1298 及 y=387–436、390–439 从立像上方取样。原来分配给这两座山花的图集空间还容纳下龛及第二层四尊像的独立轮廓、明暗，见 west-returns.py 中的 AISLE。每尊像沿外缘取灰度，背景像素不进模型。G17 下像的前臂和衣摆走向另据 Pequod76 的 Pe5 斜照，未取该图像素。第三层两处窄小轮廓只有数像素，按可见剪影估计进深。侧孔前后贯通，背面、细小石棱及孔壁做法证据不足。中央高塔及金圣母未据此改动。
+scripts/europe/milan/west-aisle-fit.py --views FULL --plates WIDE 校验 Sk19、Pe5、Pa8 三份来源，输出三组临时机位。仅使用门、窗、托座及前排尖塔为机位约束。各层石带相对高度先由 Sk19 与 Pe5 估算，再以 Pa8 复核。加 --render DIR 输入 fullSk19.jpg、fullPe5.jpg 和 fullPa8.jpg，可复查固定区域的灰度相关系数。west-aisle-check.mjs 检查三档贯通孔、拱顶、承托和两层立像。west-needles-check.mjs FILE FULL 将两座前排塔、首跨塔及山花分别投影，辨认固定取样框中的前后层次。Pa8 北端原有 G86 的亮部在山花旁边，并未遮住山花。
+上两层截面另按 Sk19 和 Pa8 量取。第二层立像的肩线和衣摆参考 Pa8 的北塔 x=300–309、y=635–664 与南塔 x=1719–1733、y=629–666。沿用原 Sk19 的石像明暗，未取 Pa8 或 Pe5 的像素做贴图。旧图集 west-returns.webp 保持原样。折角和侧孔进深、孔顶收分按正面两侧投影及实体承托估计。狭缝中可见的暗影未用于增设立像。Pe5 仅对新增截面作留验。
+两块小石牌直接引用 Skarkkai 上述 CC0 正照的校正图 west.webp（2312 × 1632，见 scripts/europe/milan/photos.py），北塔从 (510,100) 至 (528,133)，南塔从 (1787,106) 至 (1801,138)。同图 x=496–501、540–546 的 y=77–135 与 x=1769–1774、1812–1817 的 y=80–140 分别可取 7、5、7、7 个局部亮点。据此估计石棱起伏的位置，无法由亮点确定叶纹数量、细部或背面。
+scripts/europe/milan/west-aisle-profile.py FULL --plates WIDE --render BEFORE --render AFTER 校验上述三张原片、校正图散列及原尺寸渲染，复算相对截面、局部亮点与取样偏移。Pa8 内侧两孔的上半部出现少量亮蓝，近景模型的四孔仍有直接贯通的视线。小顶与柱身进深、南侧外孔的模糊边缘和 Pe5 斜照石像光影仍有偏差，详见米兰模块说明。
+
+west-lights.webp 中的九个独立透光分区取自 inside/glassWest.webp。scripts/europe/iconography.py 已校正透视和颜色，west-lights.py 调转观察方向后分别缩放、裁边。各分区保留原许可。北上窗日景保留 Wwheel 实拍铅条，夜景下沿取自 im186L 的 74 × 62 像素局部。原片过曝，只沿用宽泛色光。Wrose 与 sg23L 联合估算中央石花进深，内堂视角及另两幅室内照片署名见 ../inside/CREDITS.txt。
+sg14L · assunta · Earthbanished · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:91.6.10-jpg-(53).jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+sg23L · trinity · Radosław Botev · CC BY 3.0 PL
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_-_Stained-glass_windows.jpg
+https://creativecommons.org/licenses/by/3.0/pl/
+sg69L、sg66L、sg49L、im132L、sg68L · ambrogio、carlo、michele、chiesa、sinagoga · Darafsh · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(90).jpg
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(74).jpg
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(150).jpg
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(72).jpg
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(89).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+im186L · tecla、northFoot · mat's eye · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Milano,_Gennaio_2011_(5364879392).jpg
+https://creativecommons.org/licenses/by/2.0/
+
+portal.webp 主图取自 Terragio67 的 Portale - Duomo (Milano) 2022。按 3550 × 5550 原图裁切缩放为 2592 × 4076，分别投影到青铜门、转角涡卷、天使头像、门楣、果树飞鸟门柱、两侧狮头与山花。门上石雕轮廓与 west-carvings.json 中对应的表面起伏按原许可共享。两侧边缘另含下列独立纹理分区。
+https://commons.wikimedia.org/wiki/File:Portale_-_Duomo_(Milano)_2022.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+west-carvings.json 的 bronze 分区由上图和以下两张斜视照片估算。scripts/europe/milan/bronze.py 用特征点和局部视差校正两扇门中下部的起伏，顶部防护网、铭文字带等缺乏匹配的区域仅按亮度估计。斜视原图不随作品分发，所得分区按 CC BY-SA 4.0 共享。portal.webp 中的 southReturn、northScroll、southScroll 另从 Dattola 原片裁切南侧门洞和涡卷侧面，校正透视、光照与色差。
+Antonina Dattola · Milano - Duomo di Milano，2024-09-29
+https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_2024-09-29_20-07-44_004.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+Julian Lupyan · Door of Milan Cathedral, 2025
+https://commons.wikimedia.org/wiki/File:Door_of_Milan_Cathedral,_2025.jpg
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+
+portal.webp 中的 northReturn 由 Con-19111 的 Hauptportal des Doms zu Mailand（2019-08-01）裁取北侧门洞，校正透视与色差。此照的铜门部分只用作独立视角复查，未用于重建铜门表面或起伏。大理石门槛中两段深色弧线及方盖按本照与 Dattola 两个角度估算。
+https://commons.wikimedia.org/wiki/File:Hauptportal_des_Doms_zu_Mailand.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+portal.webp 中的 lintel、head 为 Giovanni Dall’Orto 于 2008-02-22 拍摄的第 2491 幅中央门细部。裁取横楣底面和上方翼首，校正、提亮与缩放。作者许可使用并保留署名。
+https://commons.wikimedia.org/wiki/File:2491_-_Milano_-_Duomo_-_Rilievo_portone_principale_-_Foto_Giovanni_Dall%27Orto,_22-Feb-2008.jpg
+
+side.webp 取自 Yair Haklai 的两幅 A bronze door at Duomo (Milan)。矫正并裁切最北和最南两扇侧门，组合为一张图集。衍生纹理按原许可共享。
+https://commons.wikimedia.org/wiki/File:A_bronze_door_at_Duomo_(Milan).jpg
+https://commons.wikimedia.org/wiki/File:A_bronze_door_at_Duomo_(Milan)-2.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+西侧三座闭门的运行时材质沿用上述 portal.webp、side.webp 与 west-carvings.json。以 Skarkkai 广场照的三处门面和 Terragio67、Antonina Dattola 两个角度的中门为明暗参考，补偿正片南缘原有的暗带，并按观察方向、光向和浮雕法线计算反光。铜面未叠加新照片。Saptarshi Pal 的 Pa8 全幅与 Con-19111 的斜照用来检查新旧版本色差，未从两图提取铜面纹理或形状。不同拍摄日期的日照和曝光未能统一，结果为目视近似。取样范围、文件校验与局部视角见 scripts/europe/milan/west-bronze.py。
+
+terrace.webp 取自 Michael Paraskevas 的 Milano - Roof of Duomo - panoramio.jpg。提取四块屋顶石板表面，分别矫正透视与曝光，组成独立图集。衍生纹理按原许可共享。
+https://commons.wikimedia.org/wiki/File:Milano_-_Roof_of_Duomo_-_panoramio.jpg
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+
+marble.webp 取自 Bruno Sudret 的 Flying buttress Milan.jpg。裁取飞扶壁基部四处大理石，矫正透视与曝光，用于石作纹理。
+https://commons.wikimedia.org/wiki/File:Flying_buttress_Milan.jpg
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+
+weather.webp 和 rail-relief.json 取自 Daniel Case 的 View through buttresses on roof of Milan Duomo。使用 3840 像素宽的公开缩图，矫正 2016 年照片中的 G54 标牌、两处塔柱石纹、两处飞扶壁积垢和石栏浮雕的透视，消除柱角明暗并处理边缘。用浮雕灰度推算局部起伏。纹理和高度数据按原许可共享。
+https://commons.wikimedia.org/wiki/File:View_through_buttresses_on_roof_of_Milan_Duomo.jpg
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+
+weather.webp 的右上角与 lintel-relief.json 取自 DimiTalen 的 Looking down the rooftop walkway, Duomo, Milan, 2010。按原图可见范围裁取北侧屋面上一块门楣卷叶，减弱直晒明暗并估计凹凸。沿用同一块表现其他开口的轮廓。原作 CC0，组合图集同上按 CC BY-SA 3.0 发布。
+https://commons.wikimedia.org/wiki/File:Looking_down_the_rooftop_walkway,_Duomo,_Milan,_2010.jpg
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+
+横厅外窗与内堂共用 wingGlass.webp，经裁切、校色和透视矫正。由外侧观看时横向翻转并交换两侧窗的顺序。脚本 scripts/europe/chapels.py，原作按各自许可与署名逐项保留。
+Zairon · 北横厅与南侧礼拜堂
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Nord-Querschiff.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Altar_San_Giovanni_Bono_1.jpg
+Tango7174 与 Reinhold Möller（Ermell）· 横厅侧窗与祭台后窗
+https://commons.wikimedia.org/wiki/File:Lombardia_Milano3_tango7174.jpg
+https://commons.wikimedia.org/wiki/File:Mailand_Dom_Seitenaltar-20101024-RM-140119.jpg
+以上四张均为 CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+Picture by Giovanni Dall’Orto · DSC03037，2007 年 1 月 29 日。作者许可使用并保留署名。位置按祭台、讲道台和其他角度核对。
+https://commons.wikimedia.org/wiki/File:DSC03037_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg
+Julian Lupyan · 祭台后窗上部
+https://commons.wikimedia.org/wiki/File:Chapel_of_the_Madonna_dell%27Albero,_Milan_Cathedral.jpg
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+
+apse-apocalypse.webp 取自 Zairon 的 Innen Chorfenster 1、2、3 与 Giovanni Dall’Orto 的 2007 年拍摄系列，详见室内后廊署名。apse-old.webp 取自 Zairon 的 Innen Chorfenster 4《旧约》，用于外部透光。衍生部分按原许可共享。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_1.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_2.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_4.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+apse-new.webp 取自 Spens03 的 Duomo In S12。对无遮蔽的《新约》单独矫正透视与横档，减弱红色眩光。按原许可共享。
+https://commons.wikimedia.org/wiki/File:Duomo_In_S12.jpg
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+
+后殿三窗、石框、四座扶壁与侧面的雕像。choir.webp 包含 eastRelief.json、eastLens.json、inclined.json 和 apsePiers.json 配套纹理，校正透视、剪裁、分色并拼合多张实景。雕像可见部分按轮廓和局部亮暗起伏制作，遮挡区域和背面体积为近似。使用的单幅原照依下列许可署名，共享调整后的图集及相应雕像衍生件采用 CC BY-SA 4.0。Chorrosette 2 只用于对照。
+https://creativecommons.org/licenses/by-sa/4.0/
+Comune di Milano · Database Topografico 2020 · UN_VOL_58553 · CC BY。截取后殿外轮廓，按西门原点换算，直线段上的壁龛深度与塔尖高度另从照片估计。
+https://dati.comune.milano.it/dataset/ds2889_database-topografico-dbt-2020-shp
+Parsifall · Duomo, Milano 01 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Duomo,_Milano_01.jpg
+Yair Haklai · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:A_statue_at_exterior_of_the_Duomo_(Milan)-11.jpg
+https://commons.wikimedia.org/wiki/File:Statue_of_Judas_Maccabeus_at_exterior_of_the_Duomo_(Milan).jpg
+Yair Haklai · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:David_with_Goliath%27s_head-Exterior_of_the_Duomo-Milan-2.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+Picture by Giovanni Dall’Orto (G.dallorto) · 原作者许可注明作者后使用、修改及再分发。
+https://commons.wikimedia.org/wiki/File:IMG_3823_-_Abside_del_Duomo_di_Milano_-_Foto_di_Giovanni_Dall'Orto_-_16-jan-2007.jpg
+https://commons.wikimedia.org/wiki/File:8531-_Milano_-_Duomo_-_Francesco_Briosco,_Battista_(1514)_e_B._da_Vairone,_David_-_Foto_Giovanni_Dall%27Orto,_31-Aug-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3737_-_Duomo_di_Milano_-_Statue_di_Davide_e_Golia,_e_San_Giovanni_Battista_-_Foto_di_Giovanni_Dall%27Orto_-_16-jan-2007.jpg
+Zairon · Chor 1–5、Chorfenster 1–6、Chorrosette 1–2 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chor_1.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chor_5.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_1.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_2.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_3.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_5.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chor_2.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chor_3.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chor_4.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorrosette_2.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_4.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorrosette_1.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_6.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+west-carvings.webp 为彼此独立的照片图块合集。各图块与 west-carvings.json 中相应的明暗起伏数据由照片裁切、去透视、校色和缩放得到。各区保留原许可。编号和图块位置详见 scripts/europe/milan/facade.py。
+
+upper · Zairon，西立面正中哥特窗
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Fenster.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+north · José Luiz，西面北侧哥特窗
+https://commons.wikimedia.org/wiki/File:Window_-_Facade_of_the_Duomo_-_Milan_2014_(2).jpg
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+
+inscription · Picture by Giovanni Dall’Orto，2007 年 12 月 5 日中央半圆窗与上方铭文。作者许可使用并保留署名。
+https://commons.wikimedia.org/wiki/File:3200_-_Milano_-_Duomo_-_Finestrone_della_facciata_-_Foto_Giovanni_Dall%27Orto,_5-Dec-2007.jpg
+
+ambrose · lienyuan lee，北侧敞开门的圣安布罗斯传记浮雕
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_%E7%B1%B3%E8%98%AD%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82_-_panoramio_%2810%29.jpg
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/
+
+4、13 · Yair Haklai，两处扶壁基部石雕
+https://commons.wikimedia.org/wiki/File:A_relief_at_Exterior_of_the_Duomo_(Milan).jpg
+https://commons.wikimedia.org/wiki/File:Elijah_in_the_wilderness-Exterior_of_the_Duomo-Milan.jpg
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+0、1、2、8、9、10、11、14、16、18、19、20、21 · Yair Haklai，扶壁基部石雕与两处侧门过梁
+https://commons.wikimedia.org/wiki/File:Samson_and_the_lion-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Offer_of_cain-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:David_with_Goliath%27s_head-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Expulsion_of_Adam_and_Eve-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Israelites_carrying_grapes_of_Canaan-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Lot_flees_as_Sodom_burns-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Cain_killing_Abel-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Sacrifice_of_Isaac-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Rebecca_at_the_well-.jpg
+https://commons.wikimedia.org/wiki/File:Joseph,_the_Baker_and_the_Butler-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Daniel_in_the_lions%27_den-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Jael_killing_Sisera-Exterior_of_the_Duomo-Milan.jpg
+https://commons.wikimedia.org/wiki/File:Judith_Beheading_Holofernes-Exterior_of_the_Duomo-Milan.jpg
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+
+3、5、6、15 和 figures 的 bearer、corbel、saint 分区 · Bert Kaufmann，Primavera a Milano，2012-03-21。从正面实拍分别裁取中央门两旁的四块浮雕、八尊承重像、四组托座与四位福音使者，校正明暗，按轮廓切分投影，估算起伏。
+https://commons.wikimedia.org/wiki/File:Primavera_a_Milano_(6929816000).jpg
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+
+figures 的 mask、arm、base 分区 · Filippo Salamone，Duomo di Milano, dettaglio della facciata 2、5，2009-07-18。用两幅 4288 × 2848 的仰视照片裁取四个局部头部、前臂和四处托座，校正明暗、缩放、投影。未摄入的托座花盘边沿淡入单色石面。以上四类人物、托座纹理的衍生部分保留原许可。
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_2.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_5.jpg
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+
+7、12、17 · Skarkkai，来源同 west.webp。三处尚未取得可核实的近照，颜色、低频明暗来自对应位置的西面全景裁片。
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+
+以上三块的细线与局部轮廓取自 Giuseppe Vallardi，Il duomo di Milano rappresentato in sessantaquattro tavole illustrate da cenni storici ed istruttivi，1871 年版图 XVII。Getty Research Institute 藏本，Internet Archive 数字化，PDF 第 93 页。与现状照片配准、裁切并转为石面局部阴影。三叶饰和承托小头像亦参考 XVIII、XIX。
+https://commons.wikimedia.org/wiki/File:Il_duomo_di_Milano_rappresentato_in_sessantaquattro_tavole_illustrate_da_cenni_storici_ed_istruttivi_%28IA_gri_33125015575281%29.pdf
+Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+
+以下为对照资料，仅列出处，图版与视频的权利归原作者或出版机构。
+
+建筑文献
+Giuseppe Vallardi · Il duomo di Milano rappresentato in sessantaquattro tavole illustrate da cenni storici ed istruttivi，1871。Getty Research Institute 旧藏。参照立面、平面、剖面及门柱雕刻的顺序和名称。
+https://commons.wikimedia.org/wiki/File:Il_duomo_di_Milano_rappresentato_in_sessantaquattro_tavole_illustrate_da_cenni_storici_ed_istruttivi_%28IA_gri_33125015575281%29.pdf
+Corpus Vitrearum Italia · Vetrata dell'Apocalisse，后殿正中窗宽高、分组、窗格与三叶饰尺寸。
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/1_apocalisse.htm
+Milanofotografo · 主教座堂后方回廊三座巨窗的顺序和主题。
+https://www.milanofotografo.it/SvagoCulturaDettagliBellezzeMilano.aspx?ID=135
+Veneranda Fabbrica del Duomo di Milano · 五座铜门题材、开间尺寸与雕塑家。仅用馆藏说明与影像作参考。
+https://artsandculture.google.com/story/the-doors-of-milan-duomo-veneranda-fabbrica-del-duomo-di-milano/pgVB_orJKWWQJg?hl=en
+https://artsandculture.google.com/asset/main-door-of-milan-duomo-0164/ygEykBSIi6dA6Q
+https://artsandculture.google.com/asset/the-life-of-saint-ambrose-0135/3gHGS6hbC0YNjw
+Politecnico di Milano · Prina，2010，西正面高度。
+https://www.politesi.polimi.it/retrieve/a81cb059-8406-616b-e053-1605fe0a889a/2010_12_Prina.pdf#page=5
+Dario Coronelli, Benedetta Caggioni, Francesca Zanella — Cathedral of Milan: Structural History of the Load-Bearing System。图 1、6、8–10 等用来核对平剖面、支撑、交叉塔与主尖塔。
+https://re.public.polimi.it/retrieve/e0c31c0e-510a-4599-e053-1705fe0aef77/Cathedral%20of%20Milan-Structural%20History%20of%20the%20Load-Bearing%20System_11311-739413_Coronelli.pdf
+A. Saisi, A. Ruccolo, C. Gentile — One Year Static Monitoring of the Milan Cathedral。建筑纵剖与跨度。
+https://doi.org/10.23967/sahc.2021.180
+Politecnico di Milano · 3D Survey Group — Madonnina。2012 年摄影测量项目公开图版 01–03，重点参考云座、手掌、衣褶、头部及星冠轮廓。
+https://www.sitech-3dsurvey.polimi.it/?page_id=2022
+Futuro Luce · Madonnina: new light to Milan's landmark，2018-01-08。金圣母专用的 21 个 Dubai4 灯具、7 厘米直径、原有两层钢环、戟上前臂、带拉索的后臂及全向照明。照明设计 Pietro Palladino。
+https://www.futuroluce.it/eng/News/Madonnina-new-light-to-Milan-s-landmark.html
+ERCO · Pietro Palladino 访谈。三层布灯位置、约 650 个教堂外部投光灯、4000 K 与石面亮度。场景只近似表现整座教堂外部照明。
+https://www.erco.com/en/projects/culture/milan-cathedral-interview-with-pietro-palladino-7106/
+Ibex73 · La Madonnina (Milano), 2022 (3)、(1)、(10)。用裁切图的对应位置推算灯位、戟刃、云座与手掌。未分发照片。
+https://commons.wikimedia.org/wiki/File:La_Madonnina_(Milano),_2022_(3).jpg
+https://commons.wikimedia.org/wiki/File:La_Madonnina_(Milano),_2022_(1).jpg
+https://commons.wikimedia.org/wiki/File:La_Madonnina_(Milano),_2022_(10).jpg
+Giorgio Galeotti · 2018-12-22 金圣母黄昏背光、披风与后撑杆。
+https://commons.wikimedia.org/wiki/File:Madonnina_at_Twilight_-_Milan,_Italy_-_December_22,_2018.jpg
+Terragio67 · 2026-09-30 金圣母、上部尖塔的冠座、脊棱花饰、八角形平台、翼像与花栏。
+https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_Madonnina_-_2026-09-30_21-42-08_001.jpg
+Veneranda Fabbrica del Duomo di Milano · 尖塔位置、雕像图录、主尖塔沿革、屋顶与石料。
+https://www.duomomilano.it/en/support/adopt-a-spire/
+https://www.duomomilano.it/en/spire/madonnina-main-spire/
+https://www.duomomilano.it/en/art-and-culture/the-terraces/
+https://www.duomomilano.it/en/about-us/the-candoglia-quarry/
+https://www.duomomilano.it/cultura-e-arte/catalogo-opere/san-nazaro-inizia-la-sua-predicazione-cristiana-alle-porte-di-milano/
+https://www.duomomilano.it/cultura-e-arte/catalogo-opere/quinta-porta-luciano-minguzzi/
+
+实拍视频 · 仅比对画面
+Duomo Milano TV · Virtual Tour of Milan Duomo。Pietro Madaschi 全景摄影，Sara Caccivio 剪辑，Bensound 音乐。浏览器播放、暂停和回看 00:19–00:27、01:31–01:46 核对露台、屋面接缝、石梯和尖塔。未使用影片画面或音频作为素材。
+https://www.youtube.com/watch?v=RF5JGgTAccY
+Kmeel · Pexels · 南立面与广场
+https://www.pexels.com/video/drone-video-of-duomo-di-milano-cathedral-12498404/
+Mark Soetebier · Pexels · 夜景门窗与灯位
+https://www.pexels.com/video/the-milan-cathedral-at-night-10306381/
+https://www.pexels.com/license/
+Amazing Aerial · Storyblocks · 西侧正立面与抬升镜头
+https://www.storyblocks.com/video/stock/aerial-view-of-duomo-di-milano-in-the-square-italy-358264346
+https://www.storyblocks.com/video/stock/aerial-view-of-duomo-di-milano-in-the-city-center-italy-358264320
+Filipe Samora · Storyblocks · 屋顶石雕与四叶窗花。scripts/europe/milan/calibrate-guard.py 仅用镜头运动与轮廓控制点估计石雕、龛盖、扶壁的相对位置，未提取表面贴图。未核实具体跨和雕像编号。
+guard-canopy.js 在既有 Dfilm 对照位按公开带水印播放器 14.292 秒可见的仰视轮廓重塑单座花托、短柱及后楔。guard-canopy-check.mjs 以 11.35 秒复核。后端深度、花瓣起伏和背面为估计。模型中相邻的 G63 是尖塔索引，不能据此指认实拍石像。只记录相对形状和画面坐标，未分发视频、帧图或音轨。
+https://www.storyblocks.com/video/stock/milan-italy-16-july-2024-aerial-panorama-revealing-the-intricate-spires-ornate-rooftop-sculptures-and-flying-buttresses-crowning-the-duomo-di-milano-duomo-di-milano-milan-lombardy-italy-352690805
+Igor Tichonow · Storyblocks · 屋顶游人视角
+https://www.storyblocks.com/video/stock/visitor-gazes-up-at-the-gothic-arches-on-the-rooftop-of-duomo-di-milano-in-italy-352698113
+SJ Travel · Storyblocks · 东南侧与后殿日落、夜色
+https://www.storyblocks.com/video/stock/stunning-aerial-view-of-milan-showcasing-the-magnificent-cathedral-and-vibrant-cityscape-during-sunset-fly-near-milans-duomo-and-352056523
+https://www.storyblocks.com/video/stock/stunning-aerial-view-of-milan-at-dusk-showcasing-illuminated-cathedral-duomo-and-vibrant-city-lights-fly-over-milan-city-center-after-352116673
+Mti videos · Storyblocks · 广场与台阶
+https://www.storyblocks.com/video/stock/aerial-drone-view-of-piazza-del-duomo-in-milan-italy-358300405
+
+实拍照片 · 形态与尺度
+Daniel Case · 屋顶廊道行人尺度与石面，取材方式与许可见末尾
+https://commons.wikimedia.org/wiki/File:Tourists_looking_at_flying_buttresses_on_roof_of_Milan_Duomo.jpg
+José Luiz · 飞扶壁卷叶、拱下站像
+https://commons.wikimedia.org/wiki/File:Arch_-_Roof_of_the_Duomo_-_Milan_2014.jpg
+https://commons.wikimedia.org/wiki/File:Statue_-_Roof_of_the_Duomo_-_Milan_2014.jpg
+Einstein2 · 飞扶壁四叶窗
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_1.jpg
+Zairon · 屋顶入口和尖塔列。另用 Strebewek 04 斜视和前列 Strebewek 10 俯视核对飞扶壁花柱。两图均为 CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/ 。使用公开的 3840 像素宽版本。10 号图取两道斜栏上成对花头的间距、平肩横杆与可辨的石环、松果、花瓣轮廓，04 号图另核对卷叶、束叶、玫瑰状石花及双排视差。由轮廓估算曲面，柱后被挡的花头延续邻近花式，未从这些部位另裁贴图。仅在 10 号图对应的南坡一跨补外排。逐点核对见 scripts/europe/milan/calibrate-terrace-crown.py。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Strebewek_01.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Strebewek_04.jpg
+Zairon · Strebewek 10，2018-10-04，CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/ 。按这张南坡俯拍的 3840 × 3007 像素版本，重绘两侧四个石托、两尊正面小像和两尊局部可见的侧像，以立体截面近似龛柱后四段衣褶、铁链、石叶及下方双柱小拱。遮挡处、人物背面和物件厚度为推估。未取人物或雕像照片贴到模型上。01 与 04 只复查同类尖塔的柱列和托座关系，未认定为相同人物或同一座塔。资料标记与文件散列见 scripts/europe/milan/calibrate-terrace-figures.py 和 terrace-figures-check.mjs。
+Zairon · 同一张 Strebewek 10 的两个边缘近景。南坡 G61、G62 的四层卷叶、托座转角、柱后山花与两侧亭子的盲拱轮廓按可见部分估建。terrace-console.webp 仅从该原图的亮石、两处下段风化石及上端斑驳石面取四条纹理，做平面校正、按通道中位数归一化、外扩和压缩，不含人物、轮廓或天空。原图及此衍生贴图采用 CC BY-SA 4.0，https://creativecommons.org/licenses/by-sa/4.0/ 。采样坐标见 scripts/europe/milan/terrace-console-plate.py。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Strebewek_10.jpg
+H005 · 两级屋顶与斜撑
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_Dach_seitlich.jpg
+Rüdiger Wölk · 正脊与雕刻
+https://commons.wikimedia.org/wiki/File:Milan_duomo76.jpg
+https://commons.wikimedia.org/wiki/File:Milan_duomo57.jpg
+Goldmund100 · 屋面坡度与正脊步道
+https://commons.wikimedia.org/wiki/File:MilanDuomoRoof.jpg
+Andrzej Otrębski · 拱脚与翼墙
+https://commons.wikimedia.org/wiki/File:Milano_katedra_podpory.jpg
+Julian Lupyan · 檐饰与小尖塔
+https://commons.wikimedia.org/wiki/File:Flying_Buttresses,_Milan_Cathedral.jpg
+Yair Haklai · 大窗与后殿
+https://commons.wikimedia.org/wiki/File:Apse_exterior-Duomo_(Milan)-2.jpg
+https://commons.wikimedia.org/wiki/File:Flying_buttresses-Exterior_of_the_Duomo_(Milan).jpg
+Lampica · 武士与壁龛
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_-_roof_detail.jpg
+Ulrich Mayring · 金圣母与戟
+https://commons.wikimedia.org/wiki/File:La_Madonnina.jpg
+Harvinder Chandigarh · 星冠与披风
+https://commons.wikimedia.org/wiki/File:Madonnina_(statue)_Virgin_Mary_atop_Milan_Cathedral_in_Italy.jpg
+Ibex73、Bramfab · 翼兽形落水口
+https://commons.wikimedia.org/wiki/File:Gargoyle_of_the_Duomo,_Milan_(11).jpg
+https://commons.wikimedia.org/wiki/File:Gargoyle_of_the_Duomo,_Milan_(6).jpg
+https://commons.wikimedia.org/wiki/File:Doccione_milano.jpg
+
+Zairon · 后殿三面与十跨石栏、正面山花和正面夜间投光
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chor_4.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_2.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_5.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Giebel_7.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Portal_bei_Nacht.jpg
+Filippo Salamone · 西立面基座、盘托人像和柱列
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_1.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_2.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_3.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_4.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_5.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_6.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano,_dettaglio_della_facciata_7.jpg
+Giovanni Dall’Orto · 后殿夜景
+https://commons.wikimedia.org/wiki/File%3A8603_-_Milano_-_Duomo_-_Abside_di_notte_-_Foto_Giovanni_Dall%27Orto%2C_7-Sept-2007.jpg
+Yair Haklai · 主门青铜纹样
+https://commons.wikimedia.org/wiki/File:Duomo_(Milan)_-_Main_bronze_door.jpg
+José Luiz、Aangelo · 中央放射日轮与两侧转轮构图
+https://commons.wikimedia.org/wiki/File:Window_-_Duomo_-_Milan_2014_(5).jpg
+https://commons.wikimedia.org/wiki/File:Vetrata_Duomo_di_Milano.JPG
+
+米兰市 2024 年航测正射影像。仅通过公开地图查看屋顶、广场边界和建筑的相互遮挡，不使用该影像作为材质或离线地图。
+Comune di Milano · C.G.R. S.p.A.、MER MEC、Esri Italia、CycloMedia
+https://gisportal.comune.milano.it/image/rest/services/Imagery_2024/Milano_ORTO_2024/ImageServer/info/iteminfo
+
+登顶石梯、扶壁上檐与屋面 · 仅据照片对照
+Veneranda Fabbrica del Duomo di Milano · 屋顶路线
+https://artsandculture.google.com/story/QwXRh59DWFYuIA?hl=en
+Fortepan 12150 · 1936 年，Privát Fotó és Film Archívum-Urbach gyűjtemény · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Mil%C3%A1n%C3%B3._A_D%C3%B3m_tet%C5%91terasz%C3%A1ra_vezet%C5%91_l%C3%A9pcs%C5%91._Fortepan_12150.jpg
+Gerd Eichmann · 1985 年西立面背面 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Mailand-214-Dom-auf_dem_Dach-Rueckseite_der_Fassade-1985-gje.jpg
+Zairon · 屋顶三角花饰、屋面与扶壁连接 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_1.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Fassadenfalconatura.jpg
+Daniel Case · 西侧屋脊 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:View_west_along_Duomo_roof,_Milan.jpg
+Josef Moser · 两级登顶阶梯与花饰 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Dachaufgang_a.jpg
+https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Dachaufgang_e.jpg
+https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Dachaufgang_f.jpg
+https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Detail_Dachaufgang.jpg
+José Luiz · 飞扶壁侧高墙 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Arch_-_Roof_of_the_Duomo_-_Milan_2014_(3).jpg
+Topher · CC0，Expat Living，ScrewTheAverage，Ed Boitano 和 ciao66 的登顶照片 · 后四项仅作目视参考，版权归原作者
+https://wordpress.org/photos/photo/4063c806b6/
+https://expatliving.sg/one-week-in-italy-fast-train/
+https://www.screwtheaverage.com/blog/2017/city-guide-visit-milan-attractions-public-transportation
+https://travelingboy.com/travel/up-the-staircase-to-the-top-of-the-duomo-di-milano-milan/
+https://ciao66.exblog.jp/11713313/
+
+南北横厅开窗与转角雕像 · 仅据实拍、史料核对结构
+Zairon · 南横厅，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_S%C3%BCd-Querschiff.jpg
+Obicà Mozzarella Bar / TheFork 与 The Way Magazine · 从百货大楼露台看北面花窗，版权归原作者
+https://www.thefork.com/restaurant/obica-mozzarella-bar-duomo-r626847
+https://www.thewaymagazine.it/leisure/maio-sui-tetti-de-la-rinascente-il-gusto-raffinato-di-milano/
+Veneranda Fabbrica del Duomo di Milano · Il Redentore 南横厅高窗，G45–G48 天使雕像，Adotta una statua 图录 9–10 页 G.25 号托腮巨像
+https://artsandculture.google.com/asset/il-redentore-giovanni-battista-bertini/IQE83Pfv-NcuXQ?hl=it
+https://www.duomomilano.it/en/spire/angel-with-a-bouquet-of-roses/?id_guglia=137
+https://www.duomomilano.it/en/spire/winged-angel/?id_guglia=46
+https://www.duomomilano.it/en/spire/angel-with-a-wreath-of-flowers/?id_guglia=140
+https://www.duomomilano.it/en/spire/angel-with-flowers/?id_guglia=141
+https://www.assolombarda.it/servizi/assolombarda-e-confindustria/documenti/adotta-una-statua-del-duomo-di-milano#page=9
+
+西门与前庭 · 近景实测和对照
+pier-survey.json 及 pier-pair.js 的截面、外挑、台座和南侧四处浮雕的采样来自 auriea 的 Fragment of Milan Cathedral（2016）。原作许可 CC BY 4.0。经尺度定标、旋转平移、取样、降采样和编码，衍生截面数据仍按 CC BY 4.0 提供。北侧同形的石座用对称推算，未复制南侧人物图案到北侧。原始网格及纹理未随作品分发。
+https://sketchfab.com/3d-models/fragment-of-milan-cathedral-dd95733ddb0e46039c211ec94d6eef5e
+https://creativecommons.org/licenses/by/4.0/
+数据镜像为 Allen Institute for AI 的 Objaverse 1.0 第 000-144 卷，ID dd95733ddb0e46039c211ec94d6eef5e。定标依据 Veneranda Fabbrica 馆藏说明，门宽 5 米，高 10.3 米。2022 年正片保留至铭文下方门槛，另用 Con 的斜视片检查中央青铜部分。1,070 个匹配点的重投影均方根偏差从平面近似的 5.131 像素减至 3.461 像素。见 scripts/europe/milan/calibrate-portal.py。
+https://artsandculture.google.com/asset/main-door-of-milan-duomo-ludovico-pogliaghi/ygEykBSIi6dA6Q?hl=it
+
+apron.json 的两条折线和三个标高由 Comune di Milano · DBT 2020 · AATT_55349、PT_QUO_70489、PT_QUO_70557、PT_QUO_70619 转入教堂局部坐标，CC BY 4.0。米兰市 2024 正射影像仅查阅台阶和坡道轮廓。平台标高由三点内插，五级踏步的分配、扶手、坡道起止和石缝为估计。
+https://dati.comune.milano.it/dataset/ds2889_database-topografico-dbt-2020-shp
+https://gisportal.comune.milano.it/image/rest/services/Imagery_2024/Milano_ORTO_2024/ImageServer/info/iteminfo
+https://www.duomomilano.it/en/regulations/accessibility/
+
+sagrato.webp · 独立图片分格保留各自原许可，制作为取样、透视校正、去除大范围亮度和色调处理。原始文件摘要及裁切点见 scripts/europe/galleria/sagrato.py。
+左上 512 × 512 为 Khruner 的 Baveno 粉红花岗岩标本，CC BY-SA 4.0。
+https://commons.wikimedia.org/wiki/File:Rocks_-_Pink_granite_Baveno.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+右上 512 × 512 为 Ray Swi-hymn 的米兰广场地面磨蚀和颗粒片段，CC BY-SA 2.0。
+https://commons.wikimedia.org/wiki/File:20170706_MilanoDuomo_9637_(36747362195).jpg
+下部 1024 × 128 为 Bert Kaufmann 的 Primavera a Milano（2012）前庭四段踏步立面，CC BY-SA 2.0。
+https://commons.wikimedia.org/wiki/File:Primavera_a_Milano_(6929816000).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+石种、顺砌方向和旧洗礼堂痕迹参考 Mario Mirabella Roberti 的考古记录。圣若望洗礼堂的外接直径据帕多瓦大学 TESS 12326 条目取 19.30 米，刻线的中心和方向根据大教堂参观示意图估算。
+https://www.icomos.org/public/publications/seconda12.pdf#page=3
+https://tess.beniculturali.unipd.it/web/scheda/?recid=12326
+https://www.duomomilano.it/wp-content/uploads/2024/01/Planimetria-Visitatori.pdf
+
+历史照片为 Underwood & Underwood 1905 年立体照左幅，裁切自美国国会图书馆 1s29146，馆方标注 No known restrictions on publication。铜门安装前的照片仅用于外形和视角对照。Walking Vito 的游客短片仅查阅、链接，未收录影片或提取人物。
+https://www.loc.gov/item/2020682947/
+https://www.youtube.com/shorts/0eu-bo3uXxw
+
+主门柱局部深度 jamb.json 由 auriea 的 Fragment of Milan Cathedral（2016，CC BY 4.0）定标、截取及简化。北柱的结构按南柱镜像推算，花果、瓶和飞禽的影像分别从 Terragio67 的 2022 正面照取样。
+https://sketchfab.com/3d-models/fragment-of-milan-cathedral-dd95733ddb0e46039c211ec94d6eef5e
+https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:Portale_-_Duomo_(Milano)_2022.jpg
+
+《创造夏娃》creation.json 以 Terragio67 正面照为底，融合下列三张不同角度的照片推算浅浮雕的起伏。西立面分区材质另含作者署名的头像、托座及檐石，做了裁剪、投影校正、去色及亮度处理。组合深度及 BY-SA 4.0 影像的衍生片段按 CC BY-SA 4.0 共享。
+pediment.json 保留原始深度网格，另存 6,123 处采样修正。Terragio67 正照、Giovanni Dall’Orto 的 4512 仰拍及 Zairon 的山花长焦照用于比对衣褶、飞鸟、手足和下缘。fronton.js 的翼首、卷饰及 jamb.js 的台沿据同组交点估算，修正数据以 CC BY-SA 4.0 共享。以下 Dall’Orto 的 3205 和 Lunetta barocca 仅用于复查，未参与深度修正。
+https://creativecommons.org/licenses/by-sa/4.0/
+Picture by Giovanni Dall’Orto · 2492（2008-02-22）和 4512（2007-03-08），按作者署名许可。4512 另取檐下带翼头像。
+https://commons.wikimedia.org/wiki/File:2492_-_Milano_-_Duomo_-_Lunetta_portone_principale_-_Foto_Giovanni_Dall%27Orto%2C_22-Feb-2008.jpg
+https://commons.wikimedia.org/wiki/File:4512_-_Milano_-_Duomo_-_Dett._portale_facciata_-_Foto_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg
+Zairon · Milano Cattedrale di Santa Maria Nascente Fassade Tympanon，CC BY-SA 4.0。另取顶部檐石。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Fassade_Tympanon.jpg
+Liridon · Milano - Duomo di Milano（2023-09-15），CC BY-SA 4.0。四处狮首和托座正面。
+https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_di_Milano_-_2023-09-15_19-10-22_001.jpg
+Picture by Giovanni Dall’Orto · 3205（2007-12-06）及 Lunetta barocca（2007-01-03），按作者署名许可。仅用于校核和随页对照。
+https://commons.wikimedia.org/wiki/File:3205_-_Milano_-_Duomo_-_Timpano_sulla_facciata_-_Foto_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg
+https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_-_Lunetta_barocca_del_portone_-_Foto_Giovanni_Dall%27Orto_-_3-jan-2007_-_01.jpg
+Veneranda Fabbrica del Duomo · 切拉诺绘画稿及维斯马拉的大理石浮雕史料。
+https://www.duomomilano.it/cultura-e-arte/catalogo-opere/creazione-di-eva-cerano/
+https://artsandculture.google.com/story/le-porte-del-duomo-di-milano-veneranda-fabbrica-del-duomo-di-milano/pgVB_orJKWWQJg?hl=it
+
+中央大门两座侧龛 · 彼得与保禄
+niches.json 中两尊使徒分别由上述 Con-19111（2019）、Terragio67（2022）和 Antonina Dattola（2024）三张门照的轮廓定位。上部人物、衣褶和基座经反投影、切分、色调与透视校正，所得分区按 CC BY-SA 4.0 共享。南龛另参考 auriea 的 Fragment of Milan Cathedral（2016，CC BY 4.0）内缘和进深。题名与左右次序据 Giuseppe Vallardi（1871）图版 XX 及现场手中所持物件比对。北龛无同等扫描，隐蔽处和横向厚度为估计。
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by/4.0/
+
+中央尖塔与北侧街景 · G108、G109、G110
+三座石像的正面姿势、手部和衣褶取自 Veneranda Fabbrica del Duomo di Milano 各编号目录的图像与条目观察。模型按观察塑形，未将目录原照打包。塔尖另由 Kaz Ish 与 Oliviaegastone 所摄圣拉斐尔街两张照片校高，来源及许可见圣拉斐尔街署名。
+https://www.duomomilano.it/spire/santo/
+https://www.duomomilano.it/spire/s-dorimedonte/
+https://www.duomomilano.it/spire/giovane-santo/
+
+北侧廊与西北转角 · 实景与雕塑
+下列照片用于校正机位、石栏、尖塔、侧窗、灯杆和西北转角石雕。对照图经畸变校正和缩放，逐图沿用原作许可。AT8、AT13 用于轮廓核对和空间定位，不作为贴图。其余五张与 Kaz Ish 街景经透视校正、裁边、遮蔽行人和临时设施、亮度平衡，制作 flank.webp、flank-depth.json 与局部石材轮廓。石面浮雕深度为明暗和轮廓推算。衍生图集与高度片按 CC BY-SA 4.0 共享。
+ZN48 · Zairon · 2018-10-04 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Nordseite_1.jpg
+ZN49 · Zairon · 2018-10-04 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Nordseite_2.jpg
+ZN20 · Yair Haklai · 2015-04-03 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Duomo_%28Milan%29_-_North_flank_-Details.jpg
+AT16 · Phyrexian · 2022-07-06 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_-_Duomo_0569.jpg
+AT8 · Dimitris Kamaras · 2016-10-31 · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830701077462%29.jpg
+AT13 · Yair Haklai · 2015-04-03 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Exterior_of_the_Duomo_%28Milan%29_-_Details-4.jpg
+AT174 · Yair Haklai · 2015-04-04 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Exterior_of_the_Duomo_%28Milan%29-North_west-Detail.jpg
+SV1 · Kaz Ish · 2012-07-14 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Milan_%2C_Italy_-_panoramio_%286%29.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by/2.0/
+
+Zairon · 北坡双列透雕与转角 · CC BY-SA 4.0 · 仅作结构观察
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Strebewek_06.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Strebewek_07.jpg
+同看上述 Josef Moser 的 Dachaufgang c、Zairon 的 Falconatura 2。北廊标有 54 号的石牌仍使用上列 Daniel Case 屋顶照片的校正片。米兰理工大学研究中的轴线与剖面仅作建筑尺度参照。
+https://re.public.polimi.it/bitstream/11311/1206814/1/Scipedia_10.23967_sahc.2021.180.pdf#page=4
+https://re.public.polimi.it/retrieve/e0c31c0e-510a-4599-e053-1705fe0aef77/Cathedral%20of%20Milan-Structural%20History%20of%20the%20Load-Bearing%20System_11311-739413_Coronelli.pdf#page=5
+https://artsandculture.google.com/story/BwWx9-EscppjLA
+
+Veneranda Fabbrica del Duomo di Milano · 北侧廊、横廊与中殿两侧尖塔
+按各雕像官方目录照片与文字辨别人物、手势、衣褶及持物。以下 29 组为独立建模，未内嵌官方目录照片。背面、手指和遮挡处的形状属于估计。
+G54 · https://www.duomomilano.it/spire/santo-con-corona-dalloro-2/
+G55 · https://www.duomomilano.it/spire/santesichio-martire/
+G56 · https://www.duomomilano.it/spire/s-emilio/
+G57 · https://www.duomomilano.it/spire/santa-giovanna-darco/
+G58 · https://www.duomomilano.it/spire/santo-del-favonio/
+G79 · https://www.duomomilano.it/spire/s-cecilia/
+G80 · https://www.duomomilano.it/spire/santo-anziano/
+G81 · https://www.duomomilano.it/spire/s-bartolomea-capitanio/
+G82 · https://www.duomomilano.it/spire/san-aggeo/
+G83 · https://www.duomomilano.it/spire/san-claudio/
+G84 · https://www.duomomilano.it/spire/santo-che-indica-il-cielo/
+G85 · https://www.duomomilano.it/spire/santo-della-promessa/
+G91 · https://www.duomomilano.it/spire/s-napoleone/
+G92 · https://www.duomomilano.it/spire/guerriero-dellattesa/
+G93 · https://www.duomomilano.it/spire/santo-martire-2/
+G107 · https://www.duomomilano.it/spire/santo-con-la-croce/
+G111 · https://www.duomomilano.it/spire/s-vito/
+G112 · https://www.duomomilano.it/spire/s-primo/
+G113 · https://www.duomomilano.it/spire/santomartire/
+G13 · https://www.duomomilano.it/spire/s-biagio/
+G14 · https://www.duomomilano.it/spire/s-giovanni-battista-de-la-salle/
+G15 · https://www.duomomilano.it/spire/s-alessandro/
+G16 · https://www.duomomilano.it/spire/s-felice/
+G87 · https://www.duomomilano.it/spire/s-feliciano/
+G88 · https://www.duomomilano.it/spire/santo-con-corona-dalloro/
+G89 · https://www.duomomilano.it/spire/san-simeone-stilita-il-vecchio/
+G90 · https://www.duomomilano.it/spire/san-mario/
+G94 · https://www.duomomilano.it/spire/giovane-santo-4/
+G114 · https://www.duomomilano.it/spire/san-felice/
+
+中殿屋面、西屏与北侧露台
+Daniel Case · 2016-06-21 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:View_west_along_Duomo_roof,_Milan.jpg
+https://commons.wikimedia.org/wiki/File:View_through_buttresses_on_roof_of_Milan_Duomo.jpg
+https://commons.wikimedia.org/wiki/File:Tourists_looking_at_flying_buttresses_on_roof_of_Milan_Duomo.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+上列三张照片 DC110、DC54、DC196 裁切、透视校正、修补遮挡、调色、向外扩边。ridge.webp 及其石纹分区取自屋脊石板、柱脚和两处垂叶等 82 块局部。cove.webp 为两道飞扶壁侧面的纹理，遮蔽处取邻拱或同一石面的可见部分。二者及相应图像衍生数据按 CC BY-SA 3.0 提供。照片中的游客只参考站位、姿势与比例，使用独立三维角色。
+Zairon · 2018-10-04 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Fassadenfalconatura.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_5.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+finials.webp 中 22 块石饰及相应轮廓数据源自上述两张照片 Z44 与 Z42。裁切、掩膜、轮廓展开、调色与扩边后按 CC BY-SA 4.0 提供。棕叶和松果的背面、雕像侧面、石雕厚度为估计，不能确定两张照片所见为同一段石栏。另按 Josef Moser 的 Dachaufgang d 获取卷叶纹理，沿用上文 CC BY-SA 4.0。
+Veneranda Fabbrica · 露台高度参照
+https://www.duomomilano.it/cultura-e-arte/le-terrazze/

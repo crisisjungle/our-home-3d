@@ -1,0 +1,39 @@
+[
+  {
+    "key": "precinct132",
+    "title": "从双臂路灯望向南街",
+    "frame": [
+      960,
+      720
+    ],
+    "read": "先对南街的六列高窗和弧形石阳台，再向右看列支敦士登宫转角的四列窗。留意三扇木窗上方露出的瓦带。积雪范围按照片估算，停车位置未逐一复原。",
+    "stat": "按图宽 960 像素计算，窗心和灯具共 38 处标记的拟合均方根偏差为 2.74 像素，另取 9 处复查为 2.04 像素。",
+    "eye": [
+      -627.545907,
+      19.8244443,
+      -197.1489463
+    ],
+    "target": [
+      -634.9944641,
+      21.4227687,
+      -178.656668
+    ],
+    "up": [
+      0.01541915,
+      0.99668086,
+      -0.07993439
+    ],
+    "fov": 32.4448113,
+    "shift": 0.00478,
+    "hShift": -0.00086675,
+    "sky": 0,
+    "mode": "walk",
+    "photo": {
+      "file": "prague/karmelitska/south/v132.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_horn%C3%AD_%C4%8D%C3%A1st,_ji%C5%BEn%C3%AD_strana.jpg",
+      "author": "cs:ŠJů",
+      "license": "CC BY-SA 3.0",
+      "sha256": "61d2edfa09453107b52b13433cfa9949d616f89331b428f2b3163ca365c3c19f"
+    }
+  }
+]

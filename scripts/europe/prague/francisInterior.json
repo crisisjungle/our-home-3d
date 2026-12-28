@@ -1,0 +1,176 @@
+[
+  {
+    "key": "i4",
+    "eye": [
+      6.702832,
+      1.7227,
+      0.02758
+    ],
+    "target": [
+      24.423626,
+      4.871288,
+      0.272268
+    ],
+    "up": [
+      -0.17498689,
+      0.98456355,
+      0.00376758
+    ],
+    "fov": 67.134295,
+    "offsetY": 0.06651853,
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague)_-_interior_(1).jpg",
+    "file": "fri/src/i4-1920.jpg",
+    "size": [
+      1920,
+      2628
+    ],
+    "marks": 60,
+    "fitWidth": 600,
+    "rms": 3.304
+  },
+  {
+    "key": "i6",
+    "eye": [
+      12.383832,
+      1.788811,
+      -0.017562
+    ],
+    "target": [
+      30.043145,
+      5.272377,
+      0.098366
+    ],
+    "up": [
+      -0.1935649,
+      0.98107451,
+      0.00504222
+    ],
+    "fov": 64.917847,
+    "offsetY": 0.08301734,
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Francis_of_Assisi_(Prague)_-_interior_(3).jpg",
+    "file": "fri/src/i6-1920.jpg",
+    "size": [
+      1920,
+      2583
+    ],
+    "marks": 33,
+    "fitWidth": 600,
+    "rms": 3.312
+  },
+  {
+    "key": "i16",
+    "eye": [
+      2.843003,
+      1.466335,
+      0.2076
+    ],
+    "target": [
+      20.829372,
+      2.158231,
+      0.09892
+    ],
+    "up": [
+      -0.03841188,
+      0.99925189,
+      0.00449216
+    ],
+    "fov": 53.892999,
+    "offsetY": 0.15282345,
+    "source": "https://commons.wikimedia.org/wiki/File:Kreuzherrenkirche_Prag.jpg",
+    "file": "fri/src/i16-3840.jpg",
+    "size": [
+      3840,
+      4884
+    ],
+    "marks": 68,
+    "fitWidth": 600,
+    "rms": 3.011
+  },
+  {
+    "key": "i15",
+    "eye": [
+      13.361531,
+      1.176355,
+      -0.160693
+    ],
+    "target": [
+      31.277652,
+      2.895358,
+      0.079333
+    ],
+    "up": [
+      -0.09561603,
+      0.99538339,
+      0.00833602
+    ],
+    "fov": 88.904554,
+    "offsetY": 0.5776982,
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco_de_As%C3%ADs,_Praga,_Rep%C3%BAblica_Checa,_2022-07-03,_DD_05-07_HDR.jpg",
+    "file": "fri/src/i15-1280.jpg",
+    "size": [
+      1280,
+      2545
+    ],
+    "marks": 33,
+    "fitWidth": 600,
+    "rms": 11.233
+  },
+  {
+    "key": "i29",
+    "eye": [
+      18.85159,
+      1.891321,
+      0.228948
+    ],
+    "target": [
+      35.796847,
+      7.96101,
+      0.098058
+    ],
+    "up": [
+      -0.33712875,
+      0.94140568,
+      0.0099779
+    ],
+    "fov": 86.662773,
+    "offsetY": 0.21680896,
+    "source": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BEovn%C3%ADci_sv._Franti%C5%A1ek_olt%C3%A1%C5%99_2.jpg",
+    "file": "fri/src/i29-1920.jpg",
+    "size": [
+      1920,
+      2880
+    ],
+    "marks": 25,
+    "fitWidth": 600,
+    "rms": 6.101
+  },
+  {
+    "key": "i14",
+    "eye": [
+      13.474938,
+      1.57,
+      -0.04961
+    ],
+    "target": [
+      13.474938,
+      31.57,
+      -0.04961
+    ],
+    "up": [
+      1,
+      0,
+      0
+    ],
+    "fov": 48.983389,
+    "offsetY": 0,
+    "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco_de_As%C3%ADs,_Praga,_Rep%C3%BAblica_Checa,_2022-07-03,_DD_02-04_HDR.jpg",
+    "file": "fri/src/i14-3840.jpg",
+    "size": [
+      3840,
+      4705
+    ],
+    "marks": 12,
+    "fitWidth": 3840,
+    "rms": 12.538
+  }
+]

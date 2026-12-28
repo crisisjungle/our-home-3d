@@ -1,0 +1,261 @@
+[
+  {
+    "name": "#32",
+    "artist": "Lee Vilenski",
+    "page": "https://commons.wikimedia.org/wiki/File:Grundarfj%C3%B6r%C3%B0ur_waterfall,_Iceland.jpg",
+    "terms": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "path": "refs/orbits/others-32-url.jpg",
+    "dimensions": [
+      4032,
+      3024
+    ],
+    "exif": "2023:07:18 13:19:52",
+    "sha256": "017f80798fdb8d28e37d285d637381b313cdf953864fcc99b9640e94a6078882",
+    "usage": "comparison only"
+  },
+  {
+    "name": "#36",
+    "artist": "Thomas Heins",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirkjufell_(55443825831).jpg",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "path": "refs/orbits/others-36-url.jpg",
+    "dimensions": [
+      5439,
+      3626
+    ],
+    "exif": "2024:06:26 16:45:58",
+    "sha256": "42d5f095f6874b1b59f0842deedb1b7a03c56c2256d19b2b0079c4418cc73aec",
+    "usage": "comparison only"
+  },
+  {
+    "name": "#99",
+    "artist": "Joe deSousa",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(45524177525).jpg",
+    "terms": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+    "path": "refs/native/99.jpg",
+    "dimensions": [
+      6016,
+      4016
+    ],
+    "exif": "2018:06:26 13:29:45",
+    "sha256": "68e229e3557d2b55e987cf663cb3d417cf96db0b4ff09ddcf01718e0f4fcc003",
+    "usage": "comparison only"
+  },
+  {
+    "name": "#100",
+    "artist": "Joe deSousa",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(43195361691).jpg",
+    "terms": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+    "path": "refs/native/100.jpg",
+    "dimensions": [
+      5938,
+      3965
+    ],
+    "exif": "2018:06:26 13:33:24",
+    "sha256": "05465b9f5b5be5256c346917414ce91a5a1eeaf617f78a5ea9206ebe025a0376",
+    "usage": "comparison only"
+  },
+  {
+    "name": "#98",
+    "artist": "Joe deSousa (Mustang Joe)",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt._Kirkjufell,_Grundarfj%C3%B6r%C3%B0ur,_Iceland_(47929730436).jpg",
+    "terms": "CC0 https://creativecommons.org/publicdomain/zero/1.0/",
+    "path": "refs/native/98.jpg",
+    "dimensions": [
+      6016,
+      4016
+    ],
+    "exif": "2018:06:26 13:23:33",
+    "sha256": "b7ade9b1c71eb7fc6a7026f90567b43de4965083afce3e9f69e3f6ffdb70de47",
+    "usage": "2018 pole check"
+  },
+  {
+    "name": "DJI 0809",
+    "artist": "Grundarfjarðarbær, individual photographer unknown",
+    "page": "https://www.grundarfjordur.is/is/stjornsysla/baejarstjorn/fundargerdir/allar-fundargerdir/skipulags-og-umhverfisnefnd/724#2610005",
+    "terms": "local reference only",
+    "path": "refs/field13/municipal/DJI-0809-000.jpg",
+    "dimensions": [
+      4536,
+      6804
+    ],
+    "exif": "2026:01:09 11:14:30",
+    "sha256": "0136ae7f0b4b0d785d7a2620aa1931300696c691daaff245711dee475e30002f",
+    "usage": "stereo, sightlines and canopy"
+  },
+  {
+    "name": "DJI 0806",
+    "artist": "Grundarfjarðarbær, individual photographer unknown",
+    "page": "https://www.grundarfjordur.is/is/stjornsysla/baejarstjorn/fundargerdir/allar-fundargerdir/skipulags-og-umhverfisnefnd/724#2610005",
+    "terms": "local reference only",
+    "path": "refs/field13/municipal/DJI-0806-000.jpg",
+    "dimensions": [
+      8064,
+      4536
+    ],
+    "exif": "2026:01:09 11:13:34",
+    "sha256": "618ce9aa8299d1ad87cc8c98e0312625704587eedbb60aea58085bd275783507",
+    "usage": "stereo, sightlines and canopy"
+  },
+  {
+    "name": "#141",
+    "artist": "Paolova97",
+    "page": "https://commons.wikimedia.org/wiki/File:Monte_Kirkjufell_(Luglio_2024).jpg",
+    "terms": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0",
+    "path": "refs/field13/originals/g141.jpg",
+    "dimensions": [
+      4032,
+      3024
+    ],
+    "exif": "2024:07:25 19:38:27",
+    "sha256": "ff5e910087a4188e257220efddc79c03db7350ae89df32a0608ceb5299b2fe6e",
+    "usage": "slope, shelterbelt and posts"
+  },
+  {
+    "name": "Hálsaból 01",
+    "artist": "Hálsaból",
+    "page": "https://www.halsabol.is/assets/images/Gallery/pic01.jpg",
+    "terms": "local reference only",
+    "path": "farm/pic01.jpg",
+    "dimensions": [
+      1000,
+      667
+    ],
+    "exif": "2016:07:28 15:45:01",
+    "sha256": "d5b17a9ae5aa18fbeab417ab49e0ecb49dfa8585d88601446d72621a9c917553",
+    "usage": "appearance and chronology"
+  },
+  {
+    "name": "Hálsaból 02",
+    "artist": "Hálsaból",
+    "page": "https://www.halsabol.is/assets/images/Gallery/pic02.jpg",
+    "terms": "local reference only",
+    "path": "farm/pic02.jpg",
+    "dimensions": [
+      1000,
+      667
+    ],
+    "exif": "2016:07:28 15:46:21",
+    "sha256": "62e4d921ce3c5625751c316ffcae3f8c806788b946635aa6cd70ceabb94459b9",
+    "usage": "appearance and chronology"
+  },
+  {
+    "name": "Hálsaból 11",
+    "artist": "Hálsaból",
+    "page": "https://www.halsabol.is/assets/images/Gallery/pic11.jpg",
+    "terms": "local reference only",
+    "path": "farm/pic11.jpg",
+    "dimensions": [
+      1000,
+      750
+    ],
+    "exif": "2015:06:09 16:14:33",
+    "sha256": "f03601e6c5b036c9f70f412ebe9145a5fbb19629a9e04be7b613572ba813e300",
+    "usage": "appearance and chronology"
+  },
+  {
+    "name": "Hálsaból 12",
+    "artist": "Hálsaból",
+    "page": "https://www.halsabol.is/assets/images/Gallery/pic12.jpg",
+    "terms": "local reference only",
+    "path": "farm/pic12.jpg",
+    "dimensions": [
+      1000,
+      667
+    ],
+    "exif": "2016:07:28 15:51:51",
+    "sha256": "fba6d2e8d129f74d3e922b7e0ea0b5c536d6d3c17b1f19192b3cc5b97f77b655",
+    "usage": "appearance and chronology"
+  },
+  {
+    "name": "Hálsaból 13",
+    "artist": "Hálsaból",
+    "page": "https://www.halsabol.is/assets/images/Gallery/pic13.jpg",
+    "terms": "local reference only",
+    "path": "farm/pic13.jpg",
+    "dimensions": [
+      1000,
+      750
+    ],
+    "exif": "2015:06:09 16:01:21",
+    "sha256": "b1697527ac86a9efc18bfaeeb9e4c8a0733eadd34e64f98001d0398fc9ec818a",
+    "usage": "appearance and chronology"
+  },
+  {
+    "name": "Hálsaból 14",
+    "artist": "Hálsaból",
+    "page": "https://www.halsabol.is/assets/images/Gallery/pic14.jpg",
+    "terms": "local reference only",
+    "path": "farm/pic14.jpg",
+    "dimensions": [
+      1000,
+      750
+    ],
+    "exif": "2015:06:09 16:01:21",
+    "sha256": "3f1d1d896d7474dff572295b08ed13e66119c7ebf687231731a705fa10d128da",
+    "usage": "appearance and chronology"
+  },
+  {
+    "name": "Hálsaból 15",
+    "artist": "Hálsaból",
+    "page": "https://www.halsabol.is/assets/images/Gallery/pic15.jpg",
+    "terms": "local reference only",
+    "path": "farm/pic15.jpg",
+    "dimensions": [
+      1000,
+      667
+    ],
+    "exif": "2016:07:28 15:53:03",
+    "sha256": "c70c80366cf76c560915fbb2b846ff3d0cafb4619004142760acb7fd9924e3fd",
+    "usage": "appearance and chronology"
+  },
+  {
+    "name": "Hálsaból 16",
+    "artist": "Hálsaból",
+    "page": "https://www.halsabol.is/assets/images/Gallery/pic16.jpg",
+    "terms": "local reference only",
+    "path": "farm/pic16.jpg",
+    "dimensions": [
+      1000,
+      667
+    ],
+    "exif": "2010:04:18 16:50:28",
+    "sha256": "11e9b6f215504350d4df0a9162956f5f3f5bda70039749d848222df0ea7e84d2",
+    "usage": "appearance and chronology"
+  },
+  {
+    "name": "34476920",
+    "artist": "Caio Cezar",
+    "page": "https://www.pexels.com/video/dramatic-aerial-view-of-kirkjufell-mountain-34476920/",
+    "terms": "https://www.pexels.com/license/",
+    "usage": "camera and physical alignment only"
+  },
+  {
+    "name": "34476924",
+    "artist": "Caio Cezar",
+    "page": "https://www.pexels.com/video/drone-footage-of-kirkjufell-mountain-in-iceland-34476924/",
+    "terms": "https://www.pexels.com/license/",
+    "usage": "camera and physical alignment only"
+  },
+  {
+    "name": "34476925",
+    "artist": "Caio Cezar",
+    "page": "https://www.pexels.com/video/aerial-view-of-kirkjufell-mountain-iceland-34476925/",
+    "terms": "https://www.pexels.com/license/",
+    "usage": "camera and physical alignment only"
+  },
+  {
+    "name": "34476928",
+    "artist": "Caio Cezar",
+    "page": "https://www.pexels.com/video/stunning-aerial-view-of-kirkjufell-mountain-34476928/",
+    "terms": "https://www.pexels.com/license/",
+    "usage": "camera and physical alignment only"
+  },
+  {
+    "name": "Kirkjufellsfoss 2021-08-17",
+    "artist": "Náttúrufræðistofnun",
+    "page": "https://atlas.natt.is/loftmyndir/VOKTUN_NATTURUVERNDARSVAEDA/WMS/ORTHO/2021/20210817_Kirkjufellsfoss_ortho_isn2016.tif",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+    "usage": "plan alignment and vegetation cover classes, resampled"
+  }
+]

@@ -1,0 +1,165 @@
+[
+  {
+    "key": "hall67",
+    "label": "穿过老城广场看市政厅东钟面",
+    "eye": [
+      715.709085,
+      8.685867,
+      -115.517027
+    ],
+    "target": [
+      691.618755,
+      10.411081,
+      -94.524655
+    ],
+    "up": [
+      0.04179461,
+      0.99854411,
+      -0.03410077
+    ],
+    "fov": 46.514899,
+    "hShift": 0.00583587,
+    "shift": -0.6058307,
+    "anchors": 24,
+    "rms": 3.81,
+    "photo": {
+      "file": "hall/src/cat67-1280.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/J36_310_Altst%C3%A4dter_Rathaus.jpg/1280px-J36_310_Altst%C3%A4dter_Rathaus.jpg",
+      "size": [
+        1280,
+        2169
+      ],
+      "date": "2019-06-28",
+      "author": "Falk2",
+      "source": "https://commons.wikimedia.org/wiki/File:J36_310_Altst%C3%A4dter_Rathaus.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "6de8544b88cbf2bb2e62d4dbfad070f6ee8825abdf837d6c2b5b8c77aecd1666"
+    },
+    "frame": [
+      900,
+      1525
+    ],
+    "walk": {
+      "eye": [
+        715.709085,
+        8.685867,
+        -115.517027
+      ],
+      "target": [
+        691.93588,
+        18.73115,
+        -94.8445
+      ],
+      "fov": 61
+    }
+  },
+  {
+    "key": "hall116",
+    "label": "小礼拜堂的石窗、纹章与高塔",
+    "eye": [
+      683.752224,
+      9.022167,
+      -79.291536
+    ],
+    "target": [
+      663.297273,
+      28.364919,
+      -64.077959
+    ],
+    "up": [
+      0.49885591,
+      0.79641641,
+      -0.34185331
+    ],
+    "fov": 54.053534,
+    "hShift": 0.00068103,
+    "shift": -0.00017488,
+    "anchors": 20,
+    "rms": 6.22,
+    "photo": {
+      "file": "hall/src/cat116-1920.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Old_Town_Square_in_2019.12.jpg/1920px-Old_Town_Square_in_2019.12.jpg",
+      "size": [
+        1920,
+        2880
+      ],
+      "date": "2019-03-13",
+      "author": "CAPTAIN RAJU",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Town_Square_in_2019.12.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "d0f0d6232c45ef5ce004d656414e5f93e818c68410e48fc8bbb941827504c605"
+    },
+    "frame": [
+      900,
+      1350
+    ],
+    "walk": {
+      "eye": [
+        683.752224,
+        9.022167,
+        -79.291536
+      ],
+      "target": [
+        663.29436,
+        28.36733,
+        -64.08494
+      ],
+      "fov": 72
+    }
+  },
+  {
+    "key": "hall97",
+    "label": "老市政厅 · 夜色中的北钟面",
+    "eye": [
+      616.634265,
+      9.000582,
+      -137.883421
+    ],
+    "target": [
+      630.923267,
+      12.425684,
+      -109.456443
+    ],
+    "up": [
+      -0.05136326,
+      0.99424856,
+      -0.09397667
+    ],
+    "fov": 18.745458,
+    "hShift": -0.0284742,
+    "shift": -2.50274553,
+    "anchors": 27,
+    "rms": 4.21,
+    "photo": {
+      "file": "hall/src/cat97-1280.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Old_Town_Hall%27s_Tower_at_night_-_Prague%2C_Czech_Republic_-_May_16%2C_2019.jpg/1280px-Old_Town_Hall%27s_Tower_at_night_-_Prague%2C_Czech_Republic_-_May_16%2C_2019.jpg",
+      "size": [
+        1280,
+        1280
+      ],
+      "date": "2019-05-16",
+      "author": "Giorgio Galeotti",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Town_Hall%27s_Tower_at_night_-_Prague,_Czech_Republic_-_May_16,_2019.jpg",
+      "license": "CC BY 4.0",
+      "sha256": "fafe6aa547412269367d38214121a2a417f224dd64681df2148789a64da27ea2"
+    },
+    "frame": [
+      900,
+      900
+    ],
+    "walk": {
+      "eye": [
+        616.634265,
+        9.000582,
+        -137.883421
+      ],
+      "target": [
+        630.37863,
+        25.5695,
+        -110.76635
+      ],
+      "fov": 42
+    },
+    "night": 1
+  }
+]

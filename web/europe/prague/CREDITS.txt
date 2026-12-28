@@ -1,0 +1,367 @@
+布拉格 · Prague
+
+data base © IPR Praha
+Institut plánování a rozvoje hlavního města Prahy
+Prague Institute of Planning and Development
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+开放数据署名要求 https://geoportalpraha.cz/en/data-and-services/open-data
+
+本场景将下列市政数据裁切、换算为局部米制坐标、拼接三角网，按实测屋顶和墙面重新投影影像并压缩。替换教堂所在街区有局部调平、遮蔽及铺地处理。夜景灯光、遮挡补色、植被边缘和部分细灯杆为近似表现。原始数据来自不同测绘年份。
+老城广场拱廊、圣萨尔瓦托教堂柱廊与小城桥门旁的天篷采用同一市政摄影网格加密裁剪。插入意大利建筑后，相邻共墙遮挡处在原墙色基础上叠加来自市政编号 77526、79878、75563 的无窗表面纹理。共墙补片仅在邻楼被移除时显示。
+
+· 楼体与屋顶 Budovy 3D / Buildings 3D
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+· 桥梁 Mosty 3D / Bridge 3D model
+https://www.arcgis.com/home/item.html?id=ae7594eb61f347a39b97315a02445e21
+· 建筑和桥梁的测绘方法
+https://geoportalpraha.cz/en/data-and-services/articles-and-projects/3d-model/3d-model-budovy-mosty
+· 裸地与伏尔塔瓦河岸线推算 Model terénu 3D / Elevation model
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+· 屋面、地面、立面、树冠、地标细部及远景 Praha 2023 textured 3D mesh
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://geoportalpraha.cz/en/data-and-services/articles-and-projects/3D-model/3D-mesh
+· 夏季航拍影像 Ortofotomapa Prahy
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+
+查理桥石板、栏墙与燃气灯比例参考，Alberto Rodríguez (@albertorodriguez)
+https://unsplash.com/photos/a-stone-walkway-with-a-statue-and-buildings-in-the-background-with-charles-bridge-in-the-background-wx-B8-7kffE
+Unsplash License · https://unsplash.com/license
+桥面使用原生 4032 × 3024 照片。校正透视后恢复扇形石带及南侧六排纵铺石的可见接缝，北侧使用同一条石带。中心和两侧重复使用实拍局部，未收录整张摄影作品。
+
+泰恩教堂西侧山墙、圣母像和窗花
+W.Rebel · Church of Our Lady in front of Týn，2011 年 3 月 25 日
+https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_in_front_of_T%C3%BDn.jpg
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/
+裁切正面实景并校正色调，按窗位、檐口和双塔间距投影到原始测量面。上述改编部分依 CC BY 3.0 使用。
+
+查理桥拱券、石墩与破冰木排细部
+Wolfgang Weiser (@hamburgmeinefreundin)，2026 年 10 月 5 日发布
+https://unsplash.com/photos/charles-bridge-over-vltava-in-prague-kn8Tov_EPlM
+Seval Torun (@sevaltorun)，2025 年 8 月 18 日发布
+https://unsplash.com/photos/historic-bridge-and-city-skyline-across-a-river-eid921LB2Jw
+Unsplash License · https://unsplash.com/license
+按实测拱底逐段展开拱券照片。桥腹、支座和桥墩表面采用局部照片样段，在遮挡处和其他桥孔会重复。拱券厚度、石柱和木构连接处按实景比例补齐，未逐石量测。
+
+桥雕像和路灯点位对照，© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+ODbL 1.0 · https://opendatacommons.org/licenses/odbl/1-0/
+
+实景影片仅供画面对照，未并入场景贴图或离线包
+· Karelj, Praha Vltava Karlův most 2017 1, CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_Vltava_Karl%C5%AFv_most_2017_1.webm
+https://creativecommons.org/licenses/by-sa/4.0/
+· Mixkit，原片页面未列个人摄影师。预览素材适用 Mixkit Restricted License
+https://mixkit.co/license/#videoRestricted
+https://mixkit.co/free-stock-video/charles-bridge-in-prague-27963/
+https://mixkit.co/free-stock-video/time-lapse-of-the-prague-castle-11167/
+https://mixkit.co/free-stock-video/castle-lights-in-prague-27452/
+https://mixkit.co/free-stock-video/timelapse-aerial-view-of-the-old-architecture-in-prague-on-44880/
+
+建筑史、塔高与桥梁构造核对，原机构保留原文及照片权利
+· Prague Castle Administration
+https://www.hrad.cz/en/prague-castle-for-visitors/objects-for-visitors/velka-jizni-vez-katedraly-sv.-vita-10456
+· Prague City Tourism
+https://prague.eu/en/objevujte/church-of-our-lady-before-tyn-chram-matky-bozi-pred-tynem/
+https://prague.eu/en/objevujte/old-town-bridge-tower-staromestska-mostecka-vez/
+· Virtual Prague / Charles Bridge
+https://virtualni.praha.eu/bridges/charles-bridge
+· Praha 1 / Mistr lampář na Karlově mostě
+https://www.praha1.cz/mistr-lampar-na-karlove-moste/
+· 布拉格城堡第三庭院，Jože Plečnik 方尖碑形制及 Tomáš Valena 1996 年镀金钢顶
+Virtual Prague，第三庭院与金顶 https://virtualni.praha.eu/nocni/prazsky-hrad-iiinadvori
+Klub Za starou Prahu，Věstník 2/2014，第 32 页的碑体尺寸 https://www.zastarouprahu.cz/webdata/A0A3EBD8-A27F-4E25-A9AD-7009F205888B_02.pdf#page=32
+Pocta české zemi，第三庭院 https://www.poctaceskezemi.cz/wp-content/uploads/2023/01/Jo%C5%BEe-Ple%C4%8Dnik-Publikace.pdf#page=9
+
+圣维特大教堂外墙、西门与南侧金门
+下列照片采用 Unsplash License https://unsplash.com/license 。只保留门扇、雕刻、窗花、钟面和金门的局部，校正透视、色调后贴合 2023 三角网。西门门槛以下的局部深度由上方扫描截面延伸。施工遮挡处保留测绘时期的覆盖物。
+· Frédéric Barriol，西门的浮雕与青铜门 https://unsplash.com/photos/gray-concrete-building-with-gray-wooden-door-VYgJbeWxPiM
+· Polina Podlesnaya，西立面玫瑰窗 https://unsplash.com/photos/low-angle-photo-of-concrete-building-V-tCxUTy5sY
+· Emery Engouindi，南塔钟面、窗花和金门 https://unsplash.com/photos/people-walking-beside-concrete-church-ws_UerWmAUE
+· Raik Loesche，南塔和第三庭院实景比例核对 https://unsplash.com/photos/a-large-cathedral-with-a-clock-on-its-side-lD6b_wEEg_Y
+
+南侧限定远望机位使用同一 IPR 2023 斜摄影测网，保留该视角中可见的屋脊、烟囱、窗墙和周围建筑。镜头参数根据影片中的可辨认标志点拟合。河岸夜间灯斑方向来自影片 27452，深度由相机反投影至岸线与楼体估计。
+
+圣维特内堂、旧市政厅与入口细部
+下列图片按原场所分别裁切、纠正透视、调整色调和亮度，局部提取轮廓、重复该处石材或转换为浅浮雕贴图。图片上被遮挡的面没有直接测量。下列每项的文件名省略 .webp 后缀，其影像衍生物沿用该项标示的原许可，保留署名、链接和修改说明。代码和市政数据另列。
+CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/
+CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+CC BY-SA 2.5 · https://creativecommons.org/licenses/by-sa/2.5/
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+CC0 · https://creativecommons.org/publicdomain/zero/1.0/
+Public domain · https://creativecommons.org/publicdomain/mark/1.0/
+Unsplash License · https://unsplash.com/license
+
+圣维特主教座堂内堂 · vitus/data/
+· Diego Delso, delso.photo · CC BY-SA 4.0 · ashlar
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_92-94_HDR.jpg
+· Yogendra Negi · Unsplash License · column, capital, oak, pew, inscription, tiles, adalbertFace, saint0, saint3
+https://unsplash.com/photos/people-sitting-on-bench-inside-cathedral-Jel0aBjnxZ4
+· Greg Willson · Unsplash License · lime, low0, low1, low2, gallery, textNorth, textSouth
+https://unsplash.com/photos/gothic-cathedral-interior-with-stained-glass-windows-A7nJHAWWISU
+· Warren LeMay from Cullowhee, NC, United States · CC0 · choirFloor, altarSouth
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48792124042).jpg
+· Warren LeMay from Cullowhee, NC, United States · CC0 · chapelFloor, northStone
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791592868).jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · beatitudes
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_125-127_HDR.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · judgment
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_89-91_HDR.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · pentecost
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_122-124_HDR.jpg
+· Alvesgaspar · CC BY-SA 4.0 · andrew
+https://commons.wikimedia.org/wiki/File:St_Vitus_Prague_September_2016-33.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · sepulchre
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_119-121_HDR.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · schwarz
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_83-85_HDR.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · thun
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_116-118_HDR.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · roseSpandrel
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_95-97_HDR.jpg
+· Shpëtim Ujkani · Unsplash License · mucha
+https://unsplash.com/photos/a-stained-glass-window-gCpzCeDREw0
+· Polina Podlesnaya · Unsplash License · east0, east1, east2
+https://unsplash.com/photos/architectural-photography-of-cathedral-82RJm8VETb8
+· Warren LeMay from Cullowhee, NC, United States · CC0 · clerestory, lowerPane
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791603683).jpg
+· Pko at Polish Wikipedia · CC BY-SA 3.0 · naveGlass, galleryNorth, crests
+https://commons.wikimedia.org/wiki/File:Praga-katedra-prezbiterium.jpg
+· Pudelek, Albertus teolog, kaʁstn · CC BY-SA 4.0 · baptist
+https://commons.wikimedia.org/wiki/File:St_Vitus_Cathedral_-_Stained_glass_(Carschten).jpg
+· Interfase · CC BY-SA 3.0 · relics
+https://commons.wikimedia.org/wiki/File:St._Vitus_Cathedral_30.JPG
+· VasuVR · CC BY-SA 4.0 · sigismund
+https://commons.wikimedia.org/wiki/File:PCZ827_28_Praha_St_Vitus_Cathedral_St_Sigismund_chapel_stained_glass_1_3D.jpg
+· Martin Vavřík · Public domain · crest
+https://commons.wikimedia.org/wiki/File:KatedralaOrator.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · organRose, organ, organPipes, organBalcony
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_110-112_HDR.jpg
+· Packare · CC0 · mausoleum
+https://commons.wikimedia.org/wiki/File:Royal_Mausoleum_Prague_detail.jpg
+· Packare · CC0 · mausoleumRail
+https://commons.wikimedia.org/wiki/File:Royal_Mausoleum_Prague.jpg
+· Warren LeMay from Cullowhee, NC, United States · CC0 · altar
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791607483).jpg
+· Ray Swi-hymn from Sijhih-Taipei, Taiwan · CC BY-SA 2.0 · sideGlass
+https://commons.wikimedia.org/wiki/File:20190203_St.Vitus_3387_(46731224484).jpg
+· Skot · CC BY-SA 4.0 · wenceslasTomb, wenceslasFront
+https://commons.wikimedia.org/wiki/File:Grave_of_Saint_Wenceslas_(Saint_Wenceslas_Chapel,_St._Vitus_Cathedral)_02.jpg
+· Janmad · CC BY 3.0 · triptych
+https://commons.wikimedia.org/wiki/File:Chapel_of_St._Vitus_Cathedral_Prague_triptych.jpg
+· Packare · CC0 · kingJohn
+https://commons.wikimedia.org/wiki/File:Bust_of_John_the_Blind_(died_1346),_Count_of_Luxembourg,_King_of_Bohemia,_St_Vitus_Cathedral,_Prague.jpg
+· Svenkaj · CC BY-SA 4.0 · adalbert
+https://commons.wikimedia.org/wiki/File:Karla_Vobi%C5%A1ov%C3%A1_%C5%BD%C3%A1kov%C3%A1_sv_Vojt%C4%9Bch_Radim_a_Radla.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · silver
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_101-103_HDR.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · silverLeft
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_104-106_HDR.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · silverRight
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_107-109_HDR.jpg
+· Qasinka · CC0 · passion
+https://commons.wikimedia.org/wiki/File:2026_St_Wenceslas_Chapel_altar.jpg
+· Packare · CC BY-SA 4.0 · crucifix
+https://commons.wikimedia.org/wiki/File:Wenceslas_Chapel_Crucifixion.JPG
+· Packare · CC BY-SA 4.0 · resurrection
+https://commons.wikimedia.org/wiki/File:Wenceslas_Chapel_Resurrected_Christ.JPG
+· Qasinka · CC0 · legends
+https://commons.wikimedia.org/wiki/File:2026_St_Wenceslas_Chapel_wall_legends.jpg
+· Dobroš · CC BY-SA 4.0 · wenceslas
+https://commons.wikimedia.org/wiki/File:Fresco_in_Saint_Wenceslaus_Chapel.jpg
+· Diego Delso, delso.photo · CC BY-SA 4.0 · wenceslasSouth, chapelWindow
+https://commons.wikimedia.org/wiki/File:Catedral_de_San_Vito,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_113-115_HDR.jpg
+· Skot · CC BY-SA 4.0 · wenceslasDoor
+https://commons.wikimedia.org/wiki/File:Saint_Wenceslas_Chapel_(St._Vitus_Cathedral)_01.jpg
+· Skot · CC BY-SA 4.0 · eastPassion
+https://commons.wikimedia.org/wiki/File:Saint_Wenceslas_Chapel_(St._Vitus_Cathedral)_02.jpg
+· Skot · CC BY-SA 4.0 · eastCycle, eastSaint
+https://commons.wikimedia.org/wiki/File:Saint_Wenceslas_Chapel_(St._Vitus_Cathedral)_03.jpg
+· Warren LeMay from Cullowhee, NC, United States · CC0 · eastLeft
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791941766).jpg
+· Warren LeMay from Cullowhee, NC, United States · CC0 · northLegend
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48792079157).jpg
+· Warren LeMay from Cullowhee, NC, United States · CC0 · southStone
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48792078462).jpg
+· DanielHP · CC BY-SA 2.0 · chapelAltar
+https://commons.wikimedia.org/wiki/File:Praha,_Katedr%C3%A1la,_Svatov%C3%A1clavsk%C3%A1_kaple_03.jpg
+· Palickap · CC BY-SA 4.0 · chapelPanel
+https://commons.wikimedia.org/wiki/File:Praha,_Chr%C3%A1m_svat%C3%A9ho_V%C3%ADta,_Svatov%C3%A1clavsk%C3%A1_kaple.jpg
+· Warren LeMay from Cullowhee, NC, United States · CC0 · saint1, saint2, bracket
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791997911).jpg
+· Przemek Pietrak · CC BY-SA 3.0 · saint4, saint5, halo, console
+https://commons.wikimedia.org/wiki/File:Interior_of_St._Vitus_Cathedral_(1).jpg
+· Mabit1 · CC BY-SA 4.0 · pulpitSide, pulpitBack, pulpitFrieze, pulpitCrown
+https://commons.wikimedia.org/wiki/File:Veitsdom_Barockkanzel.jpg
+· Warren LeMay from Cullowhee, NC, United States · CC0 · pulpitFace, pulpitBase
+https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_Svat%C3%A9ho_V%C3%ADta,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48791994261).jpg
+
+旧市政厅、老城广场、桥门、海关楼与圣维特西门 · details/
+· Claire H. · CC BY-SA 2.0 · thresholdStone, landingStone
+https://commons.wikimedia.org/wiki/File:Praha,_Katedr%C3%A1la,_Hlavn%C3%AD_vchod_01.jpg
+· Xosema · CC BY-SA 4.0 · clockFace, vaultPaint, clockCopper
+https://commons.wikimedia.org/wiki/File:Praga_-_Reloxo_astronomico_-_Reloj_astronomico_-_Astronomical_clock_-_02.jpg
+· Jay8085 · CC BY 2.0 · astrolabe
+https://commons.wikimedia.org/wiki/File:Astronomical_Clock,_Prague.jpg
+· Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0 · clockGate, leftStones, rightStones, gatePost, clockPaving, clockStone
+https://commons.wikimedia.org/wiki/File:Prag,_Altst%C3%A4dter_Rathaus,_Astronomische_Uhr_--_2019_--_6590.jpg
+· Prabhachatterji · CC BY-SA 4.0 · clockWall, hallChapel
+https://commons.wikimedia.org/wiki/File:Astronomical_clock_Prague.jpg
+· Jorge Láscar from Australia · CC BY 2.0 · wolflin, returnClock, hallTablet
+https://commons.wikimedia.org/wiki/File:Lascar_Old_Town_Hall_(Staromestsk%C3%A1_radnice)_and_Astronomical_Clock_(Orloj)_(4501597341).jpg
+· Pucikjan · CC BY-SA 4.0 · wolflinGate
+https://commons.wikimedia.org/wiki/File:Staromestska_radnica,_portal.jpg
+· Lehotsky · CC BY-SA 3.0 · hallTower
+https://commons.wikimedia.org/wiki/File:Praha,_Radnice_Starom%C4%9Bstsk%C3%A1_(Star%C3%A9_M%C4%9Bsto).JPG
+· PatrikPaprika · CC BY-SA 3.0 · councilHouse
+https://commons.wikimedia.org/wiki/File:Praha,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Starom%C4%9Bstsk%C3%A1_radnice.jpg
+· Pittigrilli · CC BY-SA 4.0 · oldBridgeGate, oldBridgeStone, oldTowerPlaque
+https://commons.wikimedia.org/wiki/File:Altst%C3%A4dter_Br%C3%BCckenturm_Westseite_-_Karlsbr%C3%BCcke_Prag_-_Bridge_Tower_of_Charles_Bridge_Prague.jpg
+· Slyronit · CC BY-SA 4.0 · oldTownGate, oldTownSaints
+https://commons.wikimedia.org/wiki/File:Old_Town_Bridge_Tower,_Prague.jpg
+· Ben Skála · CC BY-SA 3.0 · lesserGate
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A1-mosteck%C3%A1-v%C4%9B%C5%BE2013.jpg
+· MedaBleda, Prague City Tourism · CC BY-SA 4.0 · lesserShields, lesserInner, malaDoor
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A1_mosteck%C3%A1_oblouk.jpg
+· Wolfgang Sauber · CC BY-SA 3.0 · lesserStone
+https://commons.wikimedia.org/wiki/File:Mostecka_-_Blick_zum_Br%C3%BCckenturm.jpg
+· Sinisa Lekovic · Unsplash License · lesserEntrance, lesserCrests, malaWindow, malaBand, judithCourse, judith
+https://unsplash.com/photos/lesser-town-bridge-tower-in-prague-rDDIccrH3D4
+· Yair Haklai · CC BY-SA 4.0 · malaArcade, malaLower, malaSide
+https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Bridge_Tower-2.jpg
+· Bahnfrend · CC BY-SA 4.0 · malaCourse
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A1_mosteck%C3%A1_v%C4%9B%C5%BE,_2019_(01).jpg
+· Juan de Vojníkov · CC BY-SA 3.0 · saskaWindows, mostecka, mosteckaCurb
+https://commons.wikimedia.org/wiki/File:Mosteck%C3%A1_1,_Praha.JPG
+· Matěj Baťha · CC BY-SA 3.0 · saskaDoor
+https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Mostecka_1_(portal).jpg
+· Tilman2007 · CC BY-SA 4.0 · saskaSide, saskaStone
+https://commons.wikimedia.org/wiki/File:Mosteck%C3%A1_56-1,_Sask%C3%A1_56-2_Praha,_Mal%C3%A1_Strana_20170810_001.jpg
+· cs:ŠJů · CC BY-SA 3.0 · malaBase
+https://commons.wikimedia.org/wiki/File:Malostransk%C3%A1_mosteck%C3%A1_v%C4%9B%C5%BE,_od_Dra%C5%BEick%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD.jpg
+· Nelson Pérez · CC BY-SA 3.0 · storch, balconyHouse, greenHouse, cornerHouse
+https://commons.wikimedia.org/wiki/File:Praha,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_jihov%C3%BDchod_-_panoramio.jpg
+· Tilman2007 · CC BY-SA 4.0 · roseHouse
+https://commons.wikimedia.org/wiki/File:Praha_1,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_17,_18,_19_20170809_006.jpg
+
+小城圣尼古拉教堂 · nicholas/data/
+· Gerd Eichmann · CC BY-SA 4.0 · paving, wood
+https://commons.wikimedia.org/wiki/File:Prag-6500-Kleinseitner_Niklaskirche-Baenke_von_oben-2008-gje.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · palko, lantern, drum
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Kuppel.jpg
+· Skot · CC BY-SA 4.0 · spandrels, conchNorth, conchSouth, cartouche
+https://commons.wikimedia.org/wiki/File:Kostel_sv._Mikul%C3%A1%C5%A1e_na_Mal%C3%A9_stran%C4%9B_%E2%80%93_Noc_kostel%C5%AF_2024_02.jpg
+· Josep Renalias Lohen11 · CC BY 4.0 · kracker
+https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Nicolau_(Mal%C3%A1_Strana)_-_Interior.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · kracker
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Langhausfresko.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · scagliola, rose, roseDark, base, corinthian, abacus, triumph, crucifix, northOne
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Innenraum_1.jpg
+· Gerd Eichmann · CC BY-SA 4.0 · window, confessional, clergy, chapelStone
+https://commons.wikimedia.org/wiki/File:Prag-6490-Kleinseitner_Niklaskirche-Baenke_von_oben-2008-gje.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · visitation, visitationFront
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Querhausaltar_1.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · joseph, josephFront
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Querhausaltar_2.jpg
+· Øyvind Holmstad · CC BY-SA 3.0 · conchEast, eastLight
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · highAltar, altarStep, highAltarFront, aisleRunner
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Hochaltar.jpg
+· giggel · CC BY 3.0 · roseFrieze, galleryCrest, green, michaelVault, northPanel, corona
+https://commons.wikimedia.org/wiki/File:Prag,_Kleinseite_%E2%80%93_Innenaufnahme_der_St.-Nikolaus-Kirche_-_Praha,_Mal%C3%A1_Strana_-_Interi%C3%A9r_sn%C3%ADmek_kostela_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_-_panoramio.jpg
+· Jorge Royan · CC BY-SA 3.0 · pedestal
+https://commons.wikimedia.org/wiki/File:St_Nicholas_Church,_Prague_-_7821.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · pulpit
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Kanzel.jpg
+· Jorge Láscar from Australia · CC BY 2.0 · pewFront, votiveBed, chapelFresco
+https://commons.wikimedia.org/wiki/File:Lascar_St_Nicholas_Cathedral_(4501479027).jpg
+· Edelmauswaldgeist · CC BY-SA 4.0 · carvedBench
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_Kleinseite_Prag_11.jpg
+· Øyvind Holmstad · CC BY-SA 3.0 · northTwo
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_sculpture.jpg
+· Dobroš · CC BY-SA 4.0 · southOne
+https://commons.wikimedia.org/wiki/File:K%C3%BDros_II._Velik%C3%BD.jpg
+· Dobroš · CC BY-SA 4.0 · southTwo
+https://commons.wikimedia.org/wiki/File:C%C3%ADsa%C5%99_Konstantin_I._Velik%C3%BD.jpg
+· Øyvind Holmstad · CC BY-SA 3.0 · urn0
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_skulptur_flott.jpg
+· Øyvind Holmstad · CC BY-SA 3.0 · urn1
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_skulptur.jpg
+· Øyvind Holmstad · CC BY-SA 3.0 · westBishop
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_kirkefader_church_father.jpg
+· Øyvind Holmstad · CC BY-SA 3.0 · basil
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_kirkefar_church_father_2.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · northFathers
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_3.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · southFathers
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_2.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · aloysius, aloysiusFront
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_2.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · ignatius, ignatiusFront
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_4.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · michael, michaelFront
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_3.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · catherine, catherineFront
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_7.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · xavier, xavierFront
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_6.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · nepomuk, nepomukFront
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_5.jpg
+· Ludek · CC BY-SA 3.0 · westUpper, westCove, organL, organR, positive, westConch, galleryBarrel, organSkirt, westCrest, lintel
+https://commons.wikimedia.org/wiki/File:Chram_sv_Mikulase_interier_vstup-varhany.jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · westEntry
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Innenraum_2.jpg
+· Jorge Láscar from Australia · CC BY 2.0 · westOval, vestibulePanel
+https://commons.wikimedia.org/wiki/File:Lascar_St._Nicolas_Cathedral_(4504593312).jpg
+· Ricardalovesmonuments · CC BY-SA 4.0 · anne
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_auf_der_Kleinseite_Seitenaltar_1.jpg
+· Edelmauswaldgeist · CC BY-SA 4.0 · barbara
+https://commons.wikimedia.org/wiki/File:St._Nikolaus_Kleinseite_Prag_13.jpg
+· Ludek · CC BY-SA 2.5 · calvary
+https://commons.wikimedia.org/wiki/File:Chram_sv_Mikulase_interier_oltar_kaple_sv_Barbary.jpg
+· Ludek · CC BY-SA 2.5 · barbaraFresco
+https://commons.wikimedia.org/wiki/File:Chram_sv_Mikulase_interier_strop_kaple_sv_Barbary.jpg
+· Jorge Láscar from Australia · CC BY 2.0 · gallery0, gallery1, gallery2, gallery3, gallery4, gallery5
+https://commons.wikimedia.org/wiki/File:Lascar_St._Nicholas_Cathedral_frescos_(4503963955).jpg
+· Øyvind Holmstad · CC BY-SA 3.0 · apseRail
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_St._Nikolai_Ckurch_kirke_Kostel_Sv._Mikulase_Lillesideplassen_Mala_Strana_interior_interi%C3%B8r_barokk_altar_2.jpg
+
+圣维特内堂历史、尺度与艺术品核对
+· Prague Castle Administration https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky/navstevnicke-objekty/katedrala-sv.-vita-10262
+· Prague City Tourism https://prague.eu/cs/objevujte/prazsky-hrad-katedrala-sv-vita-vaclava-a-vojtecha/
+· Kamil Hilbert，历史平面图，NPÚ 图 12，PDF 第 81 页 https://zamek-nebilovy.cz/publikace/metodika-stavebnehistorickeho-pruzkumu.pdf#page=81
+· Archeologický ústav AV ČR，图 124，PDF 第 79 页 https://www.arup.cas.cz/wp-content/uploads/2020/05/CP_10_2009.pdf#page=79
+· 圣维特主教座堂，室内艺术品 https://www.katedralasvatehovita.cz/en/for-visitors/works-of-art/
+· 北侧新总主教礼拜堂与慕夏彩窗 https://www.katedralasvatehovita.cz/aktuality/prvni-putovani-po-katedrale-roku-zavita-do-nove-arcibiskupske-kaple/
+· 圣灵降临与末日审判 https://www.katedralasvatehovita.cz/aktuality/slavnosti-seslani-ducha-svateho-vyvrcholi-velikonocni-doba/
+· 圣瓦茨拉夫礼拜堂受难组画 https://www.katedralasvatehovita.cz/aktuality/2919/
+· 皇家祈祷席 https://www.katedralasvatehovita.cz/aktuality/kralovska-orator-soukromy-prostor-pro-ty-nejmocnejsi-z-kralovstvi/
+· 圣若望·内波穆克银墓 https://www.katedralasvatehovita.cz/aktuality/stribrny-nahrobek-svateho-jana-nepomuckeho-i-dil/
+
+布拉格旧市政厅天文钟结构与比例校核
+· Prague City Tourism https://prague.eu/cs/objevujte/staromestska-radnice-s-orlojem/
+· Pražský orloj，天文盘 https://www.orloj.eu/cs/astro_cifernik.htm
+· Pražský orloj，Mánes 日历盘 https://www.orloj.eu/cs/orloj_manes_kalendar.htm
+
+查理桥桥门与海关楼
+· 老城桥门，Prague City Tourism https://prague.eu/cs/objevujte/staromestska-mostecka-vez/
+· 小城桥门，Prague City Tourism https://prague.eu/cs/objevujte/malostranske-mostecke-veze/
+· 拱墙与双塔 https://karluvmost.nasepamatky.cz/veze.php
+· Mostecká 56/1，Atlas české architektury https://archmap.cz/cs/objekt/1503
+· 查理桥博物馆，灰色与带粉色花岗岩铺地 https://www.muzeumkarlovamostu.cz/cz/historie/karluv-most
+· 两座桥门按原墙站位、文献和实拍估算拱高、槽线与内侧厚度。老城桥门拱顶彩绘未完整获得。小城门的两把遮阳棚按 2023 年市政扫描显示。桥面与海关楼前石料局部重复。
+小城圣尼古拉教堂 · Kostel sv. Mikuláše na Malé Straně
+· 上列影像分别校正透视、裁切、调色，按相应曲面展开，局部提取轮廓、近似浮雕与同处石材纹理。kracker 中殿拱顶取上列两张具名原图拼接，其影像衍生物依 CC BY-SA 4.0 发布。profiles.bin 分别收录 northOne、northTwo、southOne、southTwo、urn0、urn1、westBishop、basil 八件浮雕的近似厚度，每段 3,105 字节，各段沿用对应同名图像的署名和许可。下列平面、全景与影片只用于比对，未嵌入其画面。
+· 教堂官网 https://www.stnicholas.cz/en/about-the-church/
+· Prague City Tourism https://prague.eu/cs/objevujte/kostel-sv-mikulase-mala-strana/
+· Dientzenhofer 家族建筑档案 https://www.dientzenhofers.cz/en/domy/estates/detail/19-praha-kostel-sv-mikulase-na-male-strane
+· Lucie Přibylová，Iluze v barokním prostoru，查理大学，2016 年。第 49 页图 25 转引 Ivo Muchka 平面图，第 54–61 页为中殿和侧堂 https://dspace.cuni.cz/bitstream/handle/20.500.11956/73564/130174103.pdf?sequence=1#page=49
+· Maria Anderegg-Tille，Die Schule Guarinis，ETH，1962 年，拱顶构造示意图 https://www.research-collection.ethz.ch/server/api/core/bitstreams/28b021f4-7121-4f31-8e4d-5d729bdff5db/content#page=72
+· Godefroy Dang Nguyen，现状平面 https://www.la-vie-au-grand-art.com/medias/files/st-nicolas-prague.pdf#page=6
+· PragueOut，侧堂和祭坛 https://www.pragueout.cz/muzeum/kostely-saly-sine/chram-sv-mikulase
+· Přes bariéry，西侧访客入口 https://www.presbariery.cz/cz/component/content/article/13-objekty/nabozenske-stavby/12212-kostel-sv-mikulase-na-male-strane?Itemid=715
+· Martin Broomfield，内堂全景 https://www.360cities.net/en/image/the-church-of-saint-nicholas-1-prague
+· Eugene Orlov，堂外全景 https://www.360cities.net/en/image/prague-mala-strana-church-of-st-nicholas
+· MACK TRAVELS - EXPERIENCE LIFE，实景步行片，00:52、00:58、01:18、01:59、02:14、06:42、11:13、11:43–11:53、12:02–12:14 https://www.youtube.com/watch?v=RAsr1oSROjA

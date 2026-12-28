@@ -5,8 +5,12 @@ __pycache__/
 
 # 本地成品与预览通过 Releases 分发，不进入版本历史。
 /我们的家.html
+/潜水小屋·场景与实拍图册.html
+/潜水小屋·实拍看片单.html
 /server.cjs
 /预览/
+# 冰岛测绘脚本生成的中间数据
+/work/thread24/
 *.blend
 *.glb
 *.zip
@@ -15,3 +19,8 @@ __pycache__/
 *.log
 .env
 .env.*
+
+# 私人街区配置及仅供本机使用的离线版
+/*.private.json
+/我们的家·私享版.html
+/教堂之城·飞屋旅行.html

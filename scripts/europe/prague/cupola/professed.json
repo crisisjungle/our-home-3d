@@ -1,0 +1,150 @@
+[
+  {
+    "key": "prof30",
+    "title": "西广场的七列窗",
+    "read": "看两根落水管、窗楣和屋顶背后的铜穹顶。脚手架和临时停放的汽车没有按 2015 年原样布置。",
+    "stat": "按 960 像素图宽计算，35 处标记的拟合均方根偏差为 2.70 像素，另取 9 处复查为 2.70 像素。包含 180343 号煤气灯的柱脚。灯架高度按照片估算。",
+    "frame": [
+      960,
+      720
+    ],
+    "eye": [
+      -676.9114808,
+      24.5590382,
+      -236.820262
+    ],
+    "target": [
+      -660.2184645,
+      25.6592099,
+      -225.8597498
+    ],
+    "up": [
+      -0.05481891,
+      0.9983563,
+      -0.01672097
+    ],
+    "fov": 45.6172528,
+    "shift": -0.00941978,
+    "hShift": 0.00631124,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/profes/v30.jpg",
+      "author": "Matěj Orlický",
+      "source": "https://commons.wikimedia.org/wiki/File:Profesn%C3%AD_d%C5%AFm_(Mal%C3%A1_Strana).jpg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "5fb7afbf481ba03e4d8ab28fadcddb79d68a590d05919c29c61bca508192af08"
+    }
+  },
+  {
+    "key": "prof1",
+    "title": "圣瓦茨拉夫堂的转角",
+    "read": "看两对涡卷柱头之间的高拱窗，向左是沿斜街升高的墙脚。",
+    "stat": "按 960 像素图宽计算，21 处标记的拟合均方根偏差为 5.95 像素，另取 7 处复查为 7.03 像素。西北转角的机位限制在巷道内。",
+    "frame": [
+      960,
+      1280
+    ],
+    "eye": [
+      -643.351668,
+      22.0880001,
+      -235.6405189
+    ],
+    "target": [
+      -626.7580202,
+      27.7302461,
+      -226.0064173
+    ],
+    "up": [
+      -0.23435163,
+      0.95920684,
+      -0.1581188
+    ],
+    "fov": 59.3703833,
+    "shift": 0.01151822,
+    "hShift": -0.00949239,
+    "sky": 0,
+    "mode": "air",
+    "photo": {
+      "file": "prague/profes/v1.jpg",
+      "author": "Matěj Orlický",
+      "source": "https://commons.wikimedia.org/wiki/File:Jesuit_monastery_in_Mal%C3%A1_Strana_St_Wenceslaus.jpg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "32d2f1a13d420de7d96914482ad58f1c024e7bc52cec9b8acc19820727814b9b"
+    }
+  },
+  {
+    "key": "prof2",
+    "title": "面向电车道的东楼",
+    "read": "数五层窗墙和檐上的烟囱。2007 年照片下方的摊亭、车辆和线缆只作年代参考。",
+    "stat": "按 960 像素图宽计算，37 处标记的拟合均方根偏差为 2.34 像素，另取 10 处复查为 2.59 像素。",
+    "frame": [
+      960,
+      720
+    ],
+    "eye": [
+      -499.3088845,
+      11.9685111,
+      -204.0506701
+    ],
+    "target": [
+      -518.6047887,
+      17.1322711,
+      -203.0488412
+    ],
+    "up": [
+      0.25889078,
+      0.96587366,
+      0.00797725
+    ],
+    "fov": 38.299598,
+    "shift": 0.00416864,
+    "hShift": -0.0022309,
+    "sky": 0,
+    "mode": "walk",
+    "photo": {
+      "file": "prague/profes/v2.jpg",
+      "author": "Adam Zivner",
+      "source": "https://commons.wikimedia.org/wiki/File:Jezuitsk%C3%BD_profesn%C3%AD_d%C5%AFm.jpg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "4c5e4754a02236b08c9d0fb4b2b107eb72977036c99ca9da333aba460f955d8b"
+    }
+  },
+  {
+    "key": "prof24",
+    "title": "小城广场 25 号的门廊",
+    "read": "看门楣的 IHS、持剑狮子与鹰，沿铺石走到院门前的铁栅。",
+    "stat": "按 960 像素图宽计算，11 处标记的拟合均方根偏差为 2.81 像素，另取 5 处复查为 3.50 像素。正面轮廓也用本图校正。柱后和铁栅的纵深按透视估算。",
+    "frame": [
+      960,
+      1280
+    ],
+    "eye": [
+      -546.1732999,
+      13.6523659,
+      -188.5959488
+    ],
+    "target": [
+      -565.9232591,
+      16.8025035,
+      -188.7214218
+    ],
+    "up": [
+      0.15747024,
+      0.98750573,
+      0.00596303
+    ],
+    "fov": 42.1658842,
+    "shift": -0.0022795,
+    "hShift": -0.00143697,
+    "sky": 0,
+    "mode": "walk",
+    "photo": {
+      "file": "prague/profes/v24.jpg",
+      "author": "JiriMatejicek",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha_Mala_Strana_Malostranske_nam_25_portal.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "42072c766ac5ad29ade82dbb7941a92b041e43ada177bfea3f119d3ef282f30e"
+    }
+  }
+]

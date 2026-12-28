@@ -1,0 +1,317 @@
+{
+  "bench65": {
+    "cells": 970700,
+    "base": {
+      "energy_r": [
+        0.78594,
+        0.89051,
+        0.87848
+      ],
+      "luma_r": 0.69503,
+      "detail_r": 0.39227,
+      "hf_abs": 0.02901,
+      "ref_hf_abs": 0.05538,
+      "rgb_abs_mean": 39.6604
+    },
+    "baseSun": {
+      "energy_r": [
+        0.70353,
+        0.8481,
+        0.84629
+      ],
+      "luma_r": 0.65371,
+      "detail_r": 0.35244,
+      "hf_abs": 0.02478,
+      "ref_hf_abs": 0.05538,
+      "rgb_abs_mean": 20.1943
+    },
+    "updated": {
+      "energy_r": [
+        0.82557,
+        0.84911,
+        0.75918
+      ],
+      "luma_r": 0.71624,
+      "detail_r": 0.74567,
+      "hf_abs": 0.03499,
+      "ref_hf_abs": 0.05538,
+      "rgb_abs_mean": 39.5139
+    },
+    "updatedSun": {
+      "energy_r": [
+        0.84757,
+        0.89324,
+        0.88889
+      ],
+      "luma_r": 0.81838,
+      "detail_r": 0.76318,
+      "hf_abs": 0.04331,
+      "ref_hf_abs": 0.05538,
+      "rgb_abs_mean": 14.4219
+    }
+  },
+  "run65": {
+    "cells": 1116650,
+    "base": {
+      "energy_r": [
+        0.88954,
+        0.9007,
+        0.78439
+      ],
+      "luma_r": 0.63921,
+      "detail_r": 0.45057,
+      "hf_abs": 0.02728,
+      "ref_hf_abs": 0.04501,
+      "rgb_abs_mean": 54.9787
+    },
+    "baseSun": {
+      "energy_r": [
+        0.8246,
+        0.88615,
+        0.84819
+      ],
+      "luma_r": 0.64632,
+      "detail_r": 0.4171,
+      "hf_abs": 0.02107,
+      "ref_hf_abs": 0.04501,
+      "rgb_abs_mean": 30.5667
+    },
+    "updated": {
+      "energy_r": [
+        0.92018,
+        0.90163,
+        0.77693
+      ],
+      "luma_r": 0.67477,
+      "detail_r": 0.78846,
+      "hf_abs": 0.03501,
+      "ref_hf_abs": 0.04501,
+      "rgb_abs_mean": 52.5801
+    },
+    "updatedSun": {
+      "energy_r": [
+        0.93361,
+        0.94979,
+        0.9509
+      ],
+      "luma_r": 0.87022,
+      "detail_r": 0.83116,
+      "hf_abs": 0.03943,
+      "ref_hf_abs": 0.04501,
+      "rgb_abs_mean": 15.448
+    }
+  },
+  "real65": {
+    "cells": 154531,
+    "base": {
+      "energy_r": [
+        0.89011,
+        0.76828,
+        0.75717
+      ],
+      "luma_r": 0.67606,
+      "detail_r": 0.73844,
+      "hf_abs": 0.05508,
+      "ref_hf_abs": 0.06198,
+      "rgb_abs_mean": 45.7547
+    },
+    "baseSun": {
+      "energy_r": [
+        0.84255,
+        0.72894,
+        0.68894
+      ],
+      "luma_r": 0.7069,
+      "detail_r": 0.70999,
+      "hf_abs": 0.0406,
+      "ref_hf_abs": 0.06198,
+      "rgb_abs_mean": 25.2043
+    },
+    "updated": {
+      "energy_r": [
+        0.85699,
+        0.73462,
+        0.76335
+      ],
+      "luma_r": 0.58866,
+      "detail_r": 0.73168,
+      "hf_abs": 0.05172,
+      "ref_hf_abs": 0.06198,
+      "rgb_abs_mean": 43.5656
+    },
+    "updatedSun": {
+      "energy_r": [
+        0.88334,
+        0.80597,
+        0.71483
+      ],
+      "luma_r": 0.8004,
+      "detail_r": 0.83428,
+      "hf_abs": 0.05741,
+      "ref_hf_abs": 0.06198,
+      "rgb_abs_mean": 14.8651
+    }
+  },
+  "real7654": {
+    "cells": 1066157,
+    "base": {
+      "energy_r": [
+        0.10965,
+        0.21771,
+        0.33133
+      ],
+      "luma_r": 0.28966,
+      "detail_r": 0.04501,
+      "hf_abs": 0.01456,
+      "ref_hf_abs": 0.04793,
+      "rgb_abs_mean": 45.154
+    },
+    "updated": {
+      "energy_r": [
+        0.16854,
+        0.29595,
+        0.40156
+      ],
+      "luma_r": 0.40788,
+      "detail_r": 0.0873,
+      "hf_abs": 0.01953,
+      "ref_hf_abs": 0.04793,
+      "rgb_abs_mean": 46.1678
+    }
+  },
+  "real7717": {
+    "cells": 1044091,
+    "base": {
+      "energy_r": [
+        0.24919,
+        0.11274,
+        -0.07868
+      ],
+      "luma_r": 0.17211,
+      "detail_r": 0.03058,
+      "hf_abs": 0.01568,
+      "ref_hf_abs": 0.02481,
+      "rgb_abs_mean": 79.3354
+    },
+    "updated": {
+      "energy_r": [
+        0.00739,
+        0.08225,
+        -0.03235
+      ],
+      "luma_r": 0.34598,
+      "detail_r": 0.14596,
+      "hf_abs": 0.02051,
+      "ref_hf_abs": 0.02481,
+      "rgb_abs_mean": 77.4642
+    }
+  },
+  "real7655": {
+    "cells": 758557,
+    "base": {
+      "energy_r": [
+        0.44349,
+        0.44256,
+        0.53574
+      ],
+      "luma_r": 0.33237,
+      "detail_r": 0.04948,
+      "hf_abs": 0.01903,
+      "ref_hf_abs": 0.04778,
+      "rgb_abs_mean": 46.3948
+    },
+    "updated": {
+      "energy_r": [
+        0.42708,
+        0.48359,
+        0.58597
+      ],
+      "luma_r": 0.38623,
+      "detail_r": 0.03303,
+      "hf_abs": 0.02504,
+      "ref_hf_abs": 0.04778,
+      "rgb_abs_mean": 45.3263
+    }
+  },
+  "real3639": {
+    "cells": 894642,
+    "base": {
+      "energy_r": [
+        0.45142,
+        0.47285,
+        0.39193
+      ],
+      "luma_r": 0.19488,
+      "detail_r": 0.09475,
+      "hf_abs": 0.02057,
+      "ref_hf_abs": 0.01621,
+      "rgb_abs_mean": 59.5221
+    },
+    "updated": {
+      "energy_r": [
+        0.37576,
+        0.46531,
+        0.43371
+      ],
+      "luma_r": 0.29397,
+      "detail_r": 0.04454,
+      "hf_abs": 0.02628,
+      "ref_hf_abs": 0.01621,
+      "rgb_abs_mean": 57.0901
+    }
+  },
+  "controlSouth": {
+    "base": {
+      "mean": 0.0,
+      "fraction_over_4": 0.0,
+      "p99_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "updated": {
+      "mean": 0.061318,
+      "fraction_over_4": 0.004403,
+      "p99_max": [
+        2.0,
+        129.0
+      ]
+    }
+  },
+  "controlEast": {
+    "base": {
+      "mean": 0.0,
+      "fraction_over_4": 0.0,
+      "p99_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "updated": {
+      "mean": 0.000156,
+      "fraction_over_4": 1e-06,
+      "p99_max": [
+        0.0,
+        5.0
+      ]
+    }
+  },
+  "controlFalls": {
+    "base": {
+      "mean": 0.0,
+      "fraction_over_4": 0.0,
+      "p99_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "updated": {
+      "mean": 0.000159,
+      "fraction_over_4": 0.0,
+      "p99_max": [
+        0.0,
+        3.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,978 @@
+{
+  "mx0": {
+    "author": "Gerda Arendt",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral%2C_floor.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Milan_Cathedral%2C_floor.jpg/960px-Milan_Cathedral%2C_floor.jpg",
+    "sha256": "1a48bad468d837243fb946d2bd62ab0d65b8ca42ae6f9b5236ce0ff8ce14d0c8"
+  },
+  "iw60": {
+    "author": "José Luiz",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Ceiling_-_Duomo_-_Milan_2014.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ceiling_-_Duomo_-_Milan_2014.jpg/960px-Ceiling_-_Duomo_-_Milan_2014.jpg",
+    "sha256": "bd50c75a0525434e8949e63043ed354dd20b904ea85e0191231b0c8a3ad5f913"
+  },
+  "ap68": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorrosette_2.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorrosette_2.jpg/960px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorrosette_2.jpg",
+    "sha256": "47c1b0cc7799e841702b2864a27fc055a947b907ccc893b7b8c030473daac2a7"
+  },
+  "ap26": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_05.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Milano%2C_Duomo%2CVetrate_absidali_del_Nuovo_Testamento%2C_XIX_secolo_05.JPG/960px-Milano%2C_Duomo%2CVetrate_absidali_del_Nuovo_Testamento%2C_XIX_secolo_05.JPG",
+    "sha256": "95a2a932ec95f00c3a390989d1b30ea38e0c112b887e016c2151e6aeadd1a44c"
+  },
+  "sg81": {
+    "author": "Ludvig14",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Duomo_Sant%27AmbrogioWindow_016_3286.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Milano_Duomo_Sant%27AmbrogioWindow_016_3286.jpg/250px-Milano_Duomo_Sant%27AmbrogioWindow_016_3286.jpg",
+    "sha256": "92d1e558ef2edf3dea7a82c54bb34f7f4cfdde6cc0cc2ba7d18318bb83e75c52"
+  },
+  "sg85": {
+    "author": "Ludvig14",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Duomo_window3_016_3212.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Milano_Duomo_window3_016_3212.jpg/120px-Milano_Duomo_window3_016_3212.jpg",
+    "sha256": "babaa5b8201f545d8f398d917648d28ea65a0385053f837f7247d7aff9d1bb84"
+  },
+  "sg91": {
+    "author": "Ludvig14",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Duomo_window7_016_3259.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Milano_Duomo_window7_016_3259.jpg/250px-Milano_Duomo_window7_016_3259.jpg",
+    "sha256": "182954d8b1c775255e0c2646903b7cd46bbe0d0bdd95537c662a5fd386cfaffb"
+  },
+  "sg8": {
+    "author": "Mdeamicis65",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:430-68_-_Vetrata_Tiburio_del_Duomo.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/430-68_-_Vetrata_Tiburio_del_Duomo.jpg/500px-430-68_-_Vetrata_Tiburio_del_Duomo.jpg",
+    "sha256": "063311c8f3482ae618b85e5b301ca2b9ef145c88749f5199b008b45d1854ad8d"
+  },
+  "sg104": {
+    "author": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Painting_and_alcove_on_right_nave_of_Il_Duomo,_Milan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Painting_and_alcove_on_right_nave_of_Il_Duomo%2C_Milan.jpg/500px-Painting_and_alcove_on_right_nave_of_Il_Duomo%2C_Milan.jpg",
+    "sha256": "7d881220b496c308bd263680cc50c60a19a4c1a3f59dd388109fb348a648fd2e"
+  },
+  "sg95": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,_Vetrata_del_Vecchio_Testamento,_navata_destra,_XV_secolo_01.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Milano%2C_Duomo%2C_Vetrata_del_Vecchio_Testamento%2C_navata_destra%2C_XV_secolo_01.JPG/500px-Milano%2C_Duomo%2C_Vetrata_del_Vecchio_Testamento%2C_navata_destra%2C_XV_secolo_01.JPG",
+    "sha256": "ee031336490550e59fbf122f8a7b3b5c7cc6d8d192a087ff57563febe450ab6a"
+  },
+  "sg97": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,_Vetrata_delle_Glorie_della_Vergine,_di_Giovanni_da_Monte,_navata_sinistra,_XVI_secolo_10.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Milano%2C_Duomo%2C_Vetrata_delle_Glorie_della_Vergine%2C_di_Giovanni_da_Monte%2C_navata_sinistra%2C_XVI_secolo_10.JPG/960px-Milano%2C_Duomo%2C_Vetrata_delle_Glorie_della_Vergine%2C_di_Giovanni_da_Monte%2C_navata_sinistra%2C_XVI_secolo_10.JPG",
+    "sha256": "0b327e0ee6729bb01bc6f84e1ee59f9884e2ee1fc98f706221afc5648587f111"
+  },
+  "sg98": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,_Vetrata_di_San_Giuseppe_di_Valerio_Perfundavalle_da_Lovanio,_navata_sinistra,_XVI_secolo_11.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Milano%2C_Duomo%2C_Vetrata_di_San_Giuseppe_di_Valerio_Perfundavalle_da_Lovanio%2C_navata_sinistra%2C_XVI_secolo_11.JPG/500px-Milano%2C_Duomo%2C_Vetrata_di_San_Giuseppe_di_Valerio_Perfundavalle_da_Lovanio%2C_navata_sinistra%2C_XVI_secolo_11.JPG",
+    "sha256": "2ca08cbad42fa624c64a5fede45b77fdf47b22d3424bb5b99032ce790ba703f2"
+  },
+  "sg99": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,_Vetrata_di_san_Michele_Arcangelo,_navata_sinistra,_XX_secolo_07.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Milano%2C_Duomo%2C_Vetrata_di_san_Michele_Arcangelo%2C_navata_sinistra%2C_XX_secolo_07.JPG/500px-Milano%2C_Duomo%2C_Vetrata_di_san_Michele_Arcangelo%2C_navata_sinistra%2C_XX_secolo_07.JPG",
+    "sha256": "13058129417906d7577158fe9a436f797923b4664022cf8e8e2e1b6ebec565c8"
+  },
+  "sg101": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrata_di_san_Martino,_navata_destra,_XVI_secolo_04.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Milano%2C_Duomo%2CVetrata_di_san_Martino%2C_navata_destra%2C_XVI_secolo_04.JPG/500px-Milano%2C_Duomo%2CVetrata_di_san_Martino%2C_navata_destra%2C_XVI_secolo_04.JPG",
+    "sha256": "de778b4282c3063a5e087675e1cb7a04866b91e4154319a2247b3bce08573238"
+  },
+  "fm1": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:4360_-_Milano%2C_Duomo_-_Giacomo_da_Campione%2C_Portale_sagrestia_Nord_%281389%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:4360_-_Milano%2C_Duomo_-_Giacomo_da_Campione%2C_Portale_sagrestia_Nord_%281389%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/4360_-_Milano%2C_Duomo_-_Giacomo_da_Campione%2C_Portale_sagrestia_Nord_%281389%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/330px-4360_-_Milano%2C_Duomo_-_Giacomo_da_Campione%2C_Portale_sagrestia_Nord_%281389%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "99df9d018b012f393d217da04ecb37807570f32790b219589f59f1cb7d6276e7"
+  },
+  "fm0": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:4214_-_Milano%2C_Duomo_-_Deambulatorio_-_Portale_sagrestia_sud_%281393%29_-_Foto_Giovanni_Dall%27Orto%2C_11-July-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:4214_-_Milano%2C_Duomo_-_Deambulatorio_-_Portale_sagrestia_sud_%281393%29_-_Foto_Giovanni_Dall%27Orto%2C_11-July-2007.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/4214_-_Milano%2C_Duomo_-_Deambulatorio_-_Portale_sagrestia_sud_%281393%29_-_Foto_Giovanni_Dall%27Orto%2C_11-July-2007.jpg/960px-4214_-_Milano%2C_Duomo_-_Deambulatorio_-_Portale_sagrestia_sud_%281393%29_-_Foto_Giovanni_Dall%27Orto%2C_11-July-2007.jpg",
+    "sha256": "b21a5c209062cddd86e5659b854e57c28a2979d8e7367b5734affd3a3001c74f"
+  },
+  "fm4": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:4382_-_Milano%2C_Duomo_-_Deambulatorio_-_An._sec._XV_-_Crocifisso_con_vergine_e_santi_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:4382_-_Milano%2C_Duomo_-_Deambulatorio_-_An._sec._XV_-_Crocifisso_con_vergine_e_santi_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/4382_-_Milano%2C_Duomo_-_Deambulatorio_-_An._sec._XV_-_Crocifisso_con_vergine_e_santi_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg/960px-4382_-_Milano%2C_Duomo_-_Deambulatorio_-_An._sec._XV_-_Crocifisso_con_vergine_e_santi_-_Foto_Giovanni_Dall%27Orto_-_14-July-2007.jpg",
+    "sha256": "a9be510678d0e22eb68a6a8bb05fc9c3dd14a356a0e05c0904ccc689b5bab93a"
+  },
+  "fm5": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:4369_-_Milano%2C_Duomo_-_Deambulatorio_-_An._sec._XV_-_Madonna_con_Bambino_e_S._Giovanni_-_Foto_Giovanni_Dall%27Orto_-_14-july-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:4369_-_Milano%2C_Duomo_-_Deambulatorio_-_An._sec._XV_-_Madonna_con_Bambino_e_S._Giovanni_-_Foto_Giovanni_Dall%27Orto_-_14-july-2007.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/4369_-_Milano%2C_Duomo_-_Deambulatorio_-_An._sec._XV_-_Madonna_con_Bambino_e_S._Giovanni_-_Foto_Giovanni_Dall%27Orto_-_14-july-2007.jpg/960px-4369_-_Milano%2C_Duomo_-_Deambulatorio_-_An._sec._XV_-_Madonna_con_Bambino_e_S._Giovanni_-_Foto_Giovanni_Dall%27Orto_-_14-july-2007.jpg",
+    "sha256": "e7706158a7a79100d951cede9f44c8c3108b49098bf08691e2510363dc0cd0c3"
+  },
+  "iw44": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano%2C_Duomo%2C_Presbiterio_di_Pellegrino_Tibaldi%2C_XVI_secolo_05.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Milano%2C_Duomo%2C_Presbiterio_di_Pellegrino_Tibaldi%2C_XVI_secolo_05.jpg/960px-Milano%2C_Duomo%2C_Presbiterio_di_Pellegrino_Tibaldi%2C_XVI_secolo_05.jpg",
+    "sha256": "41a6ad623c060c2ddb64681fb03f699a6c15122828eb26eee182444996ca4c4e"
+  },
+  "iw43": {
+    "author": "Yair Haklai",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_-_Pipe_organ.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Duomo_di_Milano_-_Pipe_organ.jpg/500px-Duomo_di_Milano_-_Pipe_organ.jpg",
+    "sha256": "47bbfcefa746678d4439d48b1ce765dc826293ae8966aad6b0aba6e1d5ba064e"
+  },
+  "quad32": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3218_-_Milano,_Duomo_-_Tele_di_San_Carlo,_quinta_campata_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3218_-_Milano,_Duomo_-_Tele_di_San_Carlo,_quinta_campata_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/3218_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_quinta_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/960px-3218_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_quinta_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "6eb57845e69a69903d3bb1bfd3b23621779f90eab9a0028966fc59e3fa374c07"
+  },
+  "quad3": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3222_-_Milano,_Duomo_-_Tele_di_San_Carlo,_sesta_campata_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3222_-_Milano,_Duomo_-_Tele_di_San_Carlo,_sesta_campata_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/3222_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_sesta_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/960px-3222_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_sesta_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "a1f3a6712450aca8a73f3fe13886cf547a8e76a84743c427b9c67e23f3359451"
+  },
+  "iw53": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3226_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_settima_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3226_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_settima_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/3226_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_settima_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/960px-3226_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_settima_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "4b4064a0e2efbfe49e497a5ad266caab4854116134787ab6e90c09eeae921f95"
+  },
+  "iw54": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3234_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_nona_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3234_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_nona_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/3234_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_nona_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/500px-3234_-_Milano%2C_Duomo_-_Tele_di_San_Carlo%2C_nona_campata_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "16823eca7b39bdc9c02e62899711e5e682a178299426028b9c5e74fa0bf5ebf8"
+  },
+  "iw52": {
+    "author": "Giovanni Dall’Orto",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3209_-_Milano%2C_Duomo_-_Filippo_Abbiati_-_S._Carlo_entra_a_Milano_%281670-80%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3209_-_Milano%2C_Duomo_-_Filippo_Abbiati_-_S._Carlo_entra_a_Milano_%281670-80%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/3209_-_Milano%2C_Duomo_-_Filippo_Abbiati_-_S._Carlo_entra_a_Milano_%281670-80%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/960px-3209_-_Milano%2C_Duomo_-_Filippo_Abbiati_-_S._Carlo_entra_a_Milano_%281670-80%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "f125b743b26de0e3dcc6b187f131fa4f9353a556a02e4561abbd7b103810a44b"
+  },
+  "ccs19L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_9.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_9.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_9.jpg",
+    "sha256": "478b342c12503c731e2a45c84fa372dd12feac44845289a559a712ff467b793c"
+  },
+  "ccs16L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_6.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_6.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_6.jpg",
+    "sha256": "9869c62c3af019c003efa8f85aa604e4e2ffdc45c60d6a1b1aea648a2f45e8c3"
+  },
+  "ccs23L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Kanzel_2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Kanzel_2.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Kanzel_2.jpg",
+    "sha256": "4f4d6c14c99a519b2af16f4c9de50f6406eb551d5246c5b1d145d183571e5e05"
+  },
+  "ccs25L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Orgel_%26_Kanzel_2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Orgel_%26_Kanzel_2.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Orgel_%26_Kanzel_2.jpg",
+    "sha256": "c801c7412ba014b3c07d59454f8a3ab4bb3f78ba2a4a740e3362ce199002db01"
+  },
+  "ccs21L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Hochaltar_1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Hochaltar_1.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Hochaltar_1.jpg",
+    "sha256": "cdcd63bfe7a4c4de1f7395a379a0d52621422bca6228fed337ea8db380f4ae38"
+  },
+  "ccs11": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_1.jpg/500px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_1.jpg",
+    "sha256": "43f0885589031aac03a2b310585c7eea9a4210446cc39b24ae6791af34714120"
+  },
+  "ccs12": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_2.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_2.jpg/500px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_2.jpg",
+    "sha256": "bc2e37df2b58d285759e0ec9dd06d9aca5cc731c58d5f7bdca276dfa29b4e9dc"
+  },
+  "ccs13": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_3.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_3.jpg/960px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_3.jpg",
+    "sha256": "504029cc6bfc10cba2e8824fd5186ae3db43e211e30c8f20dbbdcf593aa33d1c"
+  },
+  "ccs14": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_4.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_4.jpg/1280px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_4.jpg",
+    "sha256": "9f52b6573321f0c04225876c17112d99557d5174cb865bb8edc95ef495cf75be"
+  },
+  "ccs20L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Hochaltar_%26_Kanzel.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Hochaltar_%26_Kanzel.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Hochaltar_%26_Kanzel.jpg",
+    "sha256": "73734ab2a355a6772f9444f08521e07996a3db0fc1b01f5ec61ad66a9dc77891"
+  },
+  "ccs24L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Orgel_%26_Kanzel_1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Orgel_%26_Kanzel_1.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_Orgel_%26_Kanzel_1.jpg",
+    "sha256": "7ac7d1522173265e15536760bc9f610b12403f25417441b20ed388c1810b9a7d"
+  },
+  "ccs14L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_4.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_4.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_4.jpg",
+    "sha256": "3a5424e92cb438cf61030547b2774266134170d68f80db9ed4ad54522f89e134"
+  },
+  "ccs12L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_2.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_2.jpg",
+    "sha256": "264841471ca3073139ad0386a4e9765efdf7898ef3f0227ad3a57702606dc507"
+  },
+  "ccs13L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_3.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_3.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chor_3.jpg",
+    "sha256": "9d48086f9beb0387541d2db1aad691a92cee0c43b8c1abc69ebb1a479af1dc66"
+  },
+  "mn65": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Kapitelle_1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Kapitelle_1.jpg/1280px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Kapitelle_1.jpg",
+    "sha256": "92e7b13c6e0b852ea3109f96548f5bd4cfdea1b1f3e4c271f98349e3f27bff43"
+  },
+  "mn77L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_West_1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_West_1.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_West_1.jpg",
+    "sha256": "81990d1017a67a062236d997677ad6ce0f663295c39ac6a6f38141b101446eab"
+  },
+  "mn53": {
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_24.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_24.jpg/500px-Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_24.jpg",
+    "sha256": "1ba375d76c0814aa6c63f259914fcf23dce052720093a7b026ec82264e8f494e"
+  },
+  "sg23L": {
+    "author": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "terms": "https://creativecommons.org/licenses/by/3.0/pl/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_-_Stained-glass_windows.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Duomo_di_Milano_-_Stained-glass_windows.jpg/1920px-Duomo_di_Milano_-_Stained-glass_windows.jpg",
+    "sha256": "78c8dbc1be405a62a45a05c3125d2674969adbcd023f116474e0d344cad38582"
+  },
+  "mn18L": {
+    "author": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_nave_01.JPG",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Duomo_nave_01.JPG/1920px-Duomo_nave_01.JPG",
+    "sha256": "4285aa9a07a07dcb965e5928e7cceb5ddf2a96f8a0bb5625630758ad12e83428"
+  },
+  "mn41L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(60).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Interior_of_the_Duomo_%2860%29.jpg/1920px-Interior_of_the_Duomo_%2860%29.jpg",
+    "sha256": "eaa607ea603d1603d53dc544fe480ea1d86a8ce9d4d044acadaeb1f1513df245"
+  },
+  "sg68L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(89).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Interior_of_the_Duomo_%2889%29.jpg/1920px-Interior_of_the_Duomo_%2889%29.jpg",
+    "sha256": "0a6f48cd5f1d8d069cdcf1f98116f21c633ef8877f0d55e97e6e3ae415f654b2"
+  },
+  "port1": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano%2C_pianta_con_elenco_delle_vetrate.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Duomo_di_Milano%2C_pianta_con_elenco_delle_vetrate.jpg",
+    "sha256": "ab66c5176ce2786430b07ba100c6e85f2ddadb9356138c86539434f141331a5c"
+  },
+  "sg49L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(150).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Interior_of_the_Duomo_%28150%29.jpg/1920px-Interior_of_the_Duomo_%28150%29.jpg",
+    "sha256": "8034e6ed57869867dc14edfd05daa41ce1f577d636c0e271ef4910444c3b38a8"
+  },
+  "sg14L": {
+    "author": "Earthbanished",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:91.6.10-jpg-(53).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/91.6.10-jpg-%2853%29.jpg/1920px-91.6.10-jpg-%2853%29.jpg",
+    "sha256": "9a501d2e0719bc50d7a0d31e3fd7976515d362cb8114649fa873188e90234360"
+  },
+  "im132L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(72).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Interior_of_the_Duomo_%2872%29.jpg/1920px-Interior_of_the_Duomo_%2872%29.jpg",
+    "sha256": "3293aed8f108aa225daad8e48a4a7ed746529e596a3939291f0c6d4a4702cf27"
+  },
+  "sg66L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(74).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Interior_of_the_Duomo_%2874%29.jpg/1920px-Interior_of_the_Duomo_%2874%29.jpg",
+    "sha256": "2b8f9eed2d3c3aeb95109f6aa1c9dec645e0db9bf68f0e9ddb22c1ad30930549"
+  },
+  "sg69L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(90).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Interior_of_the_Duomo_%2890%29.jpg/1920px-Interior_of_the_Duomo_%2890%29.jpg",
+    "sha256": "a83306370fe7065882c40042b6249b4ea65621606f2711c6a55b80bd670f909a"
+  },
+  "im56": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30732122871).jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830732122871%29.jpg/500px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830732122871%29.jpg",
+    "sha256": "fe7ac82986fcb4ac6e278f7200fc9a5540d04edb9c1d3f2ed5fafd022cb9cf2f"
+  },
+  "im64": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30783573066).jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830783573066%29.jpg/960px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830783573066%29.jpg",
+    "sha256": "98be0e785987d0b790ff0880f1d9b620c1cfc4800103426d97433c26470d9393"
+  },
+  "im42": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30185372393).jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830185372393%29.jpg/500px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830185372393%29.jpg",
+    "sha256": "a3e586f04dd9e87355fd6a1ec699bf5b5ece35b99f6135f875484118cba48a49"
+  },
+  "im186L": {
+    "author": "mat's eye",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Gennaio_2011_(5364879392).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Milano%2C_Gennaio_2011_%285364879392%29.jpg/1920px-Milano%2C_Gennaio_2011_%285364879392%29.jpg",
+    "sha256": "181c442e6fe82afc4107b7805f29536b88bdf1f3b8e8b3835b47ca9d6384ecaa"
+  },
+  "im56L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30732122871).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830732122871%29.jpg/1920px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830732122871%29.jpg",
+    "sha256": "bcbcfbba73ee57e927a256c55e66979e6f9c82f3a01ba953783d3b67ca0d2a24"
+  },
+  "im64L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30783573066).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830783573066%29.jpg/1920px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830783573066%29.jpg",
+    "sha256": "7aa677497f294fe48c3ab3901921cfd9dc6f87eea917abff6d8f74459a7a2cdc"
+  },
+  "im42L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30185372393).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830185372393%29.jpg/1920px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830185372393%29.jpg",
+    "sha256": "acc47563f93d7bd99c4dbec049b42668afdef73a321014099c893c9f3d309f4c"
+  },
+  "mn53L": {
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_24.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_24.jpg/1920px-Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_24.jpg",
+    "sha256": "e651b44780f4ed47327ef874b194aea791d0b4ac11b64fa5823a8defc967e60d"
+  },
+  "im80L": {
+    "author": "E. Canobbio",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_interior.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Duomo_di_Milano_interior.jpg/1920px-Duomo_di_Milano_interior.jpg",
+    "sha256": "e56b57d9f74a73138f2e45d2e41852ed8dcad6f22c5f59233acb565a8c8b9cdb"
+  },
+  "im146L": {
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_17.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_17.jpg/1920px-Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_17.jpg",
+    "sha256": "dc387001757ebbfdb4126b0d8b05af45a3bf27846d62ccd95feed37f440eea0a"
+  },
+  "im149L": {
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_2.jpg/1920px-Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_2.jpg",
+    "sha256": "abfea3706c8a5e75431dcabf932b51342ca960acce21bc9446978f84ba1cf3a6"
+  },
+  "im52L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30703770552).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830703770552%29.jpg/1920px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830703770552%29.jpg",
+    "sha256": "3639d505a077a291da4d81e237273223aec84336dd56e8be32edc981fcbd307a"
+  },
+  "im72L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30820329605).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830820329605%29.jpg/1920px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830820329605%29.jpg",
+    "sha256": "4b327f989e5d14b672251991d245d9b6b2012685cfc8bc237ebd2696b5957c1a"
+  },
+  "im65L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30783585706).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830783585706%29.jpg/1920px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830783585706%29.jpg",
+    "sha256": "0c8307bde2c6b364d62c22c0194896a9c5f176d17f1cc9c96296da2077edd0ea"
+  },
+  "im136L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(87).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Interior_of_the_Duomo_%2887%29.jpg/1920px-Interior_of_the_Duomo_%2887%29.jpg",
+    "sha256": "2e8c79d016dc3bfbe067b1c690e5726d04fdac7f2aa6301764c2b4519b11b7bb"
+  },
+  "im74L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30820697055).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830820697055%29.jpg/1920px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830820697055%29.jpg",
+    "sha256": "8d587fa4161db1cd0923fd3618965c44b11717a0ffb05a0769596ff19d8ee4ec"
+  },
+  "floor14L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_1.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_1.jpg",
+    "sha256": "a8228d5b53c74ed2942e6a8db3fd5e6bb0483d1ec3d99722ce86a26e32c15b42"
+  },
+  "floor5L": {
+    "author": "High Contrast",
+    "license": "CC BY 3.0 de",
+    "terms": "https://creativecommons.org/licenses/by/3.0/de/",
+    "page": "https://commons.wikimedia.org/wiki/File:Floor_of_the_Duomo_of_Milan.JPG",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Floor_of_the_Duomo_of_Milan.JPG/1920px-Floor_of_the_Duomo_of_Milan.JPG",
+    "sha256": "c8586c219085d93bb8d82cccee7917e5403183610801fc906d2d0226a246924c"
+  },
+  "floor15L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_2.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_2.jpg",
+    "sha256": "08d235c3a027e51adb042be82a1a05c00d6f660ab9c0f66415657f18a02b2ca4"
+  },
+  "can56L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:DSC03022_-_Duomo_di_Milano_-_La_Menorah_Trivulzio_-_Foto_di_Giovanni_Dall'Orto_-_29-1-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC03022_-_Duomo_di_Milano_-_La_Menorah_Trivulzio_-_Foto_di_Giovanni_Dall'Orto_-_29-1-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/DSC03022_-_Duomo_di_Milano_-_La_Menorah_Trivulzio_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg/1920px-DSC03022_-_Duomo_di_Milano_-_La_Menorah_Trivulzio_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "sha256": "66bab30e48760868de2bf873ef990ce30bffb89960dccdf62db81414c5cb14a8"
+  },
+  "can57L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:DSC03025_-_Duomo_di_Milano_-_La_Menorah_Trivulzio_-_Foto_di_Giovanni_Dall'Orto_-_29-1-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC03025_-_Duomo_di_Milano_-_La_Menorah_Trivulzio_-_Foto_di_Giovanni_Dall'Orto_-_29-1-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/DSC03025_-_Duomo_di_Milano_-_La_Menorah_Trivulzio_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg/1920px-DSC03025_-_Duomo_di_Milano_-_La_Menorah_Trivulzio_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "sha256": "8e86a93b4e7ba5984ed961d8de956c98cd85a20f3a0810b1f3ed777ee5c40c85"
+  },
+  "can59L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "CC BY-SA 2.5 it",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5/it/",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6848_-_Duomo_-_Menorah_Trivulzio_-_Foto_Giovanni_Dall'Orto_3-Mar-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/IMG_6848_-_Duomo_-_Menorah_Trivulzio_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg/1920px-IMG_6848_-_Duomo_-_Menorah_Trivulzio_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg",
+    "sha256": "e0b883789f46fed55dbdc18b5bf089251379a9dda504ab36811ee4a3db8918fc"
+  },
+  "can60L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "CC BY-SA 2.5 it",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5/it/",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6849_-_Duomo_-_Menorah_Trivulzio_-_Foto_Giovanni_Dall'Orto_3-Mar-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/IMG_6849_-_Duomo_-_Menorah_Trivulzio_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg/1920px-IMG_6849_-_Duomo_-_Menorah_Trivulzio_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg",
+    "sha256": "40f8ece19f6ff587b11e9c156ccd74eba5836a73338331e810eaeafb1025a7a9"
+  },
+  "can61L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:IMG_6852_-_Duomo_-_Menorah_Trivulzio_-_Figure_base_-_Foto_Giovanni_Dall'Orto_3-Mar-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6852_-_Duomo_-_Menorah_Trivulzio_-_Figure_base_-_Foto_Giovanni_Dall'Orto_3-Mar-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/IMG_6852_-_Duomo_-_Menorah_Trivulzio_-_Figure_base_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg/1920px-IMG_6852_-_Duomo_-_Menorah_Trivulzio_-_Figure_base_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg",
+    "sha256": "f2e39a5f9c55e60a9fafd47b6b3f927a334cd0c58bb9b28e962f5fd3d4797bb8"
+  },
+  "can63L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "CC BY-SA 2.5 it",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5/it/",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6877_-_Duomo_-_Menorah_Trivulzio_-_Drago_e_uomini_-_Foto_Giovanni_Dall'Orto_3-Mar-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/IMG_6877_-_Duomo_-_Menorah_Trivulzio_-_Drago_e_uomini_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg/1920px-IMG_6877_-_Duomo_-_Menorah_Trivulzio_-_Drago_e_uomini_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg",
+    "sha256": "60314eff4f24f73b7f894da00ed884d003d98adeaff49fc74642ba80aa8c89e7"
+  },
+  "can64L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:IMG_6879_-_Duomo_-_Menorah_Trivulzio_-_Drago_e_leoni_-_Foto_Giovanni_Dall'Orto_3-Mar-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6879_-_Duomo_-_Menorah_Trivulzio_-_Drago_e_leoni_-_Foto_Giovanni_Dall'Orto_3-Mar-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/IMG_6879_-_Duomo_-_Menorah_Trivulzio_-_Drago_e_leoni_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg/1920px-IMG_6879_-_Duomo_-_Menorah_Trivulzio_-_Drago_e_leoni_-_Foto_Giovanni_Dall%27Orto_3-Mar-2007.jpg",
+    "sha256": "d911da93657592063dcac0bd308559a627fdbc0da19f7f8566b3e17c826591dc"
+  },
+  "tr0L": {
+    "author": "Julian Lupyan",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Madonna_dell%27Albero,_Milan_Cathedral.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Chapel_of_the_Madonna_dell%27Albero%2C_Milan_Cathedral.jpg/1920px-Chapel_of_the_Madonna_dell%27Albero%2C_Milan_Cathedral.jpg",
+    "sha256": "0072e9568dc7ed96aff8f4c6c88d1fe937f7dc65a2b015c372463106822b7748"
+  },
+  "tr1L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:DSC03034_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC03034_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/DSC03034_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg/1920px-DSC03034_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "sha256": "71f6c3f8fa8487f3282c2e3c83bf4fdd68f6dc2aee0b28e1c55d7f8b0dc11057"
+  },
+  "tr6L": {
+    "author": "Aconcagua",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_interior_4.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Duomo_di_Milano_interior_4.jpg/1920px-Duomo_di_Milano_interior_4.jpg",
+    "sha256": "642192457e152f303c3027e2f9e9820a15b22c2d0bb1c7f10f9a3254e17f2314"
+  },
+  "tr14L": {
+    "author": "Reinhold Möller Ermell",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Mailand_Dom_Seitenaltar-20101024-RM-140119.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Mailand_Dom_Seitenaltar-20101024-RM-140119.jpg/1920px-Mailand_Dom_Seitenaltar-20101024-RM-140119.jpg",
+    "sha256": "f4cb353493b876d326560b2440e3107eefcacca3610cc85a746416a84ddbb7ba"
+  },
+  "tr16L": {
+    "author": "Max_Ryazanov",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_2013-09-18_(04).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Milan_Cathedral_2013-09-18_%2804%29.jpg/1920px-Milan_Cathedral_2013-09-18_%2804%29.jpg",
+    "sha256": "af2068e24fd8fe377ca2312b299e2dec2b9f67038001cdac3e472e49e55c7508"
+  },
+  "tr17L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Nord-Querschiff.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Nord-Querschiff.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Nord-Querschiff.jpg",
+    "sha256": "a8e26bceba7c8e15f5493f2aa1b3757f616eafcf21d4d22ff1e4904579f247cd"
+  },
+  "tr18L": {
+    "author": "Andrzej Otrębski",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_katedra_transept.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Milano_katedra_transept.jpg/1920px-Milano_katedra_transept.jpg",
+    "sha256": "bb762f0a3de663aebd018a80e855cb4ee3c531f4058b8cc0949d20e4b6dc31f2"
+  },
+  "tr35L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Gew%C3%B6lbe.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Gew%C3%B6lbe.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Gew%C3%B6lbe.jpg",
+    "sha256": "17f7aa35f4d67fcaa1d9e0b052097aa79b3818a16b789092bcac0498f52b4b2f"
+  },
+  "tr36L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Kreuz.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Kreuz.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Kreuz.jpg",
+    "sha256": "ef99b254d06d4a951f84854e3d647bcc9904c4898a8d3f1380bfbbea99bc9fb7"
+  },
+  "tr39L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3384_-_Milano,_Duomo_-_Altare_S._Giovanni_Bono_(1763)_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3384_-_Milano,_Duomo_-_Altare_S._Giovanni_Bono_(1763)_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/3384_-_Milano%2C_Duomo_-_Altare_S._Giovanni_Bono_%281763%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/1920px-3384_-_Milano%2C_Duomo_-_Altare_S._Giovanni_Bono_%281763%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "58e802e3c3cf64b1beb57f0245f3a587ac41b167b8b09e9b2c40afe90950a1ba"
+  },
+  "tr40L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3386_-_Milano,_Duomo_-_Altare_S._Giovanni_Bono_(1763)_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3386_-_Milano,_Duomo_-_Altare_S._Giovanni_Bono_(1763)_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/3386_-_Milano%2C_Duomo_-_Altare_S._Giovanni_Bono_%281763%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/1920px-3386_-_Milano%2C_Duomo_-_Altare_S._Giovanni_Bono_%281763%29_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "3011bbb6ba8b5723c95701240a59098b1a6d9cc9418783ed90de5fede151de9a"
+  },
+  "tr45L": {
+    "author": "Neissa",
+    "license": "CC BY-SA 3.0 es",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/es/",
+    "page": "https://commons.wikimedia.org/wiki/File:Altar_del_Duomo_di_Milano_20130907.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Altar_del_Duomo_di_Milano_20130907.jpg/1920px-Altar_del_Duomo_di_Milano_20130907.jpg",
+    "sha256": "5de39220a3e3f83b944e455770b9072009f9967372a92c74279a16a025e180d5"
+  },
+  "tr46L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_(30188790254).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_%2830188790254%29.jpg/1920px-Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_%2830188790254%29.jpg",
+    "sha256": "c95f520eea687e0ebe14b7ecf26ff1872105ef2d748d01781c7dddc9e3cd1b43"
+  },
+  "tr47L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_(30732609991).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_%2830732609991%29.jpg/1920px-Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_%2830732609991%29.jpg",
+    "sha256": "c9b4907c38feb0f22c4551807e740d927508a2a6f1078c5848db89da3bddec47"
+  },
+  "tr48L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_-detail-_(30185690343).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_-detail-_%2830185690343%29.jpg/1920px-Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_-detail-_%2830185690343%29.jpg",
+    "sha256": "842ca49aa3d107c05fb3b0308fc4850564bbc6bee425b1c1a439c774124549aa"
+  },
+  "tr49L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_-detail-_(30732598941).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_-detail-_%2830732598941%29.jpg/1920px-Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_-detail-_%2830732598941%29.jpg",
+    "sha256": "31e7b5b3969b454f48582e45a4385eaff4c09ef910daf953e21edecde4263450"
+  },
+  "tr50L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Cappella_di_san_Giovanni_il_Buono,_Duomo_di_Milano_-detail-_(30784027026).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_-detail-_%2830784027026%29.jpg/1920px-Cappella_di_san_Giovanni_il_Buono%2C_Duomo_di_Milano_-detail-_%2830784027026%29.jpg",
+    "sha256": "e60ff6451a00aa9c377c64f08a0c8688d6d9f575951d47a9740f792dca7ef64e"
+  },
+  "tr53L": {
+    "author": "Van Der Meulen Christofle",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_Milan_(Int%C3%A9rieur).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Duomo_Milan_%28Int%C3%A9rieur%29.jpg/1920px-Duomo_Milan_%28Int%C3%A9rieur%29.jpg",
+    "sha256": "6cb9a895d4a1c58a8e546aadce75dcd3f0e4e785eba99baaa7d850864c9cd007"
+  },
+  "tr54L": {
+    "author": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_transepto_derecho_01.JPG",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Duomo_transepto_derecho_01.JPG/1920px-Duomo_transepto_derecho_01.JPG",
+    "sha256": "5031b4e5436f00e9e9332207a692859672b94b68be5be309d8eb8acec35e020c"
+  },
+  "tr56L": {
+    "author": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_transepto_derecho_03.JPG",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Duomo_transepto_derecho_03.JPG/1920px-Duomo_transepto_derecho_03.JPG",
+    "sha256": "b2b631bee3b4978505918b3986b036c7080d8505680da96f74e8d457fa3c9ae9"
+  },
+  "tr57L": {
+    "author": "Carlo Dell'Orto",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo,_Altare_S._Giovanni_Bono_(1763).JPG",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Duomo%2C_Altare_S._Giovanni_Bono_%281763%29.JPG/1920px-Duomo%2C_Altare_S._Giovanni_Bono_%281763%29.JPG",
+    "sha256": "d7fee926ada17e2205dc60df6b4875e1db77f1ca4ab9bee3d8bb8d94609c1151"
+  },
+  "tr59L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:IMG_4565_Milano_-_Duomo_-_Altare_barocco_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_4565_Milano_-_Duomo_-_Altare_barocco_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/IMG_4565_Milano_-_Duomo_-_Altare_barocco_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg/1920px-IMG_4565_Milano_-_Duomo_-_Altare_barocco_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "sha256": "7ca2ebeaf0d0f3249a03b813782d0d814feae6fdf77f6e485b69959f34d682cd"
+  },
+  "tr60L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:IMG_4567_Milano_-_Duomo_-_Altare_barocco_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_4567_Milano_-_Duomo_-_Altare_barocco_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/IMG_4567_Milano_-_Duomo_-_Altare_barocco_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg/1920px-IMG_4567_Milano_-_Duomo_-_Altare_barocco_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "sha256": "736dcae97515c9f8760afb0ea46232e58fa2d6cbea16e6a1a276d0c956fb67d3"
+  },
+  "tr66L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(194).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Interior_of_the_Duomo_%28194%29.jpg/1920px-Interior_of_the_Duomo_%28194%29.jpg",
+    "sha256": "76282b08100258bb95541a229325fbe263e0622c5009b4eb52dcffcbfade82aa"
+  },
+  "tr75L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(208).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Interior_of_the_Duomo_%28208%29.jpg/1920px-Interior_of_the_Duomo_%28208%29.jpg",
+    "sha256": "41986700f6a9672d8dd53f3be3ffc83e1a1392515addcadd41a5c0c2292ba0f3"
+  },
+  "tr84L": {
+    "author": "Andrzej Otrębski",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_katedra_kaplica.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Milano_katedra_kaplica.jpg/1920px-Milano_katedra_kaplica.jpg",
+    "sha256": "f170a88ad4dd328aebecf897e14a0c9dcc54b387d5376cba54cf7bc7b20f81c4"
+  },
+  "tr86L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Giovanni_Bono_(cropped).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/San_Giovanni_Bono_%28cropped%29.jpg/1920px-San_Giovanni_Bono_%28cropped%29.jpg",
+    "sha256": "b33a8f2edd7c81ca730ec556f8a21cac80732693727c737585465c07d0cb3a8f"
+  },
+  "tr4L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:DSC03037_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC03037_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/DSC03037_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg/1920px-DSC03037_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "sha256": "b600b319d6440ee0e6e7c2944878ce61b6710c5a26dfabb5505d3f7f8b8f702a"
+  },
+  "tr9L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:IMG_6858_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6858_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/IMG_6858_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg/1920px-IMG_6858_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "sha256": "79690ef706850d8a962877fb9946be6184bfab9c760dd83bf8e009592baaac85"
+  },
+  "tr11L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:IMG_6860_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6860_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/IMG_6860_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg/1920px-IMG_6860_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "sha256": "a35fc6fd6026f99eaaf4582e26cf745a0ff10df8251f6ce9c5748e471ddf8fb8"
+  },
+  "tr13L": {
+    "author": "Tango7174",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Lombardia_Milano3_tango7174.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Lombardia_Milano3_tango7174.jpg/1920px-Lombardia_Milano3_tango7174.jpg",
+    "sha256": "75e871050c12a35be00f1813a97b0829789dd7f0be90e61cb750943791f82470"
+  },
+  "tr80L": {
+    "author": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Altar_San_Giovanni_Bono_1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Altar_San_Giovanni_Bono_1.jpg/1920px-Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_S%C3%BCd-Querschiff_Altar_San_Giovanni_Bono_1.jpg",
+    "sha256": "8894582446877ae43f06c3644f89f2bc9cf9f068742e34d51b278795b6fa9405"
+  },
+  "tr10L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:IMG_6859_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6859_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/IMG_6859_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg/1920px-IMG_6859_-_Duomo_di_Milano_-_Transetto_sinistro_-_Foto_di_Giovanni_Dall%27Orto_-_21-Feb-2007.jpg",
+    "sha256": "6efb8ac5315a9f9e53d0a57ec661a9418628c2c061a24bff43eb75521c7ef38a"
+  },
+  "ed0L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3346_-_Milano_-_Duomo_-_Edicola_Tarchetta_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3346_-_Milano_-_Duomo_-_Edicola_Tarchetta_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/3346_-_Milano_-_Duomo_-_Edicola_Tarchetta_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg/1920px-3346_-_Milano_-_Duomo_-_Edicola_Tarchetta_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "sha256": "db02dc868d0a04685f3d78d121a50d7d9b7605e65608e053adb4d6327436733f"
+  },
+  "ed1L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3345_-_Milano_-_Duomo_-_Edicola_Tarchetta_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3345_-_Milano_-_Duomo_-_Edicola_Tarchetta_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/3345_-_Milano_-_Duomo_-_Edicola_Tarchetta_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg/1920px-3345_-_Milano_-_Duomo_-_Edicola_Tarchetta_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+    "sha256": "2d8f2812b36f3879105e2a63877be18cd8d49d0eda55ebf60e9bf8cd4494c321"
+  },
+  "ed2L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:IMG_4621_Milano_-_Duomo_-_Altare_neoclassico_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_4621_Milano_-_Duomo_-_Altare_neoclassico_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/IMG_4621_Milano_-_Duomo_-_Altare_neoclassico_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg/1920px-IMG_4621_Milano_-_Duomo_-_Altare_neoclassico_-_Foto_di_Giovanni_Dall%27Orto_-_28-jan-2007.jpg",
+    "sha256": "8247e62c85dee9e3cb9ea2779bd3115dabee2f95e6da4820eb379187d1c288f0"
+  },
+  "im143L": {
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_14.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_14.jpg/1920px-Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_14.jpg",
+    "sha256": "c9e16c2b9bf16332089af4e75a7722e9e3d0e80df1cbc99d8cf98d7b5fb1e867"
+  },
+  "im155L": {
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_3.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_3.jpg/1920px-Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_3.jpg",
+    "sha256": "db84c459d6ea9b9f206502998c7bc6a7eca739d5997883937c604b35935c2a02"
+  },
+  "im155F": {
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_3.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_%28IT25%29_-_2022-09-03_-_3.jpg",
+    "sha256": "2eb24cbcd589bf49fc75c03ef8b1f2dafee0064090be8bc1d3bc150e7eaf7eee"
+  },
+  "floor10L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(169).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Interior_of_the_Duomo_%28169%29.jpg/1920px-Interior_of_the_Duomo_%28169%29.jpg",
+    "sha256": "ec8cef35242259e2f288aca709fc7a5d83dd68ca7f2e92c87f6916d6278e4e9a"
+  },
+  "floor0L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "Attribution",
+    "terms": "https://commons.wikimedia.org/wiki/File:3816_-_Milano,_Duomo_-_Lapide_presso_altare_S._Giovanni_Bono_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:3816_-_Milano,_Duomo_-_Lapide_presso_altare_S._Giovanni_Bono_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/3816_-_Milano%2C_Duomo_-_Lapide_presso_altare_S._Giovanni_Bono_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/1920px-3816_-_Milano%2C_Duomo_-_Lapide_presso_altare_S._Giovanni_Bono_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+    "sha256": "1dfa4b23adf24a1d9fd17b2d64a57452cb745354618037f5b93f178a0f19e603"
+  },
+  "floor1L": {
+    "author": "Giovanni Dall’Orto (G.dallorto)",
+    "license": "CC BY-SA 2.5 it",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5/it/",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC03110_-_Duomo_di_Milano_-_Navata_di_sinistra_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/DSC03110_-_Duomo_di_Milano_-_Navata_di_sinistra_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg/1920px-DSC03110_-_Duomo_di_Milano_-_Navata_di_sinistra_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "sha256": "1a1f1ffeb5f7651e9a5c463e9ea5089414652e9dffac07ca5e9ccfb0b6e0fe65"
+  },
+  "floor3L": {
+    "author": "Dimitris Kamaras from Athens, Greece",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30188377374).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830188377374%29.jpg/1280px-Duomo_di_Milano_%28Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente%29_%2830188377374%29.jpg",
+    "sha256": "b8947a064ff2bcc1f00b166d606a5b41e0b450977335b6c9ba53a86e12cb3d0f"
+  },
+  "floor7L": {
+    "author": "Darafsh",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(166).jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/39/Interior_of_the_Duomo_%28166%29.jpg",
+    "sha256": "f910a8e8f380eae94c889b717a767ed704a145af0da581a5f188dc47f7ce405a"
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fiore",
+    "key": "ficant_9",
+    "source": "ficant_9-raw",
+    "index": 14,
+    "inside": true,
+    "walkable": true,
+    "size": [
+      1080,
+      810
+    ],
+    "camera": [
+      38.894496592,
+      1.642350789,
+      -12.605158087,
+      58.447216334,
+      -0.311586978,
+      -8.88047315,
+      41.632659141,
+      0.0,
+      0.098613204,
+      0.995116289,
+      0.004359819
+    ],
+    "marks": 9,
+    "rmsPx": 4.9656,
+    "arcSamples": 37,
+    "arcRmsPx": 1.9448,
+    "lineSamples": 4,
+    "lineRmsPx": 8.7189,
+    "checks": 2,
+    "checkRmsPx": 4.8795,
+    "dimensions": [
+      5.90027,
+      3.47962,
+      3.01245,
+      3.79207,
+      3.46974,
+      2.35785,
+      2.38055,
+      15.07144
+    ],
+    "dimensionsOrder": [
+      "wheelOffset",
+      "radius",
+      "innerRadius",
+      "joint",
+      "hi",
+      "lo",
+      "tablet",
+      "north"
+    ],
+    "nearSilhouetteRmsPx": 6.9607,
+    "farAxisRmsPx": 5.1063,
+    "organTipsRmsPx": 7.1594,
+    "cornerRoundelCheckPx": 8.5082
+  },
+  {
+    "id": "fiore",
+    "key": "fiFrame",
+    "source": "fiFrame-raw",
+    "index": 15,
+    "inside": true,
+    "walkable": true,
+    "size": [
+      720,
+      1280
+    ],
+    "camera": [
+      75.783491928,
+      1.556234862,
+      13.681020756,
+      73.186948092,
+      5.074265064,
+      -5.835162877,
+      71.45284604,
+      0.0,
+      0.030616496,
+      0.984380202,
+      0.173373149
+    ],
+    "marks": 16,
+    "rmsPx": 5.717,
+    "checks": 3,
+    "checkRmsPx": 12.13,
+    "lineSamples": 4,
+    "lineRmsPx": 1.511
+  }
+]

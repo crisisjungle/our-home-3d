@@ -1,0 +1,34 @@
+布拉格老市政厅 · Staroměstská radnice · IPR Praha 80697
+老城广场东、北钟面，回廊与角塔，礼拜堂凸窗和红色北翼残段。
+
+历史与测绘
+· 建筑位置、屋面断面、北墙近地遮挡处。data base © IPR Praha，CC BY 4.0。2023 年实景重投影，保留市政底图编号、查询和通行轮廓。
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://creativecommons.org/licenses/by/4.0/
+· Prague City Tourism，老市政厅与观景平台。
+https://prague.eu/cs/objevujte/staromestska-radnice-s-orlojem/
+· Avers，2017–2018 年塔楼、礼拜堂与屋顶修复记录。
+https://www.avers.cz/vez-staromestska-radnice.html
+· Praha TV，2018 年修缮后重新安装的钟面。
+https://archiv.prahatv.eu/zpravy/praha/praha/6789/staromestska-radnice-ma-zpet-vezni-hodiny
+· Bartoš，Staletá Praha 2018，第 1 期，图 3。用于核对四面钟下构图差异，未取用图像。
+https://staletapraha.cz/pdfs/pha/2018/01/05.pdf#page=2
+
+实景图像 · Wikimedia Commons
+· H67，Falk2，2019-06-28，CC BY-SA 4.0。J36 310 Altstädter Rathaus。东钟面、墙体、角楼、石栏与板岩屋顶。
+https://commons.wikimedia.org/wiki/File:J36_310_Altst%C3%A4dter_Rathaus.jpg
+· H116，CAPTAIN RAJU，2019-03-13，CC BY-SA 4.0。Old Town Square in 2019.12。凸窗玻璃、纹章、雕塑、悬挑石托和两侧石墙。
+https://commons.wikimedia.org/wiki/File:Old_Town_Square_in_2019.12.jpg
+· H97，Giorgio Galeotti，2019-05-16，CC BY 4.0。Old Town Hall's Tower at night – Prague, Czech Republic – May 16, 2019。北面夜景、回廊石花和钟盘。
+https://commons.wikimedia.org/wiki/File:Old_Town_Hall%27s_Tower_at_night_-_Prague,_Czech_Republic_-_May_16,_2019.jpg
+· H65，Falk2，2015-02-23，CC BY-SA 4.0。J21 858 Altstädter Rathaus。石墙、悬台和南侧窄面。
+https://commons.wikimedia.org/wiki/File:J21_858_Altst%C3%A4dter_Rathaus.jpg
+· G62，Øyvind Holmstad，2014-05-01，CC BY-SA 3.0。Prague Praha 2014 Holmstad Rådhustårnet City hall Tower。北墙、凸窗侧面与红色翼楼。
+https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_R%C3%A5dhust%C3%A5rnet_City_hall_Tower.JPG
+图像许可
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by/4.0/
+plates.webp、slate.webp 是以上实拍经校准、分面重投影、裁剪、合并、曝光调整和局部遮挡修补的衍生图像，按 CC BY-SA 4.0 许可提供。
+
+照片配准有误差。钟针分别保留日间、夜间照片中的静态时刻。未复原月相、天空、临时遮挡和真实游客。正北面以外的夜间照明、遮挡处石面、角楼背面、雕像与纹章的浮雕深度均有估算。完整校准与复查见 scripts/europe/prague/oldHall.md。

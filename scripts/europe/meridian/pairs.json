@@ -1,0 +1,73 @@
+[
+  {
+    "key": "dialKamaras",
+    "index": 198,
+    "title": "沿着子午线向北望",
+    "read": "前景左下角能看到狮子。沿铜线向北越过一排花心，下一对分别是左边的金牛、右边的室女。再往前，第一条横铺的花带正好贴着室女。",
+    "photo": "reference/floor3L.jpg",
+    "credit": {
+      "author": "Dimitris Kamaras",
+      "license": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30188377374).jpg"
+    },
+    "frame": [
+      900,
+      1200
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          7.8837477,
+          1.42199,
+          15.674808
+        ],
+        "target": [
+          7.6480464,
+          -0.002081,
+          13.2278156
+        ]
+      },
+      "roll": -0.01314511,
+      "shift": -0.00397025,
+      "hShift": 0.00321402,
+      "fov": 66.1309003,
+      "stat": "2016 年 10 月 31 日。按宽 1280 像素的照片拟合，10 个定位点的均方根偏差为 1.49 像素，40 个黑石边缘点的横向偏差为 0.70 像素。地面起伏按 1976 年的测线恢复。原片里的临时柜台、隔栏和游客没有逐位复刻。"
+    }
+  },
+  {
+    "key": "dialCapricorn",
+    "index": 68,
+    "title": "冬至石板上的摩羯座",
+    "read": "从山羊角沿刻线看向卷曲的鱼尾。铜线把上方的拉丁文分开，冬至光心落在北墙上离地约 2.50 米处。此处显示雕刻，动态日影演示的是五月的地面观测。",
+    "photo": "milan/aisle/da302-1920.jpg",
+    "credit": {
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "terms": "https://commons.wikimedia.org/wiki/Template:Attribution",
+      "page": "https://commons.wikimedia.org/wiki/File:6849_-_Milano_-_Duomo_-_Estremit%C3%A0_meridiana_solare_-_Foto_di_Giovanni_Dall%27Orto_-_8-march-2007.jpg"
+    },
+    "frame": [
+      1000,
+      858
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          6.825172,
+          1.5950545,
+          -27.0344922
+        ],
+        "target": [
+          6.9645823,
+          2.0908539,
+          -28.0247269
+        ]
+      },
+      "roll": -0.037496349,
+      "hShift": -0.00841228,
+      "shift": -0.00745394,
+      "fov": 26.819086,
+      "stat": "2007 年 3 月 8 日。根据 1280 × 1098 原片中黑石框、铜线和下缘折角的 10 个定位点，透视拟合均方根偏差为 3.24 像素。石板宽高和进深由照片推算，线刻使用原片校正。"
+    }
+  }
+]

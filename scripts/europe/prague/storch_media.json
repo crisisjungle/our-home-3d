@@ -1,0 +1,80 @@
+{
+  "10": {
+    "file": "storch/src/a10-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Prague_Praha_2014_Holmstad_bytorget.JPG/3840px-Prague_Praha_2014_Holmstad_bytorget.JPG",
+    "size": [
+      3840,
+      2560
+    ],
+    "date": "2014-05-03",
+    "author": "Øyvind Holmstad",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_bytorget.JPG",
+    "license": "CC BY-SA 3.0",
+    "sha256": "19cd1d934559d5dfed00d82be4b36b981a7e3796028f9f8eae006ece32b8f5ea"
+  },
+  "33": {
+    "file": "storch/src/a33-orig.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Praha%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_jihov%C3%BDchod_-_panoramio.jpg",
+    "size": [
+      3280,
+      2460
+    ],
+    "date": "2012-02-22",
+    "author": "Nelson Pérez",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_jihov%C3%BDchod_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "sha256": "c6321e918b9050250c1e3f5585d652b909c490d502a6178af284d2fb519e694b"
+  },
+  "19": {
+    "file": "refs/street/a19-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Praha_1%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_17%2C_18%2C_19_20170809_006.jpg/960px-Praha_1%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_17%2C_18%2C_19_20170809_006.jpg",
+    "size": [
+      960,
+      1438
+    ],
+    "date": "2017-08-09",
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_17,_18,_19_20170809_006.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "2eeafdc87a85e9a5787be94d876563d34e3d1b2bcceccf1144f9886139c96c01"
+  },
+  "90": {
+    "file": "storch/src/v90-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/J21_838_Zeltnergasse%2C_Pulverturm.jpg/1920px-J21_838_Zeltnergasse%2C_Pulverturm.jpg",
+    "size": [
+      1920,
+      2880
+    ],
+    "date": "2015-02-22",
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J21_838_Zeltnergasse,_Pulverturm.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "8a2d579eb78233133da7e1723cabb5f225fd856545dfa222ffb6f195b6adaa89"
+  },
+  "101": {
+    "file": "storch/src/sx1-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/093_D%C5%AFm_U_Sixt%C5%AF_%28casa_Sixt%29%2C_Celetn%C3%A1_Ulice.jpg/960px-093_D%C5%AFm_U_Sixt%C5%AF_%28casa_Sixt%29%2C_Celetn%C3%A1_Ulice.jpg",
+    "size": [
+      960,
+      1280
+    ],
+    "date": "2012-05-13",
+    "author": "Enfo",
+    "source": "https://commons.wikimedia.org/wiki/File:093_D%C5%AFm_U_Sixt%C5%AF_(casa_Sixt),_Celetn%C3%A1_Ulice.jpg",
+    "license": "CC BY-SA 3.0",
+    "sha256": "aa79abb8f876a8caf70aff5251af5f6e26123cfe9ba768ad3f2d47cadd738ecc"
+  },
+  "110": {
+    "file": "storch/src/sx10-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sixt%C5%AFv_d%C5%AFm_od_v%C3%BDchodu.jpg/960px-Sixt%C5%AFv_d%C5%AFm_od_v%C3%BDchodu.jpg",
+    "size": [
+      960,
+      1347
+    ],
+    "date": "2024-02-16",
+    "author": "Dobroš",
+    "source": "https://commons.wikimedia.org/wiki/File:Sixt%C5%AFv_d%C5%AFm_od_v%C3%BDchodu.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "27b728d1f1e7203d006265fa3d70c7fa3302597a589eafc6439dc9ceba1965ca"
+  }
+}

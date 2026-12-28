@@ -36,7 +36,11 @@ const assert=require('node:assert/strict')
     verify(!held(),bag,'未开冷冻门就能拿出')
     choose(lower,/打开/)
     choose(fridge,/开冰箱/)
+    home.stations.tick(.15,1)
+    verify(Math.abs(fridge.quaternion.y-Math.SQRT1_2)<1e-5&&fridge.position.distanceTo(fridge.body.translation())<1e-5,fridge,'动画覆盖了门的刚体姿态')
+    verify(fridge.children[0].position.length()>.01,fridge,'门板没有绕轴过渡')
     home.stations.tick(.6,1)
+    verify(fridge.children[0].position.length()<1e-5,fridge,'门板动画未回到局部原点')
     const props=objects.filter(o=>o.userData.kg>0)
     for(const o of objects){
       verify(o.userData.label===o.name&&objects[o.userData.id]===o,o,'名称或编号错位')
@@ -54,6 +58,10 @@ const assert=require('node:assert/strict')
         ?o.initial.clone().sub(fridge.initial).applyQuaternion(fridge.quaternion).add(fridge.position):o.initial
       choose(o,/^拿起$/)
       verify(held()===o,o,'抓取失败')
+      if(o.name==='筷筒'){
+        const tools=objects.filter(k=>/^(竹筷 |木饭勺$)/.test(k.name))
+        verify(tools.length===9&&tools.every(k=>home.sim.carrying(k)),o,'搬走筷筒时餐具悬空')
+      }
       const local=o.position.clone().sub(home.root).applyAxisAngle({x:0,y:1,z:0},-home.yaw)
       verify(local.z<-.26,o,'物体过于贴近身体')
       verify(o.position.toArray().every(Number.isFinite),o,'非有限位置')

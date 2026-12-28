@@ -1,0 +1,138 @@
+[
+  {
+    "key": "teclaSouth",
+    "title": "从南侧看圣德格拉祭坛",
+    "read": "看四根赭色石柱之间的间距，再将分界线移到中央女圣人和两头狮子。柱身和浮雕取自同一摄影师拍的两张祭坛实照。",
+    "photo": "milan/tecla/tr19-3000.jpg",
+    "credit": {
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "page": "https://commons.wikimedia.org/wiki/File:3388_-_Milano_-_Duomo_-_Transetto_sin_-_Altare_di_S._Tecla_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg"
+    },
+    "frame": [
+      963,
+      680
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          105.99084355,
+          1.79,
+          -22.1332504
+        ],
+        "target": [
+          106.98861901,
+          1.94532553,
+          -22.19991471
+        ]
+      },
+      "fov": 34.28431746,
+      "roll": 0.0113481,
+      "hShift": -0.41180759,
+      "shift": -0.23929763,
+      "stat": "按 963 像素宽的画面计算，34 个标记点的拟合均方根偏差为 5.94 像素。"
+    }
+  },
+  {
+    "key": "teclaFront",
+    "title": "圣德格拉与狮子",
+    "read": "沿着栏杆上沿向上看，比较两侧立像、托架和狮子的起伏。浮雕的深度根据实拍推算，围栏后的暗部仍有差异。",
+    "photo": "milan/tecla/tr20-3000.jpg",
+    "credit": {
+      "author": "Giovanni Dall’Orto",
+      "license": "Attribution",
+      "page": "https://commons.wikimedia.org/wiki/File:3389_-_Milano_-_Duomo_-_Transetto_sin_-_Altare_di_S._Tecla_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg"
+    },
+    "frame": [
+      1100,
+      862
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          108.71647067,
+          1.55530008,
+          -24.33343064
+        ],
+        "target": [
+          109.71193787,
+          1.83144634,
+          -24.23832511
+        ]
+      },
+      "fov": 44.80494688,
+      "roll": -0.03912724,
+      "hShift": -0.16805077,
+      "shift": -0.2541555,
+      "stat": "按 1100 像素宽的画面计算，36 个标记点的拟合均方根偏差为 8.67 像素。"
+    }
+  },
+  {
+    "key": "damasceno",
+    "title": "圣若望·达玛森的故事窗",
+    "read": "沿三列彩窗看横杆高度。两侧的小尖拱比中央低一格。玻璃颜色参考修复前后的不同影像，过曝和遮住的画面只能辨别部分色块。",
+    "photo": "milan/tecla/hime-2.jpg",
+    "credit": {
+      "author": "HiMeTop contributors, Università Campus Bio-Medico di Roma · © 2006",
+      "license": "CC BY-SA 3.0",
+      "page": "https://himetop.wikidot.com/six-physicians-portraits"
+    },
+    "frame": [
+      672,
+      896
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          100.92,
+          1.67650894,
+          -32.13160066
+        ],
+        "target": [
+          101.91362752,
+          2.27267404,
+          -32.24431422
+        ]
+      },
+      "fov": 32.28222818,
+      "roll": -0.00380277,
+      "hShift": -0.0732533,
+      "shift": -0.11901631,
+      "stat": "按 672 像素宽的画面计算，28 个标记点的拟合均方根偏差为 1.27 像素。"
+    }
+  },
+  {
+    "key": "physicians",
+    "title": "彩窗中的六位医师",
+    "read": "先看左右两对肖像，再向上看中央一对。实拍也用于制作彩窗，石花格厚度和铅条在近处仍有差异。",
+    "photo": "milan/tecla/hime-3.jpg",
+    "credit": {
+      "author": "HiMeTop contributors, Università Campus Bio-Medico di Roma · © 2006",
+      "license": "CC BY-SA 3.0",
+      "page": "https://himetop.wikidot.com/six-physicians-portraits"
+    },
+    "frame": [
+      896,
+      672
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          100.92,
+          1.73884971,
+          -32.48
+        ],
+        "target": [
+          101.912439,
+          2.35907085,
+          -32.60273886
+        ]
+      },
+      "fov": 8.91635201,
+      "roll": 0.03068301,
+      "hShift": 0.0471543,
+      "shift": -0.08589091,
+      "stat": "按 896 像素宽的画面计算，13 个标记点的拟合均方根偏差为 10.98 像素。"
+    }
+  }
+]

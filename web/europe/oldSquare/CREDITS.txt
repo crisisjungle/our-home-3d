@@ -1,0 +1,21 @@
+Staroměstské náměstí · 老城广场西北与北侧
+
+老城圣尼古拉南门、十级弧梯及双柱
+市政模型原有塔身和楼体。主照片 so23L 依 16 个标志点校正，门框、台阶和雕像另参照 so27L、so65L。踏面深度、柱身截面、壁面浮雕厚度为近照估计。四球乳白灯具、草坪护栏和东侧细石方格路同时参考 Elekes Andor 的 2022 年影片及布拉格市摄影测量。实拍出处与许可详见灯具和立面各项记录。
+IPR Praha 2023 摄影测量网格。以门中线及正面两端建立坐标，东塔墙面在场景高程 13 至 20 米区间的 52 条记录中位数为 −1.139 米，檐口 25 至 26 米区间为 −0.058 米。墙脚、腰线与塔上的局部石雕仍按照片推算。
+
+Schierův dům · Staroměstské náměstí 5
+IPR Praha 79003。sro8L、sro11D、sro12L、sro2L、sro13L、sro7L、sro14L 用于投影墙身、转角及店面和复核。金属上坡、六扇天窗和红瓦陡坡依 sro8L 及屋脊高程。不同年份的店铺和装饰状态有出入。地面按 5 厘米正射底图的方向、路缘、弧带和车位修正，遮挡部分沿用同一车道的石材。
+Stará a Nová doba · Vilím Amort, 1896。sro21L 和 sro20L 分别制作两座坐像，轮廓、衣褶据实拍，侧面厚度推定。
+https://publicart.gavu.cz/stara-a-nova-doba/
+https://www.muzeumprahy.cz/file/2812#page=2
+
+Palác bývalé Městské pojišťovny · Osvald Polívka, 1899–1901
+IPR Praha 78651。左边粉色窄面与黄色主楼属于同一组建筑。实拍 iro20D、iro22L、iro24D、iro53L、iro61L 用于立面、阳台、山花和入口。iro10L、iro56L、iro57L 用于半圆画、金饰及两座金属雕像的轮廓与颜色。原照片及许可逐条列于实拍照片表中。
+Praha s požárem · František Urban / Luigi Solerti。按捷克镶嵌画档案的玻璃拼画尺寸，高 2 米，宽 4 米。屋面雕饰位置、上方火盔和背面体积仍为估计。
+https://ceskemozaiky.cz/zaznam/392
+https://prague.eu/cs/objevujte/staromestske-namesti/
+https://www.zastarouprahu.cz/webdata/D346E027-67A0-4E9E-9BA9-FB35DDCA35A2_02.pdf#page=41
+
+照片已做透视校正、拼接、调色、遮挡修补和立体投影。组合照片、衍生拼图及融合多幅 CC BY-SA 影像的表面以 CC BY-SA 4.0 共享。各原片的署名、许可及链接见同页对应编号。
+https://creativecommons.org/licenses/by-sa/4.0/

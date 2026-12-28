@@ -1,0 +1,497 @@
+{
+  "pm-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Roma_Palazzo_Pamphilj_ambasciata_Brasile.jpg",
+    "author": "Blackcat",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      1920,
+      1280
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Roma_Palazzo_Pamphilj_ambasciata_Brasile.jpg/1920px-Roma_Palazzo_Pamphilj_ambasciata_Brasile.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20211225184421",
+    "sha256": "3db32aeb02234ffff264c129b654483a1dbfb59c6af1dd582edb1d89af63139c"
+  },
+  "pm2-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Rare_view_of_Sant%27Agnese_in_Agone_Church%2C_as_from_Piazza_Navona%2C_Rome%2C_Italy.jpg",
+    "author": "Mstyslav Chernov",
+    "license": "CC BY-SA 3.0",
+    "size": [
+      1920,
+      1285
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Rare_view_of_Sant%27Agnese_in_Agone_Church%2C_as_from_Piazza_Navona%2C_Rome%2C_Italy.jpg/1920px-Rare_view_of_Sant%27Agnese_in_Agone_Church%2C_as_from_Piazza_Navona%2C_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20130430174834",
+    "sha256": "4dd7ce54752313d48212e2af49a0e7882a84e7cd60209270b171a190380ea981"
+  },
+  "d3-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Rome_Sant%27Agnese_in_Agone_2020_P01_facade.jpg",
+    "author": "Fallaner",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      3840,
+      2560
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Rome_Sant%27Agnese_in_Agone_2020_P01_facade.jpg/3840px-Rome_Sant%27Agnese_in_Agone_2020_P01_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "bdf25695567c3d085b74fa4811fff193af18ed3ac1451440e063426ad9dc98d6"
+  },
+  "vi1-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_0017.JPG",
+    "author": "Arnaud 25",
+    "license": "CC BY-SA 3.0",
+    "size": [
+      1280,
+      960
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Piazza_Navona_0017.JPG/1280px-Piazza_Navona_0017.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "cbd29caa3f7c992b745a35217bfd8aeb4a3858872aec699d542adc167b080e45"
+  },
+  "nav-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_-_360%C2%B0_-_01.jpg",
+    "author": "Nicholas_Gemini",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      3840,
+      417
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Piazza_Navona_-_360%C2%B0_-_01.jpg/3840px-Piazza_Navona_-_360%C2%B0_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "1a3342509c28eef3c3a24214e950799b3db07a172cd02a7026780e17e309583d"
+  },
+  "vi2": {
+    "source": "https://commons.wikimedia.org/wiki/File:V_Agonale_-_il_giocattolaio_P1100517.jpg",
+    "author": "Lalupa",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      960,
+      720
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/V_Agonale_-_il_giocattolaio_P1100517.jpg/960px-V_Agonale_-_il_giocattolaio_P1100517.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170521154926",
+    "sha256": "64d8adcbc85611cc5c39ee3c170cec4e582080d85e5145d15268b57586e85aaf"
+  },
+  "n35-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Antonio_della_bitta,_nettuno_in_lotta_con_una_piovra,_1878,_02.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "size": [
+      2432,
+      3648
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Antonio_della_bitta%2C_nettuno_in_lotta_con_una_piovra%2C_1878%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "03437fc4bfcf9f366c8f89513752f05e40386c36e9426a34c9d4d2c505e66c2f"
+  },
+  "n55-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_3.jpg",
+    "author": "Fiat 500e",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      3840,
+      3373
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fontana_del_Nettuno_3.jpg/3840px-Fontana_del_Nettuno_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "5928b64f32c73ad543c6d67fd1d45d0d2a950b74d2f27c55a1dd54c0236d2dd7"
+  },
+  "n176-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Rome_Piazza_Navona_Fountain_of_Neptune_2020.jpg",
+    "author": "Fallaner",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      3840,
+      2560
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Rome_Piazza_Navona_Fountain_of_Neptune_2020.jpg/3840px-Rome_Piazza_Navona_Fountain_of_Neptune_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "11fcab40054750a16781525f494d5607bcd7c6e030ea5ce31f948d4a94ccce06"
+  },
+  "npN_3": {
+    "author": "Jean-Pol GRANDMONT",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Fontaine_de_Neptune_-_Piazza_Navona_-_Rome_%281%29.JPG",
+    "license": "CC BY-SA 3.0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/0_Fontaine_de_Neptune_-_Piazza_Navona_-_Rome_%281%29.JPG/1920px-0_Fontaine_de_Neptune_-_Piazza_Navona_-_Rome_%281%29.JPG",
+    "size": [
+      1920,
+      1280
+    ],
+    "sha256": "9522aabfc322be0e1baef3eca7013f771ab5420dfa25cdc6296b13082fb3c43b"
+  },
+  "n105": {
+    "source": "https://commons.wikimedia.org/wiki/File:Neptune_fighting_an_octopus,_Fountain_of_Neptune,_Piazza_Navona_2.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      1920,
+      2880
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Neptune_fighting_an_octopus%2C_Fountain_of_Neptune%2C_Piazza_Navona_2.jpg/1920px-Neptune_fighting_an_octopus%2C_Fountain_of_Neptune%2C_Piazza_Navona_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "1b88c0f480187b97ad2eeb1805d8736356fa54c6b20afc24148ad6e60cbd84f5"
+  },
+  "n104": {
+    "source": "https://commons.wikimedia.org/wiki/File:Neptune_fighting_an_octopus,_Fountain_of_Neptune,_Piazza_Navona_1.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      1920,
+      2880
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neptune_fighting_an_octopus%2C_Fountain_of_Neptune%2C_Piazza_Navona_1.jpg/1920px-Neptune_fighting_an_octopus%2C_Fountain_of_Neptune%2C_Piazza_Navona_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "98a05b342b763f9afba8b8bfbbeb6806d907e8e99a90ceb0737631f8496125fd"
+  },
+  "n106": {
+    "source": "https://commons.wikimedia.org/wiki/File:Neptune_fighting_an_octopus,_Fountain_of_Neptune,_Piazza_Navona_3.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      960,
+      1676
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Neptune_fighting_an_octopus%2C_Fountain_of_Neptune%2C_Piazza_Navona_3.jpg/960px-Neptune_fighting_an_octopus%2C_Fountain_of_Neptune%2C_Piazza_Navona_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "02fd683667cac80cb7588c4bb8274dec8afb05005ce2e7ecbc88ff0c3940d582"
+  },
+  "n56-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_and_Piazza_Navona,_Rome.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      3840,
+      2560
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Fontana_del_Nettuno_and_Piazza_Navona%2C_Rome.jpg/3840px-Fontana_del_Nettuno_and_Piazza_Navona%2C_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "10a90f0811eb70556abcc1755d9f547b5263ff877fe8e1d6e9fdb02be1f42640"
+  },
+  "n16-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:20160422_154_Roma_-_Piazza_Navona_(26682696605).jpg",
+    "author": "Sjaak Kempe from Groningen, The Netherlands",
+    "license": "CC BY 2.0",
+    "size": [
+      3840,
+      2880
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/20160422_154_Roma_-_Piazza_Navona_%2826682696605%29.jpg/3840px-20160422_154_Roma_-_Piazza_Navona_%2826682696605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "d34ed87bb002bca8e58ae693caa93781544df78918d3d23df0ec01a2ef591334"
+  },
+  "npN_6": {
+    "author": "Jean-Pol GRANDMONT",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Nettuno_-_Fontana_di_Nettuno_-_Piazza_Navona.JPG",
+    "license": "CC BY 4.0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/0_Nettuno_-_Fontana_di_Nettuno_-_Piazza_Navona.JPG/1920px-0_Nettuno_-_Fontana_di_Nettuno_-_Piazza_Navona.JPG",
+    "size": [
+      1920,
+      2880
+    ],
+    "sha256": "636f568b94ac5f99c7776bc43385b82805f09ca99e6a111ca361eaeff62abd2d"
+  },
+  "n96": {
+    "source": "https://commons.wikimedia.org/wiki/File:IT_Roma_0711_077_(17256216571).jpg",
+    "author": "Diego Tirira from Quito, Ecuador",
+    "license": "CC BY-SA 2.0",
+    "size": [
+      500,
+      750
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/IT_Roma_0711_077_%2817256216571%29.jpg/500px-IT_Roma_0711_077_%2817256216571%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20221224193332",
+    "sha256": "b7356b3f6ead3c68f1c6d3af847f75c7d4c46fec0441decb2431f2e6ec57d64b"
+  },
+  "n94-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Horse_and_putto_of_the_Fountain_of_Neptune,_Piazza_Navona.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      3840,
+      2560
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Horse_and_putto_of_the_Fountain_of_Neptune%2C_Piazza_Navona.jpg/3840px-Horse_and_putto_of_the_Fountain_of_Neptune%2C_Piazza_Navona.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "dc6d1b14d34e0bbe9fa0a7289309d09793312cc6def0fb24756d45a2dad508b7"
+  },
+  "n89": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_04.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_04.jpg/960px-Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190219170540",
+    "sha256": "c97f3dad48b5626ce057d671e160cebbdfb436651962931bd4c3de364978902b"
+  },
+  "n92": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_07_cavallo_marino.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_07_cavallo_marino.jpg/960px-Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_07_cavallo_marino.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190219170557",
+    "sha256": "f2d18fcb6d00d5d036655ee5aaf932be71fc34febc4a78c09634329de839837f"
+  },
+  "n50-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_(Rome)_03_(js).jpg",
+    "author": "Jerzy Strzelecki",
+    "license": "CC BY-SA 3.0",
+    "size": [
+      3656,
+      5438
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Fontana_del_Nettuno_%28Rome%29_03_%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "ec68dff046a0412146d2c120d2d36dacc77d81c5edc77fe448005ed931cebcfc"
+  },
+  "n61-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6477.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      2100,
+      1400
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6477.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "0c7b338ed8102558d28ec7464500306ccc9f07f6149dcbbbf113f0f7d3019897"
+  },
+  "n62-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6478.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      2400,
+      1600
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6478.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "beb29e4fa6b8f5f2049f25c8b0101052aa0c56df7be8f0cc8dff25daad8314c7"
+  },
+  "n60-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6476.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      3000,
+      2000
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6476.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "sha256": "2e531e0942472bf8791e189c7ece52cd7ce4b7670e5398c66d6c33cc79d1cea9"
+  },
+  "n75-hi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fountain_of_Neptune_(Fontana_del_Nettuno)_Piazza_Navona_Rome,_Italy_(Ank_Kumar,_Infosys_Limited)_01.jpg",
+    "author": "Ank Kumar",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      3840,
+      2560
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Fountain_of_Neptune_%28Fontana_del_Nettuno%29_Piazza_Navona_Rome%2C_Italy_%28Ank_Kumar%2C_Infosys_Limited%29_01.jpg/3840px-Fountain_of_Neptune_%28Fontana_del_Nettuno%29_Piazza_Navona_Rome%2C_Italy_%28Ank_Kumar%2C_Infosys_Limited%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "b9d1d0d99fe109072e555aa12a5c8c4b267ab642d879624866c8dc1b7d518a5f"
+  },
+  "n86": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_01.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_01.jpg/960px-Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190219170525",
+    "sha256": "c3e2890d97d197afbae8701ae258af8724fd0485f24694a0d5590e913d326bd2"
+  },
+  "npN_1": {
+    "author": "Jean-Pol GRANDMONT",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Nereidi_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome.JPG",
+    "license": "CC BY 4.0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/0_Nereidi_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome.JPG/1920px-0_Nereidi_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome.JPG",
+    "size": [
+      1920,
+      2880
+    ],
+    "sha256": "706a58a316a9d2b944228d9c748ef17366462619ed55d9f920ef276f53ab8c9c"
+  },
+  "npN_8": {
+    "author": "Jean-Pol GRANDMONT",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_1.JPG",
+    "license": "CC BY 4.0",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_1.JPG/960px-0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_1.JPG",
+    "size": [
+      960,
+      640
+    ],
+    "sha256": "1c4fe2ebd06d41c487f79cb3c86eeb5bbac2f48af7706cd8498dd98766910f42"
+  },
+  "npN_2": {
+    "author": "Jean-Pol GRANDMONT",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_2.JPG",
+    "license": "CC BY 4.0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_2.JPG/1920px-0_Putti_-_Fontana_di_Nettuno_-_Piazza_Navona_-_Rome_2.JPG",
+    "size": [
+      1920,
+      1280
+    ],
+    "sha256": "38a0d8757bcf8c9ee3a5f7ba6391a3a9b900c9c26dc99103376fa8398fdc7e05"
+  },
+  "n87": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_02.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_02.jpg/960px-Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190219170540",
+    "sha256": "d4b3be807cf788037416bf10f659178207f56209a3dae634cd266b7fe28b83af"
+  },
+  "n88": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_03.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_03.jpg/960px-Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190219170540",
+    "sha256": "d4d20ce5997fc9a268ab172f2dc2500f26cad51af2b4bcbf6ff867772ccd7490"
+  },
+  "n90": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_05.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "size": [
+      960,
+      1060
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_05.jpg/960px-Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190219170556",
+    "sha256": "bef2a5e6579454b2c175c26366e35f810c485ad39d59f9aaaf813a9860617130"
+  },
+  "n91": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gregorio_zappal%C3%A0,_mascheroni,_putti_e_nereidi_della_fontana_del_nettuno,_1878,_06.jpg",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "size": [
+      960,
+      1405
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_06.jpg/960px-Gregorio_zappal%C3%A0%2C_mascheroni%2C_putti_e_nereidi_della_fontana_del_nettuno%2C_1878%2C_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "42a2c7065764c9bd2a737734a5b9d552275d85f52c8551bc2874cc7deead9a05"
+  },
+  "n93": {
+    "source": "https://commons.wikimedia.org/wiki/File:Grotesque_mask_and_putto_on_the_Fontana_del_Nettuno,_Piazza_Navona,_Rome.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Grotesque_mask_and_putto_on_the_Fontana_del_Nettuno%2C_Piazza_Navona%2C_Rome.jpg/960px-Grotesque_mask_and_putto_on_the_Fontana_del_Nettuno%2C_Piazza_Navona%2C_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240218060851",
+    "sha256": "5fa27dc858c899c410773d2f0ff95587384f06d8fb03d94d52d952a83b1aeaf6"
+  },
+  "n112": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nereid_on_the_Fontana_del_Nettuno,_Piazza_Navona,_Rome.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      1920,
+      2471
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Nereid_on_the_Fontana_del_Nettuno%2C_Piazza_Navona%2C_Rome.jpg/1920px-Nereid_on_the_Fontana_del_Nettuno%2C_Piazza_Navona%2C_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "73f71a63f1be19a0047208321e412a988fba3f16871c1545899d8541e5184569"
+  },
+  "n58": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6473.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      960,
+      1440
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6473.jpg/960px-Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6473.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "sha256": "08191320f195bd27190b9276e349dc82929db6ee9070b247b3a6fe63fb87b738"
+  },
+  "n63": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6479.jpg",
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      500,
+      750
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6479.jpg/500px-Fontana_del_Nettuno_Piazza_Navona_Rome_04_2016_6479.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170511031708",
+    "sha256": "1524f59ae07c30c26521e2ca927921a0638802c676afc95c45b20f8f47b784c3"
+  },
+  "n67": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_del_Nettuno,_Piazza_Navona_-_Roma_-_panoramio.jpg",
+    "author": "Carlo V. Mori",
+    "license": "CC BY 3.0",
+    "size": [
+      960,
+      720
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Fontana_del_Nettuno%2C_Piazza_Navona_-_Roma_-_panoramio.jpg/960px-Fontana_del_Nettuno%2C_Piazza_Navona_-_Roma_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170206200818",
+    "sha256": "607ff1752453bed23145bcfd0d1f167938b1dfb8fbf7564613dce79ed85e24d7"
+  },
+  "n13": {
+    "source": "https://commons.wikimedia.org/wiki/File:20140804_Fountain_of_Neptune,_Rome_0770.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      960,
+      636
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/20140804_Fountain_of_Neptune%2C_Rome_0770.jpg/960px-20140804_Fountain_of_Neptune%2C_Rome_0770.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170417131726",
+    "sha256": "d9a4f772defef8cac1a5b6f15e4dec7589638d231d8a4f3e4d17a13c259c76db"
+  },
+  "n141": {
+    "source": "https://commons.wikimedia.org/wiki/File:Putti_and_a_sea_creature_in_the_basin_of_the_Fountain_of_Neptune,_Piazza_Navona.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Putti_and_a_sea_creature_in_the_basin_of_the_Fountain_of_Neptune%2C_Piazza_Navona.jpg/960px-Putti_and_a_sea_creature_in_the_basin_of_the_Fountain_of_Neptune%2C_Piazza_Navona.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240218060855",
+    "sha256": "3631f07304afec2dd6228b20afc521152696ff61304b4ee50f0a2b2c413a0b54"
+  },
+  "n142": {
+    "source": "https://commons.wikimedia.org/wiki/File:Putto_riding_a_dolphin,_Fountain_of_Neptune,_Piazza_Navona.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Putto_riding_a_dolphin%2C_Fountain_of_Neptune%2C_Piazza_Navona.jpg/960px-Putto_riding_a_dolphin%2C_Fountain_of_Neptune%2C_Piazza_Navona.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240218060902",
+    "sha256": "b9d7b42c6601957b173c6b363191d26bfd7568f80a2a105e9dcf9097ef7f552d"
+  },
+  "n143": {
+    "source": "https://commons.wikimedia.org/wiki/File:Putto_with_a_dolphin,_Fountain_of_Neptune,_Piazza_Navona.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "size": [
+      960,
+      640
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Putto_with_a_dolphin%2C_Fountain_of_Neptune%2C_Piazza_Navona.jpg/960px-Putto_with_a_dolphin%2C_Fountain_of_Neptune%2C_Piazza_Navona.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240218060858",
+    "sha256": "80e4f9382f7b30e0e404648aac2f0483dfc211067cf6af23288e42c9bb81062f"
+  },
+  "glyph2-raw": {
+    "source": "https://commons.wikimedia.org/wiki/File:Obelisco_Agonale_in_Rome_02.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "size": [
+      3428,
+      5477
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Obelisco_Agonale_in_Rome_02.jpg",
+    "sha256": "256849f830fb2882dd3e84e59bd0cb50b7b6932a1ba23be01aa4266ba96f78d3"
+  },
+  "riv3-raw": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_dei_Quattro_Fiumi_2_%2814839014823%29.jpg",
+    "author": "daryl_mitchell",
+    "license": "CC BY-SA 2.0",
+    "size": [
+      3000,
+      4000
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Fontana_dei_Quattro_Fiumi_2_%2814839014823%29.jpg",
+    "sha256": "ece10f7c422c40f76b6e598de7c62bde9555c4ca820a8c2974eb450bb07fa1f8"
+  },
+  "obp13-raw": {
+    "source": "https://commons.wikimedia.org/wiki/File:Agonalis_Obelisk_-_49341134641.jpg",
+    "author": "MumblerJamie",
+    "license": "CC BY-SA 2.0",
+    "size": [
+      3024,
+      4032
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Agonalis_Obelisk_-_49341134641.jpg",
+    "sha256": "ee77d837686cc11b660d0e73cd8765deb627bb9feb874c698e3917a93e3d1727"
+  }
+}

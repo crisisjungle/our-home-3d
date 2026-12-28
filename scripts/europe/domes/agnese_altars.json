@@ -1,0 +1,47 @@
+[
+  {
+    "id": "agnese",
+    "key": "agmaster_36",
+    "inside": true,
+    "source": "agmaster_36-full",
+    "index": 12,
+    "camera": [
+      13.76081632,
+      1.79779675,
+      -7.01215191,
+      46.74126809,
+      11.03816918,
+      13.6495353,
+      54.30905764,
+      0.0,
+      -0.21137988,
+      0.97252598,
+      -0.09752826
+    ],
+    "size": [
+      500,
+      750
+    ],
+    "marks": 10,
+    "rmsPx": 4.1694,
+    "wallChecks": 12,
+    "wallBeforeRmsPx": 73.7826,
+    "wallRmsPx": 20.085,
+    "file": "domes/photos/agmaster_36-full.jpg",
+    "originalSize": [
+      3456,
+      5184
+    ],
+    "imageSize": [
+      1920,
+      2880
+    ],
+    "sha256": "82ecad381d2d1fa9d1e2f8aee35db80f227692953314a556f9d21867d86fe481",
+    "credit": {
+      "title": "Interior de Santa Inés en Agonía 15.jpg",
+      "author": "Álvaro de la Paz Franco",
+      "license": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_15.jpg"
+    }
+  }
+]

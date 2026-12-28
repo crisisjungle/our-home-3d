@@ -1,0 +1,644 @@
+{
+  "credit": "Drone imagery - nature monitoring (Kirkjufellsfoss, 2021-08-17) by Náttúrufræðistofnun (Natural Science Institute of Iceland). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "catalog": "https://gatt.natt.is/geonetwork/srv/api/records/590be035-f97b-4ee9-885e-61bd93036463?language=eng",
+  "original": "https://atlas.natt.is/loftmyndir/VOKTUN_NATTURUVERNDARSVAEDA/WMS/ORTHO/2021/20210817_Kirkjufellsfoss_ortho_isn2016.tif",
+  "header": {
+    "file": "desk.bin",
+    "offset": 0,
+    "length": 213092,
+    "sha256": "a6995f739edb91ccd12adeadfbb5f381aae3b0a72399acca9743beb5066008e3"
+  },
+  "wms": "https://gis.natt.is/mapcache/web-mercator/wms",
+  "wms_layer": "drones_orthographics_2021",
+  "layers": {
+    "coast": {
+      "grid": {
+        "left": -115.0,
+        "top": 307.0,
+        "pitch": 0.26,
+        "width": 2000,
+        "height": 1931
+      },
+      "overview": 4,
+      "window": [
+        0,
+        0,
+        1860,
+        1723
+      ],
+      "parts": [
+        {
+          "file": "wide_16.bin",
+          "offset": 2290808,
+          "length": 5993809,
+          "sha256": "cdc65c52ff069f52742cb97e780cb86a4422c93df8f16109c6bc0f7f8f16352c"
+        }
+      ],
+      "note": "Window of 20210817_Kirkjufellsfoss_ortho_isn2016.tif, internal overview factor 16, source pixels at that level 0,0 to 1860,1723, right/bottom exclusive."
+    },
+    "valley": {
+      "grid": {
+        "left": -108.19119,
+        "top": 286.3362,
+        "pitch": 0.1222,
+        "width": 4095,
+        "height": 3835
+      },
+      "bounds": [
+        -2595376.4052890018,
+        9588533.332210999,
+        -2594198.8052890017,
+        9589637.332210999
+      ],
+      "size": [
+        4096,
+        3840
+      ],
+      "rows": [
+        [
+          0,
+          728
+        ],
+        [
+          720,
+          1112
+        ],
+        [
+          1104,
+          1528
+        ],
+        [
+          1520,
+          1728
+        ],
+        [
+          1720,
+          1952
+        ],
+        [
+          1944,
+          2264
+        ],
+        [
+          2256,
+          2600
+        ],
+        [
+          2592,
+          3064
+        ],
+        [
+          3056,
+          3840
+        ]
+      ],
+      "note": "Adjacent WMS windows of a single 2021-08-17 orthophoto, north first. Identical source layer and pixel spacing in all windows, no imagery from other scenes."
+    },
+    "upper": {
+      "grid": {
+        "left": -17.0,
+        "top": 20.0,
+        "pitch": 0.01614,
+        "width": 2540,
+        "height": 2169
+      },
+      "overview": 0,
+      "window": [
+        4608,
+        15360,
+        2304,
+        1792
+      ],
+      "parts": [
+        {
+          "file": "upper-row60.bin",
+          "offset": 1121209747,
+          "length": 1867469,
+          "sha256": "c54fb8ce9652d0f2a2e1ded7c3db697e4f35a2b4738ffbad724a7c5e9f9d6591"
+        },
+        {
+          "file": "upper-row61.bin",
+          "offset": 1124592132,
+          "length": 1858441,
+          "sha256": "a8a4775b48f9f703564df7ce6c92b52a9e0683b9eb48aed563f1889fd896ded6"
+        },
+        {
+          "file": "upper-row62.bin",
+          "offset": 1128013954,
+          "length": 1882512,
+          "sha256": "ba1d5c6dcd1e65d2ec418e3fadc15f6cc371814f2e2eab7d5922a02797689e3c"
+        },
+        {
+          "file": "upper-row63.bin",
+          "offset": 1131376419,
+          "length": 1914062,
+          "sha256": "63dc889355e1cb1972221da963c342f2bb0ec87dbd492dc74acc621a3ff81f18"
+        },
+        {
+          "file": "upper-row64.bin",
+          "offset": 1374033306,
+          "length": 1869144,
+          "sha256": "731ce324780acceb072fa2be8502d9034f1892305863d5d7923c20b55b59975b"
+        },
+        {
+          "file": "upper-row65.bin",
+          "offset": 1377403704,
+          "length": 1869387,
+          "sha256": "6d23af834be56781b46db2f6c066f72eab0155ce94f61de96d2b2b1b8464185e"
+        },
+        {
+          "file": "upper-row66.bin",
+          "offset": 1380660379,
+          "length": 1801722,
+          "sha256": "b6a1283ed4a11c9a70f61b2fbdfffadc2bd3d8bf114394431ca8cebb6bae7b55"
+        }
+      ],
+      "note": "Window of 20210817_Kirkjufellsfoss_ortho_isn2016.tif, internal overview factor 1, source pixels at that level 4608,15360 to 6912,17152, right/bottom exclusive."
+    },
+    "falls-probe": {
+      "grid": {
+        "left": -19.4,
+        "top": 21.7,
+        "pitch": 0.107,
+        "width": 698,
+        "height": 443
+      },
+      "bounds": [
+        -2595167.5927890018,
+        9588901.907210998,
+        -2594991.5927890018,
+        9589013.907210998
+      ],
+      "size": [
+        704,
+        448
+      ],
+      "note": "WMS GetMap."
+    },
+    "falls-check": {
+      "grid": {
+        "left": -1.78,
+        "top": 6.78,
+        "pitch": 0.02655,
+        "width": 512,
+        "height": 511
+      },
+      "bounds": [
+        -2595126.0302890018,
+        9588946.719710998,
+        -2595094.0302890018,
+        9588978.719710998
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "note": "WMS GetMap."
+    },
+    "lower-detail": {
+      "grid": {
+        "left": 36.75128142037802,
+        "top": 23.38992134702068,
+        "pitch": 0.02655,
+        "width": 1601,
+        "height": 1311
+      },
+      "bounds": [
+        -2595035.3427890018,
+        9588935.844710998,
+        -2594935.3427890018,
+        9589017.844710998
+      ],
+      "size": [
+        1600,
+        1312
+      ],
+      "note": "Original WMS query."
+    },
+    "lower-probe": {
+      "grid": {
+        "left": 25.06510197938092,
+        "top": 84.00494860265218,
+        "pitch": 0.10615,
+        "width": 753,
+        "height": 1000
+      },
+      "bounds": [
+        -2595062.8427890018,
+        9588910.657210998,
+        -2594874.8427890018,
+        9589160.657210998
+      ],
+      "size": [
+        752,
+        1000
+      ],
+      "note": "Original WMS query."
+    },
+    "east-verge": {
+      "grid": {
+        "left": 68,
+        "top": 14,
+        "pitch": 0.02,
+        "width": 1600,
+        "height": 1200
+      },
+      "bounds": [
+        -2594961.80857155,
+        9588939.174871936,
+        -2594886.5045996574,
+        9588995.72213602
+      ],
+      "size": [
+        1600,
+        1200
+      ],
+      "note": "NATT 20210817 WMS GetMap.",
+      "rows": [
+        [
+          0,
+          240
+        ],
+        [
+          232,
+          480
+        ],
+        [
+          472,
+          720
+        ],
+        [
+          712,
+          960
+        ],
+        [
+          952,
+          1200
+        ]
+      ],
+      "prefix": "east-verge"
+    },
+    "headland": {
+      "grid": {
+        "left": 148,
+        "top": 97,
+        "pitch": 0.064,
+        "width": 1952,
+        "height": 1344
+      },
+      "bounds": [
+        -2594773.5509180296,
+        9588988.58876666,
+        -2594479.551057547,
+        9589191.270789977
+      ],
+      "size": [
+        1952,
+        1344
+      ],
+      "note": "NATT 20210817 WMS GetMap.",
+      "rows": [
+        [
+          0,
+          240
+        ],
+        [
+          232,
+          480
+        ],
+        [
+          472,
+          720
+        ],
+        [
+          712,
+          960
+        ],
+        [
+          952,
+          1200
+        ],
+        [
+          1192,
+          1344
+        ]
+      ],
+      "prefix": "headland"
+    },
+    "cove": {
+      "grid": {
+        "left": -17.0,
+        "top": 25.0,
+        "pitch": 0.01614,
+        "width": 3903,
+        "height": 3036
+      },
+      "overview": 0,
+      "window": [
+        4608,
+        15104,
+        3584,
+        2560
+      ],
+      "parts": [
+        {
+          "file": "upper-row60.bin",
+          "offset": 1121209747,
+          "length": 1867469,
+          "sha256": "c54fb8ce9652d0f2a2e1ded7c3db697e4f35a2b4738ffbad724a7c5e9f9d6591"
+        },
+        {
+          "file": "upper-row61.bin",
+          "offset": 1124592132,
+          "length": 1858441,
+          "sha256": "a8a4775b48f9f703564df7ce6c92b52a9e0683b9eb48aed563f1889fd896ded6"
+        },
+        {
+          "file": "upper-row62.bin",
+          "offset": 1128013954,
+          "length": 1882512,
+          "sha256": "ba1d5c6dcd1e65d2ec418e3fadc15f6cc371814f2e2eab7d5922a02797689e3c"
+        },
+        {
+          "file": "upper-row63.bin",
+          "offset": 1131376419,
+          "length": 1914062,
+          "sha256": "63dc889355e1cb1972221da963c342f2bb0ec87dbd492dc74acc621a3ff81f18"
+        },
+        {
+          "file": "upper-row64.bin",
+          "offset": 1374033306,
+          "length": 1869144,
+          "sha256": "731ce324780acceb072fa2be8502d9034f1892305863d5d7923c20b55b59975b"
+        },
+        {
+          "file": "upper-row65.bin",
+          "offset": 1377403704,
+          "length": 1869387,
+          "sha256": "6d23af834be56781b46db2f6c066f72eab0155ce94f61de96d2b2b1b8464185e"
+        },
+        {
+          "file": "upper-row66.bin",
+          "offset": 1380660379,
+          "length": 1801722,
+          "sha256": "b6a1283ed4a11c9a70f61b2fbdfffadc2bd3d8bf114394431ca8cebb6bae7b55"
+        },
+        {
+          "file": "side-row59.bin",
+          "offset": 1117915904,
+          "length": 2886874,
+          "sha256": "75b4fd7ccdd8eb20feed4f4f20a1c3ea8f76c44eae90511eed1f98a516c9f3cd"
+        },
+        {
+          "file": "side-row60.bin",
+          "offset": 1123077216,
+          "length": 1082888,
+          "sha256": "fe1019e89c770a410de3f84ab455b2bc970d933cd12e64c7c3976d33d31e764a"
+        },
+        {
+          "file": "side-row61.bin",
+          "offset": 1126450573,
+          "length": 1107718,
+          "sha256": "15db41f4c527f7ca6de4d4b5f81799ee1a3a4ba4129c035ebd0df852dbb39426"
+        },
+        {
+          "file": "side-row62.bin",
+          "offset": 1129896466,
+          "length": 1098393,
+          "sha256": "1cc40f9d4e22d807c0516b4ea075ff2c913eea18510e892a1b3e89e8695d608d"
+        },
+        {
+          "file": "side-row63.bin",
+          "offset": 1133290481,
+          "length": 1158871,
+          "sha256": "372e508f0d56cfb19e0725278804bdfebc5eef4722f856b42db1fc6de927f3d0"
+        },
+        {
+          "file": "side-row64.bin",
+          "offset": 1375902450,
+          "length": 1127983,
+          "sha256": "d43430e8f8391fad978bdce11faf453fd7e335e64d431e0f4fef4bdabd1680af"
+        },
+        {
+          "file": "side-row65.bin",
+          "offset": 1379273091,
+          "length": 1011638,
+          "sha256": "6a92b02e24ba52d2cf20413792ffabc823f00e6f336ded66b78813c3b1b6e2b0"
+        },
+        {
+          "file": "side-row66.bin",
+          "offset": 1382462101,
+          "length": 964198,
+          "sha256": "1f5ece18fac3abef5391bdd83bb777614c067a061e5e2827055d695ea1507ccf"
+        },
+        {
+          "file": "side-row67.bin",
+          "offset": 1383831069,
+          "length": 2748210,
+          "sha256": "73ca81b564eb66797e7538e23426c85b4ec1c5a6c8bc69208c0b786465f5a159"
+        },
+        {
+          "file": "side-row68.bin",
+          "offset": 1386971881,
+          "length": 3036587,
+          "sha256": "f9ffa32c65434f16ff611d9e41e2e96bc70da66c869ffc5bab32a4efad8dd6a1"
+        }
+      ],
+      "note": "Window of 20210817_Kirkjufellsfoss_ortho_isn2016.tif, native resolution. Source pixels 4608,15104 to 8192,17664, right/bottom exclusive."
+    },
+    "lower": {
+      "grid": {
+        "left": 43.0,
+        "top": 23.0,
+        "pitch": 0.01614,
+        "width": 2292,
+        "height": 2044
+      },
+      "overview": 0,
+      "window": [
+        8192,
+        15104,
+        2560,
+        2304
+      ],
+      "parts": [
+        {
+          "file": "lower-row59.bin",
+          "offset": 1169587947,
+          "length": 2051821,
+          "sha256": "85afebcdf1162e2757458adb11c90423b19e318bd1f20d06f91ce673c0cb49d5"
+        },
+        {
+          "file": "lower-row60.bin",
+          "offset": 1172642437,
+          "length": 1927610,
+          "sha256": "c9cc40e72baf1ea00b1c85622fd3f1c6f142d4b3588237d5eb7cdf8f0537c401"
+        },
+        {
+          "file": "lower-row61.bin",
+          "offset": 1175676446,
+          "length": 1933652,
+          "sha256": "5bc65aeb4ec8a341440b183380580bedb22aeb46dffaaf97bec2b86716ecd1df"
+        },
+        {
+          "file": "lower-row62.bin",
+          "offset": 1178736846,
+          "length": 1995878,
+          "sha256": "4f0e6161f9e8b78a895ff78e35dd3b92a14051ae67848031f269df4307d110b9"
+        },
+        {
+          "file": "lower-row63.bin",
+          "offset": 1181864234,
+          "length": 1981011,
+          "sha256": "80bf468d8df462935d1379071eaf3dfdc77fba996bb1c139f7b9525fc6d6bb5d"
+        },
+        {
+          "file": "lower-row64.bin",
+          "offset": 1425237472,
+          "length": 2104815,
+          "sha256": "14c93a22d771ce26dfffeb355b2ea8025da85eebed9ca7ca9d969b49e5ed1ac9"
+        },
+        {
+          "file": "lower-row65.bin",
+          "offset": 1428513319,
+          "length": 2237352,
+          "sha256": "d0af313e905b4be1886461e42101bf2310529ba4f58ba2cb3641b746dc2349b2"
+        },
+        {
+          "file": "lower-row66.bin",
+          "offset": 1431924750,
+          "length": 2242160,
+          "sha256": "7275163a4778d3a4362b892ef730ef8b601900dbb0c0b919ab7560ba224668cc"
+        },
+        {
+          "file": "lower-row67.bin",
+          "offset": 1435366244,
+          "length": 2109928,
+          "sha256": "f7e94f859be98cd7550143225e9604bc6a6f70777c7351b8e21b7b3a719a8d0c"
+        }
+      ],
+      "note": "Window of 20210817_Kirkjufellsfoss_ortho_isn2016.tif, internal overview factor 1, source pixels at that level 8192,15104 to 10752,17408, right/bottom exclusive."
+    },
+    "shelves": {
+      "grid": {
+        "left": 45.0,
+        "top": -3.5,
+        "pitch": 0.01614,
+        "width": 1162,
+        "height": 653
+      },
+      "overview": 0,
+      "window": [
+        8192,
+        16640,
+        1536,
+        1024
+      ],
+      "parts": [
+        {
+          "file": "lower-row65.bin",
+          "offset": 1428513319,
+          "length": 2237352,
+          "sha256": "d0af313e905b4be1886461e42101bf2310529ba4f58ba2cb3641b746dc2349b2"
+        },
+        {
+          "file": "lower-row66.bin",
+          "offset": 1431924750,
+          "length": 2242160,
+          "sha256": "7275163a4778d3a4362b892ef730ef8b601900dbb0c0b919ab7560ba224668cc"
+        },
+        {
+          "file": "lower-row67.bin",
+          "offset": 1435366244,
+          "length": 2109928,
+          "sha256": "f7e94f859be98cd7550143225e9604bc6a6f70777c7351b8e21b7b3a719a8d0c"
+        },
+        {
+          "file": "shelves-row68.bin",
+          "offset": 1438715723,
+          "length": 1269891,
+          "sha256": "420efb10621ab3510dc100a0e5732b02e089d85e95f83c34fab8e249c99925ef"
+        }
+      ],
+      "note": "Window of 20210817_Kirkjufellsfoss_ortho_isn2016.tif, internal overview factor 1, source pixels at that level 8192,16640 to 9728,17664, right/bottom exclusive."
+    },
+    "door": {
+      "grid": {
+        "left": -26,
+        "top": 0,
+        "pitch": 0.02,
+        "width": 3600,
+        "height": 4000
+      },
+      "bounds": [
+        -2595183.2439713944,
+        9588774.021610094,
+        -2595013.343069541,
+        9588962.974836487
+      ],
+      "size": [
+        3610,
+        4010
+      ],
+      "rows": [
+        [
+          0,
+          1120
+        ],
+        [
+          1112,
+          2224
+        ],
+        [
+          2216,
+          3328
+        ],
+        [
+          3320,
+          4010
+        ]
+      ],
+      "prefix": "door",
+      "note": "Ground coverage classes behind Kirkjufellsfoss overlooks (20 mm samples)."
+    },
+    "estuary": {
+      "grid": {
+        "left": 46,
+        "top": 0,
+        "pitch": 0.02,
+        "width": 3600,
+        "height": 4000
+      },
+      "bounds": [
+        -2595013.8166039153,
+        9588774.016956227,
+        -2594843.91280743,
+        9588962.974007105
+      ],
+      "size": [
+        3610,
+        4010
+      ],
+      "rows": [
+        [
+          0,
+          1120
+        ],
+        [
+          1112,
+          2224
+        ],
+        [
+          2216,
+          3328
+        ],
+        [
+          3320,
+          4010
+        ]
+      ],
+      "prefix": "estuary",
+      "note": "Ground coverage classes behind Kirkjufellsfoss overlooks (20 mm samples)."
+    }
+  }
+}

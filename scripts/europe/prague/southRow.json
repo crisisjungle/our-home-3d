@@ -1,0 +1,108 @@
+{
+  "t603": {
+    "w": 1200,
+    "h": 958,
+    "eye": [
+      730.31495324,
+      9.50741824,
+      -78.73664242
+    ],
+    "target": [
+      740.42840177,
+      9.59132088,
+      -85.19505703
+    ],
+    "up": [
+      -0.0106881,
+      0.99993586,
+      -0.00374647
+    ],
+    "fov": 37.62691217,
+    "shift": -0.8037967,
+    "hShift": -0.26229629,
+    "photo": {
+      "file": "south/corrected/t603.jpg",
+      "author": "Ricardalovesmonuments",
+      "source": "https://commons.wikimedia.org/wiki/File:Altst%C3%A4dter_Ring_603_Prag.jpg",
+      "license": "CC BY-SA 4.0",
+      "date": "2020-09-14"
+    },
+    "originalSize": [
+      1200,
+      887
+    ],
+    "n": 56,
+    "rms": 5.43,
+    "correction": {
+      "radial": 0.00360471,
+      "vertical": 0.92568294,
+      "crop": 0.994
+    },
+    "walk": {
+      "eye": [
+        730.31495324,
+        9.50741824,
+        -78.73664242
+      ],
+      "target": [
+        754.03,
+        17.81,
+        -103.59
+      ],
+      "fov": 51.4
+    }
+  },
+  "t603e": {
+    "w": 720,
+    "h": 960,
+    "eye": [
+      754.00345069,
+      9.82265466,
+      -83.23086511
+    ],
+    "target": [
+      762.11300647,
+      14.95171463,
+      -90.43696314
+    ],
+    "up": [
+      -0.33617199,
+      0.90376429,
+      0.26495001
+    ],
+    "fov": 61.74648615,
+    "shift": 0.02456329,
+    "hShift": -0.03008288,
+    "photo": {
+      "file": "south/corrected/t603e.jpg",
+      "author": "Palickap",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha%2C_Celetn%C3%A1_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "date": "2013-09-18"
+    },
+    "originalSize": [
+      720,
+      960
+    ],
+    "n": 33,
+    "rms": 7.38,
+    "correction": {
+      "radial": -0.05065981,
+      "vertical": 0.9995737,
+      "crop": 1.0
+    },
+    "walk": {
+      "eye": [
+        754.00345069,
+        9.82265466,
+        -83.23086511
+      ],
+      "target": [
+        763.36,
+        15.743,
+        -91.08
+      ],
+      "fov": 72.96
+    }
+  }
+}

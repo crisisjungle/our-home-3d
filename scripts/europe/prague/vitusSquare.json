@@ -1,0 +1,86 @@
+{
+  "q83": {
+    "w": 960,
+    "h": 640,
+    "n": 23,
+    "rms": 5.82,
+    "eye": [
+      -817.48462093,
+      74.2432453,
+      -383.05048311
+    ],
+    "target": [
+      -815.13282498,
+      73.88153652,
+      -394.81221013
+    ],
+    "up": [
+      0.01466243,
+      0.9995058,
+      -0.02780603
+    ],
+    "shift": -0.84327336,
+    "fov": 70.45099526,
+    "photo": {
+      "file": "vri/src/q83-960.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha-SvVit_130310_2web.jpg",
+      "author": "Petr Jehlik",
+      "license": "CC BY-SA 3.0"
+    },
+    "walk": {
+      "eye": [
+        -817.32,
+        74.517572,
+        -384.315
+      ],
+      "target": [
+        -802.81,
+        105.53,
+        -453.82
+      ],
+      "fov": 65.2
+    }
+  },
+  "u6": {
+    "w": 2100,
+    "h": 1575,
+    "n": 26,
+    "rms": 8.77,
+    "eye": [
+      -774.14955936,
+      73.83176832,
+      -397.6909284
+    ],
+    "target": [
+      -777.50315701,
+      77.09574934,
+      -408.74080672
+    ],
+    "up": [
+      0.07084119,
+      0.96226281,
+      0.26273906
+    ],
+    "shift": 0.00780514,
+    "fov": 77.86223054,
+    "photo": {
+      "file": "refs/vitus/6-2100.jpg",
+      "source": "https://unsplash.com/photos/people-walking-beside-concrete-church-ws_UerWmAUE",
+      "author": "Emery ENGOUINDI",
+      "license": "Unsplash License"
+    },
+    "walk": {
+      "eye": [
+        -774.149559,
+        73.485798,
+        -397.690928
+      ],
+      "target": [
+        -786.0,
+        102.0,
+        -451.0
+      ],
+      "fov": 65.0
+    }
+  }
+}

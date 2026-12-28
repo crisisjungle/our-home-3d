@@ -1,0 +1,59 @@
+Praha · Malostranské náměstí · Grömlingovský palác 5/28 a Dům U Bílého orla 4/27
+
+楼体和屋面测绘 © IPR Praha · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+在布拉格本地米制坐标中，对照 2009 年建筑网格和 2023 年摄影测量表面，恢复 IPR 76697、76583 临街墙体的檐下进深。保留原有测绘屋脊、门前地坪和电车轨道。
+
+Wikimedia Commons · 四张离线贴图均经裁切、透视校正、局部去遮挡、色调调整、分区重排及 WebP 压缩。墙体被车辆、行人、遮阳伞、广告柱和电线遮挡的部分，取本楼相近的墙面、窗格或门板补齐。招牌文字和图案直接取自照片。不同年份的商铺和开窗状态有所差异。雕像侧背、木板厚度、灯色和照度为估计。
+
+gromling.webp · 东立面及雕像正面改编部分 CC BY-SA 2.0
+Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-13_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Gr%C3%B6mlingovsk%C3%BD_pal%C3%A1c_(50053692597).jpg
+
+returns.webp · 南北立面、店铺和白鹰之家转角两面，合成改编部分 CC BY-SA 4.0
+Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Gr%C3%B6mlingovsk%C3%BD_pal%C3%A1c_(50249386807).jpg
+Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-16_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Caf%C3%A9_22_(50215102861).jpg
+Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Caf%C3%A9_22_(50252287947).jpg
+VitVit · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Gr%C3%B6mlingovsk%C3%BD_pal%C3%A1c_(3).JPG
+VitVit · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Gr%C3%B6mlingovsk%C3%BD_pal%C3%A1c_(6).JPG
+Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Svatomikul%C3%A1%C5%A1sk%C3%A1_m%C4%9Bstsk%C3%A1_zvonice,_Caf%C3%A9_22,_Gr%C3%B6mlingovsk%C3%BD_pal%C3%A1c_(50251447128).jpg
+
+portal.webp · 5/28 号门铁花、木饰与双号牌，改编部分 CC BY-SA 4.0
+Dobroš · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Gr%C3%B6mlingovsk%C3%BD_d%C5%AFm_%C4%8Dp.5-III.jpg
+
+白天和夜景补充照片仅用于对照
+Ricardalovesmonuments · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Kleinseitner_Ring_52_Prag_1.jpg
+Bahnfrend · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Towers_of_the_Church_of_Saint_Nicholas_in_Mal%C3%A1_Strana,_2019_(01).jpg
+Karelj · Public domain
+https://commons.wikimedia.org/wiki/File:Mikul%C3%A1%C5%A1_night_1.jpg
+
+CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/
+CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+
+parapet.webp · 东面、北面和转角的顶层门窗、石栏、瓦面、铸饰和雕像。以 G16 平面校正重采样，背光转面与遮挡部分用相邻纹理补齐，雕像正面来自 G0，重制图集按 CC BY-SA 4.0 提供。
+G16 · Ricardalovesmonuments · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Kleinseitner_Ring_52_Prag_1.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+G0 · Paul Korecky · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:2018-08-13_CZ_Praha_01,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_Gr%C3%B6mlingovsk%C3%BD_pal%C3%A1c_(50053692597).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+街道门牌与历史参考
+https://www.archmap.cz/cs/objekt/1157
+https://www.archmap.cz/cs/objekt/546
+https://www.cafe22prague.com/
+© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright

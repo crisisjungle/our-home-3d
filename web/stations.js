@@ -316,9 +316,14 @@ export function setupStations(api){
     const f=flip.t*flip.t*(3-2*flip.t);
     const rot=new THREE.Quaternion().setFromAxisAngle(yAxis,Math.PI/2*(latestOpen?f:1-f));
     for(const o of flip.group){
-      if(o===api.held())continue;
-      const [p,q]=doorPose(o,rot);
-      o.position.copy(p);o.quaternion.copy(q);
+      const mesh=o.children[0];
+      if(flip.t>=1||api.sim.carrying(o)||o.position.distanceTo(doorPose(o,latestOpen?angle:new THREE.Quaternion())[0])>.023){
+        mesh.position.set(0,0,0);mesh.quaternion.identity();
+        continue;
+      }
+      const [p,q]=doorPose(o,rot),inv=o.quaternion.clone().invert();
+      mesh.position.copy(p).sub(o.position).applyQuaternion(inv);
+      mesh.quaternion.copy(inv).multiply(q);
     }
     if(flip.t>=1)flip=null;
   }
@@ -334,6 +339,7 @@ export function setupStations(api){
     };
     return {enabled,sync};
   });
+  function syncScreens(){for(const sc of screens)sc?.sync()}
   const powerPC=glow(scene,vec(.572,3.448,.404),0x7fd9ff,.007);
   const microwave=setupMicrowave(api,{by,fx,shape,initAt,steam,mist,servings});
   const washer=initAt('滚筒洗衣机',vec(.498,-4.466,.435));
@@ -662,8 +668,8 @@ export function setupStations(api){
   function update(next){
     state=next||api.state||{};
     const open=!!state.fridgeOpen;
-    if(state.fridgeOpen==null)flip=null;
-    else if(!first&&latestOpen!==open&&door&&body){
+    if(flip&&(state.fridgeOpen==null||latestOpen!==open))swingFrame(.42);
+    if(state.fridgeOpen!=null&&!first&&latestOpen!==open&&door&&body){
       // 只在已收到门的终态后加过渡，初始化和回档不会反复改写状态。
       const q=open?angle:new THREE.Quaternion();
       const group=[door,...stickers].filter(o=>o.position.distanceTo(doorPose(o,q)[0])<.023);
@@ -675,7 +681,7 @@ export function setupStations(api){
     for(const o of garments)o.visible=!o.removed&&!state['load'+o.userData.id];
     updateDrum();
     phoneShade.visible=!!state.phoneOff;
-    for(const screen of screens)screen?.sync();
+    syncScreens();
     for(const [i,b] of burners.entries()){
       const fire=burnerVisuals[i].fire;
       if(fire)fire.visible=cooking(b).flame;
@@ -685,10 +691,10 @@ export function setupStations(api){
     fridgeLight.intensity=open?.32:0;
   }
   const running={};
-  function tick(dt,time){
-    swingFrame(dt);
+  function tick(dt,time,elapsed=dt){
+    swingFrame(elapsed);
     contacts(!!state.fridgeOpen);
-    for(const sc of screens)sc?.sync();
+    syncScreens();
     powerPC.visible=!!(screens[2]?.enabled()||screens[3]?.enabled());
     if(powerPC.visible&&by('电脑主机'))powerPC.position.copy(inObject(by('电脑主机'),vec(.572,3.448,.404)));
     const water=!!state.tapOpen||state.tapUntil>Date.now();
@@ -776,5 +782,5 @@ export function setupStations(api){
     if(!state.fridgeOpen)swing();
     if(flip)swingFrame(.42);
   }
-  return {actions,tick,update,family,insideFridge,frozen,openFridge,returnCold,microwave,restore,mute:sound.mute,activate:sound.activate};
+  return {actions,tick,update,syncScreens,family,insideFridge,frozen,openFridge,returnCold,microwave,restore,mute:sound.mute,activate:sound.activate};
 }

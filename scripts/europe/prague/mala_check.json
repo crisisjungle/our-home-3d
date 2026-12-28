@@ -1,0 +1,25 @@
+{
+  "staff": [
+    -513.25076,
+    -165.79093,
+    -502.44855,
+    -197.03331,
+    3.18074
+  ],
+  "scores": {
+    "mT35": {
+      "facade": 14,
+      "rms": 24.353,
+      "curve": 25,
+      "normalMedian": 5.043,
+      "normalPeak": 20.0
+    },
+    "mT9": {
+      "facade": 9,
+      "rms": 24.482,
+      "curve": 15,
+      "normalMedian": 2.269,
+      "normalPeak": 7.695
+    }
+  }
+}

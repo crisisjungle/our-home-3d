@@ -1,0 +1,50 @@
+Milano • Pavimento e cancellate di Sant’Agata e del Crocifisso di San Carlo
+
+vescovi.webp — V03, stone under the list of archbishops. Projected onto
+the two sides of the same floor joint, colour corrected and feathered.
+The photograph excludes the plinth here. The unseen area uses the earlier
+Zairon intarsia. Adapted image under CC BY-SA 3.0.
+Marco Bonavoglia · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Milano_Vescovi.jpg
+
+medallions.webp — Five independent photographic extracts in a packing atlas.
+Locations below use (left, top, width, height) in atlas pixels, before the
+16 px filtering margin. Each extract, including its rectified version,
+retains the attribution and terms listed for that extract. Changes include
+cropping to the visible stone, perspective correction, exposure and edge
+adjustment, masking of obstructions, and resampling. Original geometry
+and the continuing intarsia material are credited in the parent module.
+
+floor14L  (16, 16, 1888, 1120)
+Zairon · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_1.jpg
+
+floor15L  (16, 1168, 1888, 1120)
+Zairon · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Langhaus_Fu%C3%9Fboden_2.jpg
+
+bay37  (16, 2320, 1104, 432)
+Giovanni Dall'Orto · CC BY-SA 2.5 it · https://creativecommons.org/licenses/by-sa/2.5/it/
+https://commons.wikimedia.org/wiki/File:3487_-_Milano_-_Duomo_-_Tomba_di_Giovanni,_Guido_A._e_Giovanni_Angelo_Arcimboldi_(1555)_-_Foto_Giovanni_Dall%27Orto_6-Dec-2007.jpg
+
+bay2  (1152, 2320, 752, 432)
+Picture by Giovanni Dall'Orto, March 8 2007. · Attribution
+https://commons.wikimedia.org/wiki/File:IMG_6926_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti,_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg
+
+bay35XL  (16, 2784, 1888, 304)
+Dimitris Kamaras from Athens, Greece · CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_(Basilica_Cattedrale_Metropolitana_di_Santa_Maria_Nascente)_(30703770552).jpg
+
+case.webp — Three separate details of the altar of Sant’Agata from
+Interior of the Duomo (165). Copper case, carved band, and visible veins
+between the iron bars. Cropped and padded for filtering. The obscured
+stone fades to a plain local colour. Image adaptations under CC BY-SA 3.0.
+Darafsh · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(165).jpg
+
+Reference photographs for the two iron screens, step edges, votive stands,
+and suspended rope. No crop of (105) is present in either map. The three
+inlaid arms use the existing stemmi.webp from (169) and (165).
+Darafsh · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(105).jpg
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(169).jpg

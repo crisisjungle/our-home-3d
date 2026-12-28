@@ -1,0 +1,146 @@
+{
+  "c0": {
+    "file": "vri/monastic/src/c0-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Praha%2C_Hrad%C4%8Dany%2C_Hrad%2C_katedr%C3%A1la%2C_chodba_01.jpg/1920px-Praha%2C_Hrad%C4%8Dany%2C_Hrad%2C_katedr%C3%A1la%2C_chodba_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20110825115343",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "Daniel Baránek",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha,_Hrad%C4%8Dany,_Hrad,_katedr%C3%A1la,_chodba_01.jpg",
+    "license": "CC BY-SA 3.0",
+    "sha256": "4e2b2247390e6b04883fa1f6e80535e033406c94aaff4fc75f109fd1fda43a9f"
+  },
+  "c13": {
+    "file": "vri/monastic/src/c13-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/J21_917_dritter_Burghof.jpg/3840px-J21_917_dritter_Burghof.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      3840,
+      2456
+    ],
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J21_917_dritter_Burghof.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "b441d43190ca42588e58d0e6cb2e74527324eaf76426b22775a9714e9a11200a"
+  },
+  "w3": {
+    "file": "vri/monastic/src/w3-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2018-08-17_CZ_Praha_01%2C_Pra%C5%BEsk%C3%BD_hrad%2C_U_Svat%C3%A9ho_Ji%C5%99%C3%AD%2C_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_%2850275000136%29.jpg/3840px-2018-08-17_CZ_Praha_01%2C_Pra%C5%BEsk%C3%BD_hrad%2C_U_Svat%C3%A9ho_Ji%C5%99%C3%AD%2C_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_%2850275000136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      3840,
+      2520
+    ],
+    "author": "Paul Korecky",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Pra%C5%BEsk%C3%BD_hrad,_U_Svat%C3%A9ho_Ji%C5%99%C3%AD,_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_(50275000136).jpg",
+    "license": "CC BY-SA 2.0",
+    "sha256": "24056de1c7c19a0fe6166a5d06622c834a0f4930a799edcd3ce1380d58aa16c3"
+  },
+  "w60": {
+    "file": "vri/monastic/src/w60-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Praha_-_Hrad_III.n%C3%A1dvo%C5%99%C3%AD_-_View_ENE_towards_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD.jpg/1920px-Praha_-_Hrad_III.n%C3%A1dvo%C5%99%C3%AD_-_View_ENE_towards_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20211123185808",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "Txllxt TxllxT",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_-_Hrad_III.n%C3%A1dvo%C5%99%C3%AD_-_View_ENE_towards_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "9dcc7deb3d9a3166d08a8e73895f87fd59d96d460667cf9d5e9b08c42c2cb185"
+  },
+  "t40": {
+    "file": "vri/monastic/src/t40-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Towers_of_St._George%27s_Basilica_%28Prague_Castle%29.jpg/960px-Towers_of_St._George%27s_Basilica_%28Prague_Castle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1280
+    ],
+    "author": "Yair Haklai",
+    "source": "https://commons.wikimedia.org/wiki/File:Towers_of_St._George%27s_Basilica_(Prague_Castle).jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "b6d7327bf946204b84fb11f742e8a032f0e74362be10cb059afb3edb82059be5"
+  },
+  "t27": {
+    "file": "vri/monastic/src/t27-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Prag%2C_Prager_Burg%2C_St.-Georgs-Basilika_--_2019_--_6665.jpg/1920px-Prag%2C_Prager_Burg%2C_St.-Georgs-Basilika_--_2019_--_6665.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190629052209",
+    "size": [
+      1920,
+      1280
+    ],
+    "author": "Dietmar Rabich (1962–)",
+    "source": "https://commons.wikimedia.org/wiki/File:Prag,_Prager_Burg,_St.-Georgs-Basilika_--_2019_--_6665.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "1c8cb8001b16238886f799ef5a81db237458f64070756c827cedb0e66cddb675"
+  },
+  "t31": {
+    "file": "vri/monastic/src/t31-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Praha_1%2C_Pra%C5%BEsk%C3%BD_hrad%2C_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_20170807_002.jpg/1920px-Praha_1%2C_Pra%C5%BEsk%C3%BD_hrad%2C_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_20170807_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1920,
+      2876
+    ],
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Pra%C5%BEsk%C3%BD_hrad,_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_20170807_002.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "5547f0a2b57f431467111457b9d244f087ceecfb659192b5a5348b00d2478edb"
+  },
+  "e9": {
+    "file": "vri/monastic/src/e9-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2018-08-17_CZ_Praha_01%2C_Pra%C5%BEsk%C3%BD_hrad%2C_Ji%C5%99sk%C3%A1%2C_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_%2850274320603%29.jpg/1280px-2018-08-17_CZ_Praha_01%2C_Pra%C5%BEsk%C3%BD_hrad%2C_Ji%C5%99sk%C3%A1%2C_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_%2850274320603%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1280,
+      2276
+    ],
+    "author": "Paul Korecky",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Pra%C5%BEsk%C3%BD_hrad,_Ji%C5%99sk%C3%A1,_Bazilika_svat%C3%A9ho_Ji%C5%99%C3%AD_(50274320603).jpg",
+    "license": "CC BY-SA 2.0",
+    "sha256": "10f38bef30cd48f57096a85b88a82782f9028eb4af832b21f5194d8b7d9ce595"
+  },
+  "v19": {
+    "file": "vri/src/v19-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/J22_053_Georgskloster.jpg/3840px-J22_053_Georgskloster.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      3840,
+      2560
+    ],
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J22_053_Georgskloster.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "72ef6a1a3f46b186cbd5989290c40ec0ec9de2b7e12d482b7addabfc8d14fcf8"
+  },
+  "w19": {
+    "file": "vri/monastic/src/w19-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bazilika_Svat%C3%A9ho_Ji%C5%99%C3%AD_-_vstup.jpg/1280px-Bazilika_Svat%C3%A9ho_Ji%C5%99%C3%AD_-_vstup.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      1280,
+      853
+    ],
+    "author": "Prazak",
+    "source": "https://commons.wikimedia.org/wiki/File:Bazilika_Svat%C3%A9ho_Ji%C5%99%C3%AD_-_vstup.jpg",
+    "license": "CC BY-SA 2.5",
+    "sha256": "4a43ad5b84e7b448d5c33fc785720177f3faab0353a2ad17ac867d847bc34ed9"
+  },
+  "w35": {
+    "file": "vri/monastic/src/w35-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/J21_918_Georgsplatz%2C_Georgskirche.jpg/1920px-J21_918_Georgsplatz%2C_Georgskirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20241226040127",
+    "size": [
+      1920,
+      1315
+    ],
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J21_918_Georgsplatz,_Georgskirche.jpg",
+    "license": "CC BY-SA 4.0",
+    "sha256": "9ce83cfe3458740234f2c3e8ffd9e9c5363e0c266c52855688d102c0dca72e36"
+  },
+  "e18": {
+    "file": "vri/monastic/src/e18-960.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/BazilikaJiriZaver.jpg/960px-BazilikaJiriZaver.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+    "size": [
+      960,
+      1280
+    ],
+    "author": "Martin Vavřík",
+    "source": "https://commons.wikimedia.org/wiki/File:BazilikaJiriZaver.jpg",
+    "license": "Public domain",
+    "sha256": "f8df06bcd43f64b65e55a412fb762b50614d7864b523ac2a9c44873c16bdd138"
+  }
+}

@@ -10,7 +10,10 @@ const assert=require('node:assert/strict')
  page.on('pageerror',e=>errors.push(e.message))
  page.setDefaultTimeout(5800)
  const press=k=>page.keyboard.press(k)
- const click=id=>page.locator('#'+id).click()
+ const click=async id=>{
+   if(id==='settings'||id==='lights')await page.click('#home-menu')
+   await page.locator('#'+id).click()
+ }
  const ready=async()=>{
    await page.waitForFunction(()=>window.home&&document.querySelector('#boot').hidden,null,{timeout:30000})
    await page.evaluate(()=>{

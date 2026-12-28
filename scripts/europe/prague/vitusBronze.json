@@ -1,0 +1,44 @@
+{
+  "w2": {
+    "w": 960,
+    "h": 1440,
+    "n": 127,
+    "rms": 1.61,
+    "eye": [
+      -841.51060306,
+      74.08708076,
+      -465.94303384
+    ],
+    "target": [
+      -830.02859906,
+      76.14060974,
+      -468.76200579
+    ],
+    "up": [
+      -0.16172576,
+      0.98507826,
+      0.0588693
+    ],
+    "shift": -0.26870938,
+    "fov": 48.6416923,
+    "photo": {
+      "file": "vri/portal/src/w2-960.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Eingangst%C3%BCre_St._Veit_Kathedrale_Prag_2.jpg",
+      "author": "Edelmauswaldgeist",
+      "license": "CC BY-SA 4.0"
+    },
+    "walk": {
+      "eye": [
+        -841.510603,
+        74.326583,
+        -465.943034
+      ],
+      "target": [
+        -835.9028312,
+        75.986,
+        -466.9439734
+      ],
+      "fov": 53.2
+    }
+  }
+}

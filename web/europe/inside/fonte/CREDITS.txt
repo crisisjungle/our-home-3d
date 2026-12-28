@@ -1,0 +1,50 @@
+北侧廊第二跨 · 八使徒浮雕、石带和卷叶托座（洗礼亭后）
+
+近景参考 2015 年 5 月 16 日的位置。两张实拍各保留四人，有一条竖缝把四人分成两组。使用石带铭文、柱头、手、书与头部等实物特征匹配两张历史图版。两张旧图中间另置的圣母浮雕在 2015 年的两张照片中均未见，模型不沿用旧摆法。两侧各有五处卷叶托座，下方未添落地柱。沿用本项目红石合宽 5.61 米的估计值。结合历史图版与两端檐口回折量，两组之间保留约 1.20 米空隙，进深、标高和托座侧背均为照片推算。实拍的横向照明与刻字磨损部分保留在表面。视差不足的部位和隐蔽面未达到实测精度。
+
+Miguel Hermoso Cuesta · Duomo nave izquierda 03.JPG、Duomo nave izquierda 04.JPG · 2015
+https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_03.JPG
+https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_04.JPG
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+照片经透视校正、曝光均衡、裁边和缩放，构成 apostles.webp。基于这两张照片的该贴图和浮雕改编资产按 CC BY-SA 4.0 相同方式共享。
+
+历史资料与投影参考，不作现代彩色表面
+Elementi di architettura Lombarda，Fratelli Bocca，Torino，1885，Tav. XVI 上图，Getty Research Institute 藏本。八人及中央圣母浮雕。
+https://archive.org/details/gri_33125016448405/page/n52/mode/1up
+Camillo Boito，Il duomo di Milano e i disegni per la sua facciata，Milano，1889，第 53–56 页、Tavola 38，Eliotipia M. Bassani。参照红石对龛、石带、右列四人和卷叶托座轮廓。
+https://archive.org/details/ilduomodimilanoe00boit/page/n424/mode/1up
+https://archive.org/details/ilduomodimilanoe00boit/page/54/mode/1up
+Osvaldo Lissoni · Lombardia Beni Culturali，RI 7940，约 1900–1920 年。仅辅助确认所在开间及与洗礼亭的相对位置。
+https://www.lombardiabeniculturali.it/fotografie/schede/IMM-3a010-0008384/
+Milano: Duomo di Milano，北侧第二跨的石雕与旧圣母大堂。
+https://www.milanofotografo.it/SvagoCulturaDettagliBellezzeMilano.aspx?ID=135
+
+北侧廊西端 · V38 与 V39 玻璃和石花窗
+
+V38 · 洗礼亭背后的三联窗
+Miguel Hermoso Cuesta · Duomo nave izquierda 02.JPG，2015 年 5 月 16 日，Canon EOS 600D，18 mm，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_02.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+就照片能看到的上半部分校正镜头畸变、透视、曝光，并裁切为玻璃纹理。取原片局部对照，保留同一光心。assemblage.webp 和该对照的改编图依 CC BY-SA 4.0 相同方式共享。原片左列的一段被束柱遮住，右列底端也有局部遮挡。遮挡处与下半窗采用轮廓和色块研究。原片仍有高光过曝，不能读清所有细节。
+https://commons.wikimedia.org/wiki/File:Duomo_nave_izquierda_01.JPG
+同一摄影者 17:24 的另一张仰拍，仅核对窗外缘和顶部横杆。17:25 的第二幅显示红袍人旁有两条不同的船，上方圆窗含三枚圆花。
+
+Veneranda Fabbrica del Duomo di Milano · Miscellaneous windows from the 15th–19th century。仅核对分格、题材位置和颜色。
+https://artsandculture.google.com/asset/miscellaneous-windows-from-the-15th-19th-century-various-artists/7gFr9mVMqe98Sw
+Marina Fassera，2000 年 1 月，Corpus Vitrearum Italia · BIVI，Milano Duomo nXIX。照片馆藏 Fototeca Ven. Fabbrica del Duomo。馆藏图片未见开放许可，仅供本地研究，未贴入场景或对照册。下列三张为十六世纪中叶的玻璃，档案所记每块 116 × 70 厘米。此处区分玻璃原片尺寸、石框内的净见宽与轴距。
+右列第二层 2c，亚巴郎为撒辣购墓地。以旧作主轮廓手工记录树、三名人物、衣褶和石块。色调按整窗参考，面部及小字不补绘。
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/92abramo.htm
+左列第七层 7a，撒慕尔给达味傅油。原片内可见撒慕尔、角和跪地的达味。
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/98david.htm
+中列第十层 10b，复活的基督向母亲显现。
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/112apparizione.htm
+中列第八层 8b，天使领哈巴谷去见但以理。右列第十层 10c，厄里亚与巴耳先知。
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/99angelo.htm
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/100elia.htm
+
+V39 · 达味生平，Aldo Carpi，1939–1947
+Veneranda Fabbrica del Duomo di Milano · Stories of David。用整窗图核对上部菱形、三列窗、横档、宝石色和画格位置。
+https://artsandculture.google.com/story/3gURvX4QV6kJJg
+viaggiosottocasa · Le vetrate del Duomo，2014 年 6 月 23 日。用 6 月 19 日仰拍交叉核对下半窗。
+https://viaggiosottocasa.wordpress.com/2014/06/23/le-vetrate-del-duomo/
+这两幅照片未见开放许可，仅供本地研究，未贴入场景或对照册。carpi-fields.webp 记录分区轮廓和有限色阶，近看不具备原片面部和绘画笔触。玻璃题材、透光色及装配深度尚不能按实物一比一复现。

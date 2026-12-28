@@ -1,0 +1,370 @@
+{
+  "sources": {
+    "re4": {
+      "path": "re4-3000.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_5464_-_Milano_-_Duomo_-_Tomba_Ariberto_d%27Intimiano_-_Foto_Giovanni_Dall%27Orto_17-feb-2007.jpg",
+      "width": 1163,
+      "height": 1791,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/IMG_5464_-_Milano_-_Duomo_-_Tomba_Ariberto_d%27Intimiano_-_Foto_Giovanni_Dall%27Orto_17-feb-2007.jpg",
+      "sha256": "4185f934b62b821cfd2205b239032b11689b3d59c8784784d909a846436f68ce",
+      "attribution": "Picture by Giovanni Dall'Orto, February 17 2007."
+    },
+    "re2": {
+      "path": "re2-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:3302_-_Milano,_Duomo_-_Lapide_1386_-_Foto_Giovanni_Dall%27Orto,_6-Dec-2007.jpg",
+      "width": 1280,
+      "height": 961,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/3302_-_Milano%2C_Duomo_-_Lapide_1386_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg/1280px-3302_-_Milano%2C_Duomo_-_Lapide_1386_-_Foto_Giovanni_Dall%27Orto%2C_6-Dec-2007.jpg",
+      "sha256": "a188eb4556ee86dcf7c954f916ada4c962089b44ff15890be48fda943be77008",
+      "attribution": "Picture by Giovanni Dall'Orto, March 8 2007."
+    },
+    "da33": {
+      "path": "da33-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_6926_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti,_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+      "width": 960,
+      "height": 1403,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/IMG_6926_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti%2C_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg/960px-IMG_6926_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti%2C_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+      "sha256": "37fb61c4700d7df4e994c6dab649ae032f9d47e0e5db8090ee5d9c0fdbc7332f",
+      "attribution": "Picture by Giovanni Dall'Orto, March 8 2007."
+    },
+    "da34": {
+      "path": "da34-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:3303-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti,_1354_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+      "width": 1280,
+      "height": 850,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/3303-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti%2C_1354_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg/1280px-3303-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti%2C_1354_-_Foto_di_Giovanni_Dall%27Orto_-_6-Dec-2007.jpg",
+      "sha256": "9cd752cb2d462b5335abbc969cab8615c925a11141a485e8390ec77f6e53e94d",
+      "attribution": "Picture by Giovanni Dall'Orto, December 6 2007."
+    },
+    "da35": {
+      "path": "da35-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_6927_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti,_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+      "width": 1280,
+      "height": 850,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/IMG_6927_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti%2C_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg/1280px-IMG_6927_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti%2C_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+      "sha256": "014c3783c1b0b92ef8d0957a6c0d119305def3aeb4939bc04be1794801765144",
+      "attribution": "Picture by Giovanni Dall'Orto, March 8 2007."
+    },
+    "da36": {
+      "path": "da36-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_6928_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti,_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+      "width": 1280,
+      "height": 850,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/IMG_6928_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti%2C_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg/1280px-IMG_6928_-_Milano_-_Duomo_-_Tomba_Giovanni_Visconti%2C_1354_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+      "sha256": "ddd5e29fb31f3418cc426826cbaa61035d05e86c904806951632b87aae30b279",
+      "attribution": "Picture by Giovanni Dall'Orto, March 8 2007."
+    },
+    "rn6": {
+      "path": "rn6-3000.jpg",
+      "author": "Marco Bonavoglia",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Milano_Vescovi.jpg",
+      "width": 1108,
+      "height": 1752,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Milano_Vescovi.jpg",
+      "sha256": "a277dd0ebe8b3f56420098993ef23868103cc6685190f04766a6206d59401d53"
+    },
+    "rn3": {
+      "path": "rn3-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:6922_-_Milano_-_Duomo_-_Elenco_vescovi_di_Milano_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+      "width": 960,
+      "height": 1293,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/6922_-_Milano_-_Duomo_-_Elenco_vescovi_di_Milano_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg/960px-6922_-_Milano_-_Duomo_-_Elenco_vescovi_di_Milano_-_Foto_di_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+      "sha256": "7a4d42299d651cae6b6c59fc57b72edfed80e8eb12755210eb6e9822b25f0abf",
+      "attribution": "Picture by Giovanni Dall'Orto, March 8 2007."
+    },
+    "re11": {
+      "path": "re11-1920.jpg",
+      "author": "Carlo Dell'Orto",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Duomo_di_Milano._La_tomba_di_Marco_Carelli.JPG",
+      "width": 1280,
+      "height": 854,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Duomo_di_Milano._La_tomba_di_Marco_Carelli.JPG/1280px-Duomo_di_Milano._La_tomba_di_Marco_Carelli.JPG",
+      "sha256": "c7b31f5b079159b6da823843edd3dd0e1e0085cd0f806376f92b5855e18eb302"
+    },
+    "da41": {
+      "path": "da41-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4539_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_(1394)_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "width": 1280,
+      "height": 814,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/IMG_4539_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_%281394%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg/1280px-IMG_4539_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_%281394%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "sha256": "5b080685f0051e77fbcfb2988e4552016277bbebf94d297eb56e5dc6b65d648b",
+      "attribution": "Picture by Giovanni Dall'Orto, January 28 2007."
+    },
+    "da42": {
+      "path": "da42-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4540_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_(1394)_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "width": 1280,
+      "height": 850,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/IMG_4540_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_%281394%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg/1280px-IMG_4540_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_%281394%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "sha256": "d71bce9ced767aae6088569eb2f11b6e505524b47c50b0beafc4e1a63934b18d",
+      "attribution": "Picture by Giovanni Dall'Orto, January 28 2007."
+    },
+    "da43": {
+      "path": "da43-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4541_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_(1394)_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "width": 1280,
+      "height": 850,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/IMG_4541_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_%281394%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg/1280px-IMG_4541_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_%281394%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "sha256": "51251ddd0e7a4a7c03d286d40b72dfa61dbe20b14c004312e43ebc87e9b17e3c",
+      "attribution": "Picture by Giovanni Dall'Orto, January 28 2007."
+    },
+    "da44": {
+      "path": "da44-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4545_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_(1394)_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "width": 1280,
+      "height": 850,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/IMG_4545_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_%281394%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg/1280px-IMG_4545_-_Milano_-_Duomo_-_Tomba_di_Marco_Carelli_%281394%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "sha256": "2c385a3accecde265d8a551fa0f376b64779747d5255879346a05bbf8f5f5794",
+      "attribution": "Picture by Giovanni Dall'Orto, January 28 2007."
+    },
+    "re28": {
+      "path": "re28-3000.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4550_-_Milano_-_Duomo_-_Tomba_di_Andrea,_Filippo_e_Nicola_Vimercate_(1548)_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "width": 1068,
+      "height": 1976,
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/IMG_4550_-_Milano_-_Duomo_-_Tomba_di_Andrea%2C_Filippo_e_Nicola_Vimercate_%281548%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "sha256": "0b426cc436e8351ccc85b8a0895262bb4b27b1802042c985d71828eea489fa44",
+      "attribution": "Picture by Giovanni Dall'Orto, January 28 2007."
+    },
+    "re26": {
+      "path": "re26-1920.jpg",
+      "author": "Carlo Dell'Orto",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bambaia,_tomba_Vimercati,_Duomo_di_Milano,_navata_di_destra.JPG",
+      "width": 1280,
+      "height": 853,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bambaia%2C_tomba_Vimercati%2C_Duomo_di_Milano%2C_navata_di_destra.JPG/1280px-Bambaia%2C_tomba_Vimercati%2C_Duomo_di_Milano%2C_navata_di_destra.JPG",
+      "sha256": "2c4c58c2d482c986f023b6d6697ffb3f98de0c85e8b6ee8bebbaf72207e62627"
+    },
+    "re27": {
+      "path": "re27-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4541_-_Milano_-_Duomo_-_Tomba_di_Andrea,_Filippo_e_Nicola_Vimercate_(1548)_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "width": 1280,
+      "height": 724,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/IMG_4541_-_Milano_-_Duomo_-_Tomba_di_Andrea%2C_Filippo_e_Nicola_Vimercate_%281548%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg/1280px-IMG_4541_-_Milano_-_Duomo_-_Tomba_di_Andrea%2C_Filippo_e_Nicola_Vimercate_%281548%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "sha256": "1621e67b4b89c47750c8c645a64a827173f83cbd4f778a24049983be18214789",
+      "attribution": "Picture by Giovanni Dall'Orto, January 28 2007."
+    },
+    "re29": {
+      "path": "re29-1920.jpg",
+      "author": "Giovanni Dall'Orto",
+      "license": "Attribution",
+      "url": "https://commons.wikimedia.org/wiki/File:IMG_4552_-_Milano_-_Duomo_-_Tomba_di_Andrea,_Filippo_e_Nicola_Vimercate_(1548)_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "width": 1280,
+      "height": 886,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/IMG_4552_-_Milano_-_Duomo_-_Tomba_di_Andrea%2C_Filippo_e_Nicola_Vimercate_%281548%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg/1280px-IMG_4552_-_Milano_-_Duomo_-_Tomba_di_Andrea%2C_Filippo_e_Nicola_Vimercate_%281548%29_-_Foto_Giovanni_Dall%27Orto_28-jan-2007.jpg",
+      "sha256": "eb8563626c43bcbe694b3c1877c80109a42fe8ae692b2059b7a63cd591867cf8",
+      "attribution": "Picture by Giovanni Dall'Orto, January 28 2007."
+    },
+    "c155": {
+      "path": "rooms/c155-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(155).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Interior_of_the_Duomo_%28155%29.jpg/1920px-Interior_of_the_Duomo_%28155%29.jpg",
+      "sha256": "4ebac076ac93013e6e2858652563284b5d475591a46808997db44611c450ef7b"
+    },
+    "c156": {
+      "path": "rooms/c156-1920.jpg",
+      "author": "Darafsh",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(156).jpg",
+      "width": 1920,
+      "height": 2899,
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Interior_of_the_Duomo_%28156%29.jpg/1920px-Interior_of_the_Duomo_%28156%29.jpg",
+      "sha256": "2a8e64994850cafd913dc3385d32089c2b692371e1e1a565705711e522baf6bf"
+    }
+  },
+  "fittings": {
+    "1": {
+      "name": "Ariberto d’Intimiano, croce e lapide del 1386",
+      "source": "re4",
+      "detail": [
+        "re2"
+      ],
+      "camera": [
+        -0.058945,
+        1.520813,
+        6.993414,
+        0.072799,
+        1099.31144,
+        247.280572,
+        392.594278
+      ],
+      "guide": [
+        33,
+        0,
+        449,
+        761
+      ]
+    },
+    "2": {
+      "name": "Ottone e Giovanni Visconti",
+      "source": "da33",
+      "detail": [
+        "da34",
+        "da35",
+        "da36"
+      ],
+      "camera": [
+        -0.063177,
+        1.701043,
+        9.767389,
+        0.040253,
+        1084.78074,
+        236.952323,
+        376.467726
+      ],
+      "guide": [
+        71,
+        60,
+        358,
+        593
+      ]
+    },
+    "3": {
+      "name": "Serie cronologica degli arcivescovi di Milano",
+      "source": "rn6",
+      "detail": [
+        "rn3"
+      ],
+      "camera": [
+        0,
+        1.602,
+        4.922,
+        0.074,
+        809,
+        250,
+        395.5
+      ],
+      "guide": [
+        0,
+        0,
+        500,
+        617
+      ]
+    },
+    "4": {
+      "name": "Marco Carelli",
+      "source": "re11",
+      "detail": [
+        "da41",
+        "da42",
+        "da43",
+        "da44"
+      ],
+      "camera": [
+        0,
+        1.61,
+        4.581,
+        0.204,
+        583.33,
+        250,
+        166.8
+      ],
+      "guide": [
+        19,
+        29,
+        465,
+        303
+      ]
+    },
+    "5": {
+      "name": "Vimercati, Giuseppe Brentano ed editto di Milano",
+      "source": "re28",
+      "detail": [
+        "re26",
+        "re27",
+        "re29",
+        "c155",
+        "c156"
+      ],
+      "camera": [
+        0.01487,
+        1.59078,
+        2.74176,
+        0.25741,
+        803.97294,
+        237.0987,
+        458.06145
+      ],
+      "guide": [
+        1,
+        30,
+        475,
+        862
+      ],
+      "offset": -2.16,
+      "adjacent": {
+        "brentano": {
+          "source": "c155",
+          "camera": [
+            0.021,
+            1.6421,
+            3.6387,
+            0.212,
+            1126.94,
+            250,
+            377.5
+          ],
+          "guide": [
+            18,
+            106,
+            434,
+            603
+          ],
+          "offset": 0
+        },
+        "editto": {
+          "source": "c156",
+          "camera": [
+            0.061,
+            1.58849,
+            3.11344,
+            0.231135,
+            561.925,
+            250,
+            377.5
+          ],
+          "guide": [
+            102,
+            101,
+            280,
+            553
+          ],
+          "offset": 2.16
+        }
+      }
+    }
+  }
+}

@@ -99,8 +99,11 @@ export function makePlacement(scene,sim,targets,validHit){
     }
     // Looking straight ahead: lower the item to a safe support in front of the feet.
     const f=new V(0,0,-1).applyAxisAngle(new V(0,1,0),yaw)
-    for(const offset of [0,.14,.28,-.09]){
-      const start=o.position.clone().addScaledVector(f,offset)
+    // 连续放下多件物品时，正前方可能已经放了灯座或一摞衣物。
+    // 仅在没有指定目标面时，才检查手边两侧仍然可达的空位。
+    const side=new V(-f.z,0,f.x)
+    for(const [offset,lateral] of [[0,0],[.14,0],[.28,0],[-.09,0],[.12,.22],[.12,-.22],[.27,.32],[.27,-.32]]){
+      const start=o.position.clone().addScaledVector(f,offset).addScaledVector(side,lateral)
       start.y=Math.min(2.36,Math.max(1.32,o.position.y+.16))
       const pos=below(start,start.y+.08)
       if(pos&&stable(pos))return {valid:true,point:pos,lower:true}

@@ -1,0 +1,129 @@
+{
+  "d80": {
+    "w": 1920,
+    "h": 2698,
+    "n": 33,
+    "rms": 10.91,
+    "eye": [
+      -855.49755613,
+      74.29578786,
+      -458.81189032
+    ],
+    "target": [
+      -845.3317034,
+      79.48160858,
+      -462.52170187
+    ],
+    "up": [
+      -0.40203132,
+      0.90174235,
+      0.15884445
+    ],
+    "shift": -0.17360475,
+    "fov": 91.53941388,
+    "photo": {
+      "file": "vri/portal/src/d80-1920.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Prag_-_Veits-Kathedrale_auf_dem_Hradschin_-_von_Westen_-_Katedr%C3%A1la_svat%C3%A9ho_V%C3%ADta,_V%C3%A1clava_Vojt%C4%9Bcha_-_od_z%C3%A1padu_-_panoramio_(1).jpg",
+      "author": "giggel",
+      "license": "CC BY 3.0"
+    },
+    "walk": {
+      "eye": [
+        -855.497556,
+        74.337044,
+        -458.81189
+      ],
+      "target": [
+        -836.0116901,
+        88.0,
+        -466.225551
+      ],
+      "fov": 78.0
+    }
+  },
+  "d55": {
+    "w": 1920,
+    "h": 1280,
+    "n": 23,
+    "rms": 9.4,
+    "eye": [
+      -855.72042308,
+      74.48546499,
+      -455.98462524
+    ],
+    "target": [
+      -847.68446252,
+      82.66175006,
+      -459.53028463
+    ],
+    "up": [
+      -0.64032189,
+      0.73126025,
+      0.23504537
+    ],
+    "shift": -0.19136535,
+    "fov": 55.06213807,
+    "photo": {
+      "file": "vri/portal/src/d55-1920.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:J21_913_Veitsdom,_Hauptfassade.jpg",
+      "author": "Falk2",
+      "license": "CC BY-SA 4.0"
+    },
+    "walk": {
+      "eye": [
+        -854.59166,
+        74.346784,
+        -456.3755
+      ],
+      "target": [
+        -835.5437521,
+        100.6,
+        -466.4017159
+      ],
+      "fov": 66.0
+    }
+  },
+  "d162": {
+    "w": 1920,
+    "h": 1278,
+    "n": 17,
+    "rms": 9.37,
+    "eye": [
+      -851.02690509,
+      73.94589329,
+      -449.1248535
+    ],
+    "target": [
+      -844.01763097,
+      81.51735813,
+      -455.25208751
+    ],
+    "up": [
+      -0.47441662,
+      0.77581875,
+      0.41597372
+    ],
+    "shift": -0.10603303,
+    "fov": 66.45000843,
+    "photo": {
+      "file": "vri/portal/src/d162-1920.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint_Vitus_Cathedral_exterior_at_night._Prague,_Czech_Republic,_Western_Europe._October_24,_2012.jpg",
+      "author": "Mstyslav Chernov",
+      "license": "CC BY-SA 4.0"
+    },
+    "walk": {
+      "eye": [
+        -851.026905,
+        74.372701,
+        -449.124854
+      ],
+      "target": [
+        -836.1988653,
+        97.1,
+        -466.1550851
+      ],
+      "fov": 72.0
+    },
+    "night": 1
+  }
+}

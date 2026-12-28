@@ -1,0 +1,55 @@
+Malostranské náměstí · Smiřický palác 6/18 and Bašta, the recessed western wing of Šternberský palác 7/19 · Praha 1, Malá Strana
+
+smir.webp · S23 supplied the eight-axis frontage, parapet and the exposed tile fields of the two front roof pitches. S26 and S12 supplied the two sections obscured by foreground street lamps. Cropped, rectified and colour-matched. The roof uses repeated patches of its own tiles.
+
+westParts.webp · The tower facets, entrance, paving supports and address plates come from S23. S29 supplied the arched inner sash, the paving under the arcade, the setts in front of the gate and the sloping cellar doorway. S26 supplied the square window beyond the entrance. The two front pitches of Bašta use a rectified tile patch from the IPR summer 2026 orthophoto. B16 and B0 supplied the upper wall of Bašta and its window ornaments. B16 and B14 supplied the stone pier, balustrade and iron grilles. The photographs were cropped, aligned, tone-adjusted and combined. Edges hidden by pipes and panes below the parapet use repeated details from the same building. Arcade bay heights, internal vault curves and the depth of details are estimates. Pavement samples repeat within the surveyed footprint. The adapted share-alike photographs are licensed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+S23 · Tilman2007 · 10 August 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m._6-18_20170810_001.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+S26 · Tilman2007 · 9 August 2017 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Praha_1,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_18-6_20170809_004.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+S12 · VitVit · 24 July 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_Smi%C5%99ick%C3%BDch,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_04.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+S29 · Matěj Baťha · 14 October 2008 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Praha,_Mala_Strana_-_Malostranske_namesti_18,_palac_Smirickych_(podloubi).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+B0 · Michal Kmínek · 16 September 2012, 17:34:43 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_%C5%A0ternbersk%C3%BD_(Mal%C3%A1_Strana),_Praha_1,_Malostransk%C3%A9_n%C3%A1m._19,_Mal%C3%A1_Strana.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+B16 · VitVit · 24 July 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:%C5%A0ternbersk%C3%BD_pal%C3%A1c,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_01.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+B14 · VitVit · 23 August 2015 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:%C5%A0ternbersk%C3%BD_pal%C3%A1c_a_d%C5%AFm.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Additional reference images used only for comparison
+VitVit · Palác Smiřických, Malostranské náměstí 06 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_Smi%C5%99ick%C3%BDch,_Malostransk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_06.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+A.Savin · Prague 07-2016 View from Lesser Town Nicholas Church img4 · Free Art License 1.3. Used to compare the setback and the relative position of the turret, side windows and rail. No pixels used in the appearance of the 3D model.
+https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img4.jpg
+https://commons.wikimedia.org/wiki/Commons:Free_Art_License_1.3
+
+Geometry, Bašta roof and pavement · data base © IPR Praha, CC BY 4.0
+City model building IDs 75003 and 75106. Praha 1 ZPS OPL 1000262664947 and 1000262664873, pavement 1000262664969. KR 299 Hranice budovy, KR 310 Vnitřní členění budov a staveb, KR 304 kerb lines, 2026-11-30. Projected to the city coordinate system and intersected with the original terrain triangles. Hatching from the 2026 summer orthophoto with obscured sections estimated. The street uses the adjoining Malá Strana paving materials credited in the parent directory.
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://www.arcgis.com/home/item.html?id=4e61cff9fad14031868f60e12d2a06ac
+https://www.arcgis.com/home/item.html?id=325519f7f44a4172bb0925e217be2ba7
+https://creativecommons.org/licenses/by/4.0/
+
+Building identification, historic union of the two houses at 7/19 and the independent architecture of 6/18
+https://www.psp.cz/sqw/hp.sqw?k=1561
+https://www.archmap.cz/cs/objekt/2159
+https://www.archmap.cz/cs/objekt/1816

@@ -1,0 +1,88 @@
+{
+  "tidal_nodes_switched": 87,
+  "epochs": [
+    29,
+    12,
+    11,
+    7,
+    6,
+    5,
+    2,
+    1
+  ],
+  "strong_nodes": 44900,
+  "area_nodes": 76703,
+  "fit_nodes": 3087,
+  "changed": 12093,
+  "delta_m": [
+    -1.3250000000000002,
+    1.225
+  ],
+  "fitted_m_before": {
+    "p50": 0.3257,
+    "mae": 0.3459,
+    "p90": 0.6389
+  },
+  "fitted_m_after": {
+    "p50": 0.1003,
+    "mae": 0.1579,
+    "p90": 0.3684
+  },
+  "intensity_rank_correlation": {
+    "pair": 0.9317,
+    "other_year": 0.3778
+  },
+  "cells": 17177,
+  "cover": 8087,
+  "scarp": 2883,
+  "runtime_sha256": "1c68104c72342f804c84c1be902812360f158dbe1461674858a6c9c1f2d74859",
+  "bytes": 82053,
+  "inSampleOnly": true,
+  "sharedSeamChecks": {
+    "external": 796,
+    "betweenNewTiles": 56,
+    "triangles": 95954,
+    "anchoredCobbles": 4657,
+    "maxAnchorOffsetM": 4.1e-05
+  },
+  "projectedBands": {
+    "units": "Mean luma at 1–3.25 m above the projected former zero vs 9.5–15.75 m, 8-bit scale. Approximate framing. No photometric normalisation.",
+    "columns": [
+      "reference",
+      "priorRender",
+      "updatedRender"
+    ],
+    "shingleMinusHillside": {
+      "166": [
+        8.8,
+        -9.6,
+        18.5
+      ],
+      "168": [
+        20.3,
+        -9.7,
+        18.2
+      ],
+      "170": [
+        34.2,
+        -23.7,
+        20.8
+      ],
+      "172": [
+        25.6,
+        -23.7,
+        20.6
+      ],
+      "178": [
+        19.5,
+        -23.4,
+        20.5
+      ],
+      "97": [
+        3.6,
+        -25.6,
+        18.7
+      ]
+    }
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "film": {
+    "7654": {
+      "samples": 123140,
+      "pitch": 0.6,
+      "epochs": 40,
+      "trainBefore": [
+        {
+          "photo": 7655,
+          "pixels": 146622,
+          "psnr": 27.1334,
+          "mae": 0.03312,
+          "alpha": 0.99074,
+          "detailCorrelation": 0.93266
+        },
+        {
+          "photo": 7656,
+          "pixels": 90443,
+          "psnr": 23.0848,
+          "mae": 0.04957,
+          "alpha": 0.99554,
+          "detailCorrelation": 0.62017
+        }
+      ],
+      "testBefore": {
+        "photo": 7654,
+        "pixels": 205039,
+        "psnr": 22.6015,
+        "mae": 0.0563,
+        "alpha": 0.98827,
+        "detailCorrelation": 0.73173
+      },
+      "trainAfter": [
+        {
+          "photo": 7655,
+          "pixels": 146622,
+          "psnr": 27.9682,
+          "mae": 0.02947,
+          "alpha": 0.98984,
+          "detailCorrelation": 0.94875
+        },
+        {
+          "photo": 7656,
+          "pixels": 90443,
+          "psnr": 24.2838,
+          "mae": 0.04355,
+          "alpha": 0.99513,
+          "detailCorrelation": 0.71053
+        }
+      ],
+      "testAfter": {
+        "photo": 7654,
+        "pixels": 205039,
+        "psnr": 21.7808,
+        "mae": 0.06128,
+        "alpha": 0.98712,
+        "detailCorrelation": 0.66818
+      },
+      "layer_sha256": "e0af0107e0bde3109c777b812e7d3ab5140230899c4497ddc7e48cc2d0d9e1db",
+      "ply_sha256": "398df892730ba7afe82adcffe0ca779ff75e8282fb325653fc741edae260ca81"
+    },
+    "7655": {
+      "samples": 123140,
+      "pitch": 0.6,
+      "epochs": 40,
+      "trainBefore": [
+        {
+          "photo": 7654,
+          "pixels": 205039,
+          "psnr": 26.162,
+          "mae": 0.0379,
+          "alpha": 0.98827,
+          "detailCorrelation": 0.90593
+        },
+        {
+          "photo": 7656,
+          "pixels": 90443,
+          "psnr": 22.2076,
+          "mae": 0.05691,
+          "alpha": 0.99554,
+          "detailCorrelation": 0.53273
+        }
+      ],
+      "testBefore": {
+        "photo": 7655,
+        "pixels": 146622,
+        "psnr": 22.215,
+        "mae": 0.05669,
+        "alpha": 0.99074,
+        "detailCorrelation": 0.69306
+      },
+      "trainAfter": [
+        {
+          "photo": 7654,
+          "pixels": 205039,
+          "psnr": 28.906,
+          "mae": 0.02733,
+          "alpha": 0.98507,
+          "detailCorrelation": 0.95934
+        },
+        {
+          "photo": 7656,
+          "pixels": 90443,
+          "psnr": 23.2857,
+          "mae": 0.0502,
+          "alpha": 0.99436,
+          "detailCorrelation": 0.63185
+        }
+      ],
+      "testAfter": {
+        "photo": 7655,
+        "pixels": 146622,
+        "psnr": 22.4455,
+        "mae": 0.05542,
+        "alpha": 0.98826,
+        "detailCorrelation": 0.71343
+      },
+      "layer_sha256": "c5f84e130b5352f527cb12f84d3d42b21acc6219532119916189dbedec6340e5",
+      "ply_sha256": "7966c7ca9b9806cdefed6f4247e6ba2750303c5a064cbf91078af53008d77fe0"
+    },
+    "7656": {
+      "samples": 123140,
+      "pitch": 0.6,
+      "epochs": 40,
+      "trainBefore": [
+        {
+          "photo": 7654,
+          "pixels": 205039,
+          "psnr": 26.7624,
+          "mae": 0.03542,
+          "alpha": 0.98827,
+          "detailCorrelation": 0.90501
+        },
+        {
+          "photo": 7655,
+          "pixels": 146622,
+          "psnr": 24.809,
+          "mae": 0.0419,
+          "alpha": 0.99074,
+          "detailCorrelation": 0.84386
+        }
+      ],
+      "testBefore": {
+        "photo": 7656,
+        "pixels": 90443,
+        "psnr": 20.4776,
+        "mae": 0.06862,
+        "alpha": 0.99554,
+        "detailCorrelation": 0.41288
+      },
+      "trainAfter": [
+        {
+          "photo": 7654,
+          "pixels": 205039,
+          "psnr": 28.3877,
+          "mae": 0.02874,
+          "alpha": 0.98657,
+          "detailCorrelation": 0.93424
+        },
+        {
+          "photo": 7655,
+          "pixels": 146622,
+          "psnr": 26.353,
+          "mae": 0.0354,
+          "alpha": 0.98946,
+          "detailCorrelation": 0.89283
+        }
+      ],
+      "testAfter": {
+        "photo": 7656,
+        "pixels": 90443,
+        "psnr": 20.1731,
+        "mae": 0.07159,
+        "alpha": 0.99495,
+        "detailCorrelation": 0.41931
+      },
+      "layer_sha256": "adfbfc941dc17b6ac984ddcb1f4bdf7f9b0417807819c73c8dd84ab626860d93",
+      "ply_sha256": "bfff2e12d72893f2eb49908d2b9193057d691ffa4883b4b0ad8ff5bd5432989d"
+    }
+  },
+  "test": {
+    "7654": {
+      "samples": 236488,
+      "pitch": 0.44,
+      "epochs": 30,
+      "trainBefore": [
+        {
+          "photo": 7655,
+          "pixels": 151472,
+          "psnr": 27.7032,
+          "mae": 0.03069,
+          "alpha": 0.99488,
+          "detailCorrelation": 0.94284
+        },
+        {
+          "photo": 7656,
+          "pixels": 93358,
+          "psnr": 22.825,
+          "mae": 0.05084,
+          "alpha": 0.99826,
+          "detailCorrelation": 0.61068
+        }
+      ],
+      "testBefore": {
+        "photo": 7654,
+        "pixels": 211919,
+        "psnr": 22.4533,
+        "mae": 0.05708,
+        "alpha": 0.9924,
+        "detailCorrelation": 0.71957
+      },
+      "trainAfter": [
+        {
+          "photo": 7655,
+          "pixels": 151472,
+          "psnr": 28.0947,
+          "mae": 0.02907,
+          "alpha": 0.99468,
+          "detailCorrelation": 0.95253
+        },
+        {
+          "photo": 7656,
+          "pixels": 93358,
+          "psnr": 23.8503,
+          "mae": 0.04512,
+          "alpha": 0.9982,
+          "detailCorrelation": 0.68686
+        }
+      ],
+      "testAfter": {
+        "photo": 7654,
+        "pixels": 211919,
+        "psnr": 21.7608,
+        "mae": 0.06141,
+        "alpha": 0.9921,
+        "detailCorrelation": 0.66581
+      },
+      "layer_sha256": "1868e88376e086c37ac0439ab12cec24bd4650c663450f38ae208186df3f2493",
+      "ply_sha256": "f2b54ebd7f817c9363feefadd6c915e8de512888a78f0c754190f6d912700bc9"
+    },
+    "7655": {
+      "samples": 236488,
+      "pitch": 0.44,
+      "epochs": 30,
+      "trainBefore": [
+        {
+          "photo": 7654,
+          "pixels": 211919,
+          "psnr": 26.9027,
+          "mae": 0.03473,
+          "alpha": 0.9924,
+          "detailCorrelation": 0.92344
+        },
+        {
+          "photo": 7656,
+          "pixels": 93358,
+          "psnr": 21.971,
+          "mae": 0.05835,
+          "alpha": 0.99826,
+          "detailCorrelation": 0.5228
+        }
+      ],
+      "testBefore": {
+        "photo": 7655,
+        "pixels": 151472,
+        "psnr": 22.0979,
+        "mae": 0.05715,
+        "alpha": 0.99488,
+        "detailCorrelation": 0.68603
+      },
+      "trainAfter": [
+        {
+          "photo": 7654,
+          "pixels": 211919,
+          "psnr": 28.8957,
+          "mae": 0.02729,
+          "alpha": 0.99152,
+          "detailCorrelation": 0.96141
+        },
+        {
+          "photo": 7656,
+          "pixels": 93358,
+          "psnr": 22.7033,
+          "mae": 0.05368,
+          "alpha": 0.99809,
+          "detailCorrelation": 0.5925
+        }
+      ],
+      "testAfter": {
+        "photo": 7655,
+        "pixels": 151472,
+        "psnr": 22.3166,
+        "mae": 0.05607,
+        "alpha": 0.9943,
+        "detailCorrelation": 0.70625
+      },
+      "layer_sha256": "cb099eadd629233888b693235a6e2e256d507adf3fdf753d7d55681715cfcf13",
+      "ply_sha256": "10b6ec8caa58fe9b23e72b1f5f967a4226bbeef6e4eec2e8d9e12b6c67d89e1e"
+    },
+    "7656": {
+      "samples": 236488,
+      "pitch": 0.44,
+      "epochs": 30,
+      "trainBefore": [
+        {
+          "photo": 7654,
+          "pixels": 211919,
+          "psnr": 27.253,
+          "mae": 0.03334,
+          "alpha": 0.9924,
+          "detailCorrelation": 0.91475
+        },
+        {
+          "photo": 7655,
+          "pixels": 151472,
+          "psnr": 24.9892,
+          "mae": 0.04092,
+          "alpha": 0.99488,
+          "detailCorrelation": 0.85055
+        }
+      ],
+      "testBefore": {
+        "photo": 7656,
+        "pixels": 93358,
+        "psnr": 20.2298,
+        "mae": 0.07048,
+        "alpha": 0.99826,
+        "detailCorrelation": 0.40181
+      },
+      "trainAfter": [
+        {
+          "photo": 7654,
+          "pixels": 211919,
+          "psnr": 28.511,
+          "mae": 0.02842,
+          "alpha": 0.99178,
+          "detailCorrelation": 0.93659
+        },
+        {
+          "photo": 7655,
+          "pixels": 151472,
+          "psnr": 26.0485,
+          "mae": 0.03638,
+          "alpha": 0.99449,
+          "detailCorrelation": 0.88509
+        }
+      ],
+      "testAfter": {
+        "photo": 7656,
+        "pixels": 93358,
+        "psnr": 20.0234,
+        "mae": 0.0726,
+        "alpha": 0.99814,
+        "detailCorrelation": 0.40522
+      },
+      "layer_sha256": "99260e14f0522e093e3d856bea3983878b3086f29a1fc1594b1af95da5932715",
+      "ply_sha256": "19edabf183fd9a25b7c7746bb846c11e2f8c9e04c346a3f7c4b016b53406363c"
+    }
+  }
+}

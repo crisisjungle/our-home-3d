@@ -1,0 +1,45 @@
+Mostecká · Malá Strana · Praha
+
+© IPR Praha, Institut plánování a rozvoje hlavního města Prahy
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://www.arcgis.com/home/item.html?id=7e6316e95cfe4f36ae06bbfb687bf34b
+https://tiles.arcgis.com/tiles/SBTXIEUGWbqzUecw/arcgis/rest/services/praha2023_merged_WM/SceneServer/layers/0/
+历史建筑模型保留了逐栋归属和屋面边界。2023 年实景三维用于剖切量高、俯视正射投影和老虎窗正面取样。courts.webp 取自六座建筑，按栋裁剪、缓和曝光差并缩放打包。detail.webp 的窗面来自投影切片。测量与处理脚本见 scripts/europe/prague/roofline/ipr.py 及 details.py。
+
+shed.webp 采用同一批 IPR Praha 2023 年第 16 级三维影像，按每像素 34 毫米保留俯视采样，并从街道方向投影出 47/16 与 48/14 的五扇屋窗。许可为 CC BY 4.0。attic.json 记录 47/16 屋面和临街窗列的实测拟合。corner.json 的八角伞半径、伞沿标高与顶点来自夏季测绘。脚本见 shed.py、attic.py 和 corner.py。临街墙面照片 S95 的署名、许可与处理见 ../mostecka/CREDITS.txt。
+
+Uoaei1, Praha Hradčany from Malá Strana Bridge Tower 20170430, 30 April 2017
+CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Praha_Hrad%C4%8Dany_from_Mal%C3%A1_Strana_Bridge_Tower_20170430.jpg
+桥塔对照图采用上述实拍。bobrovka.webp 来自 Mostecká 46/18 的平瓦，经透视校正、调亮和接缝过渡处理。roll.webp 从 Mostecká 276/17 的凸瓦取样，保留明暗起伏。detail.webp 另含原照中三处烟道及一处白色山墙的裁切，已作曝光调整。上述三份衍生图均按 CC BY-SA 4.0 发布，处理脚本为 tile.py 和 details.py。
+同图的天空方向亮度经分区剔除地景、统计和插值，用于 daylight.bin（daylight.py）。eaves.json 记录后院窗框位置和 36 格玻璃的采样中位色（eaves.py）。这两项衍生数据同样按 CC BY-SA 4.0 发布。
+Mostecká 47/16 后院哥特塔的 corner.webp 取自 Uoaei1 同图的两段女儿墙与十处叶簇，经过墙面展开、亮度校正与叶隙处理。下缘和背面接续 © IPR Praha 的 wall2、wall6，叶簇边缘结合 IPR 的 leaf.webp 遮罩。合成纹理按 CC BY-SA 4.0 发布，处理脚本为 corner_texture.py。
+
+hearth.webp 从同一张 2017 年 4 月照片裁切并转为 WebP，保留瓦端、苔斑、烟道和墙面修补痕迹。模型分面调整纹理坐标和曝光。衍生图同样按 CC BY-SA 4.0 发布，见 hearth.py。
+
+Skot, Biskupský dvůr (Praha), gotická věž (pohled z Malostranské mostecké věže) 02, 28 December 2025
+CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Biskupsk%C3%BD_dv%C5%AFr_(Praha),_gotick%C3%A1_v%C4%9B%C5%BE_(pohled_z_Malostransk%C3%A9_mosteck%C3%A9_v%C4%9B%C5%BE%C4%9B)_02.jpg
+冬季近照用于辨认压顶砖缝、内坡、收拢的遮阳伞、栏杆和后排低台，未取作纹理。corner.py 将照片与 IPR 2023 的断面及夏季复查照对齐，记录尺寸和冠顶。树冠范围、支枝和被遮挡的容器为估计。
+
+A.Savin, Prague 07-2016 view from Lesser Town Tower of Charles Bridge, July 2016
+Free Art License  https://artlibre.org/licence/lal/en/
+https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img6.jpg
+https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img1.jpg
+两张照片用于第二个观测位置的几何复核和屋顶构件辨认。img6 另用于 roof16 的对照画面（全幅缩小、WebP 重编码）和 summer16.bin 天光（剔除地景和遮挡后按方向测量并插值）。这两项衍生材料沿用 Free Art License。原作、作者与许可见上述链接，几何脚本和测色方法见 scripts/europe/prague/roofline/angles.py 及 summer.py。
+
+Jakub Hałun, 20190817 Widok z Wieży Małostrańskiej w Pradze 1508 5570, 17 August 2019
+CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:20190817_Widok_z_Wie%C5%BCy_Ma%C5%82ostra%C5%84skiej_w_Pradze_1508_5570.jpg
+从小城桥塔拍摄的莫斯特街全幅缩图供 roof19 对照。summer19.bin 只记录天空角度分区亮度（summer.py）。2019 年街景的服装、停靠车辆与可辨的鞋底接触点参考同一张照片。衍生素材按 CC BY-SA 4.0 发布。
+2019 年的石缝和橱窗遮挡范围据该照片量取。车辆外形与漆色参照实拍，park19.webp 记录模型中街墙的六面反射，所用各栋立面来自同一路段，另见 ../mostecka/CREDITS.txt。脚本见 park19.py、park19_glass.cjs、walk19.py 和 ../mostecka_stones19.py。
+
+loft.webp 来自 Jakub Hałun 上述 2019 年 8 月实拍的右下部裁切。模型分别采样墙面、木窗扇和屋窗侧板。WebP 衍生图沿用 CC BY-SA 4.0。hearth.py 用三次桥塔取景和 IPR 测高估算七处烟道、窗顶和山墙窗洞。局部色调与取样范围见 stove.js、loft.js、smoke.js。
+
+Jakub Hałun, 20190817 Widok z Wieży Małostrańskiej w Pradze 1508 5571 DxO, 17 August 2019
+CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:20190817_Widok_z_Wie%C5%BCy_Ma%C5%82ostra%C5%84skiej_w_Pradze_1508_5571_DxO.jpg
+moss.webp 将这张近照与上述 5570 配准，按 47/16 的圆头瓦坡和 48/14 的实测折坡重采样。被遮挡的瓦排用同坡相邻瓦排延长，上方部分来自 Uoaei1 的 2017 年全景，按照片交界处的颜色校正。窗侧红板、窗顶与浅色山墙从 5571 局部采样。合成图沿用 CC BY-SA 4.0。moss.py 和 moss.json 记录测高所用的 IPR Praha 2023 数据、屋面截线及三道窗脊的抬升率。
+
+saffron.webp 来自上述 Jakub Hałun 的 5570 原片，下方右侧区域从 (1148,1934) 起裁 772 × 954 像素并编码，沿用 CC BY-SA 4.0。summer.webp 来自 A.Savin 上述 2016 年 img6 原片，从 (0,1970) 起裁 1904 × 1054 像素，沿用 Free Art License。两张图按原片分别取用。shed.webp 的下缘另含 IPR Praha 2023 的 50/10 内院墙面采样，沿用 CC BY 4.0。forefield.py 和 eaves52.py 据同组照片及市政测绘拟合屋脊和烟道。街墙图 S150 至 S153 来自 Tilman2007，S95 来自 Michal Kmínek，逐张许可与链接见 ../mostecka/CREDITS.txt。

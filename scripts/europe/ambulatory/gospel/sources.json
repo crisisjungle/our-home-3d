@@ -1,0 +1,86 @@
+{
+  "3": {
+    "author": "Carlo Dell’Orto · 2013",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_06.JPG",
+    "file": "milan/east3-full.jpg",
+    "size": [
+      4608,
+      3072
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Milano%2C_Duomo%2CVetrate_absidali_del_Nuovo_Testamento%2C_XIX_secolo_06.JPG",
+    "sha256": "6a220b3620c41d3af002fea91cc9f4e38859089bd101d4746f253bc120db0ca3"
+  },
+  "5": {
+    "author": "Carlo Dell’Orto · 2013",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo,Vetrate_absidali_del_Nuovo_Testamento,_XIX_secolo_05.JPG",
+    "file": "milan/east5-full.jpg",
+    "size": [
+      4608,
+      3072
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Milano%2C_Duomo%2CVetrate_absidali_del_Nuovo_Testamento%2C_XIX_secolo_05.JPG",
+    "sha256": "1172be9b1aa6ff92b50ebb59fa9077544fa9ca831e6c4f4c80df4670a256f2e8"
+  },
+  "19": {
+    "author": "Spens03 · 2012",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Duomo_In_S12.jpg",
+    "file": "milan/art19-full.jpg",
+    "size": [
+      2261,
+      3392
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Duomo_In_S12.jpg",
+    "sha256": "d43b1a1110b387169705eefca180afa163eed54b3f64ef38a7d732c1de047f7c"
+  },
+  "29": {
+    "author": "Darafsh · 2016",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(19).jpg",
+    "file": "milan/art29-full.jpg",
+    "size": [
+      3264,
+      4928
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Interior_of_the_Duomo_%2819%29.jpg",
+    "sha256": "27cc4558fb41014ff0827618ddb46986efcb66a5deeaf2294cabb10e8f406993"
+  },
+  "32": {
+    "author": "Darafsh · 2016",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(23).jpg",
+    "file": "milan/art32-full.jpg",
+    "size": [
+      3264,
+      4928
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Interior_of_the_Duomo_%2823%29.jpg",
+    "sha256": "f7b0f1d1d8b6ec1416b7cffb8dd32d09d1128f5382f6fb8e879bb124151b84a6"
+  },
+  "51": {
+    "author": "Zairon · 2018",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_2.jpg",
+    "file": "milan/choir51-full.jpg",
+    "size": [
+      3186,
+      4579
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Milano_Cattedrale_di_Santa_Maria_Nascente_Chorfenster_2.jpg",
+    "sha256": "50262980cff4e440c43cda8da05ecc354244a1cd43e10946a5be76a01e7bf3e4"
+  },
+  "65": {
+    "author": "Zairon · 2018",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_5.jpg",
+    "file": "milan/choir65-full.jpg",
+    "size": [
+      2772,
+      4520
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Milano_Cattedrale_di_Santa_Maria_Nascente_Innen_Chorfenster_5.jpg",
+    "sha256": "6926f850c91cf60ac42b7d4754d4433ae2c8385855f4372d3263810cd3823107"
+  }
+}

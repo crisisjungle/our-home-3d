@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#182129">
+  <title>教堂之城 · 飞屋旅行</title>
+  <style>__STYLE__</style>
+</head>
+<body>
+  <canvas id="city" tabindex="0" aria-label="教堂之城三维漫游，拖动环顾，W A S D 移动"></canvas>
+  <div id="shade"></div>
+  <main id="hud" class="scene-ui" hidden>
+    <header id="brand" class="logbook">
+      <span id="mark"></span>
+      <div><b id="title" class="scene-title"></b><div id="mode" class="miles"></div></div>
+    </header>
+    <div id="orientation"></div>
+    <div id="guide" class="key-hints"></div>
+    <div id="navigation">
+      <nav id="dock" aria-label="漫游操作"></nav>
+      <nav id="lights" aria-label="切换时间"></nav>
+    </div>
+    <nav id="tools" aria-label="工具"></nav>
+    <div id="stick"><i></i></div><div id="lift"></div>
+    <section id="caption">
+      <div id="kicker"></div>
+      <div id="views"></div>
+    </section>
+    <div id="telemetry" hidden>
+      <div class="airspeed"><span class="caption"><i id="speed-mark"></i>航速</span>
+        <div class="reading"><output id="speed" aria-live="off" aria-label="航速，米每秒"></output>m/s</div>
+        <div class="throttle"><i id="speed-bar" class="meter-fill"></i></div>
+      </div>
+      <div class="altimeter"><span class="caption">离地<i id="height-mark"></i></span>
+        <div class="reading"><output id="elevation" aria-live="off" aria-label="离地高度，米"></output>m</div>
+        <div class="throttle"><i id="height-bar" class="meter-fill"></i></div>
+      </div>
+    </div>
+    <button id="credit" data-do="credit">data base © IPR Praha</button>
+    <button id="door" data-do="enter" hidden></button>
+    <div id="transport" hidden>
+      <span id="time"></span><input aria-label="游览进度" type="range" id="scrub" min="0" step=".05"><span id="length"></span>
+    </div>
+  </main>
+  <button id="restore" data-do="immersive" hidden title="恢复界面" aria-label="恢复界面"></button>
+  <aside id="side" hidden></aside>
+  <div id="focus" hidden></div>
+  <section id="start">
+    <div id="arch"><svg viewBox="0 0 64 70" fill="none" stroke="currentColor" stroke-width="1.2">
+      <path d="M5 67V33Q5 16 32 2Q59 16 59 33V67ZM10 67V34Q10 19 32 7Q54 19 54 34V67M16 67V42Q16 29 24 25Q32 29 32 42V67M32 42Q32 29 40 25Q48 29 48 42V67M24 25V67M40 25V67M16 48H48M16 53H48"/>
+      <circle cx="32" cy="19" r="5.5"/><path d="M32 13v12M26 19h12M28 15l8 8M28 23l8-8"/>
+    </svg></div>
+    <h1>教堂之城</h1>
+    <div id="loading"><i></i></div><div id="label">展开城市地图</div>
+  </section>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="cut"></div>
+  <section id="proof" hidden aria-label="三维实景对照">
+    <div class="proof-head">
+      <button type="button" id="proof-prev" aria-label="上一张" title="上一张 · ["></button>
+      <label for="proof-choose" id="proof-title">
+        <span id="proof-count"></span>
+        <b id="proof-label"></b>
+        <select id="proof-choose" aria-label="选择实拍和测绘机位"></select>
+      </label>
+      <button type="button" id="proof-next" aria-label="下一张" title="下一张 · ]"></button>
+      <button type="button" id="proof-explore" title="从这里漫游 · Esc">从这里漫游</button>
+    </div>
+    <div id="proof-space">
+      <div id="proof-port">
+        <img id="proof-photo" alt="实拍" draggable="false">
+        <div id="proof-edge" role="slider" tabindex="0" aria-label="实拍在画面中所占比例" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+        <span id="proof-left">实拍</span><span id="proof-right">三维</span>
+      </div>
+    </div>
+    <div class="proof-foot">
+      <div id="proof-toggle">
+        <button type="button" data-mix="100">实拍</button><button type="button" data-mix="50">对照</button><button type="button" data-mix="0">三维</button>
+      </div>
+      <p id="proof-tip"></p>
+      <button type="button" id="proof-detail" aria-controls="proof-sheet" aria-expanded="false">图源与误差</button>
+    </div>
+    <div id="proof-sheet" hidden>
+      <p id="proof-note"></p>
+      <p id="proof-diff"></p>
+      <a id="proof-author" target="_blank" rel="noopener noreferrer"></a>
+      <a id="proof-terms" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+  </section>
+  __ASSETS__
+  __ALBUM__
+  <script id="model" type="application/octet-stream">__MODEL__</script>
+  <script id="attribution" type="text/plain">__CREDIT__</script>
+  <script>__APP__</script>
+</body>
+</html>

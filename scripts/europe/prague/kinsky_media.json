@@ -1,0 +1,79 @@
+{
+  "3": {
+    "file": "kin/src/k3-1280.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/051_Palau_Golz-Kinsk%C3%BD%2C_mareded%C3%A9u.jpg/1280px-051_Palau_Golz-Kinsk%C3%BD%2C_mareded%C3%A9u.jpg",
+    "size": [
+      1280,
+      960
+    ],
+    "author": "Enfo",
+    "source": "https://commons.wikimedia.org/wiki/File:051_Palau_Golz-Kinsk%C3%BD,_mareded%C3%A9u.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  "22": {
+    "file": "kin/src/k22-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Galerie_nationale_Prague_11.jpg/3840px-Galerie_nationale_Prague_11.jpg",
+    "size": [
+      3840,
+      2560
+    ],
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Galerie_nationale_Prague_11.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "28": {
+    "file": "kin/src/k28-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Galerie_nationale_Prague_7.jpg/3840px-Galerie_nationale_Prague_7.jpg",
+    "size": [
+      3840,
+      2560
+    ],
+    "author": "Chabe01",
+    "source": "https://commons.wikimedia.org/wiki/File:Galerie_nationale_Prague_7.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "36": {
+    "file": "kin/src/k36-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/J21_836_Kinsk%C3%BD-Palais%2C_%C2%BBZur_steinernen_Glocke%C2%AB.jpg/3840px-J21_836_Kinsk%C3%BD-Palais%2C_%C2%BBZur_steinernen_Glocke%C2%AB.jpg",
+    "size": [
+      3840,
+      2560
+    ],
+    "author": "Falk2",
+    "source": "https://commons.wikimedia.org/wiki/File:J21_836_Kinsk%C3%BD-Palais,_%C2%BBZur_steinernen_Glocke%C2%AB.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "86": {
+    "file": "kin/src/k86-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Prague_-_Kinsk%C3%BD_Palace_%282022%29.jpg/1920px-Prague_-_Kinsk%C3%BD_Palace_%282022%29.jpg",
+    "size": [
+      1920,
+      1439
+    ],
+    "author": "P. Hughes",
+    "source": "https://commons.wikimedia.org/wiki/File:Prague_-_Kinsk%C3%BD_Palace_(2022).jpg",
+    "license": "CC BY 4.0"
+  },
+  "120": {
+    "file": "kin/src/k120-3840.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Praha_1%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_606-11%2B12%2C_T%C3%BDnsk%C3%A1_uli%C4%8Dka_606-3%2C_Pal%C3%A1c_Kinsk%C3%BDch_20170809_001.jpg/3840px-Praha_1%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_606-11%2B12%2C_T%C3%BDnsk%C3%A1_uli%C4%8Dka_606-3%2C_Pal%C3%A1c_Kinsk%C3%BDch_20170809_001.jpg",
+    "size": [
+      3840,
+      2563
+    ],
+    "author": "Tilman2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_606-11%2B12,_T%C3%BDnsk%C3%A1_uli%C4%8Dka_606-3,_Pal%C3%A1c_Kinsk%C3%BDch_20170809_001.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  "158": {
+    "file": "kin/src/k158-1920.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/V%C3%A1no%C4%8Dn%C3%AD_Praha_2011_%2815%29.jpg/1920px-V%C3%A1no%C4%8Dn%C3%AD_Praha_2011_%2815%29.jpg",
+    "size": [
+      1920,
+      1440
+    ],
+    "author": "Radim Holiš",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%A1no%C4%8Dn%C3%AD_Praha_2011_(15).jpg",
+    "license": "CC BY-SA 3.0 cz"
+  }
+}

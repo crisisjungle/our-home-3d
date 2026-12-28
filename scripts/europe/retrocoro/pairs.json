@@ -1,0 +1,254 @@
+[
+  {
+    "key": "choirBirthPlate",
+    "index": 296,
+    "title": "图版 XL · 耶稣诞生",
+    "read": "从南琴柜旁沿回廊向东。诞生场景上方的小天使、两侧的托举像与带放射铁花的拱门可对照步行片 36 分 14 秒",
+    "photo": "milan/retrocoro/row3.jpg",
+    "credit": {
+      "author": "Giuseppe Vallardi · 1871",
+      "license": "公有领域 · Getty Research Institute",
+      "page": "https://archive.org/details/gri_33125015575281/page/n158/mode/1up"
+    },
+    "frame": [
+      1404,
+      475
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          130.45727306781944,
+          4.0175,
+          16.472
+        ],
+        "target": [
+          130.45727306781944,
+          4.0175,
+          9.612
+        ]
+      },
+      "roll": 0,
+      "hShift": 0,
+      "shift": 0,
+      "fov": 16.753897153031147,
+      "stat": "据 1871 年刻图校直裁出，图中人物同样用作模型起伏的依据。立面图按平面展开，模型透视可见真实的转折。石雕背面与进深未实测。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "choirRitePlate",
+    "index": 298,
+    "title": "图版 XLI · 割礼",
+    "read": "沿弧形檐口抬头看。正中是圣婴行割礼，扶托檐石的四位天使各有不同的站姿",
+    "photo": "milan/retrocoro/row4.jpg",
+    "credit": {
+      "author": "Giuseppe Vallardi · 1871",
+      "license": "公有领域 · Getty Research Institute",
+      "page": "https://archive.org/details/gri_33125015575281/page/n160/mode/1up"
+    },
+    "frame": [
+      1388,
+      465
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          142.4864174772652,
+          4.0175,
+          12.800198658340328
+        ],
+        "target": [
+          137.3434949508727,
+          4.0175,
+          7.1234083779508595
+        ]
+      },
+      "roll": 0,
+      "hShift": 0,
+      "shift": 0,
+      "fov": 14.959057918276221,
+      "stat": "据 1871 年刻图校直裁出，图中人物同样用作模型起伏的依据。立面图按平面展开，模型透视可见真实的转折。石雕背面与进深未实测。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "choirEgyptPlate",
+    "index": 299,
+    "title": "图版 XLI · 逃往埃及",
+    "read": "玛利亚带着圣婴骑在驴背上。这一段正对后殿东窗，左右各嵌一块细长的象征浮雕",
+    "photo": "milan/retrocoro/row5.jpg",
+    "credit": {
+      "author": "Giuseppe Vallardi · 1871",
+      "license": "公有领域 · Getty Research Institute",
+      "page": "https://archive.org/details/gri_33125015575281/page/n160/mode/1up"
+    },
+    "frame": [
+      1394,
+      468
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          147.33299999999997,
+          4.0175,
+          0.0
+        ],
+        "target": [
+          140.50199999999998,
+          4.0175,
+          0.0
+        ]
+      },
+      "roll": 0,
+      "hShift": 0,
+      "shift": 0,
+      "fov": 17.15978491397198,
+      "stat": "据 1871 年刻图校直裁出，图中人物同样用作模型起伏的依据。立面图按平面展开，模型透视可见真实的转折。石雕背面与进深未实测。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "choirDoctorsPlate",
+    "index": 300,
+    "title": "图版 XLI · 与经师辩论",
+    "read": "少年耶稣坐在正中，听讲者在前景转过身来。右侧的树和缎带在步行片 39 分 18 秒短暂入镜",
+    "photo": "milan/retrocoro/row6.jpg",
+    "credit": {
+      "author": "Giuseppe Vallardi · 1871",
+      "license": "公有领域 · Getty Research Institute",
+      "page": "https://archive.org/details/gri_33125015575281/page/n160/mode/1up"
+    },
+    "frame": [
+      1400,
+      466
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          142.4864174772652,
+          4.0175,
+          -12.800198658340328
+        ],
+        "target": [
+          137.3434949508727,
+          4.0175,
+          -7.1234083779508595
+        ]
+      },
+      "roll": 0,
+      "hShift": 0,
+      "shift": 0,
+      "fov": 14.959057918276221,
+      "stat": "据 1871 年刻图校直裁出，图中人物同样用作模型起伏的依据。立面图按平面展开，模型透视可见真实的转折。石雕背面与进深未实测。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "choirCanaPlate",
+    "index": 301,
+    "title": "图版 XLII · 迦拿婚宴",
+    "read": "桌边有人俯身托起水罐，人物身后是一列小拱。两侧窄框里的塔与泉水随石屏转向北琴",
+    "photo": "milan/retrocoro/row7.jpg",
+    "credit": {
+      "author": "Giuseppe Vallardi · 1871",
+      "license": "公有领域 · Getty Research Institute",
+      "page": "https://archive.org/details/gri_33125015575281/page/n162/mode/1up"
+    },
+    "frame": [
+      1397,
+      472
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          130.45727306781944,
+          4.0175,
+          -16.492
+        ],
+        "target": [
+          130.45727306781944,
+          4.0175,
+          -9.612
+        ]
+      },
+      "roll": 0,
+      "hShift": 0,
+      "shift": 0,
+      "fov": 16.703829789635304,
+      "stat": "据 1871 年刻图校直裁出，图中人物同样用作模型起伏的依据。立面图按平面展开，模型透视可见真实的转折。石雕背面与进深未实测。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "choirCrossPlate",
+    "index": 303,
+    "title": "图版 XLII · 十字架与哀悼",
+    "read": "左侧是倾斜的十字架。当中的哀悼场景与右侧复活显现各有独立黑石框",
+    "photo": "milan/retrocoro/row8.jpg",
+    "credit": {
+      "author": "Giuseppe Vallardi · 1871",
+      "license": "公有领域 · Getty Research Institute",
+      "page": "https://archive.org/details/gri_33125015575281/page/n162/mode/1up"
+    },
+    "frame": [
+      1724,
+      469
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          121.616,
+          4.0155,
+          -17.11
+        ],
+        "target": [
+          121.616,
+          4.0155,
+          -9.53
+        ]
+      },
+      "roll": 0,
+      "hShift": 0,
+      "shift": 0,
+      "fov": 15.193702818023391,
+      "stat": "据 1871 年刻图校直裁出，图中人物同样用作模型起伏的依据。立面图按平面展开，模型透视可见真实的转折。石雕背面与进深未实测。",
+      "returnToView": true
+    }
+  },
+  {
+    "key": "choirCrownPlate",
+    "index": 304,
+    "title": "图版 XLII · 圣母加冕",
+    "read": "浮雕从左到右依次是圣母之死、升天和加冕。沿右侧抬头，可看见透光圆窗内的八角铁框",
+    "photo": "milan/retrocoro/row9.jpg",
+    "credit": {
+      "author": "Giuseppe Vallardi · 1871",
+      "license": "公有领域 · Getty Research Institute",
+      "page": "https://archive.org/details/gri_33125015575281/page/n162/mode/1up"
+    },
+    "frame": [
+      1601,
+      467
+    ],
+    "options": {
+      "camera": {
+        "eye": [
+          112,
+          3.9325,
+          -18.878
+        ],
+        "target": [
+          112,
+          3.9325,
+          -11.368
+        ]
+      },
+      "roll": 0,
+      "hShift": 0,
+      "shift": 0,
+      "fov": 13.966945561907016,
+      "stat": "据 1871 年刻图校直裁出，图中人物同样用作模型起伏的依据。立面图按平面展开，模型透视可见真实的转折。石雕背面与进深未实测。",
+      "returnToView": true
+    }
+  }
+]

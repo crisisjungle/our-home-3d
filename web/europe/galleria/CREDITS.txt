@@ -1,0 +1,304 @@
+米兰 · 主教座堂广场、埃马努埃莱二世拱廊与王宫
+
+数据来源 · survey.json
+
+Comune di Milano，Database Topografico DBT 2020，UN_VOL，Creative Commons Attribution（市政府数据目录标作 CC BY）。采用 388 个测绘体块和标高，转换为以教堂西门为原点的米制坐标，街区截边、简化取整、重构坡屋顶与分层墙体。市政数据未给出每条屋脊、按窗立面或雕塑模型。
+https://dati.comune.milano.it/dataset/ds2889_database-topografico-dbt-2020-shp
+https://gisportal.comune.milano.it/download/area_download/SIT/DBT2020/DBT_2020.zip
+http://www.opendefinition.org/licenses/cc-by
+
+© OpenStreetMap contributors。比对建筑名称、街口、商铺和出入口位置。原始地图数据采用 ODbL 1.0，作品中的建筑平面采用市政测绘数据。
+https://www.openstreetmap.org/copyright
+https://www.openstreetmap.org/#map=19/45.46419/9.19063
+
+随附纹理 · atlas.webp
+
+素材经透视校正、裁切、曝光调整、局部去除前景遮挡、合并压缩为图集。图集按 CC BY-SA 4.0 共享。各源照片权利和作者分别列于下方，原照片未随附。具体取样见 scripts/europe/galleria/photos.py。
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Attribution · https://commons.wikimedia.org/wiki/Template:Attribution
+
+Lauraderiu · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_-_portici_settentrionali_di_piazza_Duomo_-_202109022244.jpeg
+
+Smiley.toerist · 拱门正立面及侧翼双联窗。CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Galleria-Vittorio-Emanuele_entrance.jpg
+Eduardo Manchon · 拱门内侧的八角藻井。CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Entrance_Galleria_Vittorio_Emanuele_-_panoramio.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Chabe01 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Immeuble_Sud_Ouest_Piazza_Duomo_-_Milan_%28IT25%29_-_2022-09-03_-_2.jpg
+https://commons.wikimedia.org/wiki/File:Palais_Carminati_-_Milan_%28IT25%29_-_2022-09-03_-_1.jpg
+https://commons.wikimedia.org/wiki/File:Palais_Veneranda_Fabbrica_Duomo_-_Milan_%28IT25%29_-_2022-09-02_-_1.jpg
+https://commons.wikimedia.org/wiki/File:Palais_Veneranda_Fabbrica_Duomo_-_Milan_%28IT25%29_-_2022-09-02_-_5.jpg
+https://commons.wikimedia.org/wiki/File:Palais_Arcivescovado_-_Milan_%28IT25%29_-_2022-09-02_-_3.jpg
+https://commons.wikimedia.org/wiki/File:Palais_Arcivescovado_-_Milan_%28IT25%29_-_2022-09-02_-_5.jpg
+
+Vincenzo Paolella · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Palazzo_dei_Portici_Meridionali_-_Milano.jpg
+https://commons.wikimedia.org/wiki/File:Lunetta_Europa_-_Galleria_Vittorio_Emauele_II_-_Milano.jpg
+https://commons.wikimedia.org/wiki/File:Lunetta_America_-_Galleria_Vittorio_Emanuele_II_-_Milano.jpg
+
+Paolobon140 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Galleria_di_Milano%2C_ingresso_da_piazza_della_Scala.jpg
+https://commons.wikimedia.org/wiki/File:Museo_del_Novecento_Arengario_%28Milano%29.jpg
+https://commons.wikimedia.org/wiki/File:Il_mosaico_dell%27ottagono_della_Galleria_Vittorio_Emanuele_II_di_Milano.jpg
+
+Diego Baglieri · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Portici_settentrionali_di_piazza_Duomo_-_Milano_01.jpg
+
+Angels1964 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_-_Galleria_Vittorio_Emanuele_-_Vista_dall_alto_dell_Ottagono_e_lunette.jpg
+
+Zairon · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Blick_vom_Dach_auf_die_Piazza_del_Duomo_2.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Museo_del_Novecento_3.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Museo_del_Novecento_2.jpg
+
+Yair Haklai · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Palazzo_della_Veneranda_Fabbrica_del_Duomo_%28Milan%29-Clock.jpg
+
+Geobia · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:6033MilanoSGottardoCorte.jpg
+
+Leonhard Lenz · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Palazzo_Reale_Milano_2022-09-28_01.jpg
+https://commons.wikimedia.org/wiki/File:Palazzo_della_Veneranda_Fabbrica_del_Duomo_Milano_2022-09-28_01.jpg
+https://commons.wikimedia.org/wiki/File:Corso_Vittorio_Emanuele_II_Milano_2022-09-28_01.jpg
+
+王宫正立面与前庭 · 依据上列 Leonhard Lenz 的 2022 年街面照片及 Zairon 的 2018 年南向屋顶照片交叉核对。前庭采用 atlas.webp 中 Lenz 照片的卵石和条石局部。屋顶照片仅用于量取与核对。
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Strebewek_10.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+保留 DBT 60277、60279 和 60287 的墙线与屋面起点。女儿墙、三格顶屏、檐托、门廊进深和铺地分缝按照片估计。只做入口前段及封闭后界，内院未贯通。展览横幅、车辆和临时陈设未作为固定建筑附属物。测点与原图校验见 scripts/europe/galleria/palace-survey.py。平台机位原有六点仍单独报告，未用新读数覆盖。
+
+Gerda Arendt · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Galleria_Vittorio_Emanuele_II%2C_Milan%2C_interior.jpg
+
+Giovanni Dall’Orto (G.dallorto) · Attribution
+https://commons.wikimedia.org/wiki/File:IMG_4338_-_Milano_-_Galleria_Vittorio_Emanuele_-_Le_4_capitali_d%27Italia_-_1_-_Milano_-_Foto_Giovanni_Dall%27Orto_20-jan_2007.jpg
+https://commons.wikimedia.org/wiki/File:3494_-_Milano_-_Galleria_Vittorio_Emanuele_-_Stemma_di_Torino_-_Foto_Giovanni_Dall%27Orto%2C_22-June-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_4340-_Milano_-_Galleria_Vittorio_Emanuele_-_Le_4_capitali_d%27Italia_-_3_-_Firenze_-_Foto_Giovanni_Dall%27Orto_20-jan_2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_4341_-_Milano_-_Galleria_Vittorio_Emanuele_-_Le_4_capitali_Roma_-_Foto_Giovanni_Dall%27Orto_20-jan_2007.jpg
+https://commons.wikimedia.org/wiki/File:3490_-_Milano_-_Galleria_Vittorio_Emanuele_-_L%27Asia_-_Foto_Giovanni_Dall%27Orto_22-Jun-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_6941_-_Milano_-_Galleria_Vittorio_Emanuele_II_-_L%27Africa_-_Mosaico_-_Foto_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg
+
+研究与对照资料 · 未复制视频、图纸或非授权影像
+
+Daniel Case · 从教堂方向观察长廊凯旋门的侧向双联窗、檐板、柱式与拱道。CC BY-SA 3.0，仅核对构造。
+https://commons.wikimedia.org/wiki/File:Three-quarter_view_of_Galleria_Vittorio_Emanuelle_II_entrance_arch.jpg
+https://commons.wikimedia.org/wiki/File:Entrance_to_Galeria_Vittorio_Emanuele_II_from_Duomo_porch%2C_Milan.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Regione Lombardia · Lombardia Beni Culturali · Galleria Vittorio Emanuele II 及 La Rinascente 的历史、材料与构造。
+https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00142/
+https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00237/
+
+Politecnico di Milano · 拱廊钢玻璃屋顶构造与尺度，修缮论文。
+https://re.public.polimi.it/retrieve/e0c31c0a-3376-4599-e053-1705fe0aef77/GVE%20volume%20OS%202016.pdf
+
+Comune di Milano · Arengario 修复技术报告。Museo del Novecento 楼梯、基座与 Piazzetta Reale 的关系。
+https://servizi.comune.milano.it/documents/20121/701701/49.2023%2BRelazione%2Btecnica.pdf/7ae798c8-0a57-e20e-7722-b0d0dd0853cd?t=1686840533956
+
+Palazzo Reale · 王宫正立面及改造历史。
+https://www.palazzorealemilano.it/it/il-palazzo/architettura
+
+In Galleria · 四大洲半圆镶嵌画与拱廊铺地。
+https://www.ingalleria.com/ornamental-system
+
+Tekser · Piazza Duomo 31 项目影像。仅核对拱道、转角与雕塑位置，未作为纹理分发。
+https://tekser.it/project/piazza-duomo-31/
+
+Ainars Brūvelis · 夜间 La Rinascente 大门窗洞。CC BY-SA 3.0，仅核对形制。
+https://commons.wikimedia.org/wiki/File:Another_day_in_Milan_-_panoramio_%2814%29.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Mti videos · Storyblocks · 358300405，广场、屋面和门廊。
+https://www.storyblocks.com/video/stock/aerial-drone-view-of-piazza-del-duomo-in-milan-italy-358300405
+Amazing Aerial · Storyblocks · 大教堂西立面两侧视域。
+https://www.storyblocks.com/video/stock/aerial-view-of-duomo-di-milano-in-the-square-italy-358264346
+Kmeel · Pexels · 广场及大教堂南侧。
+https://www.pexels.com/video/drone-video-of-duomo-di-milano-cathedral-12498404/
+https://www.pexels.com/license/
+
+米兰市 2024 年航测正射影像。仅通过公开地图查看屋顶、广场边界和建筑的相互遮挡，不使用该影像作为材质或离线地图。
+Comune di Milano · C.G.R. S.p.A.、MER MEC、Esri Italia、CycloMedia
+https://gisportal.comune.milano.it/image/rest/services/Imagery_2024/Milano_ORTO_2024/ImageServer/info/iteminfo
+
+以下屋顶餐厅与修复资料仅用于核对位置、立面和屋面外观。没有嵌入网站照片。
+https://www.ilbarsulweb.com/locations/piazza-duomo-milan
+https://www.terrazzaduomo21.it/
+https://www.vudafierisaverino.it/projects/foodbeverage/terrazza-aperol-0
+
+米兰骑马像 · 西广场单体
+
+Ercole Rosa (1846–1893) · Monumento a Vittorio Emanuele II，1896 年揭幕。青铜骑马群像与两侧石狮按多张照片标志点制作实体网格。衣饰、面部、手足、马具、翼饰、枝叶与遮挡面均为近似复建。没有使用第三方雕像网格，也不是实物扫描件。
+
+《意大利王国政府公报》1896 年 6 月 26 日第 3393 页。核对基座 8 米、当时平台上总高约 13.55 米、两侧鹰饰、石狮和铭文位置。公报另载青铜像 5.60 米，模型采用前述差值 5.55 米。现代铺地与旧平台的高差约 0.90 米由本项目依五幅照片估计。
+https://www.gazzettaufficiale.it/eli/gu/1896/06/26/150/sg/pdf#page=25
+EDC · Chi era costui? 实地抄录。东向铭文 GIUGNO / MDCCCLIX，西向铭文 INAUGURATO / MDCCCXCVI。
+https://www.chieracostui.com/costui/docs/search/scheda.asp?ID=197
+Comune di Milano · 纪念像修复说明第 4 页。1929 年 Piero Portaluppi 加建的外圈斑岩饰面基座及修复史。
+https://servizi.comune.milano.it/documents/20121/309158368/SCHEDA%20Statua%20Vittorio%20Emanule_signed.pdf/36713b52-7278-c651-18d9-6d24f05e2015#page=4
+1896 年公开图版与吊装照片 · 佚名，公有领域。核对原始平面、剖面、基座收角和雕像各角度。
+https://commons.wikimedia.org/wiki/File:Il_monumento_a_Vittorio_Emanuele_II_a_Milano_(1896),_pianta.jpg
+https://commons.wikimedia.org/wiki/File:Il_monumento_a_Vittorio_Emanuele_II_a_Milano_(1896).jpg
+https://commons.wikimedia.org/wiki/File:Sollevamento_del_cavallo,_Monumento_a_Vittorio_Emanuele_II_a_Milano_(1896).jpg
+https://commons.wikimedia.org/wiki/File:Sollevamento_del_leone,_Monumento_a_Vittorio_Emanuele_II_a_Milano_(1896).jpg
+
+照片衍生素材
+procession.webp 的各部分均独立署名，按原照片许可使用。裁切、透视矫正与局部明暗压缩见 scripts/europe/galleria/frieze.py。南面接合同一作者的两张照片。北面局部遮挡由东北侧斜拍补齐。patina.json 保存依据同一朝向的实景对照提取的细小明暗变化，经过滤波、重投影和量化。各记录分别保留来源许可，组合后的细节变化按 CC BY-SA 4.0 共享。
+
+José Luiz (Jbribeiro1) · CC BY-SA 3.0 · 北面浮雕、檐口、鹰饰、鳞纹、绳纹、石狮细部明暗、侧面几何拟合。北面浮雕接合后的纹理依据 CC BY-SA 3.0 共享。
+https://commons.wikimedia.org/wiki/File:Monument_to_Vittorio_Emanuele_II_-_Piazza_Duomo_-_Milan_2014_(4).jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Giovanni Dall’Orto (G.dallorto) · Wikimedia Commons Attribution · 2007 年东北立面，补齐北面浮雕下部遮挡，核对台基与外圈。
+https://commons.wikimedia.org/wiki/File:3538_-_Milano_-_Monumento_a_Vittorio_Emanuele_II_-_Foto_Giovanni_Dall%27Orto_22-Jun-2007.jpg
+https://commons.wikimedia.org/wiki/Template:Attribution
+
+Giovanni Dall’Orto · CC BY-SA 2.5 IT · 西面浮雕、南面鹰饰和马身北向局部亮度。冠部对照和侧向测量也采用同一作者系列照片。
+https://commons.wikimedia.org/wiki/File:DSC02628_-_Milano_-_Monumento_a_Vittorio_Emanuele_II_in_Piazza_Duomo_-_Foto_Giovanni_Dall%27Orto_15-jan_2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3196_Monumento_a_Vittorio_Emanuele_II,_Milano_-_Foto_Giovanni_Dall%27Orto,_3-gen-2006.jpg
+https://commons.wikimedia.org/wiki/File:3541_-_Milano_-_Monumento_a_Vittorio_Emanuele_II_-_Foto_Giovanni_Dall%27Orto_22-Jun-2007.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3197_Monumento_a_Vittorio_Emanuele_II,_Milano_-_Foto_Giovanni_Dall%27Orto,_3-gen-2006.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3199_Monumento_a_Vittorio_Emanuele_II,_Milano_-_Foto_Giovanni_Dall%27Orto,_3-gen-2006.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3204_Monumento_a_Vittorio_Emanuele_II,_Milano_-_Foto_Giovanni_Dall%27Orto,_3-gen-2006.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3208_Monumento_a_Vittorio_Emanuele_II,_Milano_-_Foto_Giovanni_Dall%27Orto,_3-gen-2006.jpg
+https://commons.wikimedia.org/wiki/File:IMG_3209_Monumento_a_Vittorio_Emanuele_II,_Milano_-_Foto_Giovanni_Dall%27Orto,_3-gen-2006.jpg
+https://commons.wikimedia.org/wiki/File:DSC02635_-_Milano_-_Monumento_a_Vittorio_Emanuele_II_in_Piazza_Duomo_-_Foto_Giovanni_Dall%27Orto_15-jan_2007.jpg
+https://creativecommons.org/licenses/by-sa/2.5/it/
+
+Zairon · CC BY-SA 4.0 · 东面浮雕、棕榈叶和碑面边框。其余正面照片只作对照。
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Monumento_Vittorio_Emmanuele_II_3.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Monumento_Vittorio_Emmanuele_II_%26_Gallerie_Vittorio_Emmanuele_II_1.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Monumento_Vittorio_Emmanuele_II_%26_Gallerie_Vittorio_Emmanuele_II_2.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Monumento_Vittorio_Emmanuele_II_%26_Gallerie_Vittorio_Emmanuele_II_3.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Monumento_Vittorio_Emmanuele_II_%26_Gallerie_Vittorio_Emmanuele_II_4.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Monumento_Vittorio_Emmanuele_II_1.jpg
+https://commons.wikimedia.org/wiki/File:Milano_Piazza_del_Duomo_Monumento_Vittorio_Emmanuele_II_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Chabe01 · CC BY-SA 4.0 · 南面浮雕与侧方补拍的同一位置。南向马身和罗马纹章石狮的细微明暗。另两张仅作角度比较。
+https://commons.wikimedia.org/wiki/File:Monument_Vittorio_Emanuele_II_-_Milan_(IT25)_-_2022-09-02_-_5.jpg
+https://commons.wikimedia.org/wiki/File:Monument_Vittorio_Emanuele_II_-_Milan_(IT25)_-_2022-09-02_-_1.jpg
+https://commons.wikimedia.org/wiki/File:Monument_Vittorio_Emanuele_II_-_Milan_(IT25)_-_2022-09-02_-_3.jpg
+https://commons.wikimedia.org/wiki/File:Monument_Vittorio_Emanuele_II_-_Milan_(IT25)_-_2022-09-02_-_2.jpg
+https://commons.wikimedia.org/wiki/File:Monument_Vittorio_Emanuele_II_-_Milan_(IT25)_-_2022-09-02_-_4.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Ray Swi-hymn from Sijhih-Taipei, Taiwan · CC BY-SA 2.0 · 米兰纹章石狮、鬃毛、前爪与侧面浮雕参照及局部明暗。
+https://commons.wikimedia.org/wiki/File:20170706_MilanoDuomo_9290_(36351030290).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+Jeanne Griffin · CC BY-SA 4.0 · 马身实物铜绿取样和南侧檐部鹰饰。摄影处理见 scripts/europe/paving.py。
+https://commons.wikimedia.org/wiki/File:Monument_Vittorio_Emanuele_II_Milan_cropped_24-11-21.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Pilgab · CC BY-SA 3.0 · 石狮、基座外侧圆牌和交叉棕榈叶对照。
+https://commons.wikimedia.org/wiki/File:Lion_statue_Milano.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Geobia · CC BY-SA 4.0 · 背面对照与底座取样。
+https://commons.wikimedia.org/wiki/File:6068MilanoDuomo.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+圣拉斐尔教堂与北侧街区 · San Raffaele, Via Berchet, Via Santa Radegonda
+
+街道与轮廓 · via.json
+© OpenStreetMap contributors · Open Database License 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+米兰局部地图截取于 2026-12-27，转换至米兰大教堂局部坐标。此份轮廓与路径数据按 ODbL 1.0 共享。保留建筑内院和连通廊道，测点、投影与源编号见 scripts/europe/galleria/raffaele/parcels.py。
+https://api.openstreetmap.org/api/0.6/map?bbox=9.1905,45.4646,9.1923,45.46634
+
+摄影与表面 · 外墙 raffaele.webp，室内 sanctuary.webp，街道与橱窗 shop.webp，实景对照 R8 至 R16、I0、I2、I6、SV、SV2
+下列资料分别用于定位、比对或纹理。各照片保留原作者与许可。局部加工包括裁切、校正畸变、透视投影、曲面展开、调整明暗与白平衡、重新采样和压缩。署名与修改记录随作品保留。CC BY-SA 4.0 的衍生图块采用同一许可，CC BY-SA 3.0 的衍生图块按其第 4(b) 条采用相同许可要素的 4.0 版本。其他图块沿用各图片的署名条件。
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/Template:Attribution
+
+教堂门面与雕饰
+R8 · Geobia · agosto 2014 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:6072MilanoSRaffaele.jpg
+R9 · Paolobon140 · 19 March 2016, 13:59:41 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:La_chiesa_di_San_Raffaele_a_Milano_nella_sua_vista_esterna.jpg
+R10 · Yair-haklai · 7 April 2015, 18:13:14 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:San_Raffaele_%28Milan%29-Facade-detail.jpg
+R11 · Yair-haklai · 7 April 2015, 18:12:53 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:San_Raffaele_%28Milan%29-Facade.jpg
+R12 · Chabe01 · 2 September 2022, 17:19:32 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:%C3%89glise_San_Raffaele_-_Milan_%28IT25%29_-_2022-09-02_-_1.jpg
+R13 · Chabe01 · 2 September 2022, 17:19:33 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:%C3%89glise_San_Raffaele_-_Milan_%28IT25%29_-_2022-09-02_-_2.jpg
+R14 · Chabe01 · 2 September 2022, 17:19:36 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:%C3%89glise_San_Raffaele_-_Milan_%28IT25%29_-_2022-09-02_-_3.jpg
+R15 · Chabe01 · 2 September 2022, 17:19:38 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:%C3%89glise_San_Raffaele_-_Milan_%28IT25%29_-_2022-09-02_-_4.jpg
+R16 · Chabe01 · 2 September 2022, 17:19:47 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:%C3%89glise_San_Raffaele_-_Milan_%28IT25%29_-_2022-09-02_-_5.jpg
+
+室内、绘画与管风琴
+I0 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6450_-_Milano_-_San_Raffaele_-_Interno_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I2 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6451_-_Milano_-_San_Raffaele_-_Interno_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I3 · Picture by Giovanni Dall'Orto, Unknown Lombard painter · Attribution
+https://commons.wikimedia.org/wiki/File:6454_-_Milano_-_San_Raffaele_-_Anonimo_lombardo_%28sec._XVII%29%2C_L%27arcangelo_e_Tobia_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I4 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6459_-_Milano_-_San_Raffaele_-_Camillo_Procaccini_%28ca._1574-1625%29_-_San_Girolamo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008a.jpg
+I5 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6460_-_Milano_-_San_Raffaele_-_Camillo_Procaccini_%28ca._1574-1625%29_-_San_Girolamo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008a.jpg
+I6 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6465_-_Milano_-_San_Raffaele_-_Altare_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I9 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6463_-_Milano_-_San_Raffaele_-_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I10 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6464_-_Milano_-_San_Raffaele_-_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I11 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6465_-_Milano_-_San_Raffaele_-Altare_Immacolata_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I12 · Picture by Michele.zanella · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:OrganoSanRaffaeleMilano.jpg
+I28 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6455_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Matteo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I29 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6456_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Matteo_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I30 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6457_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Luca_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+I31 · Picture by Giovanni Dall'Orto · Attribution
+https://commons.wikimedia.org/wiki/File:6458_-_Milano_-_San_Raffaele_-_Giovanni_Ambrogio_Figino_%281548-1608%29_-_San_Luca_-_Foto_Giovanni_Dall%27Orto%2C_14-Feb-2008.jpg
+
+街景、铺地与屋顶
+冰淇淋店 · lienyuan lee · Taken on 27 September 2015 · CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Cioccolati_Italiani_%E7%BE%A9%E5%A4%A7%E5%88%A9%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%86%B0%E6%B7%87%E6%B7%8B_-_panoramio.jpg
+SV · Kaz Ish · Taken on 14 July 2012 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Milan_%2C_Italy_-_panoramio_%286%29.jpg
+SV2 · Oliviaegastone · 22 July 2017, 21:05:02 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_-_via_San_Raffaele_verso_il_Duomo.jpg
+FMc · Josef Moser · 2018-03-26 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Mail%C3%A4nder_Dom_Dachaufgang_c.jpg
+FZ2 · Zairon · 2018-10-04 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Milano_Cattedrale_di_Santa_Maria_Nascente_Dach_Falconatura_2.jpg
+
+形制参考 · 不含以下来源的原图、音频或视频
+教堂历史、修复、平面与装饰
+https://chieseitaliane.chiesacattolica.it/chieseitaliane/AccessoEsterno.do?code=15666&mode=guest&type=auto
+https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00243/
+https://digit.biblio.polito.it/5659/1/EdiliziaModerna_1893_comp.pdf#page=171
+https://www.milanofotografo.it/SvagoCulturaDettagliBellezzeMilano.aspx?ID=138
+https://blog.urbanfile.org/2022/01/06/milano-duomo-restaurata-la-facciata-barocca-della-chiesa-di-san-raffaele/
+Tullio Quaianni · 2025
+https://www.youtube.com/watch?v=5x0gxFMGczs
+
+店面、伞座与拱廊
+https://archives.rinascente.it/it/funds/archivio_carlo_pagani?item=2105
+https://archives.rinascente.it/it/funds/archivio_carlo_pagani?item=2106
+https://archives.rinascente.it/it/funds/archivio_carlo_pagani?item=2108
+https://archives.rinascente.it/it/funds/archivio_carlo_pagani?item=2109
+https://www.straf.it/it/straf-bar/
+https://www.sceproject.it/it/hm-megastore-duomo-milano/
+https://www.lombardiabeniculturali.it/architetture900/schede/p4010-00463/
+
+圣拉斐尔堂内 · 采光
+高窗玻璃的可见边缘与挑檐位置来自上述 Giovanni Dall’Orto 于 2008 年所摄 6450、6451。以 6451 中的高窗、拱脚和木椅为主要日光参照，未将相机闪光作为堂内固定光源。背阴处、烛光和夜间照度为模拟。

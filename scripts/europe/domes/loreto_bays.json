@@ -1,0 +1,80 @@
+[
+  {
+    "id": "loreto",
+    "key": "loretoin_1",
+    "source": "loretoin_1-raw",
+    "index": 7,
+    "inside": true,
+    "walkable": true,
+    "size": [
+      1000,
+      1518
+    ],
+    "camera": [
+      9.751892913,
+      1.683860691,
+      -0.618105884,
+      17.294227575,
+      4.656281848,
+      6.816805031,
+      59.933021007,
+      0.0,
+      -0.189032022,
+      0.962787244,
+      -0.193151797
+    ],
+    "marks": 35,
+    "rmsPx": 8.4208,
+    "title": "三贤士小堂的半穹",
+    "read": "从两位天使上方往上看，弧形肋线隔开半穹的三幅画。两侧是圣伯多禄和圣保禄，正中为《三贤士来朝》。地面和祭台有部分被前排座椅与参观者挡住。",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_di_Santa_Maria_di_Loreto_-_2024-09-27_11-01-54_001.jpg",
+      "title": "Roma - Chiesa di Santa Maria di Loreto - 2024-09-27 11-01-54 001.jpg",
+      "author": "BeshevI",
+      "license": "CC BY-SA 4.0"
+    },
+    "railSamples": 3,
+    "railRmsPx": 8.495,
+    "arcSamples": 8,
+    "arcRmsPx": 5.1436
+  },
+  {
+    "id": "loreto",
+    "key": "loretoin_9",
+    "source": "loretoin_9-full",
+    "index": 8,
+    "inside": true,
+    "walkable": true,
+    "size": [
+      1000,
+      1500
+    ],
+    "camera": [
+      4.672827344,
+      1.572775988,
+      -1.480777894,
+      14.666870659,
+      3.942922388,
+      -5.417972868,
+      44.309469585,
+      0.0,
+      -0.195090471,
+      0.976406511,
+      0.092574474
+    ],
+    "marks": 27,
+    "rmsPx": 13.9787,
+    "title": "苦像与八个圣物盒",
+    "read": "先看木十字架左右成对的圣物盒，再沿弧墙看向右侧壁画。正面细节借助另一幅近照，左侧壁画在照片里只能看清一部分。",
+    "credit": {
+      "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_Rome_fc01.jpg",
+      "title": "Santa Maria di Loreto Rome fc01.jpg",
+      "author": "Fczarnowski",
+      "license": "CC BY-SA 3.0"
+    },
+    "railSamples": 4,
+    "railRmsPx": 4.2054,
+    "arcSamples": 10,
+    "arcRmsPx": 7.3323
+  }
+]

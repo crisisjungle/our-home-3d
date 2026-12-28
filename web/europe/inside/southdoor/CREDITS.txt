@@ -1,0 +1,72 @@
+Duomo di Milano · South transept
+V14 · St Catherine of Alexandria and the adjoining side door
+Wall figure with mitre, outstretched hand and book
+
+The project records the five source images, upright dimensions, original
+addresses, dates and SHA-256 checksums in scripts/europe/southdoor/sources.json.
+The offline scene does not request them. The photo-derived adaptations
+in catherine.webp, portal.webp, bishop.webp and their traced forms are
+available under CC BY-SA 4.0. No photographer endorses this reconstruction.
+https://creativecommons.org/licenses/by-sa/4.0/
+The source images retain their individual licences.
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Darafsh · 27 June 2016 · CC BY-SA 3.0
+Interior of the Duomo (213) · ca3 · wide view of V14 and the sloping sill
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(213).jpg
+Interior of the Duomo (214) · ca4 · three lowest rows of four lights
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(214).jpg
+Interior of the Duomo (210) · orthogonal check on the wall figure only
+https://commons.wikimedia.org/wiki/File:Interior_of_the_Duomo_(210).jpg
+
+Chabe01 · 3 September 2022 · CC BY-SA 4.0
+Intérieur Cathédrale Santa Maria Nascente – Milan (IT25)
+37 · ca5 · central glass panels, alternating canopy heights
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_37.jpg
+15 · ch15 · the Presentation altar, side door, V14, two engaged capitals
+and the junction with the chapel of San Giovanni Bono
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_15.jpg
+7 · ch7-960 · figure, book, carved corbel and marble wall
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Santa_Maria_Nascente_-_Milan_(IT25)_-_2022-09-03_-_7.jpg
+
+Changes include exposure adjustment, rectification, viewpoint and depth
+estimation, hand tracing, reprojection onto separate surfaces, colour
+sampling, edge padding, combining multiple exposures and WebP encoding.
+The two out-of-frame corners of the sloped ledge reflect strips of the
+adjacent stone. Occluded marble on the wall uses adjoining courses of
+the same wall. No facial details have been mirrored. No photographic
+claim is made for the reverse of the sculpture, covered by its cloak.
+Neither Commons caption identifies the person. The estimate of the
+thickness of the cloak, the geometry of the capital ornament and the
+closed door arrangement have no independent physical measurement.
+
+Sources consulted for design and chronology only
+
+BIVI · Milano Duomo 24 · s VII · Vetrata di S. Caterina d'Alessandria
+1549–1557 · Biagio and Giuseppe Arcimboldi · Corrado Mochis da Colonia
+22.54 × 3.93 m, four lights, rectangular panels 1.18 × 0.74 m
+https://corpusvitrearum.it/bivi/schede/Lombardia/Duomo/24cat_aless.htm
+
+Veneranda Fabbrica del Duomo di Milano · Google Arts & Culture
+Storie di Santa Caterina d'Alessandria
+https://artsandculture.google.com/story/storie-di-santa-caterina-d-alessandria/hwVRGPnE_2KEIA
+The small, partly obscured circles above the lights retain their recorded
+placement and broad colours only. They do not contain invented scenes.
+
+MilanoFotografo · Duomo di Milano · adjacency of the door and chapel
+https://www.milanofotografo.it/SvagoCulturaDettagliBellezzeMilano.aspx?ID=135
+
+Giuseppe Vallardi · Milan · 1871 · Il duomo di Milano · plate V
+Getty Research Institute copy · Internet Archive
+https://upload.wikimedia.org/wikipedia/commons/5/54/Il_duomo_di_Milano_rappresentato_in_sessantaquattro_tavole_illustrate_da_cenni_storici_ed_istruttivi_%28IA_gri_33125015575281%29.pdf#page=58
+The historic plan predates the present door assembly.
+
+Virtual Tours TV · published 28 March 2026 · filming date unconfirmed
+Milan Cathedral · Complete Walking Tour in Italy’s Largest Gothic Cathedral
+33:38–33:40  turn from Christ at the Column towards the door
+33:42–33:43  six closed panes, transom, sill, exit signs and the light
+33:48        upper lights and the two levels of the engaged capitals
+https://www.youtube.com/watch?v=cOk9BnCo3ls&t=2018s
+https://www.youtube.com/watch?v=cOk9BnCo3ls&t=2022s
+https://www.youtube.com/watch?v=cOk9BnCo3ls&t=2028s
+No film frame, audio or Google Arts & Culture image is included in the assets.

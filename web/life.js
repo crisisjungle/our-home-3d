@@ -30,6 +30,7 @@ function score(){
  return {
   activate(){try{if(!ctx){ctx=new AudioContext();out=ctx.createGain();out.gain.value=0;out.connect(ctx.destination)}ctx.resume()}catch{}},
   mute(b){muted=b},
+  audio(){return muted?null:ctx},
   chirp(duck){
     if(!ctx||muted)return
     const osc=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime
@@ -232,5 +233,5 @@ export function setupLife(api){
    return a
  }
  update()
- return {lights,actions,family,tick,update,seatFor,pos,mute:b=>music.mute(b),activate:music.activate}
+ return {lights,actions,family,tick,update,seatFor,pos,mute:b=>music.mute(b),activate:music.activate,audio:music.audio}
 }

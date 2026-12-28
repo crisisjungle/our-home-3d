@@ -1,0 +1,170 @@
+[
+  {
+    "key": "row10",
+    "label": "南排五座山墙与施托赫之家的壁画",
+    "eye": [
+      709.537595,
+      9.220212,
+      -133.936977
+    ],
+    "target": [
+      722.513181,
+      13.275735,
+      -104.968254
+    ],
+    "up": [
+      -0.05165776,
+      0.99193659,
+      -0.11572936
+    ],
+    "fov": 44.914065,
+    "hShift": -0.00565641,
+    "shift": -0.04846468,
+    "anchors": 68,
+    "rms": 2.28,
+    "photo": {
+      "file": "storch/corrected/row10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Prague_Praha_2014_Holmstad_bytorget.JPG/3840px-Prague_Praha_2014_Holmstad_bytorget.JPG",
+      "size": [
+        3840,
+        2560
+      ],
+      "date": "2014-05-03",
+      "author": "Øyvind Holmstad",
+      "source": "https://commons.wikimedia.org/wiki/File:Prague_Praha_2014_Holmstad_bytorget.JPG",
+      "license": "CC BY-SA 3.0",
+      "sha256": "0d0917b5db7b23e06edb554b55ec2e050523f7a07b3a9c938b05fcda51fac9e8",
+      "original": "storch/src/a10-3840.jpg",
+      "originalSha256": "19cd1d934559d5dfed00d82be4b36b981a7e3796028f9f8eae006ece32b8f5ea"
+    },
+    "frame": [
+      1200,
+      800
+    ],
+    "walk": {
+      "eye": [
+        709.537595,
+        9.220212,
+        -133.936977
+      ],
+      "target": [
+        722.58249,
+        13.91158,
+        -105.08831
+      ],
+      "fov": 58
+    }
+  },
+  {
+    "key": "row19",
+    "label": "从咖啡座外仰看石桌之家的椭圆窗",
+    "eye": [
+      697.392285,
+      9.619778,
+      -79.093114
+    ],
+    "target": [
+      727.192345,
+      19.457777,
+      -72.834508
+    ],
+    "up": [
+      -0.29644493,
+      0.95135407,
+      -0.0839395
+    ],
+    "fov": 51.358151,
+    "hShift": 0.00200185,
+    "shift": -0.10158005,
+    "anchors": 29,
+    "rms": 4.53,
+    "photo": {
+      "file": "storch/corrected/row19.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Praha_1%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_17%2C_18%2C_19_20170809_006.jpg/960px-Praha_1%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_17%2C_18%2C_19_20170809_006.jpg",
+      "size": [
+        960,
+        1438
+      ],
+      "date": "2017-08-09",
+      "author": "Tilman2007",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha_1,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_17,_18,_19_20170809_006.jpg",
+      "license": "CC BY-SA 4.0",
+      "sha256": "fd74cc9ecf96cf4a47daddb28e68c4ec7a32a29bc16c5cd7f1552b2d0898d96d",
+      "original": "refs/street/a19-960.jpg",
+      "originalSha256": "2eeafdc87a85e9a5787be94d876563d34e3d1b2bcceccf1144f9886139c96c01"
+    },
+    "frame": [
+      900,
+      1348
+    ],
+    "walk": {
+      "eye": [
+        697.392285,
+        9.619778,
+        -79.093114
+      ],
+      "target": [
+        726.72467,
+        20.94509,
+        -72.94561
+      ],
+      "fov": 58
+    }
+  },
+  {
+    "key": "row33",
+    "label": "沿着广场看石桌之家和拉扎尔之家",
+    "eye": [
+      673.150599,
+      8.567695,
+      -108.911911
+    ],
+    "target": [
+      701.775908,
+      12.784452,
+      -95.244042
+    ],
+    "up": [
+      -0.09626502,
+      0.98992897,
+      -0.1037963
+    ],
+    "fov": 39.874414,
+    "hShift": 0.00577721,
+    "shift": -0.03878912,
+    "anchors": 65,
+    "rms": 2.26,
+    "photo": {
+      "file": "storch/corrected/row33.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Praha%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_jihov%C3%BDchod_-_panoramio.jpg",
+      "size": [
+        3280,
+        2460
+      ],
+      "date": "2012-02-22",
+      "author": "Nelson Pérez",
+      "source": "https://commons.wikimedia.org/wiki/File:Praha,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_jihov%C3%BDchod_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "sha256": "b585fcc1bbde1930f93ddc224f28f0e136954127f00c5d70a851f8669700b6b3",
+      "original": "storch/src/a33-orig.jpg",
+      "originalSha256": "c6321e918b9050250c1e3f5585d652b909c490d502a6178af284d2fb519e694b"
+    },
+    "frame": [
+      1200,
+      900
+    ],
+    "walk": {
+      "eye": [
+        673.150599,
+        8.567695,
+        -108.911911
+      ],
+      "target": [
+        701.69354,
+        13.23478,
+        -95.21046
+      ],
+      "fov": 57
+    }
+  }
+]

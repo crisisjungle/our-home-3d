@@ -1,0 +1,1367 @@
+意大利四座教堂与相邻街区
+圣母百花大教堂 · 纳沃纳圣依搦斯堂 · 洛雷托圣母堂 · 圣母圣名堂
+
+建模说明
+本场景依据历史图纸、公开尺寸、地图、照片和影像重新绘制几何体，尺度以米为单位。未能实测的尺寸、不可见的立面及部分装饰采用估测或简化处理。
+
+随场景提供的照片纹理
+下列 249 项原作来自 Wikimedia Commons 和 Poly Haven，分为 931 个局部，存放于 78 个 WebP 文件。方括号标出合并图集中对应的局部名称。
+原作经过裁切、透视校正、缩放、调色、转码和三维表面投影。各局部改编件单独沿用所列原作的许可。美术原件与摄影作品权利归属见原始页面。
+
+CC BY 2.0  https://creativecommons.org/licenses/by/2.0/
+CC BY 2.5  https://creativecommons.org/licenses/by/2.5/
+CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+CC BY-SA 2.0  https://creativecommons.org/licenses/by-sa/2.0/
+CC BY-SA 2.5 ca  https://creativecommons.org/licenses/by-sa/2.5/ca/
+CC BY-SA 3.0  https://creativecommons.org/licenses/by-sa/3.0/
+CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
+CC0  https://creativecommons.org/publicdomain/zero/1.0/
+Public domain  来源页标注公有领域
+
+White Marble  —  Dario Barresi (Poly Haven)  ·  CC0
+stone.webp
+https://polyhaven.com/a/white_marble
+
+Florence Cathedral Façade.jpg  —  Cosmos1972, Carnby  ·  CC BY-SA 3.0
+west.webp / atlasFiore.webp [westTower]
+https://commons.wikimedia.org/wiki/File:Florence_Cathedral_Fa%C3%A7ade.jpg
+
+Campanile Giotto Florence.jpg  —  Jebulon  ·  CC0
+atlasFiore.webp [giotto]
+https://commons.wikimedia.org/wiki/File:Campanile_Giotto_Florence.jpg
+
+The dome of Florence Cathedral.jpg  —  Dudva  ·  CC BY-SA 3.0
+sail.webp / atlasFiore.webp [brickworkWestF, gutterWestF]
+https://commons.wikimedia.org/wiki/File:The_dome_of_Florence_Cathedral.jpg
+
+Terrazze del duomo, vedute su firenze, navata del duomo 00.jpg  —  Sailko  ·  CC BY 3.0
+atlasFiore.webp [giottoEast, tileNaveSouth, tileNaveNorth] / navetile.webp
+https://commons.wikimedia.org/wiki/File:Terrazze_del_duomo%2C_vedute_su_firenze%2C_navata_del_duomo_00.jpg
+
+Duomo coté droit cathédrale.jpg  —  Jebulon  ·  CC0
+atlasFiore.webp [drum, brickworkF, domeCourse, costolaF]
+https://commons.wikimedia.org/wiki/File:Duomo_cot%C3%A9_droit_cath%C3%A9drale.jpg
+
+2024-05-30-Florenz-Dom-Campanile-di-Giotto.jpg  —  Gunnar Klack  ·  CC BY-SA 4.0
+atlasFiore.webp [bay]
+https://commons.wikimedia.org/wiki/File:2024-05-30-Florenz-Dom-Campanile-di-Giotto.jpg
+
+Duomo Florence facade.jpg  —  Macieklew  ·  CC BY-SA 4.0
+atlasFiore.webp [marquetry, tabernacolo, marmoT, corbelT, slotE]
+https://commons.wikimedia.org/wiki/File:Duomo_Florence_facade.jpg
+
+Apse of Southern Transept Exterior, Santa Maria del Fiore, Florence, Italy.jpg  —  Julian Lupyan  ·  CC0
+atlasFiore.webp [upperA, arcadeA, buttressTiles, buttressSide, buttressPanel, tribTileCrossF, tribCorbelsF, tribCapF, tribOutriggerF, tribReturnF] / apseTile.webp
+https://commons.wikimedia.org/wiki/File:Apse_of_Southern_Transept_Exterior%2C_Santa_Maria_del_Fiore%2C_Florence%2C_Italy.jpg
+
+Façade of Sant'Agnese in Agone, Piazza Navona, Rome.jpg  —  Wilfredo Rodríguez (Wilfredor)  ·  CC0
+atlasAgnese.webp [drumAg, belfry, RainaldiClock, RainaldiShield, RainaldiFoot, ferriA, agBlock, agBase, agNose, agApron, agNotice, agLean, agAcanthus, agGiant, agGiantLeaf, agGiantFoot, agWindow, agWindowL, agDove, agStone, agStair, agDoor, agSide, agShield, navona] / floorAg.webp / atlasAgneseSite.webp [pamBridge]
+https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_Sant%27Agnese_in_Agone%2C_Piazza_Navona%2C_Rome.jpg
+
+Dome of Santissimo Nome di Maria al Foro Traiano, Rome.jpg  —  Wilfredo Rodríguez (Wilfredor)  ·  CC0
+lead.webp / atlasNome.webp [oculus, marian, nomeForumLead, nomeForumRib, nomeForumEave, nomeForumGlass, nomeTympanum, nomeDents] / atlasLoretoSite.webp [forumPair, forumMid, forumArches, forumPlaster, forumStone, forumRibbon, forumPort, forumLantern, forumChimney, forumShutter, valGable, valBay, valSill, valSlope, valStack, valParapet, valShutter, valDormer, valTower, valTiles, valReturn] / forumHip.webp
+https://commons.wikimedia.org/wiki/File:Dome_of_Santissimo_Nome_di_Maria_al_Foro_Traiano%2C_Rome.jpg
+
+Santa Maria of Loreto church and Holy Name of Mary church in Rome.jpg  —  Krzysztof Golik  ·  CC BY-SA 4.0
+atlasLoreto.webp [bakers, lanternL, bakersNiche, bellL, drumVane, drumBellFront, drumBellWindows, drumBellBlind, drumBellHatch] / bakersDrum.webp / atlasLoretoSite.webp [rectorySouth, rectorySideWindow, rectorySideLoft, rectorySideGrate, rectorySideDoor, rectoryWash, rectorySidePlaque]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_of_Loreto_church_and_Holy_Name_of_Mary_church_in_Rome.jpg
+
+Dome of Cattedrale di Santa Maria del Fiore (Florence).jpg  —  Livioandronico2013  ·  CC BY-SA 4.0
+judgement.webp
+https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_%28Florence%29.jpg
+
+Sant'Agnese in Agone (Rome) - Dome.jpg  —  Livioandronico2013  ·  CC BY-SA 4.0
+atlasAgneseInside.webp [glory] / drumA.webp
+https://commons.wikimedia.org/wiki/File:Sant%27Agnese_in_Agone_%28Rome%29_-_Dome.jpg
+
+Dome of Santa Maria di Loreto (Rome).jpg  —  Livioandronico2013  ·  CC BY-SA 4.0
+mariani.webp / atlasLoretoInside.webp [loretoDrumNorth, loretoDrumSouth]
+https://commons.wikimedia.org/wiki/File:Dome_of_Santa_Maria_di_Loreto_%28Rome%29.jpg
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 023.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [stucco, drumN, drumBlueN]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_023.JPG
+
+Firenze Cattedrale di Santa Maria del Fiore Interno Navata Ovest 3.jpg  —  Zairon  ·  CC BY 4.0
+atlasFioreInside.webp [rose]
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Ovest_3.jpg
+
+Rome Sant'Agnese in Agone 2020 P07 main altar.jpg  —  Fallaner  ·  CC BY-SA 4.0
+altarA.webp
+https://commons.wikimedia.org/wiki/File:Rome_Sant%27Agnese_in_Agone_2020_P07_main_altar.jpg
+
+Santa Maria di Loreto (Rome) - altar.jpg  —  Livioandronico2013  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [altarL, greenL, railL, ceciliaL, agnesL, iconL, altarVaultL, shaftL, plinthL, sideL, sconceL, dadoL, pewL, laceL, friezeL, loretoPanel, rosatoLeft, rosatoRight, varcoLeft, varcoRight] / laneL.webp
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_%28Rome%29_-_altar.jpg
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 005.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [saucerN, redN, eagleN, pillarN, triumphN, sidelightN] / saluteN.webp
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_005.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 012.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [chapel1, bernardFerrer, bernardOvolo, bernardTaper, bernardPavonazzetto]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_012.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 014.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [chapel2]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_014.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 010.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [anne]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_010.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 016.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [joseph]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_016.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 018.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [crucifixN]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_018.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 009.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [anneVault, anneCurve]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_009.JPG
+
+Roma - Chiesa di Santa Maria di Loreto - 2024-09-27 11-01-54 001.jpg  —  BeshevI  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [tileL, marzettiVault, marzettiWall, marzettiRelief, marzettiRose, marzettiBase, marzettiCut, marzettiShoulder, marzettiPearl, marzettiGold, marzettiAcanthus, marzettiAltar, marzettiTaper]
+https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_di_Santa_Maria_di_Loreto_-_2024-09-27_11-01-54_001.jpg
+
+Roma - Chiesa di Santa Maria di Loreto - 2024-09-27 11-02-26 001.jpg  —  BeshevI  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [organL, loretoDrumBandO, loretoDrumV, loretoDrumO, loretoDrumBase, loretoSouthEdge]
+https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_di_Santa_Maria_di_Loreto_-_2024-09-27_11-02-26_001.jpg
+
+Santa Maria di Loreto (Rome) - Intern.jpg  —  Livioandronico2013  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [baldachinL]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_%28Rome%29_-_Intern.jpg
+
+Chiesa di Sant'Agnese in Agone Interior.jpg  —  NateBergin  ·  CC BY 4.0
+atlasAgneseInside.webp [alexis, conchX, aurelianA] / atlasNavonaVaults.webp [gaOrgan]
+https://commons.wikimedia.org/wiki/File:Chiesa_di_Sant%27Agnese_in_Agone_Interior.jpg
+
+Sant'Agnese in Agone (Rome) - Interno.jpg  —  NikonZ7II  ·  CC BY-SA 4.0
+redMarble.webp / atlasAgneseInside.webp [lunetteA, capA, pewA, aisleA, medallionA, rossoA, rossoA1, rossoA2, rossoA3] / atlasAgoneApse.webp [agAngelFeet, agChair, agFern, agBouquet, agFlowers, agHanging, agArms, agRunner, agRunnerRiser, agRunnerTread, agRunnerFoot]
+https://commons.wikimedia.org/wiki/File:Sant%27Agnese_in_Agone_%28Rome%29_-_Interno.jpg
+
+Roma, chiesa di Sant'Agnese in Agone - Organo maggiore e monumento funebre di Innocenzo X.jpg  —  Pufui PcPifpef  ·  CC BY-SA 4.0
+organA.webp
+https://commons.wikimedia.org/wiki/File:Roma%2C_chiesa_di_Sant%27Agnese_in_Agone_-_Organo_maggiore_e_monumento_funebre_di_Innocenzo_X.jpg
+
+Sant'agnese in agone, interno 06.JPG  —  Sailko  ·  CC BY 2.5
+atlasAgneseInside.webp [emerentiana, angelTablet, saintTable, flutingA]
+https://commons.wikimedia.org/wiki/File:Sant%27agnese_in_agone%2C_interno_06.JPG
+
+Rom, die Kirche Sant'Agnese in Agone, Seitenaltar.JPG  —  Dguendel  ·  CC BY 3.0
+atlasAgneseInside.webp [cecilia]
+https://commons.wikimedia.org/wiki/File:Rom%2C_die_Kirche_Sant%27Agnese_in_Agone%2C_Seitenaltar.JPG
+
+Sant'Agnese in Agone - altare di Sant'Agnese.jpg  —  Hugo DK  ·  CC BY 4.0
+atlasAgneseInside.webp [saintAgnes]
+https://commons.wikimedia.org/wiki/File:Sant%27Agnese_in_Agone_-_altare_di_Sant%27Agnese.jpg
+
+Dante Domenico di Michelino Duomo Florence.jpg  —  Domenico di Michelino, Jastrow  ·  Public domain
+atlasFioreInside.webp [dante]
+https://commons.wikimedia.org/wiki/File:Dante_Domenico_di_Michelino_Duomo_Florence.jpg
+
+John Hawkwood fresco by Paolo Uccello.jpg  —  Paolo Uccello, Web Gallery of Art  ·  Public domain
+atlasFioreInside.webp [hawkwood]
+https://commons.wikimedia.org/wiki/File:John_Hawkwood_fresco_by_Paolo_Uccello.jpg
+
+Firenze.Duomo.Tolentino.JPG  —  Andrea del Castagno, JoJan  ·  Public domain
+atlasFioreInside.webp [tolentino]
+https://commons.wikimedia.org/wiki/File:Firenze.Duomo.Tolentino.JPG
+
+Donatello stained glass window - Coronation of Mary. Florence cathedral 1433-37.jpg  —  Jp1008  ·  CC0
+atlasFioreInside.webp [coronation]
+https://commons.wikimedia.org/wiki/File:Donatello_stained_glass_window_-_Coronation_of_Mary._Florence_cathedral_1433-37.jpg
+
+Lorenzo Ghiberti e Bernardo di Francesco, ascensione, 1443.JPG  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [ascension]
+https://commons.wikimedia.org/wiki/File:Lorenzo_Ghiberti_e_Bernardo_di_Francesco%2C_ascensione%2C_1443.JPG
+
+Lorenzo Ghiberti e Bernardo di Francesco, orazione nell'orto, 1443.JPG  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [garden]
+https://commons.wikimedia.org/wiki/File:Lorenzo_Ghiberti_e_Bernardo_di_Francesco%2C_orazione_nell%27orto%2C_1443.JPG
+
+Lorenzo Ghiberti e Bernardo di Francesco, presentazione al tempio, 1443.JPG  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [presentation]
+https://commons.wikimedia.org/wiki/File:Lorenzo_Ghiberti_e_Bernardo_di_Francesco%2C_presentazione_al_tempio%2C_1443.JPG
+
+Paolo Uccello e angelo lippi, natività, 1443.JPG  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [nativity]
+https://commons.wikimedia.org/wiki/File:Paolo_Uccello_e_angelo_lippi%2C_nativit%C3%A0%2C_1443.JPG
+
+Andrea del Castagno, deposizione, 1444.JPG  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [deposition]
+https://commons.wikimedia.org/wiki/File:Andrea_del_Castagno%2C_deposizione%2C_1444.JPG
+
+Paolo Uccello (cartone) e Bernardo di Francesco (esecuzione), resurrezione, 1443.JPG  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [resurrection]
+https://commons.wikimedia.org/wiki/File:Paolo_Uccello_%28cartone%29_e_Bernardo_di_Francesco_%28esecuzione%29%2C_resurrezione%2C_1443.JPG
+
+Maestri vetrai fiorentini, su dis. attr. ad agnolo gaddi, vetrate con santi nella navata del duomo di firenze, 1395-1396, 01.jpg  —  Sailko  ·  CC BY-SA 4.0
+atlasFioreInside.webp [saints1]
+https://commons.wikimedia.org/wiki/File:Maestri_vetrai_fiorentini%2C_su_dis._attr._ad_agnolo_gaddi%2C_vetrate_con_santi_nella_navata_del_duomo_di_firenze%2C_1395-1396%2C_01.jpg
+
+Maestri vetrai fiorentini, su dis. attr. ad agnolo gaddi, vetrate con santi nella navata del duomo di firenze, 1395-1396, 02.jpg  —  Sailko  ·  CC BY-SA 4.0
+atlasFioreInside.webp [saints2]
+https://commons.wikimedia.org/wiki/File:Maestri_vetrai_fiorentini%2C_su_dis._attr._ad_agnolo_gaddi%2C_vetrate_con_santi_nella_navata_del_duomo_di_firenze%2C_1395-1396%2C_02.jpg
+
+Maestri vetrai fiorentini, su dis. attr. ad agnolo gaddi, vetrate con santi nella navata del duomo di firenze, 1395-1396, 03.jpg  —  Sailko  ·  CC BY-SA 4.0
+atlasFioreInside.webp [saints3]
+https://commons.wikimedia.org/wiki/File:Maestri_vetrai_fiorentini%2C_su_dis._attr._ad_agnolo_gaddi%2C_vetrate_con_santi_nella_navata_del_duomo_di_firenze%2C_1395-1396%2C_03.jpg
+
+Maestri vetrai fiorentini, su dis. attr. ad agnolo gaddi, vetrate con santi nella navata del duomo di firenze, 1395-1396, 04.jpg  —  Sailko  ·  CC BY-SA 4.0
+atlasFioreInside.webp [saints4]
+https://commons.wikimedia.org/wiki/File:Maestri_vetrai_fiorentini%2C_su_dis._attr._ad_agnolo_gaddi%2C_vetrate_con_santi_nella_navata_del_duomo_di_firenze%2C_1395-1396%2C_04.jpg
+
+Duomo di firenze, vetrata ghiberti.JPG  —  Sailko  ·  CC BY-SA 3.0
+atlasFioreInside.webp [lancet1]
+https://commons.wikimedia.org/wiki/File:Duomo_di_firenze%2C_vetrata_ghiberti.JPG
+
+Fenster Dom Florenz-02.jpg  —  Rufus46  ·  CC BY-SA 3.0
+atlasFioreInside.webp [lancet2]
+https://commons.wikimedia.org/wiki/File:Fenster_Dom_Florenz-02.jpg
+
+Fenster Dom Florenz-03.jpg  —  Rufus46  ·  CC BY-SA 3.0
+atlasFioreInside.webp [lancet3]
+https://commons.wikimedia.org/wiki/File:Fenster_Dom_Florenz-03.jpg
+
+Benedetto da Maiano, Crocifisso del duomo di Firenze (1495 ca.) 1.jpg  —  Pufui PcPifpef  ·  CC BY-SA 4.0
+atlasFioreInside.webp [maiano]
+https://commons.wikimedia.org/wiki/File:Benedetto_da_Maiano%2C_Crocifisso_del_duomo_di_Firenze_%281495_ca.%29_1.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Interno Coro 1.jpg  —  Zairon  ·  CC BY 4.0
+gallery.webp
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Coro_1.jpg
+
+0 Sant'Agnese in Agone - Piazza Nanona - Rome 2.JPG  —  Jean-Pol GRANDMONT  ·  CC BY 4.0
+leadA.webp / atlasAgnese.webp [agneseArms, agneseVirgin, RainaldiHole, RainaldiGlass, RainaldiLintel, RainaldiUrn, piomboB]
+https://commons.wikimedia.org/wiki/File:0_Sant%27Agnese_in_Agone_-_Piazza_Nanona_-_Rome_2.JPG
+
+Chiesa del Santissimo Nome di Maria al Foro Traiano.jpg  —  СССР (The Cosmonaut)  ·  CC BY-SA 2.5 ca
+leadN.webp / atlasNome.webp [nomeFront, nomeDoor, markStat, johnStat, prophetStat, prophetStatR, nomeSealL, nomeSealR, nomePlaster, nomeShaft, nomePlaque, nomeMetal, nomeDrumCaps, nomeMarble]
+https://commons.wikimedia.org/wiki/File:Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano.jpg
+
+View of Chiesa del Santissimo Nome di Maria al Foro Traiano 01.jpg  —  John Samuel  ·  CC BY-SA 4.0
+atlasNome.webp [nomeCapital, nomePillar, nomeLionR, nomeDrape]
+https://commons.wikimedia.org/wiki/File:View_of_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_01.jpg
+
+Santissimo Nome di Maria Vittoriano.jpg  —  Jastrow  ·  Public domain
+atlasNome.webp [nomeGate, nomeBalcony, nomeCircle, nomeSkin, nomeRib, nomeFlashing, nomePanel, nomeCrown, nomeBronze, nomeLion, nomeVolume] / romeRoof.webp
+https://commons.wikimedia.org/wiki/File:Santissimo_Nome_di_Maria_Vittoriano.jpg
+
+Porta del Campanile, Florence.jpg  —  Sailko  ·  CC BY-SA 3.0
+atlasFiore.webp [campPort] / campJamb.webp
+https://commons.wikimedia.org/wiki/File:Porta_del_Campanile%2C_Florence.jpg
+
+Porta dei Canonici-Santa Maria del Fiore (Florence) seen from the South.jpg  —  Yair Haklai  ·  CC BY-SA 4.0
+atlasFiore.webp [canonPort] / canonJamb.webp
+https://commons.wikimedia.org/wiki/File:Porta_dei_Canonici-Santa_Maria_del_Fiore_%28Florence%29_seen_from_the_South.jpg
+
+Duomo di firenze, porta dei cornacchini (o di balla) 01.jpg  —  Sailko  ·  CC BY-SA 4.0
+atlasFiore.webp [ballaPort]
+https://commons.wikimedia.org/wiki/File:Duomo_di_firenze%2C_porta_dei_cornacchini_%28o_di_balla%29_01.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Esterno Lato Nord Portale 2.jpg  —  Zairon  ·  CC BY 4.0
+atlasFiore.webp [mandorlaPort, bayMarble]
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Lato_Nord_Portale_2.jpg
+
+Roma- Chiesa Santa Maria di Loreto & Chiesa del Santissimo Nome di Maria al Foro Traiano - 52363640526.jpg  —  Jorge Franganillo  ·  CC BY 2.0
+pine.webp / atlasLoretoSite.webp [roseFront, rosePair] / atlasLoreto.webp [fornariVolute, fornariShaft, fornariPutto, fornariTurris, fornariSide, fornariStone, fornariModillion, fornariGate, fornariFrame, fornariGlass, fornariDrum, fornariArchLeaf, fornariDrumL, drumBellBody, drumBellCornice, drumBellJamb, drumBellRoof, drumBellStripe]
+https://commons.wikimedia.org/wiki/File:Roma-_Chiesa_Santa_Maria_di_Loreto_%26_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_-_52363640526.jpg
+
+Trajans column from north.jpg  —  MatthiasKabel  ·  CC BY-SA 3.0
+atlasLoretoSite.webp [reliefN]
+https://commons.wikimedia.org/wiki/File:Trajans_column_from_north.jpg
+
+Trajans column from east 02.jpg  —  MatthiasKabel  ·  CC BY-SA 3.0
+atlasLoretoSite.webp [reliefE]
+https://commons.wikimedia.org/wiki/File:Trajans_column_from_east_02.jpg
+
+Trajans column from SSW.jpg  —  MatthiasKabel  ·  CC BY-SA 3.0
+atlasLoretoSite.webp [reliefS]
+https://commons.wikimedia.org/wiki/File:Trajans_column_from_SSW.jpg
+
+Trajans column from WSW.jpg  —  MatthiasKabel  ·  CC BY-SA 3.0
+atlasLoretoSite.webp [reliefW]
+https://commons.wikimedia.org/wiki/File:Trajans_column_from_WSW.jpg
+
+Colonna Traiana (Rome)-St Peter.jpg  —  Zuska  ·  CC BY-SA 4.0
+atlasLoretoSite.webp [pietro, abacus]
+https://commons.wikimedia.org/wiki/File:Colonna_Traiana_%28Rome%29-St_Peter.jpg
+
+Rome Trajan's Forum Basilica Ulpia columns 2013.jpg  —  Cayambe  ·  CC BY-SA 3.0
+atlasLoretoSite.webp [granite, capitalT, brickT, quoinT] / wallT.webp
+https://commons.wikimedia.org/wiki/File:Rome_Trajan%27s_Forum_Basilica_Ulpia_columns_2013.jpg
+
+Baptistery, Florence.jpg  —  Bradley Weber  ·  CC BY 2.0
+atlasFioreSite.webp [bapEast]
+https://commons.wikimedia.org/wiki/File:Baptistery%2C_Florence.jpg
+
+Firenze - Florence - Piazza del Duomo - View ESE on Battistero di San Giovanni - Baptistery of St. John 1059-1128 - Florentine Romanesque.jpg  —  Txllxt TxllxT  ·  CC BY-SA 4.0
+bapSide.webp / atlasFioreSite.webp [bapWest]
+https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Piazza_del_Duomo_-_View_ESE_on_Battistero_di_San_Giovanni_-_Baptistery_of_St._John_1059-1128_-_Florentine_Romanesque.jpg
+
+Firenze, battistero di san giovanni, porta del paradiso 02.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [baptism] / bapStone.webp
+https://commons.wikimedia.org/wiki/File:Firenze%2C_battistero_di_san_giovanni%2C_porta_del_paradiso_02.jpg
+
+Baptistère San Giovanni - Florence (IT52) - 2022-08-31 - 23-171.jpg  —  Chabe01, MenkinAlRire  ·  CC BY 4.0
+atlasFioreSite.webp [bapRoof, bapTop]
+https://commons.wikimedia.org/wiki/File:Baptist%C3%A8re_San_Giovanni_-_Florence_%28IT52%29_-_2022-08-31_-_23-171.jpg
+
+Lorenzo ghiberti, porta del paradiso, 1425-52, 00.JPG  —  Lorenzo Ghiberti, Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [paradise]
+https://commons.wikimedia.org/wiki/File:Lorenzo_ghiberti%2C_porta_del_paradiso%2C_1425-52%2C_00.JPG
+
+Lorenzo ghiberti e aiuti, porta nord del battistero di firenze, 01.JPG  —  Lorenzo Ghiberti, Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [portaNord]
+https://commons.wikimedia.org/wiki/File:Lorenzo_ghiberti_e_aiuti%2C_porta_nord_del_battistero_di_firenze%2C_01.JPG
+
+Andrea Pisano, porta sud del battistero di Firenze, 1329-1336, 01.jpg  —  Andrea Pisano, Francesco Bini (Sailko)  ·  CC BY-SA 4.0
+atlasFioreSite.webp [portaSud]
+https://commons.wikimedia.org/wiki/File:Andrea_Pisano%2C_porta_sud_del_battistero_di_Firenze%2C_1329-1336%2C_01.jpg
+
+Trayan column-base.JPG  —  Darsie  ·  Public domain
+atlasLoretoSite.webp [dacia, trophy, torus] / retaining.webp / needles.webp / trunk.webp
+https://commons.wikimedia.org/wiki/File:Trayan_column-base.JPG
+
+Inscription, Trajan's Column.jpg  —  MumblerJamie  ·  CC BY-SA 2.0
+atlasLoretoSite.webp [senatus]
+https://commons.wikimedia.org/wiki/File:Inscription%2C_Trajan%27s_Column.jpg
+
+Vincenzo danti, gruppo della decollazione del battista, 1569-71, dal battistero 01.JPG  —  Vincenzo Danti, Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [danti]
+https://commons.wikimedia.org/wiki/File:Vincenzo_danti%2C_gruppo_della_decollazione_del_battista%2C_1569-71%2C_dal_battistero_01.JPG
+
+Giovan francesco rustici, gruppo della predica del battista, 1506-1511, dal battisteroi di firenze, 01.JPG  —  Giovanni Francesco Rustici, Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [rustici]
+https://commons.wikimedia.org/wiki/File:Giovan_francesco_rustici%2C_gruppo_della_predica_del_battista%2C_1506-1511%2C_dal_battisteroi_di_firenze%2C_01.JPG
+
+Nile fontana dei Quattro Fiumi Rome.jpg  —  Jastrow  ·  Public domain
+atlasAgneseSite.webp [nilo]
+https://commons.wikimedia.org/wiki/File:Nile_fontana_dei_Quattro_Fiumi_Rome.jpg
+
+Danube fontana dei Quattro Fiumi Rome.jpg  —  Jastrow  ·  Public domain
+atlasAgneseSite.webp [danubio]
+https://commons.wikimedia.org/wiki/File:Danube_fontana_dei_Quattro_Fiumi_Rome.jpg
+
+Ganges fontana dei Quattro Fiumi Rome.jpg  —  Jastrow  ·  Public domain
+atlasAgneseSite.webp [gange]
+https://commons.wikimedia.org/wiki/File:Ganges_fontana_dei_Quattro_Fiumi_Rome.jpg
+
+Rio del Plata fontana dei Quattro Fiumi Rome.jpg  —  Jastrow  ·  Public domain
+atlasAgneseSite.webp [plata]
+https://commons.wikimedia.org/wiki/File:Rio_del_Plata_fontana_dei_Quattro_Fiumi_Rome.jpg
+
+Roma - Fontana dei Quattro Fiumi 8311.jpg  —  Gian Lorenzo Bernini, Phyrexian  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [leone] / acqua.webp
+https://commons.wikimedia.org/wiki/File:Roma_-_Fontana_dei_Quattro_Fiumi_8311.jpg
+
+Fontana dei Quattro Fiumi Piazza Navona Rome 04 2016 6494.jpg  —  Mariordo (Mario Roberto Durán Ortiz)  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [stemma] / rupe.webp
+https://commons.wikimedia.org/wiki/File:Fontana_dei_Quattro_Fiumi_Piazza_Navona_Rome_04_2016_6494.jpg
+
+Horse of the Fountain of the Four Rivers, Rome.jpg  —  Wilfredo Rodríguez (Wilfredor)  ·  CC0
+atlasAgneseSite.webp [cavallo]
+https://commons.wikimedia.org/wiki/File:Horse_of_the_Fountain_of_the_Four_Rivers%2C_Rome.jpg
+
+Obelisco Agonale in Rome 02.jpg  —  Krzysztof Golik  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [glyphs]
+https://commons.wikimedia.org/wiki/File:Obelisco_Agonale_in_Rome_02.jpg
+
+Fontana dei Quattro Fiumi 2 (14839014823).jpg  —  daryl_mitchell  ·  CC BY-SA 2.0
+atlasAgneseSite.webp [glyphsB, inscriptio]
+https://commons.wikimedia.org/wiki/File:Fontana_dei_Quattro_Fiumi_2_%2814839014823%29.jpg
+
+View from Vittoriano (Rome)3.JPG  —  Pe-Jo  ·  CC BY-SA 3.0
+atlasLoretoSite.webp [frontUpper, valTop] / atlasLoreto.webp [drumBellSun]
+https://commons.wikimedia.org/wiki/File:View_from_Vittoriano_%28Rome%293.JPG
+
+Santa Maria di Loreto e Santissimo Nome di Maria.jpg  —  Suetonius  ·  CC BY-SA 3.0
+atlasLoretoSite.webp [frontShutters, cornerBay]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_e_Santissimo_Nome_di_Maria.jpg
+
+Piazza Foro Traiano - panoramio (1).jpg  —  Mister No  ·  CC BY 3.0
+atlasLoretoSite.webp [orangeFront, plinthT]
+https://commons.wikimedia.org/wiki/File:Piazza_Foro_Traiano_-_panoramio_%281%29.jpg
+
+Colonna Traiana e Chiesa del Santissimo Nome di Maria al Foro Traiano - Roma.jpg  —  Raffaele pagani  ·  CC BY-SA 4.0
+atlasLoretoSite.webp [archedDoor, backDoor, smallWindow]
+https://commons.wikimedia.org/wiki/File:Colonna_Traiana_e_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_-_Roma.jpg
+
+Palazzo Valentini - Prefecture of Rome in 2025.01.jpg  —  CAPTAIN RAJU  ·  CC0
+prefettura.webp / atlasLoretoSite.webp [finestraA, finestraB]
+https://commons.wikimedia.org/wiki/File:Palazzo_Valentini_-_Prefecture_of_Rome_in_2025.01.jpg
+
+Palazzo della Provincia - panoramio (1).jpg  —  Vadim Zhivotovsky  ·  CC BY 3.0
+atlasLoretoSite.webp [quoins]
+https://commons.wikimedia.org/wiki/File:Palazzo_della_Provincia_-_panoramio_%281%29.jpg
+
+0 Palazzo delle Assicurazioni Generali di Venezia.JPG  —  Jean-Pol GRANDMONT  ·  CC BY 4.0
+atlasLoretoSite.webp [generalissima, leoneSanMarco, assicurazioni]
+https://commons.wikimedia.org/wiki/File:0_Palazzo_delle_Assicurazioni_Generali_di_Venezia.JPG
+
+Palais Assurances Générales - Rome (IT62) - 2021-08-25 - 4.jpg  —  Chabe01  ·  CC BY-SA 4.0
+atlasLoretoSite.webp [generaliSouth, altana, loggia, genStone, corbelG]
+https://commons.wikimedia.org/wiki/File:Palais_Assurances_G%C3%A9n%C3%A9rales_-_Rome_%28IT62%29_-_2021-08-25_-_4.jpg
+
+L06 692 Trajansforum, Santissimo Nome di Maria al Foro Traiano.jpg  —  Falk2  ·  CC BY-SA 4.0
+atlasLoretoSite.webp [roseBay, roseSide, whiteBay, archT, sundialT, roseCorner, forumFront, forumAttic, forumAtticR, forumCorner, forumRound, forumSide, forumYard, forumBase, forumWindow, forumBlind, forumRail, forumAnnex, valFront] / soilT.webp
+https://commons.wikimedia.org/wiki/File:L06_692_Trajansforum%2C_Santissimo_Nome_di_Maria_al_Foro_Traiano.jpg
+
+Roma Palazzo Pamphilj ambasciata Brasile.jpg  —  Sergio D’Afflitto (Blackcat)  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [pamTop, pamFront, pamAttic, pamCentre, pamTurret]
+https://commons.wikimedia.org/wiki/File:Roma_Palazzo_Pamphilj_ambasciata_Brasile.jpg
+
+Brazilian Embassy Rome 04 2016 6533.jpg  —  Mariordo (Mario Roberto Durán Ortiz)  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [pamDoor, pamArms, pamGrate, pamNoble]
+https://commons.wikimedia.org/wiki/File:Brazilian_Embassy_Rome_04_2016_6533.jpg
+
+Rare view of Sant'Agnese in Agone Church, as from Piazza Navona, Rome, Italy.jpg  —  Mstyslav Chernov (http://mstyslav-chernov.com/)  ·  CC BY-SA 3.0
+atlasAgneseSite.webp [pamWindow, pamWing, pamOval]
+https://commons.wikimedia.org/wiki/File:Rare_view_of_Sant%27Agnese_in_Agone_Church%2C_as_from_Piazza_Navona%2C_Rome%2C_Italy.jpg
+
+Panoramica di piazza Navona (2).jpg  —  Cm9462  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [navShade]
+https://commons.wikimedia.org/wiki/File:Panoramica_di_piazza_Navona_%282%29.jpg
+
+Piazza Navona Rome.jpg  —  N i c o l a  ·  CC BY 2.0
+atlasAgneseSite.webp [navRed, navPink, navBalcony]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_Rome.jpg
+
+Panoramica di piazza Navona (1).jpg  —  Cm9462  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [collegio]
+https://commons.wikimedia.org/wiki/File:Panoramica_di_piazza_Navona_%281%29.jpg
+
+Cupola del duomo di firenze, vista, palazzo dei canonici e della misericordia (cropped).JPG  —  Sailko  ·  CC BY 3.0
+canonTile.webp
+https://commons.wikimedia.org/wiki/File:Cupola_del_duomo_di_firenze%2C_vista%2C_palazzo_dei_canonici_e_della_misericordia_%28cropped%29.JPG
+
+Palazzo dei Canonici Florenz.jpg  —  Ricardalovesmonuments  ·  CC BY-SA 4.0
+atlasFioreSite.webp [canonici, gelato, souvenirs] / shopsCanon.webp
+https://commons.wikimedia.org/wiki/File:Palazzo_dei_Canonici_Florenz.jpg
+
+Piazza del duomo 14-15, palazzo dei canonici, 05.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [giants, icoRail, icoArch, icoColumn, icoWindow]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_14-15%2C_palazzo_dei_canonici%2C_05.jpg
+
+Erzbruderschaft der Misericordia Florenz.jpg  —  Ricardalovesmonuments  ·  CC BY-SA 4.0
+misericordia.webp / atlasFioreSite.webp [mercPortal, mercClock, mercGrate]
+https://commons.wikimedia.org/wiki/File:Erzbruderschaft_der_Misericordia_Florenz.jpg
+
+Piazza del duomo 18-19-20, palazzo dell'arciconfraternita della misericordia, portale dell'oratorio 01.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [mercDoor]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_18-19-20%2C_palazzo_dell%27arciconfraternita_della_misericordia%2C_portale_dell%27oratorio_01.jpg
+
+Piazza del duomo 18-19-20, palazzo dell'arciconfraternita della misericordia, tabernacolo con la carità di pietro annigoni, 1970, 01.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [mercCoat]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_18-19-20%2C_palazzo_dell%27arciconfraternita_della_misericordia%2C_tabernacolo_con_la_carit%C3%A0_di_pietro_annigoni%2C_1970%2C_01.jpg
+
+Firenze Loggia del Bigallo.jpg  —  Andrzej Otrębski  ·  CC BY-SA 4.0
+bigallo.webp / atlasFioreSite.webp [bigalloEnd, bigalloTab]
+https://commons.wikimedia.org/wiki/File:Firenze_Loggia_del_Bigallo.jpg
+
+IT Florencia 1106 (82) (17230569146).jpg  —  Diego Tirira from Quito, Ecuador  ·  CC BY-SA 2.0
+atlasFioreSite.webp [bigalloGate, bigalloCross, bigalloDoor, bigalloEye]
+https://commons.wikimedia.org/wiki/File:IT_Florencia_1106_%2882%29_%2817230569146%29.jpg
+
+Loggia del Bigallo, Piazza San Giovanni, Florence (26069624314).jpg  —  Dimitris Kamaras from Athens, Greece  ·  CC BY 2.0
+atlasFioreSite.webp [bigalloPaint]
+https://commons.wikimedia.org/wiki/File:Loggia_del_Bigallo%2C_Piazza_San_Giovanni%2C_Florence_%2826069624314%29.jpg
+
+Piazza san giovanni, edifici sul alto sud 01.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [bigalloHouse, yellowHouse, cornerRome, cornerTwo, cornerGlass]
+https://commons.wikimedia.org/wiki/File:Piazza_san_giovanni%2C_edifici_sul_alto_sud_01.jpg
+
+P. s. giovanni, edifici 01.JPG  —  Sailko  ·  CC BY-SA 3.0
+atlasFioreSite.webp [lowerHouse]
+https://commons.wikimedia.org/wiki/File:P._s._giovanni%2C_edifici_01.JPG
+
+Piazza san giovanni 6, casa 01.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [bistro, limeBay]
+https://commons.wikimedia.org/wiki/File:Piazza_san_giovanni_6%2C_casa_01.jpg
+
+Piazza san giovanni 8, casa 02.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [buca, bucaDoor]
+https://commons.wikimedia.org/wiki/File:Piazza_san_giovanni_8%2C_casa_02.jpg
+
+Firenze - Piazza del Duomo (42685702152).jpg  —  Fred Romero from Paris, France  ·  CC BY 2.0
+atlasFioreSite.webp [bianchi, goldBay]
+https://commons.wikimedia.org/wiki/File:Firenze_-_Piazza_del_Duomo_%2842685702152%29.jpg
+
+Piazza del duomo 1r-2r-3r, palazzo gamba (bottegone) 02.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [gamba, gambaBay, cafeWest, cafeEast]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_1r-2r-3r%2C_palazzo_gamba_%28bottegone%29_02.jpg
+
+Piazza del duomo 4r, casa con mostra di vetrine ottocentesco.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [leather, rippleDoor]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_4r%2C_casa_con_mostra_di_vetrine_ottocentesco.jpg
+
+Piazza del duomo 6, angolo via dei servi, casa ghiberti 03.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [ghiberti, ghibertiArms, ghibertiDoor] / ghibertiWest.webp
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_6%2C_angolo_via_dei_servi%2C_casa_ghiberti_03.jpg
+
+Dommuseum Florenz (Museo dell'Opera del Duomo).jpg  —  Ricardalovesmonuments  ·  CC BY-SA 4.0
+atlasFioreSite.webp [museo, museoArch, museoGlass]
+https://commons.wikimedia.org/wiki/File:Dommuseum_Florenz_%28Museo_dell%27Opera_del_Duomo%29.jpg
+
+Museum Facade Opera del Duomo 2015.jpg  —  Giovanni Serafini  ·  CC0
+atlasFioreSite.webp [museoDoor]
+https://commons.wikimedia.org/wiki/File:Museum_Facade_Opera_del_Duomo_2015.jpg
+
+Palazzo Sacrati Florenz 2.jpg  —  Ricardalovesmonuments  ·  CC BY-SA 4.0
+atlasFioreSite.webp [sacratiL, sacratiR, sacratiPortal, sacratiBay, sacratiWindow]
+https://commons.wikimedia.org/wiki/File:Palazzo_Sacrati_Florenz_2.jpg
+
+Piazza del duomo 10 angolo via dell'Oriuolo 34-36-38, palazzo strozzi sacrati, portale su via dell'oriuolo, 02 stemma riccardi strozzi 3 mascherone.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [sacratiCoat]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_10_angolo_via_dell%27Oriuolo_34-36-38%2C_palazzo_strozzi_sacrati%2C_portale_su_via_dell%27oriuolo%2C_02_stemma_riccardi_strozzi_3_mascherone.jpg
+
+Palazzo niccolini al duomo, veduta piazza del duomo 01.JPG  —  Sailko  ·  CC BY-SA 3.0
+atlasFioreSite.webp [niccolini, niccoliniSecond, niccoliniDoor, niccoliniWindow]
+https://commons.wikimedia.org/wiki/File:Palazzo_niccolini_al_duomo%2C_veduta_piazza_del_duomo_01.JPG
+
+Piazza del duomo 30r-31r-32r-33r, casa tacchini 01.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [fiorentini, fiorentiniEast, fiorentiniCafe, fiorentiniTab]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_30r-31r-32r-33r%2C_casa_tacchini_01.jpg
+
+Piazza del duomo 6-1, palazzo naldini del riccio, portale 01.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [naldiniGate]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_6-1%2C_palazzo_naldini_del_riccio%2C_portale_01.jpg
+
+Via dei servi 2-4, palazzo naldini del riccio, 01.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [naldiniWindow, naldiniDoor]
+https://commons.wikimedia.org/wiki/File:Via_dei_servi_2-4%2C_palazzo_naldini_del_riccio%2C_01.jpg
+
+Palazzo Naldini, busto donatello.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreSite.webp [donatelloTab]
+https://commons.wikimedia.org/wiki/File:Palazzo_Naldini%2C_busto_donatello.JPG
+
+Via dei servi 2-4, palazzo naldini del riccio, busto e lapide a donatello, di emilio mancini, 1886, 02.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [donatello]
+https://commons.wikimedia.org/wiki/File:Via_dei_servi_2-4%2C_palazzo_naldini_del_riccio%2C_busto_e_lapide_a_donatello%2C_di_emilio_mancini%2C_1886%2C_02.jpg
+
+L06 693 Basilica Ulpia, Santissimo Nome di Maria al Foro Traiano.jpg  —  Falk2  ·  CC BY-SA 4.0
+atlasLoretoSite.webp [ulpiaBeam, ulpiaSteps, railingU, roseGround, roseGate, roseBlind, forumKeystone, forumBasement] / ulpiaFloor.webp
+https://commons.wikimedia.org/wiki/File:L06_693_Basilica_Ulpia%2C_Santissimo_Nome_di_Maria_al_Foro_Traiano.jpg
+
+20140808 Rome Trajan's Forum 2708.jpg  —  Jakub Hałun  ·  CC BY-SA 4.0
+loretoLead.webp / terraCotta.webp / atlasLoretoSite.webp [valLoft, valGardens, valTen, valPale, valShade, valAwning]
+https://commons.wikimedia.org/wiki/File:20140808_Rome_Trajan%27s_Forum_2708.jpg
+
+Piazza Navona 360 panoramic view 9881px.jpg  —  MatthiasKabel  ·  CC BY-SA 3.0
+atlasAgneseSite.webp [domiziano, domSide, domDoor, domBalcony, domStair, domFrames, domGates, colGlass, colLink, colCorner, colDoor]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_360_panoramic_view_9881px.jpg
+
+01821 Nostra Signora del Sacro Cuore.jpg  —  Rione Colonna  ·  CC BY 4.0
+cuore.webp / atlasAgneseSite.webp [cuoreBase, cuoreGable, cuoreScreen]
+https://commons.wikimedia.org/wiki/File:01821_Nostra_Signora_del_Sacro_Cuore.jpg
+
+Piazza Navona - panoramio (5).jpg  —  Vlad Lesnov  ·  CC BY 3.0
+atlasAgneseSite.webp [cuoreBay]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_-_panoramio_%285%29.jpg
+
+Palazzo de torres lancellotti.jpg  —  Wikiromano  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [torres, torresDoor, torresWindow, torresAttic, torresBay]
+https://commons.wikimedia.org/wiki/File:Palazzo_de_torres_lancellotti.jpg
+
+Palais Braschi - Rome (IT62) - 2021-08-29 - 1.jpg  —  Chabe01  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [braschiBay, braschiBase, braschiRail]
+https://commons.wikimedia.org/wiki/File:Palais_Braschi_-_Rome_%28IT62%29_-_2021-08-29_-_1.jpg
+
+1485RomaMuseoDiRoma.jpg  —  Geobia  ·  CC BY-SA 3.0
+atlasAgneseSite.webp [braschiArch, braschiNorth, braschiBaseN]
+https://commons.wikimedia.org/wiki/File:1485RomaMuseoDiRoma.jpg
+
+Palazzo braschi, esterno, testa di leone con pigna, emblema degli onesti 2.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [braschiLion]
+https://commons.wikimedia.org/wiki/File:Palazzo_braschi%2C_esterno%2C_testa_di_leone_con_pigna%2C_emblema_degli_onesti_2.jpg
+
+Sant Nicola dei Lorenesi Rome.jpg  —  Jensens  ·  Public domain
+atlasAgneseSite.webp [lorenesiBase, lorenesiGable, lorenesiDoor]
+https://commons.wikimedia.org/wiki/File:Sant_Nicola_dei_Lorenesi_Rome.jpg
+
+St. Nicolas - panoramio.jpg  —  Mujaddara  ·  CC BY-SA 3.0
+atlasAgneseSite.webp [lorenesi, lorenesiBand, lorenesiStone, lorenesiNotice, lorenesiShutters, lorenesiGrilles, lorenesiGate, lorenesiUpperSide, lorenesiTufa, lorenesiPatch]
+https://commons.wikimedia.org/wiki/File:St._Nicolas_-_panoramio.jpg
+
+Vicoli di Roma - 02.jpg  —  Edoardo64  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [lorenesiRear, lorenesiBlind]
+https://commons.wikimedia.org/wiki/File:Vicoli_di_Roma_-_02.jpg
+
+Parione - s Nicola dei Lorenesi fascio repubblicano francese P1030725.JPG  —  Lalupa  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [lorenesiLeft, lorenesiRight]
+https://commons.wikimedia.org/wiki/File:Parione_-_s_Nicola_dei_Lorenesi_fascio_repubblicano_francese_P1030725.JPG
+
+Piazza Navona 61-65 in Rome.jpg  —  Krzysztof Golik  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [nav65, nav60, nav65Door]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_61-65_in_Rome.jpg
+
+Piazza Navona 71-73 in Rome.jpg  —  Krzysztof Golik  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [nav71, nav69, nav69Roof, navVine, nav71Attic, nav71Flue]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_71-73_in_Rome.jpg
+
+Piazza Navona 75-84 in Rome (1).jpg  —  Krzysztof Golik  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [nav75, nav75Gate, nav75Stall, nav75Attic]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_75-84_in_Rome_%281%29.jpg
+
+Piazza Navona 75-84 in Rome (2).jpg  —  Krzysztof Golik  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [nav75Bay]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_75-84_in_Rome_%282%29.jpg
+
+Piazza Navona 93-102 in Rome.jpg  —  Krzysztof Golik  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [nav93, nav93Roof, nav93Arch, nav93Door, nav93ArchDoor, nav93Attic, nav93Stripe, nav93Trellis]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_93-102_in_Rome.jpg
+
+Piazza Navona - panoramio (17).jpg  —  Mister No  ·  CC BY 3.0
+atlasAgneseSite.webp [navWhite, navTerra, navDeCupis, navDeCupisBalcony]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_-_panoramio_%2817%29.jpg
+
+Piazza Navona - 360° - 01.jpg  —  Nicholas_Gemini  ·  CC BY-SA 4.0
+atlasAgneseSite.webp [navEFR, navCorsiaNew, navCorsiaShops, navDeCupisGlass, navDeCupisDoor, navDeCupisStall]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_-_360%C2%B0_-_01.jpg
+
+Rom, Blick zur Kirche Nostra Signora del Sacro Cuore.JPG  —  Dguendel  ·  CC BY 3.0
+atlasAgneseSite.webp [cuoreSouth, cuoreNorth, cuoreSouthBay]
+https://commons.wikimedia.org/wiki/File:Rom%2C_Blick_zur_Kirche_Nostra_Signora_del_Sacro_Cuore.JPG
+
+Piazza Navona 76, Roma I.jpg  —  Stefano Vigorelli  ·  CC0
+atlasAgneseSite.webp [nav76, nav76Gate, nav76Top]
+https://commons.wikimedia.org/wiki/File:Piazza_Navona_76%2C_Roma_I.jpg
+
+Nostra Signora del Sacro Cuore Roma.jpg  —  Jensens  ·  Public domain
+atlasAgneseSite.webp [cuoreClosed, cuoreClosedSide]
+https://commons.wikimedia.org/wiki/File:Nostra_Signora_del_Sacro_Cuore_Roma.jpg
+
+Church Sant'Agnese in Agone, Dome and towers, Rome, Italy.jpg  —  Jebulon  ·  CC BY-SA 3.0
+atlasAgnese.webp [agneseRear, piomboA, costaA] / atlasAgneseSite.webp [colegBay, colegOculus, colegCornice, colegPillar, colegGate, colegUpper, cupisWindow, cupisPair] / agneseTile.webp / navCoppi.webp
+https://commons.wikimedia.org/wiki/File:Church_Sant%27Agnese_in_Agone%2C_Dome_and_towers%2C_Rome%2C_Italy.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Interno Navata Contrafacciata Orologio e Portale 1.jpg  —  Zairon  ·  CC BY 4.0
+atlasFioreInside.webp [clock, westIn]
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Contrafacciata_Orologio_e_Portale_1.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Interno Navata Contrafacciata 1.jpg  —  Zairon  ·  CC BY 4.0
+atlasFioreInside.webp [roseL, roseR]
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Contrafacciata_1.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Interno Navata Est 1.jpg  —  Zairon  ·  CC BY 4.0
+shaftF.webp / capitalF.webp
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Est_1.jpg
+
+Campanile Giotto 2.jpg  —  Robur15  ·  CC BY-SA 4.0
+roofGiotto.webp / atlasFiore.webp [roofGiottoE, parapetG, circlesG]
+https://commons.wikimedia.org/wiki/File:Campanile_Giotto_2.jpg
+
+Smf, tomba controfacciata.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [ottoF, corbelF]
+https://commons.wikimedia.org/wiki/File:Smf%2C_tomba_controfacciata.JPG
+
+Smf, tomba antonio dell'orso by tino di camaino 02.JPG  —  Sailko  ·  CC BY 2.5
+westStone.webp / atlasFioreInside.webp [orsoF, angelF, lionF, supF]
+https://commons.wikimedia.org/wiki/File:Smf%2C_tomba_antonio_dell%27orso_by_tino_di_camaino_02.JPG
+
+Smf, tomba antonio dell'orso by tino di camaino 04.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [statueF]
+https://commons.wikimedia.org/wiki/File:Smf%2C_tomba_antonio_dell%27orso_by_tino_di_camaino_04.JPG
+
+Smf, busto e epigrafe giotto by benedetto da maiano.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [giottoF, giottoText]
+https://commons.wikimedia.org/wiki/File:Smf%2C_busto_e_epigrafe_giotto_by_benedetto_da_maiano.JPG
+
+Il buggiano, effigie di filippo brunelleschi, 02.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [filippoF]
+https://commons.wikimedia.org/wiki/File:Il_buggiano%2C_effigie_di_filippo_brunelleschi%2C_02.jpg
+
+Smf, busto e epigrafe filipo brunelleschi (il buggiano).JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [filippoText]
+https://commons.wikimedia.org/wiki/File:Smf%2C_busto_e_epigrafe_filipo_brunelleschi_%28il_buggiano%29.JPG
+
+Smf, busto e epigrafe antonio squarcialupi by benedetto da maiano.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [antonioF, antonioText]
+https://commons.wikimedia.org/wiki/File:Smf%2C_busto_e_epigrafe_antonio_squarcialupi_by_benedetto_da_maiano.JPG
+
+Smf, busto e epigrafe arnolfo di cambio, by ulisse cambi, 1843.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [arnolfoF, arnolfoText]
+https://commons.wikimedia.org/wiki/File:Smf%2C_busto_e_epigrafe_arnolfo_di_cambio%2C_by_ulisse_cambi%2C_1843.JPG
+
+Smf, busto e epigrafe emilio de fabris.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [emilioF, emilioText]
+https://commons.wikimedia.org/wiki/File:Smf%2C_busto_e_epigrafe_emilio_de_fabris.JPG
+
+Luca della robbia, ascensione, 1450 ca.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [robbiaS]
+https://commons.wikimedia.org/wiki/File:Luca_della_robbia%2C_ascensione%2C_1450_ca.jpg
+
+Luca della robbia, resurrezione, 1444.jpg  —  Sailko  ·  CC BY 3.0
+atlasFioreInside.webp [robbiaN]
+https://commons.wikimedia.org/wiki/File:Luca_della_robbia%2C_resurrezione%2C_1444.jpg
+
+Florenz Dom Orgel (1).jpg  —  Gemeinholzer  ·  CC BY-SA 4.0
+atlasFioreInside.webp [organS, organN, orgFence]
+https://commons.wikimedia.org/wiki/File:Florenz_Dom_Orgel_%281%29.jpg
+
+Firenze, cattedrale di Santa Maria del Fiore (58).jpg  —  Gianni Careddu  ·  CC BY-SA 4.0
+atlasFioreInside.webp [zenobiusGlass]
+https://commons.wikimedia.org/wiki/File:Firenze%2C_cattedrale_di_Santa_Maria_del_Fiore_%2858%29.jpg
+
+Santa maria del fiore, tribuna di san zanobi, altare di san zanobi 2.JPG  —  Sailko  ·  CC BY-SA 3.0
+atlasFioreInside.webp [zenobiusReredos, zenobiusChest, zenobiusTable, zenobiusLace]
+https://commons.wikimedia.org/wiki/File:Santa_maria_del_fiore%2C_tribuna_di_san_zanobi%2C_altare_di_san_zanobi_2.JPG
+
+Smf, tomba dipinta pietro corsini by bicci di lorenzo.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [corsini]
+https://commons.wikimedia.org/wiki/File:Smf%2C_tomba_dipinta_pietro_corsini_by_bicci_di_lorenzo.JPG
+
+Smf, tomba fra' luigi marsili, 1439.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [marsili]
+https://commons.wikimedia.org/wiki/File:Smf%2C_tomba_fra%27_luigi_marsili%2C_1439.JPG
+
+Smf, san zanobi by giovanni del biondo.JPG  —  Sailko  ·  CC BY 2.5
+atlasFioreInside.webp [biondo]
+https://commons.wikimedia.org/wiki/File:Smf%2C_san_zanobi_by_giovanni_del_biondo.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 006.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [gloriaN, virginN, malachiteN, eagleBronze, corinthN, daisN, railN, chainN]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_006.JPG
+
+Santo Nome Maria Roma fc05.jpg  —  Fczarnowski  ·  CC BY-SA 3.0
+atlasNomeInside.webp [conchN, intarsiaN]
+https://commons.wikimedia.org/wiki/File:Santo_Nome_Maria_Roma_fc05.jpg
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 019.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [organNome, galleryN, nicheN]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_019.JPG
+
+Santa Maria di Loreto Rome fc03.jpg  —  Fczarnowski  ·  CC BY-SA 3.0
+atlasLoretoInside.webp [goldL, domitillaL, daisL, panelsL, balusterL, behindRail]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_Rome_fc03.jpg
+
+François Duquesnoy, Santa Susanna.jpg  —  Nicola Quirico  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [susannaL]
+https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Duquesnoy%2C_Santa_Susanna.jpg
+
+Santa Maria di Loreto Rome fc01.jpg  —  Fczarnowski  ·  CC BY-SA 3.0
+atlasLoretoInside.webp [croceVault, croceShoulder, croceStone, croceWall, croceMini, croceRail, crocePillar, croceDado, croceFrontal, croceStep]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_Rome_fc01.jpg
+
+Santa maria loreto.jpg  —  Andreas Faessler  ·  CC BY-SA 3.0
+atlasLoretoInside.webp [hexL, bustLL, bustLR, acanthusL, pillarL]
+https://commons.wikimedia.org/wiki/File:Santa_maria_loreto.jpg
+
+Roma, chiesa di Santa Maria di Loreto - Cantoria di sinistra.jpg  —  Pufui PcPifpef  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [choirLeftL]
+https://commons.wikimedia.org/wiki/File:Roma%2C_chiesa_di_Santa_Maria_di_Loreto_-_Cantoria_di_sinistra.jpg
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 013.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [saintsVault, saintsCurve]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_013.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 015.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [josephVault, josephCurve]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_015.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 017.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [crucifixVault, crucifixCurve]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_017.JPG
+
+Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 011.JPG  —  Mattis  ·  CC BY-SA 4.0
+atlasNomeInside.webp [bernardCurve, bernardRose, bernardCap, bernardCapR, bernardWall, bernardStone, bernardCrest, bernardLace, bernardMensa, bernardCarrara, nomePewPanel, nomePewLower, nomePewTop, nomePewBack, nomeRest, nomeKneel, bernardInlay, bernardSeat, bernardSenese, bernardPeach, bernardBianco]
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_011.JPG
+
+Roma - Chiesa di Santa Maria di Loreto - 2023-09-01 00-06-50 001.jpg  —  Rita batacchi  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [conchoidL]
+https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_di_Santa_Maria_di_Loreto_-_2023-09-01_00-06-50_001.jpg
+
+Trajan's Forum in 2018.16.jpg  —  CAPTAIN RAJU  ·  CC BY-SA 4.0
+shaftPatina.webp / atlasLoretoSite.webp [shaftClay]
+https://commons.wikimedia.org/wiki/File:Trajan%27s_Forum_in_2018.16.jpg
+
+ULPIATRAIANA13012024 068A.jpg  —  it:indeciso42  ·  CC BY-SA 4.0
+atlasLoretoSite.webp [capitalU, plaqueU, greyU]
+https://commons.wikimedia.org/wiki/File:ULPIATRAIANA13012024_068A.jpg
+
+Basilica Ulpia (Rome).jpg  —  Yair Haklai  ·  CC BY-SA 4.0
+atlasLoretoSite.webp [calciteT, blockT]
+https://commons.wikimedia.org/wiki/File:Basilica_Ulpia_%28Rome%29.jpg
+
+Parione - s Agnese in Agone interno 1020592.JPG  —  Lalupa  ·  CC BY 2.5
+atlasAgneseInside.webp [altarCross]
+https://commons.wikimedia.org/wiki/File:Parione_-_s_Agnese_in_Agone_interno_1020592.JPG
+
+Interior de Santa Inés en Agonía 02.jpg  —  Álvaro de la Paz Franco  ·  CC0
+atlasAgneseInside.webp [conchE, eustace] / atlasAgoneApse.webp [agEustace]
+https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_02.jpg
+
+Interior de Santa Inés en Agonía 14.jpg  —  Álvaro de la Paz Franco  ·  CC0
+atlasAgneseInside.webp [conchM] / atlasAgoneApse.webp [agEmerentiana, agDrape]
+https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_14.jpg
+
+Interior de Santa Inés en Agonía 16.jpg  —  Álvaro de la Paz Franco  ·  CC0
+atlasAgneseInside.webp [conchC, brassLamp] / atlasAgoneApse.webp [agPortrait]
+https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_16.jpg
+
+Interior de Santa Inés en Agonía 05.jpg  —  Álvaro de la Paz Franco  ·  CC0
+atlasAgneseInside.webp [cherub, choirA, grilleA] / atlasAgoneApse.webp [agGallery]
+https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_05.jpg
+
+Interior de Santa Inés en Agonía 11.jpg  —  Álvaro de la Paz Franco  ·  CC0
+atlasNavonaVaults.webp [gaCornice]
+https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_11.jpg
+
+Interior de Santa Inés en Agonía 12.jpg  —  Álvaro de la Paz Franco  ·  CC0
+atlasAgneseInside.webp [sebastianAngels]
+https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_12.jpg
+
+Interior de Santa Inés en Agonía 13.jpg  —  Álvaro de la Paz Franco  ·  CC0
+atlasAgneseInside.webp [sebastianBody, nicheA]
+https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_13.jpg
+
+Altare di Sant'Agnese.jpg  —  Hugo DK  ·  CC BY 4.0
+atlasAgneseInside.webp [agnesAngels, brecciaA]
+https://commons.wikimedia.org/wiki/File:Altare_di_Sant%27Agnese.jpg
+
+Palazzo gamba, veduta su piazza del duomo 03.jpg  —  Sailko  ·  CC BY 3.0
+stepsF.webp / treadsF.webp
+https://commons.wikimedia.org/wiki/File:Palazzo_gamba%2C_veduta_su_piazza_del_duomo_03.jpg
+
+Piazza Duomo - Florence (IT52) - 2022-08-31 - 1.jpg  —  Chabe01  ·  CC BY-SA 4.0
+courtF.webp
+https://commons.wikimedia.org/wiki/File:Piazza_Duomo_-_Florence_%28IT52%29_-_2022-08-31_-_1.jpg
+
+Firenze - Florence - Piazza del Duomo - View on the East Side of il Campanile di Giotto II.jpg  —  Txllxt TxllxT  ·  CC BY-SA 4.0
+atlasFiore.webp [formelleG, torrePort] / giottoK.webp
+https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Piazza_del_Duomo_-_View_on_the_East_Side_of_il_Campanile_di_Giotto_II.jpg
+
+Firenze, campanile di Giotto (01).jpg  —  Gianni Careddu  ·  CC BY-SA 4.0
+atlasFiore.webp [formelleW]
+https://commons.wikimedia.org/wiki/File:Firenze%2C_campanile_di_Giotto_%2801%29.jpg
+
+Piazza del Duomo Florence 360 view middle.jpg  —  MatthiasKabel  ·  CC BY-SA 3.0
+bayLancet.webp / bayBlind.webp / atlasFiore.webp [bayScreen, bayParapet, towerSide] / bayBase.webp / bayPier.webp
+https://commons.wikimedia.org/wiki/File:Piazza_del_Duomo_Florence_360_view_middle.jpg
+
+Firenze - Florence - Piazza del Duomo - View North on one of il Duomo's Gargoyles.jpg  —  Txllxt TxllxT  ·  CC BY-SA 4.0
+atlasFiore.webp [corbelsN, gargoyle, mosaicN]
+https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Piazza_del_Duomo_-_View_North_on_one_of_il_Duomo%27s_Gargoyles.jpg
+
+Duomo window (61415).jpg  —  Rhododendrites  ·  CC BY-SA 4.0
+atlasFiore.webp [sideCircle]
+https://commons.wikimedia.org/wiki/File:Duomo_window_%2861415%29.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Esterno Coro Est 04.jpg  —  Zairon  ·  CC BY 4.0
+apsF.webp / atlasFiore.webp [apseBase, baccioSwagF, baccioSillF, baccioFaceF, baccioStoneF, baccioLionF]
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Coro_Est_04.jpg
+
+Cattedrale di Firenze simmetria.jpg  —  Assianir  ·  CC BY-SA 3.0
+atlasFiore.webp [blindTrib, blindTop]
+https://commons.wikimedia.org/wiki/File:Cattedrale_di_Firenze_simmetria.jpg
+
+Duomo Firenze terrace (61451p)2.jpg  —  Rhododendrites  ·  CC BY-SA 4.0
+atlasFiore.webp [terraceRail, balusterF, foliageF, naveDentils, morteBack, morteShell, morteCap, morteBeam, morteRim, morteRoof, morteEdge, upperGessoF, baseDrumF, corniceDrumF, pierDrumF, upperWhiteF, lPinnacleF, lBandF, lCapitalF, lFlutesF, lGrilleF, lCurlF, lFlowerF, lIvoryF, lBallF, tribTopF] / terraceDeck.webp
+https://commons.wikimedia.org/wiki/File:Duomo_Firenze_terrace_%2861451p%292.jpg
+
+Florence from the Duomo terrace (61408p).jpg  —  Rhododendrites  ·  CC BY-SA 4.0
+atlasFiore.webp [parapetF]
+https://commons.wikimedia.org/wiki/File:Florence_from_the_Duomo_terrace_%2861408p%29.jpg
+
+Intentionally weathering terracotta on the Duomo (61456).jpg  —  Rhododendrites  ·  CC BY-SA 4.0
+tileF.webp / atlasFiore.webp [gratePot]
+https://commons.wikimedia.org/wiki/File:Intentionally_weathering_terracotta_on_the_Duomo_%2861456%29.jpg
+
+Firenze - Piazza del Duomo (27866237917).jpg  —  Fred Romero from Paris, France  ·  CC BY 2.0
+atlasFioreSite.webp [scallops]
+https://commons.wikimedia.org/wiki/File:Firenze_-_Piazza_del_Duomo_%2827866237917%29.jpg
+
+Piazza del duomo 1r-2r-3r, palazzo gamba (bottegone) 01.jpg  —  Francesco Bini  ·  CC BY-SA 4.0
+atlasFioreSite.webp [gambaVia, gameWindow]
+https://commons.wikimedia.org/wiki/File:Piazza_del_duomo_1r-2r-3r%2C_palazzo_gamba_%28bottegone%29_01.jpg
+
+Piazza San Giovanni (Florence) 2.JPG  —  Freepenguin  ·  CC BY-SA 3.0
+atlasFioreSite.webp [gondi, gondiSide, gondiGate, amberDoor, rollDown]
+https://commons.wikimedia.org/wiki/File:Piazza_San_Giovanni_%28Florence%29_2.JPG
+
+Torrini.JPG  —  Sailko  ·  CC BY-SA 3.0
+atlasFioreSite.webp [shopBand, showcaseL, showcaseM, showcaseR, showcaseFx, gondiInlay, gondiShutters, streetPlaque, annuncia, shopRock]
+https://commons.wikimedia.org/wiki/File:Torrini.JPG
+
+Terrazze del duomo, vedute su via ricasoli.JPG  —  Sailko  ·  CC BY 3.0
+atlasFioreSite.webp [gondiRoof, gondiRow]
+https://commons.wikimedia.org/wiki/File:Terrazze_del_duomo%2C_vedute_su_via_ricasoli.JPG
+
+Santa Maria di Loreto – lanterna, dettaglio.jpg  —  Livioandronico2013  ·  CC BY-SA 4.0
+atlasLoreto.webp [cageBust, cageStone]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_%E2%80%93_lanterna,_dettaglio.jpg
+
+Santa Maria di Loreto (Rome) - Dome.jpg  —  Livioandronico2013  ·  CC BY-SA 4.0
+atlasLoreto.webp [cageShell, cageSoffit, cagePlinth, cageVolute, cageLedge, cageTorch, cageNeck, cageMask]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_(Rome)_-_Dome.jpg
+
+Santa Maria di Loreto (Rome) - dome.jpg  —  Livioandronico2013  ·  CC BY-SA 4.0
+atlasLoreto.webp [loretoDisc, loretoPanelLead, loretoRibLead, loretoSeal]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_(Rome)_-_dome.jpg
+
+Santa Maria di Loreto Vittoriano.jpg  —  Jastrow  ·  Public domain
+atlasLoreto.webp [loretoLeadWhite, loretoSealSide, cageChamber, fornariRoof, fornariMantel, fornariLouvre, fornariBrick, fornariRoofTile, fornariRail, fornariWell]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_Vittoriano.jpg
+
+Roma - Chiesa di Santa Maria di Loreto - 2024-09-27 11-01-38 001.jpg  —  BeshevI  ·  CC BY-SA 4.0
+atlasLoreto.webp [fornariStatue, fornariLatin, fornariLion, fornariTop, fornariBronze, fornariSeraph, fornariAngel, fornariConsole, fornariPlaque, fornariLid, fornariMould, fornariRosette]
+https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_di_Santa_Maria_di_Loreto_-_2024-09-27_11-01-38_001.jpg
+
+Roma - Chiesa di Santa Maria di Loreto - 2024-09-24 14-35-11 001.JPG  —  BeshevI  ·  CC BY-SA 4.0
+atlasLoreto.webp [fornariSkirt, fornariNiche, fornariRiser]
+https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_di_Santa_Maria_di_Loreto_-_2024-09-24_14-35-11_001.JPG
+
+Santa maria di loreto rear view.jpg  —  Panek  ·  CC BY-SA 4.0
+atlasLoretoSite.webp [rectoryBay, rectoryDate, rectoryVoussoir, rectoryGate, rectoryStone, rectoryChannel, rectoryBalcony, rectorySculpt]
+https://commons.wikimedia.org/wiki/File:Santa_maria_di_loreto_rear_view.jpg
+
+Roma - Chiesa di Santa Maria di Loreto - 2023-09-01 00-07-08 001.jpg  —  Rita batacchi  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [loretoDrumLeft, loretoDrumRight, loretoDrumAlt, loretoDrumBand, loretoDrumBandR, loretoDrumBandL, loretoWallPanel]
+https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_di_Santa_Maria_di_Loreto_-_2023-09-01_00-07-08_001.jpg
+
+Cupola of Santa Maria di Loreto.jpg  —  Diana Ringo  ·  CC BY-SA 3.0
+atlasLoretoInside.webp [loretoNorthCanvas]
+https://commons.wikimedia.org/wiki/File:Cupola_of_Santa_Maria_di_Loreto.jpg
+
+Interior of Santissimo Nome di Maria.JPG  —  Sixtus  ·  CC BY-SA 3.0
+atlasNomeInside.webp [tympanN, candelaN]
+https://commons.wikimedia.org/wiki/File:Interior_of_Santissimo_Nome_di_Maria.JPG
+
+Ceiling of the Duomo.jpg  —  Milafirenze  ·  CC BY-SA 4.0
+elders.webp
+https://commons.wikimedia.org/wiki/File:Ceiling_of_the_Duomo.jpg
+
+Firenze, cattedrale metropolitana di Santa Maria del Fiore - Coro da sud.jpg  —  Pufui PcPifpef  ·  CC BY-SA 4.0
+atlasFioreInside.webp [choirStone0, choirStone1, choirStone2, choirTable, choirRust, choirRedOval, choirRedDiamond]
+https://commons.wikimedia.org/wiki/File:Firenze%2C_cattedrale_metropolitana_di_Santa_Maria_del_Fiore_-_Coro_da_sud.jpg
+
+Firenze, cattedrale metropolitana di Santa Maria del Fiore - Coro.jpg  —  Pufui PcPifpef  ·  CC BY-SA 4.0
+atlasFioreInside.webp [choirBrecciaOval, choirBrecciaDiamond, choirPaleOval, choirPaleDiamond]
+https://commons.wikimedia.org/wiki/File:Firenze%2C_cattedrale_metropolitana_di_Santa_Maria_del_Fiore_-_Coro.jpg
+
+Chiesa di Sant'Agnese in Agone 05.jpg  —  Nicholas Gemini  ·  CC BY-SA 4.0
+grate.webp
+https://commons.wikimedia.org/wiki/File:Chiesa_di_Sant%27Agnese_in_Agone_05.jpg
+
+Intérieur Église Sant Agnese Agone - Rome (IT62) - 2021-08-28 - 9.jpg  —  Chabe01  ·  CC BY-SA 4.0
+atlasAgneseInside.webp [neroA, neroA1, neroA2, neroA3, biancoA]
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_%C3%89glise_Sant_Agnese_Agone_-_Rome_%28IT62%29_-_2021-08-28_-_9.jpg
+
+Firenze - Florence - Cattedrale Santa Maria del Fiore - View on one of the 3D Floor Patterns in Multi-Coloured Marble in the Central Nave IV.jpg  —  Txllxt TxllxT  ·  CC BY-SA 4.0
+atlasIntarsia.webp [fiRings, fiRingsEdge, fiWalk, fiPorphyry]
+https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Cattedrale_Santa_Maria_del_Fiore_-_View_on_one_of_the_3D_Floor_Patterns_in_Multi-Coloured_Marble_in_the_Central_Nave_IV.jpg
+
+Firenze - Florence - Cattedrale Santa Maria del Fiore - View on one of the 3D Floor Patterns in Multi-Coloured Marble in the Central Nave V.jpg  —  Txllxt TxllxT  ·  CC BY-SA 4.0
+atlasIntarsia.webp [fiLeaves, fiLeavesEdge, fiCrimson, fiLeafInk] / atlasQuarto.webp [fiSeal]
+https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Cattedrale_Santa_Maria_del_Fiore_-_View_on_one_of_the_3D_Floor_Patterns_in_Multi-Coloured_Marble_in_the_Central_Nave_V.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Interno Navata Pavimento 1.jpg  —  Zairon  ·  CC BY 4.0
+atlasIntarsia.webp [fiScroll]
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Pavimento_1.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Interno Navata Pavimento 2.jpg  —  Zairon  ·  CC BY 4.0
+atlasIntarsia.webp [fiPetals]
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Pavimento_2.jpg
+
+Firenze Cattedrale di Santa Maria del Fiore Interno Navata Pavimento 4.jpg  —  Zairon  ·  CC BY 4.0
+atlasIntarsia.webp [fiStar, fiOctagon, fiKey, fiDash, fiMisia, fiDeep, fiUrnTop, fiUrnClay, fiUrnFoot, fiUrnLug]
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Pavimento_4.jpg
+
+Intérieur Santa Maria Fiore - Florence (IT52) - 2022-08-31 - 2.jpg  —  Chabe01  ·  CC BY-SA 4.0
+atlasIntarsia.webp [fiLabA, fiLabB, fiLabC, fiLabCore]
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Santa_Maria_Fiore_-_Florence_%28IT52%29_-_2022-08-31_-_2.jpg
+
+Sant'Agnese in Agone (Rome) - Dome interior (Wide view).jpg  —  LivioAndronico (Livioandronico2013)  ·  CC BY-SA 4.0
+atlasNavonaVaults.webp [gaSAgnes, gaSebastian]
+https://commons.wikimedia.org/wiki/File:Sant%27Agnese_in_Agone_%28Rome%29_-_Dome_interior_%28Wide_view%29.jpg
+
+Intérieur Église Sant Agnese Agone - Rome (IT62) - 2021-08-28 - 1.jpg  —  Chabe01  ·  CC BY-SA 4.0
+atlasNavonaVaults.webp [gaSanctuary] / atlasAgoneApse.webp [agSummit, agPorphyry, agPorphyryR]
+https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_%C3%89glise_Sant_Agnese_Agone_-_Rome_%28IT62%29_-_2021-08-28_-_1.jpg
+
+Interior de Santa Inés en Agonía 15.jpg  —  Álvaro de la Paz Franco  ·  CC BY-SA 4.0
+atlasAgoneApse.webp [agBowedStone, agMensa, agChancelLamp, agWood, agPanels, agCorbel, agPanelDoor]
+https://commons.wikimedia.org/wiki/File:Interior_de_Santa_In%C3%A9s_en_Agon%C3%ADa_15.jpg
+
+Florència, Santa Maria del Fiore, interior.JPG  —  Joanbanjo  ·  CC BY-SA 3.0
+atlasQuarto.webp [fiAxle, fiSill, fiWheel, fiChain, fiLedger, fiQuarto, fiSpokes, fiPlinth, fiDado, fiWoodGrain]
+https://commons.wikimedia.org/wiki/File:Flor%C3%A8ncia%2C_Santa_Maria_del_Fiore%2C_interior.JPG
+
+Santa Maria del Fiore, Florence Cathedral, interior, 223756.jpg  —  Zde  ·  CC BY-SA 4.0
+atlasQuarto.webp [fiGlazedPanel]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore,_Florence_Cathedral,_interior,_223756.jpg
+
+Dante and His Poem by Domenico di Michelino on the north wall of Santa Maria del Fiore.jpg  —  Yair Haklai  ·  CC BY-SA 4.0
+atlasQuarto.webp [fiBooth, fiCrest, fiPew, fiRosa, fiLace]
+https://commons.wikimedia.org/wiki/File:Dante_and_His_Poem_by_Domenico_di_Michelino_on_the_north_wall_of_Santa_Maria_del_Fiore.jpg
+
+Trevi - s M di Loreto reliquiario 1060405.JPG  —  Lalupa  ·  CC BY-SA 3.0
+atlasLoretoInside.webp [croceReliquie, croceLeft, croceFlank]
+https://commons.wikimedia.org/wiki/File:Trevi_-_s_M_di_Loreto_reliquiario_1060405.JPG
+
+Roma - Chiesa di Santa Maria di Loreto - 2024-09-27 11-02-10 001.jpg  —  BeshevI  ·  CC BY-SA 4.0
+atlasLoretoInside.webp [rossetti, rossettiBlue, rossettiPortrait, rossettiRib]
+https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_di_Santa_Maria_di_Loreto_-_2024-09-27_11-02-10_001.jpg
+
+Santa Maria di Loreto (Rome) - Interior.jpg  —  Diana Ringo  ·  CC BY-SA 3.0
+atlasLoretoInside.webp [carlo, carloGold]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_%28Rome%29_-_Interior.jpg
+
+Santa Maria di Loreto (Rome) - Interior (3).jpg  —  Diana Ringo  ·  CC BY-SA 3.0
+atlasLoretoInside.webp [carloRays, carloSaint, carloVein, carloTaper]
+https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Loreto_(Rome)_-_Interior_(3).jpg
+
+地图轮廓与方位
+© OpenStreetMap contributors，数据许可 ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+圣母百花大教堂 https://www.openstreetmap.org/way/43768260
+乔托钟楼 https://www.openstreetmap.org/way/251650632
+圣依搦斯堂 https://www.openstreetmap.org/way/52333460
+洛雷托圣母堂 https://www.openstreetmap.org/way/140031975
+圣母圣名堂 https://www.openstreetmap.org/relation/1892863
+
+圣若望洗礼堂 https://www.openstreetmap.org/way/166821303
+西门踏步 https://www.openstreetmap.org/way/1272890931
+乔托钟楼东门 https://www.openstreetmap.org/node/4129833605
+佛罗伦萨主教座堂广场 5r https://www.openstreetmap.org/node/4227367341
+其余入口测绘点 4129833601、4129833602、4129833603、4129833604、4129833606、4129833608、4129833609、4129833610。
+四河喷泉 https://www.openstreetmap.org/way/52332687
+阿戈纳莱方尖碑 https://www.openstreetmap.org/way/525728185
+图拉真柱 https://www.openstreetmap.org/relation/3376015
+发掘区挡墙 way 151796778、130189858、151796947、997422638、151796853、836548362、130194288、151797157、836548355、836548344。遗迹踏步 way 997422640、997422641、997422781、997422792、997422784。
+图拉真附近地块 1892857、1892870、1892871、1892872、1892873、1892875、1892877、1892878、2054952、2054953、2054958、2054960、2051650、2051660、2051696、2051718。树位取自 1434927246 至 1434927289 范围内的伞松节点。
+2026 年 12 月 19 日 Overpass 查询，街区和地面保留原始 OSM way / relation 编号。每条数据对应 https://www.openstreetmap.org/ 后接原始类型和编号。地块投影、区域裁剪与点位换算见 scripts/europe/domes/streets.py、blocks.json、piazzas.json 与 pit.js。
+
+屋面高程、坡向与色调
+© Comune di Firenze，Direzione Sistemi Informativi。2023 年 6 月 27 日 LiDAR，0.5 米 DSM / DTM。截取主教座堂广场周边，减地面标高，拟合屋脊和坡面，顶点以厘米为单位取整。
+https://opendata.comune.fi.it/page_dataset_show?id=dsm-lidar-2023
+https://opendata.comune.fi.it/page_dataset_show?id=dtm-lidar-2023
+© Regione Toscana，OFC 2023，0.20 米正射影像。仅统计坡面代表色，不发布正射底图。
+https://www502.regione.toscana.it/geonetwork/srv/api/records/r_toscan%3A66ca3807-815a-4bd1-b626-98ca240d72a2
+https://creativecommons.org/licenses/by/4.0/
+
+历史、尺寸、图纸及建筑研究
+以下文献、图纸与影片仅供参照，未将页面、图纸或影片画面嵌入程序。权利归各原作者或机构。
+
+Rijksmuseum，佛罗伦萨主教座堂平面图 RP-P-OB-39.191，CC0
+https://commons.wikimedia.org/wiki/File:Plattegrond_van_de_Santa_Maria_del_Fiore_te_Florence_Pianta_del_Tempio_de_S._Maria_del_Fiore%2C_ovvero_del_Duomo_di_Firenze_%28titel_op_object%29%2C_RP-P-OB-39.191.jpg
+G. G. De Rossi，洛雷托圣母堂剖面图，1684 年，都灵科学院档案馆，公有领域
+https://commons.wikimedia.org/wiki/File:Spaccato_della_Chiesa_di_Santa_Maria_di_Loreto%2C_1684_-_Archivio_Accademia_delle_Scienze_Torino%2C_Millon_48_13_184.jpg
+
+Opera di Santa Maria del Fiore，建筑历史、尺寸、鼓座玻璃窗和馆藏目录
+https://duomo.firenze.it/en/discover/cathedral/
+https://catalogo.duomo.firenze.it/operedarte/11099
+https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9425/pavimento-marmoreo
+https://duomo.firenze.it/it/opera-magazine/post/11098/il-coro-di-marmo-del-duomo-di-firenze
+https://duomo.firenze.it/en/discover/dome
+https://duomo.firenze.it/en/opera-magazine/post/5017/august-7-1420-the-start-of-construction-of-the-dome
+https://duomo.firenze.it/en/58/giotto-s-bell-tower
+https://duomo.firenze.it/en/opera-magazine/post/6520/the-stained-glass-windows-of-the-drum-of-the-dome-of-santa-maria-del-fiore
+https://duomo.firenze.it/it/40/cupola
+https://duomo.firenze.it/it/opera-magazine/post/11216/il-giudizio-universale-nella-cupola-di-brunelleschi
+https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9152/giorgio-vasari-e-federico-zuccari-giudizio-universale
+https://duomo.firenze.it/it/opera-magazine/post/4707/l-11-agosto-1446-michelozzo-avviava-la-costruzione-della-lanterna-della-cupola
+https://duomo.firenze.it/en/discover/cathedral/9125/
+https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9137/andrea-del-castagno-monumento-a-niccolo-da-tolentino
+https://duomo.firenze.it/it/scopri/museo-dell-opera-del-duomo/le-sale/ingresso-storico/9143/domenico-di-michelino-dante-firenze-e-i-regni-della-divina-commedia-1465
+Armin Kleiner，佛罗伦萨中殿临时座位与壁画，2021 年，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Florence_Cathedral%2C_memorial_frescoes_by_Paolo_Uccello%2C_1436%2C_and_by_Andrea_del_Castagno%2C_1456.jpg
+Zde，佛罗伦萨中殿的坐席范围，2022 年，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore%2C_Florence_Cathedral%2C_interior%2C_223756.jpg
+Zairon，佛罗伦萨中殿石饰细部，2023 年，CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Interno_Navata_Pavimento_3.jpg
+Applied Sciences 11(9), 4268 (2021)，穹顶几何
+https://www.mdpi.com/2076-3417/11/9/4268
+Museo Galileo，穹顶标高和四座盲龛外廊。Sanpaolesi，《Bollettino d’Arte》图 11。Ricci，八角形的对角线和边长差。
+https://brunelleschi.imss.fi.it/itinerari/luogo/CupolaSantaMariaFiore.html
+https://brunelleschi.imss.fi.it/itinerari/galleria/CupolaSantaMariaFiore_5119.html
+https://bollettinodarte.cultura.gov.it/wp-content/uploads/Importer/1481821448639_05_-_Sanpaolesi_11.pdf#page=8
+https://cseweb.ucsd.edu/~pasquale/mathinrome/2018/RicciPaper.pdf#page=5
+Corazzi，《Nel cuore della cupola del Brunelleschi》，上廊标高、两廊高差、圆窗双斜面与净口直径
+https://disegnarecon.univaq.it/ojs/index.php/disegnarecon/article/viewFile/24/19#page=4
+Corazzi、Bertacchi，八瓣构图与穹面摄影测量
+https://disegnarecon.univaq.it/ojs/index.php/disegnarecon/article/download/11/7#page=3
+鼓座两层内廊和圣名堂鼓座对照照片，未取作贴图
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_%28Florence%29_-_Frescos_inside_the_dome_by_Giorgio_Vasari.jpg
+https://commons.wikimedia.org/wiki/File:Duomo_di_firenze%2C_affresco_vasari-zuccari%2C_0.JPG
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_cupola_fresco_central.jpg
+https://commons.wikimedia.org/wiki/File:Rome,_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_022.JPG
+The Eye of Florence，鼓座朝向比照
+https://artofguitar.me/pages/the-eye-of-florence
+
+Turismo Roma，罗马教堂建筑史
+https://www.turismoroma.it/it/luoghi/chiesa-di-santagnese-agone
+https://www.turismoroma.it/en/places/church-santa-maria-di-loreto-al-foro-traiano
+https://www.turismoroma.it/en/places/church-santissimo-nome-di-maria-al-foro-traiano
+https://www.turismoroma.it/it/luoghi/chiesa-di-santa-maria-di-loreto-al-foro-traiano
+https://www.turismoroma.it/it/luoghi/chiesa-del-santissimo-nome-di-maria-al-foro-traiano
+洛雷托正门浮雕的修复、堂区建筑与室内陈设。圣名堂的八窗鼓座和构造说明。
+https://www.acantorestauri.it/portfolio/santa-maria-di-loreto-roma/
+https://www.info.roma.it/monumenti_dettaglio.asp?ID_schede=542
+https://www.lechiesediroma.info/santa-maria-di-loreto.html
+https://chieseitaliane.chiesacattolica.it/chieseitaliane/AccessoEsterno.do?Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano__Roma=&code=86922&mode=guest&type=auto
+Piero Patacci，Cupole di Roma，高度汇编
+https://pieropatacci.wordpress.com/cupole-di-roma-2/
+Churches of Rome，平面和分区说明
+https://www.churches-of-rome.info/CoR_Info/SAA-109/SAiA109.pdf
+https://www.churches-of-rome.info/CoR_Info/SAA-109/PlanLegend.pdf
+圣依搦斯堂历史图纸、壁画归属和现场
+ETH Zürich, Baugeschichte II 2023，Barock I。94 页为 De Rossi 1684 年平面，98 页为剖面与 Borromini 圈梁，99 页为 Albertina 所藏穹顶剖面 Az Rom 59。
+https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Lehrveranstaltungen/Vorlesungen/2023_FS/Bachelor_BaugeschichteII/26_Barock.pdf#page=94
+https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Lehrveranstaltungen/Vorlesungen/2023_FS/Bachelor_BaugeschichteII/26_Barock.pdf#page=98
+Istituto Centrale per la Grafica 所藏 Venturini 雕版，S-FC131699，作品元数据
+https://www.calcografica.it/stampe/inventario.php?id=S-FC131699
+Sant’Agnese in Agone，Ciro Ferri 和 Giovanni Battista Gaulli
+https://www.santagneseinagone.org/gli-artisti-di-s-agnese-in-agone/
+Sant’Agnese in Agone，主祭坛、圣艾玛仁齐娅与圣策肋济亚两侧浮雕的教堂说明
+https://www.santagneseinagone.org/altare-maggiore/
+https://www.santagneseinagone.org/santa-emerenziana/
+https://www.santagneseinagone.org/santa-cecilia/
+纳沃纳广场东侧圣心教堂。两侧通道与中殿等高，广场一侧现为后立面。屋面分区参照下列两期 AGEA 航片，局部瓦样取自本广场 Eitch 转角，详见摄影作品署名。
+https://www.turismoroma.it/it/luoghi/chiesa-di-nostra-signora-del-sacro-cuore-piazza-navona
+https://www.churches-of-rome.info/CoR_Info/NSdSCaPN-382/NSdSC382.pdf
+https://www.churches-of-rome.info/CoR_Info/NSdSCaPN-382/PlanLegend.pdf
+Livioandronico2013，穹隅及筒拱的另一幅正仰实拍，仅供对照，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Sant%27Agnese_in_Agone_%28Rome%29_-_Dome_interior.jpg
+Churches of Rome，洛雷托圣母堂和圣母圣名堂
+https://www.churches-of-rome.info/CoR_Info/SMdL%20081/SMdLaFT.pdf
+https://www.churches-of-rome.info/CoR_Info/SNdM%20119/SNdMaFT119.pdf
+https://www.churches-of-rome.info/CoR_Info/SNdM%20119/PlanLegend.pdf
+
+图纸补充
+Rijksmuseum，乔托钟楼平面、立面与纵剖 RP-P-OB-39.205，CC0
+https://commons.wikimedia.org/wiki/File:Campanile_van_de_Santa_Maria_del_Fiore_te_Florence_Pianta%2C_et_Alzati_Esteriore%2C_et_interio_%28titel_op_object%29%2C_RP-P-OB-39.205.jpg
+Bibliothèque nationale de France，Robert de Cotte，洛林人圣尼古拉教堂图纸，公有领域
+https://commons.wikimedia.org/wiki/File:%28Rome%29_St_Nicolas_de_la_nation_%28lorraine%29_a_cost%C3%A9_de_la_place_Navon%28e%29_-_dessin_-_Robert_de_Cotte_-_btv1b55000613q.jpg
+Turismo Roma 和 Churches of Rome，洛林人圣尼古拉教堂位置、穹顶与正面
+https://www.turismoroma.it/it/luoghi/chiesa-di-san-nicola-dei-lorenesi
+https://www.churches-of-rome.info/CoR_Info/SNdL%20430/SNdLorenesi430.pdf
+SteO153，洛林人圣尼古拉堂左侧邻屋转角与层线，仅供比对
+https://commons.wikimedia.org/wiki/File:SanNicolaLorenesi-Facciata01-SteO153.JPG
+Museo di Roma，布拉斯基宫梯形街区和内院
+https://museodiroma.it/it/sede/palazzo_braschi/l_architettura_e_le_decorazioni
+
+佛罗伦萨主教座堂、教堂广场与圣若望洗礼堂
+Opera di Santa Maria del Fiore，建筑尺寸、施工史、门窗与侧立面分段
+https://duomo.firenze.it/it/38/cattedrale-di
+https://catalogo.duomo.firenze.it/beniarchitettonici/4858
+https://catalogo.duomo.firenze.it/beniarchitettonici/5290
+Repertorio delle Architetture Civili di Firenze、Hotel Duomo Firenze，主教座堂广场 1 号 Palazzo Ranieri Gondi 的沿革与临街方位
+https://www.palazzospinelli.org/architetture/stampa.asp?ID=826
+https://www.hotelduomofirenze.it/it/chi-siamo/
+Opera di Santa Maria del Fiore，洗礼堂与大门雕像
+https://duomo.firenze.it/en/discover/baptistry
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/8623/lorenzo-ghiberti-porta-nord-del-battistero
+https://duomo.firenze.it/en/opera-magazine/post/4454/art-on-the-move-andrea-pisano-s-door
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-del-paradiso/9199/andrea-sansovino-e-innocenzo-spinazzi-battesimo-di-cristo
+Frontiers in Built Environment 6:40，洗礼堂的尺寸与结构模型
+https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2020.00040/full
+Opera di Santa Maria del Fiore，雕像与人物纪念碑
+https://duomo.firenze.it/it/opera-magazine/post/4494/le-statue-dei-giganti
+https://duomo.firenze.it/en/opera-magazine/post/11586/the-cathedral-and-its-heroes
+https://catalogo.duomo.firenze.it/operedarte/6815
+Ministero della Cultura，广场沿街建筑资料
+https://catalogo.beniculturali.it/detail/ArchitecturalOrLandscapeHeritage/0900376814
+
+Opera di Santa Maria del Fiore 馆藏及教堂原位目录
+吉贝尔蒂大玫瑰窗 https://duomo.firenze.it/en/discover/cathedral/9064/
+西墙两侧圆窗 https://duomo.firenze.it/en/discover/cathedral/9135/
+保罗·乌切洛的时钟 https://duomo.firenze.it/en/discover/cathedral/9065/
+奥尔索主教墓 https://duomo.firenze.it/en/discover/cathedral/9134/
+奥托博尼石棺，身份有争议 https://duomo.firenze.it/en/discover/cathedral/9136/
+乔托纪念碑 https://duomo.firenze.it/en/discover/cathedral/9066/
+布鲁内莱斯基纪念碑 https://duomo.firenze.it/en/discover/cathedral/9069/
+阿尔诺尔福纪念碑 https://duomo.firenze.it/en/discover/cathedral/9074/
+斯夸尔恰卢皮纪念碑 https://duomo.firenze.it/en/discover/cathedral/9075/
+德法布里斯纪念碑 https://duomo.firenze.it/en/discover/cathedral/9150/
+比昂多纪念碑 https://duomo.firenze.it/en/discover/cathedral/9067/
+马尔西利纪念碑 https://duomo.firenze.it/en/discover/cathedral/9145/
+科尔西尼纪念碑 https://duomo.firenze.it/en/discover/cathedral/9147/
+唱诗班席 https://duomo.firenze.it/en/discover/cathedral/9153/
+北侧第三跨，圣弥额尔与圣保禄等 https://duomo.firenze.it/en/discover/cathedral/9146/
+北侧第四跨，圣路易与圣若望等 https://duomo.firenze.it/en/discover/cathedral/9154/
+南侧第三跨，圣泽诺比乌斯与圣雷帕拉塔等 https://duomo.firenze.it/en/discover/cathedral/9156/
+南侧第四跨，施洗者约翰与国王路易等 https://duomo.firenze.it/en/discover/cathedral/9155/
+
+广场踏步与栏杆观察照片
+Sailko，CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Veduta_di_p._del_duomo_dalla_misericordia.JPG
+Freepenguin，CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Piazza_San_Giovanni_%28Florence%29_4.JPG
+Francesco Bini，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Firenze%2C_piazza_del_duomo%2C_veduta_verso_il_museo_dell%27opera.jpg
+Zairon，CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Firenze_Battistero_di_San_Giovanni_Esterno_Portale_1.jpg
+Chabe01，CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Campanile_Giotto_-_Florence_%28IT52%29_-_2022-08-31_-_8.jpg
+
+图拉真柱、乌尔皮亚大殿与街面
+Roma Capitale，图拉真柱、乌尔皮亚大殿与瓦伦蒂尼宫
+https://www.turismoroma.it/it/luoghi/colonna-traiana
+https://www.turismoroma.it/it/luoghi/basilica-ulpia-nel-foro-di-traiano
+https://www.turismoroma.it/it/luoghi/palazzo-valentini
+https://sovraintendenzaroma.it/node/109281
+拉齐奥大区地图门户，AGEA 2014、2023 年正射影像，2026-12-20 查看。仅用于目视核对瓦伦蒂尼宫庭院、纳沃纳广场屋脊和天井的分布，未将影像作为纹理或随场景发布。两期高屋面有明显视差，不能据其像素判读实际檐高。
+WMS 1.1.1 图层 geonode:2014_AGEA_25833_COG、geonode:2023_AGEA_25833_COG
+https://geoportale.regione.lazio.it/geoserver/wms?service=WMS&version=1.1.1&request=GetCapabilities
+Roger B. Ulrich，图拉真柱几何、浮雕与基座
+https://www.trajans-column.org/?page_id=100
+https://www.trajans-column.org/?page_id=208
+SAC、Artribune 与 Roma si trasforma，2023 年后复立的两层柱列、施工现场，Monkeys Video Lab
+https://www.sacspa.eu/projects/basilica-ulpia-foro-di-traiano/
+https://www.artribune.com/arti-visive/archeologia-arte-antica/2023/12/basilica-ulpia-ricostruzione-colonnato-foro-traiano-roma/
+https://www.romasitrasforma.it/en/intervento/culture/restoration-basilica-ulpia
+Archivio Centrale dello Stato，意大利忠利保险大楼的底层拱廊平面
+https://acs.cultura.gov.it/wp-content/uploads/2020/03/Quaderno-8.pdf#page=20
+
+纳沃纳广场与四河喷泉
+Roma Capitale，四河喷泉藏品 MMM1000971 与阿戈纳莱方尖碑
+https://simartweb.comune.roma.it/dettaglio-bene/-429845020
+https://www.turismoroma.it/it/node/1285
+https://www.turismoroma.it/it/page/gli-obelischi
+Rendiconti Lincei，四座河神的雕塑、方向与石材
+https://link.springer.com/article/10.1007/s12210-020-00946-2
+Turismo Roma，潘菲利宫、耶稣圣心圣母堂、洛林人圣尼古拉教堂
+https://www.turismoroma.it/it/luoghi/palazzo-pamphilj
+https://www.turismoroma.it/sites/default/files/1218_borromini_it.pdf#page=18
+https://www.turismoroma.it/it/luoghi/chiesa-di-nostra-signora-del-sacro-cuore-piazza-navona
+https://www.turismoroma.it/it/luoghi/chiesa-di-san-nicola-dei-lorenesi
+https://www.turismoroma.it/it/node/1452
+Rerum Romanarum、Museo di Roma、École française de Rome、Info Roma，广场沿街楼群
+https://www.rerumromanarum.com/2021/01/palazzo-pamphilj.html
+https://www.museodiroma.it/it/sede/palazzo_braschi/l_architettura_e_le_decorazioni
+https://www.efrome.it/place-navone/
+https://www.info.roma.it/monumenti_dettaglio.asp?ID_schede=171
+
+实拍影像
+Wknight94，2008 年佛罗伦萨主教座堂西立面与乔托钟楼，CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_facade.ogv
+Wknight94，洗礼堂与教堂立面，CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Battistero_di_San_Giovanni,_Santa_Maria_del_Fiore.ogv
+Joergsam，佛罗伦萨 2003 影像，CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Florenz2003Video.ogv
+
+Storyblocks 公开预览，仅供比对，版权归原权利人
+纳沃纳广场航拍  ·  OlegBog  ·  2.21 / 13.78 / 24.81 秒
+https://www.storyblocks.com/video/stock/an-aerial-view-showcasing-the-beautiful-piazza-navona-located-in-the-heart-of-rome-italy-353255205
+圣依搦斯堂屋顶  ·  Hanna  ·  1.24 / 7.74 / 13.93 秒
+https://www.storyblocks.com/video/stock/aerial-view-of-piazza-navona-in-rome-italy-on-a-sunny-bright-day-352668520
+圣依搦斯堂夜景  ·  Hanna  ·  1.26 / 7.86 / 14.15 秒
+https://www.storyblocks.com/video/stock/aerial-view-of-piazza-navona-at-night-with-backlight-in-rome-italy-353086924
+圣依搦斯堂穹顶内景  ·  mirrorobserver  ·  1.51 / 9.44 / 16.99 秒
+https://www.storyblocks.com/video/stock/rome-italy-july-29th-2025-interior-dome-of-santagnese-in-agone-with-baroque-frescoes-golden-architectural-details-and-sacred-religious-artwork-in-historic-cathedral-352583458
+洛雷托圣母堂及图拉真柱  ·  Filipe Samora  ·  4.31 秒
+https://www.storyblocks.com/video/stock/establishing-shot-of-the-santa-maria-di-loreto-church-and-trajans-column-in-rome-italy-created-in-113-ad-by-apollodorus-of-damascus-352633874
+图拉真广场双堂街景  ·  starpikstock  ·  .92 / 5.72 / 10.30 秒
+https://www.storyblocks.com/video/stock/street-scape-of-the-ancient-centre-of-rome-italy-santa-maria-di-loreto-and-trajan-column-walking-people-old-buildings-352443172
+圣母圣名堂及图拉真柱  ·  aerocaminua  ·  1.20 / 7.48 / 13.46 秒
+https://www.storyblocks.com/video/stock/view-on-trajans-column-and-the-church-of-the-holy-of-mary-at-the-trajan-forum-rome-italy-352109178
+图拉真广场暮色  ·  aerocaminua  ·  1.15 / 7.20 / 12.96 秒
+https://www.storyblocks.com/video/stock/basilica-ulpia-ruins-and-the-trajans-column-on-a-sunny-day-rome-italy-352001682
+圣母百花大教堂穹顶  ·  Mti videos  ·  2.58 / 16.10 / 28.98 秒
+https://www.storyblocks.com/video/stock/aerial-drone-view-of-cathedral-of-santa-maria-del-fiore-in-florence-italy-showcasing-brunelleschis-iconic-dome-gothic-architecture-marble-facade-and-historic-cityscape-359136820
+佛罗伦萨钟楼与中殿  ·  Amazing Aerial  ·  1.71 / 10.70 / 19.25 秒
+https://www.storyblocks.com/video/stock/aerial-view-of-cathedral-of-santa-maria-del-fiore-a-gothic-style-church-in-florence-downtown-at-sunset-florence-tuscany-italy-348843559
+佛罗伦萨末日审判壁画  ·  Filipe Samora  ·  1.42 / 8.90 / 16.01 秒
+https://www.storyblocks.com/video/stock/florence-italy-10-march-2024-the-last-judgement-frescoes-of-the-brunelleschis-dome-covering-3600-square-meters-at-the-florence-cathedral-cattedrale-di-santa-maria-del-fiore-tuscany-italy-352653632
+
+
+佛罗伦萨第三、四跨和北侧廊
+Rijksmuseum RP-P-OB-39.191 平面图按既有 CC0 图版查读。石色、光斑与遮挡另按实景照片。
+Opera di Santa Maria del Fiore（地坪专题和馆藏图纸）
+https://duomo.firenze.it/it/opera-magazine/post/4758/il-pavimento-di-santa-maria-del-fiore-il-tappeto-di-marmo-per-la-cattedrale-del-granduca
+https://catalogo.duomo.firenze.it/disegni/5550
+https://catalogo.duomo.firenze.it/operedarte/5654
+https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9143/domenico-di-michelino-dante-firenze-e-la-divina-commedia
+只作镜头与图案比对，无影片帧打包
+Opera di Santa Maria del Fiore  ·  00:06、00:09、00:22–00:30、01:08–01:14
+https://www.youtube.com/watch?v=Z0VtWKrbVfo
+VR World 360  ·  00:29、00:40、00:42–00:54
+https://www.youtube.com/watch?v=HIc3-XP6IeU
+Arnaud 25 · Santa Maria del Fiore 0036.jpg · CC BY-SA 3.0，仅测五圆中心与相邻石缝
+https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Fiore_0036.jpg
+Yair Haklai（2019）与 Zde（2022）实拍优先确定木门和但丁上方窗框。Joanbanjo（2011）的临时拦绳只保留靠墙一段。其余逐块照片出处见上。
+第三跨 fiSeal 只取 Txllxt TxllxT 同幅照片中的花心与石料。第四跨 fiLace、fiRosa 的白底、条石和红石均取自 Yair Haklai 同一幅照片。各摄影者、文件页与许可见上。
+
+圣母圣名堂，圣伯尔纳铎小堂
+Churches of Rome 的平面图第 11 小堂与说明第 5 页。只作方位、题材和年代核对。
+https://www.churches-of-rome.info/CoR_Info/SNdM%20119/PlanLegend.pdf
+https://www.churches-of-rome.info/CoR_Info/SNdM%20119/SNdMaFT119.pdf#page=5
+Mattis 的 011、012 号照片均拍于 2015 年 5 月 6 日。分别用于白石栏、祭坛、大小画作、可见石材与铺地细节。照片重投影后，遮在画面前的蜡烛、十字架等窄条用相邻像素过渡。具体作者与授权链接见相应贴图条目。背面与长椅遮挡部分为估算。
+Annas Rom Guide · Leif og Anne-Birgitte Larsson。2008 年 7 月 18 日更新的图页。ssnmmidtvside073148 与 ssnmhoejalterc073149 只作旧照构件定位与铺地尺寸估计。仅保留数字参照，未随场景分发原片或贴图。座椅位置按 Mattis 2015 年的画面。
+https://www.annasromguide.dk/sevaerdigheder/forumdalbygninger/forumdalfotos/ssnomedimariafotos.html
+
+洛雷托圣母堂的四座半圆小堂
+Churches of Rome 平面第 3、5、10、12 号及 Side Chapels 段，用于方位、画题、木苦像及八个圣物盒的数量。平面仅留数字标注。
+https://www.churches-of-rome.info/CoR_Info/SMdL%20081/PlanLegend.pdf
+https://www.churches-of-rome.info/CoR_Info/SMdL%20081/SMdLaFT.pdf#page=6
+BeshevI 的两幅堂内照片按照片页与 EXIF 拍于 2023 年 3 月 30 日，文件名中的 2024 日期为原名的一部分。Fczarnowski 2012 年的苦像小堂全景配合 Lalupa 的正面近照。Diana Ringo 连拍的两张照片分别对应圣嘉禄小堂上下两段。各贴图的原片作者、文件页与授权详见上方 atlasLoretoInside.webp 条目。
+以上照片经裁切、重投影或分件处理。立体烛台后方被遮盖的窄带仅用同片相邻像素插值。三贤士的祭台纹饰从可见的一侧镜像补全。未分发参观者、前排遮挡或外部视频片段。圣加大肋纳及圣嘉禄小堂缺少完整侧壁与穹顶实拍，未挪用另一处的壁画。
+
+洛雷托主祭坛石栏与平地
+从入口向内，Livioandronico2013 近照中的横条、两道环、前排三个八角框和栏间一个八角框位于同一平面。按平面图第 6 号的狭口和两幅实拍调整石栏纵深，首级台阶在绳后。实际高度仍为估计。Fczarnowski 近照用于核对柱式、石框边数和台阶。纹理的原片、原作者与许可分别列在 atlasLoretoInside 和 laneL 条目。
+laneL 保留 Livioandronico2013 原片透视校正后的局部纹理和斜向石纹。深浅石带与几何边线按照片逐条放样，微细石纹取自 Poly Haven 的 White Marble（Dario Barresi，CC0）。平面图无标尺，部分侧边、灯具背面、被长凳挡住的石缝及礼仪布置仍简化。Rita batacchi 的入口远照用于复核中央石盘。Andreas Faessler 的 Santa maria loreto.jpg 和 Livioandronico2013 的 Santa Maria di Loreto (Rome) - Intern.jpg 用于从其他位置检查横带与石框的相对高度。尚无可确认对应角度的室内影片。
+
+圣母百花大教堂外穹、灯亭和后殿
+Opera di Santa Maria del Fiore，穹顶与灯亭。按馆藏 8639 和剖面模型 9224 对照八边形、八道卷托和开放廊道。东南段拱廊和花果饰带另核对 9215 和 9213。
+https://duomo.firenze.it/it/40/cupola
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-della-cupola/8639/filippo-brunelleschi-modello-architettonico-della-lanterna
+https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-della-cupola/9224/modello-della-lanterna
+https://duomo.firenze.it/it/scopri/museo-dell-opera-del-duomo/le-sale/galleria-della-cupola/9215/baccio-d-agnolo-sezione-del-fregio-del-tamburo-della-cupola-replica
+https://duomo.firenze.it/it/scopri/museo-dell-opera-del-duomo/le-sale/galleria-della-cupola/9213/baccio-d-agnolo-protomi-leonine
+Museo Galileo，双层穹壳的结构。外覆陶瓦另读实景照片。
+https://brunelleschi.imss.fi.it/itinerari/multimediale/LaStrutturaDellaCupola.html
+Dale Musselman，2003 年南侧小门位置复核，未取像素。
+https://commons.wikimedia.org/wiki/File:Firenze-cupola.jpg
+
+西坡与西南坡的瓦列、风化和圆孔取自 Dudva 的乔托钟楼视角。白肋和鼓座取自 Jebulon 的露台照片。南后殿小穹面上部、灯亭石饰、铁栅和金箔依据 Rhododendrites 的露台实拍，下部瓦列及石栏取自 Julian Lupyan 仰拍，东南廊细部取自 Zairon 的东侧照。原作归属与许可见上方各图集条目。照片经局部复正、分列重采样、亮度校正和曲面映射。未拍到的方位复用同座教堂相邻部位。未复制原片游客。顶层平台的驻足人群使用 Digital Reality Lab 的 HSRD-100（CC BY 4.0），位置与朝向按远景观感布置，同一模特会重复出现。详情见 people/CREDITS.txt。
+https://huggingface.co/datasets/digitalrealitylab/HSRD-100
+https://creativecommons.org/licenses/by/4.0/
+
+西北坡的独立影像、部分石肋与基座、灯亭外饰及鎏金铜球的新取材见 fiore/CREDITS.txt。影像复正及取样入口为 scripts/europe/domes/fiore_costole.py。外表采用陶瓦纹理，未将两层穹壳之间的结构性砖砌法画成室外瓦面。
+
+纳沃纳广场 · 圣依搦斯堂外部
+门廊、三道门、门楣天使头像、科林斯柱、阶前铁栏、塔脚和石板采样由 Wilfredo Rodríguez（Wilfredor）的 d3_0 原作裁出，遮挡部位由同一扇门或相邻石面补齐。中门为参观通行开双扇铁栅。灰色铅皮表面另用 Jebulon 与 Jean-Pol GRANDMONT 所摄的穹顶。以上取材各自许可与图集分区详见前表。
+Sant’Agnese in Agone，建筑沿革
+https://www.santagneseinagone.org/ricostruzioni-e-architettura/
+De Rossi，1684 年平面、立面与剖面，ETH Zürich 教学资料，PDF 第 94、97、98 页
+https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Lehrveranstaltungen/Vorlesungen/2023_FS/Bachelor_BaugeschichteII/26_Barock.pdf#page=94
+Albertina，AZRom 61，穹顶和灯亭剖面设计稿。历史方案不直接当作落成尺寸。
+https://sammlungenonline.albertina.at/objects/117060/rom-sant-agnese-kuppel-und-laterne-schnittschema
+Andrea Busiri Vici jr.，《La cancellata di Sant’Agnese a Piazza Navona》，Strenna dei Romanisti，1969 年，铁栏图版、实物照及 1853 年 3 月提案记述
+https://www.gruppodeiromanisti.it/wp-content/uploads/2014/10/1969-parte-1-pp.-1-175.pdf#page=51
+Barbara Buonomo，《Piazza Navona. Trasformazione e stratificazione》，第 174 页图 122。按剖面粗估广场与室内高差，未采用下一图的方案。
+https://tesidottorato.depositolegale.it/bitstream/20.500.14242/99537/4/tesi_low.pdf#page=198
+Fallaner，Rome Sant’Agnese in Agone 2020 P01 facade.jpg，CC BY-SA 4.0。广场南端侧照用于复核铁栏转角、九道踏步、钟塔开口与道路设施。
+https://commons.wikimedia.org/wiki/File:Rome_Sant%27Agnese_in_Agone_2020_P01_facade.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+圣母圣名堂穹顶、圆窗及灯亭 · nome-metallo.webp
+Jastrow · Santissimo Nome di Maria Vittoriano · Public domain
+https://commons.wikimedia.org/wiki/File:Santissimo_Nome_di_Maria_Vittoriano.jpg
+Wilfredo Rodríguez (Wilfredor) · Dome of Santissimo Nome di Maria al Foro Traiano, Rome · CC0
+https://commons.wikimedia.org/wiki/File:Dome_of_Santissimo_Nome_di_Maria_al_Foro_Traiano%2C_Rome.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+从两张原图沿可见接缝裁取四瓣金属覆面、双肋、圆窗卷饰、檐口、灯亭柱头、窗格、单面倾斜的深色挡板和顶罩，沿曲面展开并作颜色校正。13 道横缝分出 14 段覆面。未见的另四瓣使用相邻未带修补记号的金属条。教堂目录未注明覆面的金属成分。侧窗沿用正面雕饰，灯亭细杆、柱头背面、卷口与暗部有简化。
+另用 Jakub Hałun 的 2708、Jorge Franganillo 的 52363640526 与 John Samuel 的 01 三张照片复查外露肋宽、檐口转折和圆窗直径。原作与许可见前表。
+街面复核 · СССР (The Cosmonaut) · Chiesa del Santissimo Nome di Maria al Foro Traiano · CC BY-SA 2.5 CA
+https://commons.wikimedia.org/wiki/File:Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano.jpg
+https://creativecommons.org/licenses/by-sa/2.5/ca/
+
+圣母圣名堂后殿、镀金华盖、烛台和小立像 · nome-abside.webp
+Mattis · Rome, Chiesa del Santissimo Nome di Maria al Foro Traiano 005.JPG / 006.JPG · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_005.JPG
+https://commons.wikimedia.org/wiki/File:Rome%2C_Chiesa_del_Santissimo_Nome_di_Maria_al_Foro_Traiano_006.JPG
+https://creativecommons.org/licenses/by-sa/4.0/
+裁取两张原图，适度提亮深色石面，分离拱格、金冠、流苏和底座。被金冠遮住的底面用相邻石材作近似。上述派生贴图同以 CC BY-SA 4.0 分享。
+灯光与机位对照 · Fczarnowski · Santo Nome Maria Roma fc05.jpg · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Santo_Nome_Maria_Roma_fc05.jpg
+采光差异对照 · Sixtus · Interior of Santissimo Nome di Maria.JPG · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Interior_of_Santissimo_Nome_di_Maria.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+两张对照照片未用于 nome-abside.webp。暖灯效果按 fc05 估计，2012 年 11 月的实际拍摄时刻未核实。

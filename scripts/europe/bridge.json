@@ -1,0 +1,903 @@
+[
+  {
+    "slot": 1,
+    "name": "svatý Salvator se svatými Kosmou a Damiánem",
+    "side": "N",
+    "osm": 1326780320,
+    "centerXZ": [
+      -296.71,
+      -75.28
+    ],
+    "railCenter": [
+      -296.71,
+      10.15,
+      -73.85
+    ],
+    "deck": 9.09,
+    "pavement": 9.26,
+    "max": [
+      -292.99,
+      14.97,
+      -72.66
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Svat%C3%BD_Kosma_a_Dami%C3%A1n_se_Salv%C3%A1torem.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Svat%C3%BD_Kosma_a_Dami%C3%A1n_se_Salv%C3%A1torem.jpg/960px-Svat%C3%BD_Kosma_a_Dami%C3%A1n_se_Salv%C3%A1torem.jpg",
+      "sha256": "8425629281689113e852b5f1258d28ee78aff1b826ac977659d36923a8403edf"
+    }
+  },
+  {
+    "slot": 2,
+    "name": "svatý Václav",
+    "side": "S",
+    "osm": 1326713041,
+    "centerXZ": [
+      -298.17,
+      -63.32
+    ],
+    "railCenter": [
+      -298.17,
+      10.21,
+      -64.26
+    ],
+    "deck": 9.07,
+    "pavement": 9.3,
+    "max": [
+      -293.43,
+      13.91,
+      -60.84
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Sv_V%C3%A1clav.jpg",
+      "author": "Karelj",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Sv_V%C3%A1clav.jpg/250px-Sv_V%C3%A1clav.jpg",
+      "sha256": "7225f8d4320cad4f6a2ca22ed4fa4b3debe89e529b33a981f67bf4daab6eba0b"
+    }
+  },
+  {
+    "slot": 3,
+    "name": "svatý Vít",
+    "side": "N",
+    "osm": 1714896926,
+    "centerXZ": [
+      -269.71,
+      -66.16
+    ],
+    "railCenter": [
+      -269.71,
+      11.61,
+      -64.06
+    ],
+    "deck": 10.63,
+    "pavement": 10.73,
+    "max": [
+      -265.39,
+      15.29,
+      -63.4
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Svat%C3%BD_V%C3%ADt.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Svat%C3%BD_V%C3%ADt.jpg/500px-Svat%C3%BD_V%C3%ADt.jpg",
+      "sha256": "a21e010b94f95dd3d40fdc0357caf18aac8f8de4f084e92153bd8e49cf15e177"
+    }
+  },
+  {
+    "slot": 4,
+    "name": "svatí Jan z Mathy, Felix z Valois a Ivan",
+    "side": "S",
+    "osm": 1326712565,
+    "centerXZ": [
+      -272.89,
+      -53.62
+    ],
+    "railCenter": [
+      -272.89,
+      11.58,
+      -55.38
+    ],
+    "deck": 10.59,
+    "pavement": 10.67,
+    "max": [
+      -266.66,
+      17.27,
+      -49.37
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Sv_Jan_z_Malty.jpg",
+      "author": "Karelj",
+      "license": "Public domain",
+      "terms": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Sv_Jan_z_Malty.jpg/500px-Sv_Jan_z_Malty.jpg",
+      "sha256": "c80e5b6eb58d51064848c350e57ce2152f525fca39d800288a88987c35a6bb05"
+    }
+  },
+  {
+    "slot": 5,
+    "name": "svatý Filip Benicius",
+    "side": "N",
+    "osm": 1714896915,
+    "centerXZ": [
+      -239.44,
+      -57.43
+    ],
+    "railCenter": [
+      -239.44,
+      12.82,
+      -56.0
+    ],
+    "deck": 11.75,
+    "pavement": 11.93,
+    "max": [
+      -236.24,
+      17.02,
+      -55.39
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Svat%C3%BD_Filip_Benicius.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Svat%C3%BD_Filip_Benicius.jpg/500px-Svat%C3%BD_Filip_Benicius.jpg",
+      "sha256": "de30f49ef0cf5244e6a0cad7e3769db4107513b215d0129c6b696e0f4804e558"
+    }
+  },
+  {
+    "slot": 6,
+    "name": "svatý Vojtěch",
+    "side": "S",
+    "osm": 1714896924,
+    "centerXZ": [
+      -242.48,
+      -46.55
+    ],
+    "railCenter": [
+      -242.48,
+      12.78,
+      -47.17
+    ],
+    "deck": 11.69,
+    "pavement": 11.86,
+    "max": [
+      -234.0,
+      17.14,
+      -43.15
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Adalbert.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Charles_Bridge_St_Adalbert.jpg/500px-Charles_Bridge_St_Adalbert.jpg",
+      "sha256": "f55f8b90fe44ac1ad05546c9e33b2678601e3b7b1474b917261ef3f69d87435a"
+    }
+  },
+  {
+    "slot": 7,
+    "name": "svatý Kajetán",
+    "side": "N",
+    "osm": 1714896917,
+    "centerXZ": [
+      -210.13,
+      -50.57
+    ],
+    "railCenter": [
+      -210.13,
+      13.35,
+      -47.76
+    ],
+    "deck": 12.23,
+    "pavement": 12.49,
+    "max": [
+      -205.89,
+      20.09,
+      -47.1
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Caetan.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Charles_Bridge_St_Caetan.jpg/500px-Charles_Bridge_St_Caetan.jpg",
+      "sha256": "6bdde4e9565f7bcc0aedd76b6c1d929354a465b75109b60c1d061c84836c6cfa"
+    }
+  },
+  {
+    "slot": 8,
+    "name": "svatá Luitgarda",
+    "side": "S",
+    "osm": 1714896919,
+    "centerXZ": [
+      -212.19,
+      -38.85
+    ],
+    "railCenter": [
+      -212.19,
+      13.38,
+      -38.81
+    ],
+    "deck": 12.22,
+    "pavement": 12.45,
+    "max": [
+      -206.48,
+      14.45,
+      -36.34
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Luitgard%27s_dream.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Charles_Bridge_St_Luitgard%27s_dream.jpg/500px-Charles_Bridge_St_Luitgard%27s_dream.jpg",
+      "sha256": "2dd9958f068621c4d38bc196da3d952ab6bd3b4338b6a34a8862795e15940cb6"
+    }
+  },
+  {
+    "slot": 9,
+    "name": "svatý Augustin",
+    "side": "N",
+    "osm": 1370412303,
+    "centerXZ": [
+      -179.71,
+      -39.64
+    ],
+    "railCenter": [
+      -179.71,
+      13.78,
+      -38.55
+    ],
+    "deck": 12.69,
+    "pavement": 12.89,
+    "max": [
+      -175.67,
+      18.21,
+      -38.1
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Augustin.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Charles_Bridge_St_Augustin.jpg/500px-Charles_Bridge_St_Augustin.jpg",
+      "sha256": "9f3b4ada64e413155c8de424cb6ecf52fc0842e52811a5eb035f3ce2de4b2f6d"
+    }
+  },
+  {
+    "slot": 10,
+    "name": "svatý Mikuláš Tolentinský",
+    "side": "S",
+    "osm": 1714896921,
+    "centerXZ": [
+      -182.69,
+      -28.6
+    ],
+    "railCenter": [
+      -182.69,
+      13.76,
+      -29.74
+    ],
+    "deck": 12.63,
+    "pavement": 12.85,
+    "max": [
+      -176.35,
+      17.92,
+      -27.11
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Nicholas_Tolentino.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Charles_Bridge_St_Nicholas_Tolentino.jpg/500px-Charles_Bridge_St_Nicholas_Tolentino.jpg",
+      "sha256": "c73b61260db33cc284f1233a0dd94b4c1003daeb42a875f812a5ea78eb8984f6"
+    }
+  },
+  {
+    "slot": 11,
+    "name": "svatý Juda Tadeáš",
+    "side": "N",
+    "osm": 1326772759,
+    "centerXZ": [
+      -149.45,
+      -32.04
+    ],
+    "railCenter": [
+      -149.45,
+      14.12,
+      -30.57
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      -145.82,
+      17.39,
+      -29.94
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Thadeas.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Charles_Bridge_St_Thadeas.jpg/500px-Charles_Bridge_St_Thadeas.jpg",
+      "sha256": "afa08ea2d5a534033a73907851ce5b7beed48039a652663bd09eef2fc1c1fe98"
+    }
+  },
+  {
+    "slot": 12,
+    "name": "svatý Vincenc Ferrerský a svatý Prokop",
+    "side": "S",
+    "osm": 4799904788,
+    "centerXZ": [
+      -152.63,
+      -21.13
+    ],
+    "railCenter": [
+      -152.63,
+      14.12,
+      -21.74
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      -143.95,
+      17.01,
+      -16.72
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Vincent%26Prokop.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Charles_Bridge_St_Vincent%26Prokop.jpg/500px-Charles_Bridge_St_Vincent%26Prokop.jpg",
+      "sha256": "6e296c73d04da8c921ae4393fd39ce10dc7de6ecd30da135d59942730dfd8ae0"
+    }
+  },
+  {
+    "slot": 13,
+    "name": "svatý Antonín Paduánský",
+    "side": "N",
+    "osm": 1326770692,
+    "centerXZ": [
+      -120.22,
+      -24.08
+    ],
+    "railCenter": [
+      -120.22,
+      14.12,
+      -23.22
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      -117.89,
+      17.42,
+      -23.01
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Anthony_Padova.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Charles_Bridge_St_Anthony_Padova.jpg/500px-Charles_Bridge_St_Anthony_Padova.jpg",
+      "sha256": "48e29c9bd81eaa3d49fa5241980345951aa255f6062d19074cf9556ead3c3d0f"
+    }
+  },
+  {
+    "slot": 14,
+    "name": "svatý František Serafinský",
+    "side": "S",
+    "osm": 1326698533,
+    "centerXZ": [
+      -121.29,
+      -13.25
+    ],
+    "railCenter": [
+      -121.29,
+      14.12,
+      -13.94
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      -115.16,
+      17.97,
+      -12.08
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Francis.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Charles_Bridge_St_Francis.jpg/500px-Charles_Bridge_St_Francis.jpg",
+      "sha256": "c07ecffb0d28f7839bd6298a67fe5a4e8e8226a698c7c15c47c95c6b3ba21d75"
+    }
+  },
+  {
+    "slot": 15,
+    "name": "svatý Jan Nepomucký",
+    "side": "N",
+    "osm": 1326769332,
+    "centerXZ": [
+      -89.31,
+      -19.44
+    ],
+    "railCenter": [
+      -89.31,
+      14.07,
+      -17.41
+    ],
+    "deck": 13.02,
+    "pavement": 13.17,
+    "max": [
+      -85.65,
+      18.26,
+      -17.27
+    ],
+    "photo": {
+      "id": "ins72p",
+      "page": "https://commons.wikimedia.org/wiki/File:21.socha_sv._Jana_Nepomuck%C3%A9ho.jpg",
+      "author": "Agnija Fedukovičiūtė",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 4.0",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/21.socha_sv._Jana_Nepomuck%C3%A9ho.jpg/1280px-21.socha_sv._Jana_Nepomuck%C3%A9ho.jpg",
+      "sha256": "099f185d6539fb1665cf29660016826433e389e1089f91f33499ca9b5948c0af"
+    }
+  },
+  {
+    "slot": 16,
+    "name": "svatá Ludmila",
+    "side": "S",
+    "osm": 1326697443,
+    "centerXZ": [
+      -91.58,
+      -7.49
+    ],
+    "railCenter": [
+      -91.58,
+      14.12,
+      -8.38
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      -82.69,
+      18.08,
+      -6.07
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Ludmila%26Venceslas.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Charles_Bridge_St_Ludmila%26Venceslas.jpg/500px-Charles_Bridge_St_Ludmila%26Venceslas.jpg",
+      "sha256": "0fed85944fba07f332caa0d58669b967a5f2a0088664ef95c3d2ff36a6a70a63"
+    }
+  },
+  {
+    "slot": 17,
+    "name": "svatí Norbert, Václav a Zikmund",
+    "side": "N",
+    "osm": 1326752829,
+    "centerXZ": [
+      -58.84,
+      -13.38
+    ],
+    "railCenter": [
+      -58.84,
+      14.07,
+      -11.97
+    ],
+    "deck": 13.02,
+    "pavement": 13.17,
+    "max": [
+      -56.29,
+      18.47,
+      -12.11
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Norbert_Venceslas_Sigmund.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Charles_Bridge_St_Norbert_Venceslas_Sigmund.jpg/960px-Charles_Bridge_St_Norbert_Venceslas_Sigmund.jpg",
+      "sha256": "3cb243564572abfb1404637f47c582a09ecf7c00cfa5972d33658891821b3900"
+    }
+  },
+  {
+    "slot": 18,
+    "name": "svatý František Borgia",
+    "side": "S",
+    "osm": 1326696034,
+    "centerXZ": [
+      -61.39,
+      -1.48
+    ],
+    "railCenter": [
+      -61.39,
+      14.12,
+      -2.99
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      -54.52,
+      18.69,
+      -0.44
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Francis_Borgias.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Charles_Bridge_St_Francis_Borgias.jpg/500px-Charles_Bridge_St_Francis_Borgias.jpg",
+      "sha256": "801391f20c6d411dbcac852d479f56f6dce4e86d17b9067d5f92b8dc92e9128a"
+    }
+  },
+  {
+    "slot": 19,
+    "name": "svatý Jan Křtitel",
+    "side": "N",
+    "osm": 1326751694,
+    "centerXZ": [
+      -28.57,
+      -7.95
+    ],
+    "railCenter": [
+      -28.57,
+      14.07,
+      -6.56
+    ],
+    "deck": 13.02,
+    "pavement": 13.17,
+    "max": [
+      -25.03,
+      18.24,
+      -6.4
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge-saint_John.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Charles_Bridge-saint_John.jpg/500px-Charles_Bridge-saint_John.jpg",
+      "sha256": "d6d0ea27bc181e508310398a32071817819d174da040397e5f4d90ec306671f4"
+    }
+  },
+  {
+    "slot": 20,
+    "name": "svatý Kryštof",
+    "side": "S",
+    "osm": 1326694419,
+    "centerXZ": [
+      -30.88,
+      3.37
+    ],
+    "railCenter": [
+      -30.88,
+      14.12,
+      2.46
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      -25.17,
+      18.23,
+      4.76
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge-Krystof.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Charles_Bridge-Krystof.jpg/500px-Charles_Bridge-Krystof.jpg",
+      "sha256": "eff6061fd2e777b850e1bc90ba7232a0eefd66d87c5b0e80475e47c836214931"
+    }
+  },
+  {
+    "slot": 21,
+    "name": "svatí Cyril a Metoděj",
+    "side": "N",
+    "osm": 1326750530,
+    "centerXZ": [
+      1.9,
+      -3.22
+    ],
+    "railCenter": [
+      1.9,
+      14.07,
+      -1.12
+    ],
+    "deck": 13.02,
+    "pavement": 13.18,
+    "max": [
+      4.54,
+      18.65,
+      -1.11
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Cyril%26Methodus.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Charles_Bridge_St_Cyril%26Methodus.jpg/500px-Charles_Bridge_St_Cyril%26Methodus.jpg",
+      "sha256": "1d1ca0e435c62388ac297341263309c5aa0bdf21f5835032aa58e95d54e67606"
+    }
+  },
+  {
+    "slot": 22,
+    "name": "svatý František Xaverský",
+    "side": "S",
+    "osm": 1326692838,
+    "centerXZ": [
+      -0.89,
+      9.5
+    ],
+    "railCenter": [
+      -0.89,
+      14.12,
+      7.82
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      4.57,
+      19.98,
+      12.25
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Francis-Xavier.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Charles_Bridge_St_Francis-Xavier.jpg/500px-Charles_Bridge_St_Francis-Xavier.jpg",
+      "sha256": "5aef68f93e671c9085e1001b7212c077517611938bbb0a617aacbcabd7e5a15b"
+    }
+  },
+  {
+    "slot": 23,
+    "name": "svatá Anna",
+    "side": "N",
+    "osm": 1326748501,
+    "centerXZ": [
+      32.12,
+      3.23
+    ],
+    "railCenter": [
+      32.12,
+      14.04,
+      4.28
+    ],
+    "deck": 13.02,
+    "pavement": 13.16,
+    "max": [
+      36.49,
+      17.73,
+      4.54
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_St_Anna.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Charles_Bridge_St_Anna.jpg/500px-Charles_Bridge_St_Anna.jpg",
+      "sha256": "e50c74883732089c0478e9cbe0dd587ce2a8fef86c6acdd3045bcbd7a218c027"
+    }
+  },
+  {
+    "slot": 24,
+    "name": "svatý Josef",
+    "side": "S",
+    "osm": 1326691541,
+    "centerXZ": [
+      29.54,
+      13.78
+    ],
+    "railCenter": [
+      29.54,
+      14.12,
+      13.26
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      35.9,
+      17.7,
+      15.16
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge-saint_Josef.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Charles_Bridge-saint_Josef.jpg/500px-Charles_Bridge-saint_Josef.jpg",
+      "sha256": "f3a428710061121f26bedd50c0e1de841ca2f1547934fc2c24a26c69362e9617"
+    }
+  },
+  {
+    "slot": 25,
+    "name": "svatý Kříž s Kalvárií",
+    "side": "N",
+    "osm": 1326746379,
+    "centerXZ": [
+      63.45,
+      7.66
+    ],
+    "railCenter": [
+      63.45,
+      13.99,
+      7.9
+    ],
+    "deck": 13.02,
+    "pavement": 13.1,
+    "max": [
+      66.2,
+      18.68,
+      10.39
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Kalv%C3%A1rie_-_svat%C3%BD_K%C5%99%C3%AD%C5%BE.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Kalv%C3%A1rie_-_svat%C3%BD_K%C5%99%C3%AD%C5%BE.jpg/960px-Kalv%C3%A1rie_-_svat%C3%BD_K%C5%99%C3%AD%C5%BE.jpg",
+      "sha256": "a5db5402ed5a4255a1176df3c4c33cad61bfd7298ecac94e369ce2dc74f68bb1"
+    }
+  },
+  {
+    "slot": 26,
+    "name": "Pieta",
+    "side": "S",
+    "osm": 1326653738,
+    "centerXZ": [
+      60.26,
+      22.51
+    ],
+    "railCenter": [
+      60.26,
+      14.12,
+      21.69
+    ],
+    "deck": 13.02,
+    "pavement": 13.22,
+    "max": [
+      65.54,
+      16.86,
+      24.32
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_Pieta.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Charles_Bridge_Pieta.jpg/960px-Charles_Bridge_Pieta.jpg",
+      "sha256": "47355f0be8e363468cfe3bfbf90e96c81a6d253231ff424dcecde80b10ce35a2"
+    }
+  },
+  {
+    "slot": 27,
+    "name": "Madona se svatými Dominikem a Tomášem Akvinským",
+    "side": "N",
+    "osm": 1326744552,
+    "centerXZ": [
+      92.81,
+      15.48
+    ],
+    "railCenter": [
+      92.81,
+      14.12,
+      16.46
+    ],
+    "deck": 12.99,
+    "pavement": 13.22,
+    "max": [
+      94.51,
+      18.34,
+      16.95
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_Madona%26St_Dominic%26Thomas.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Charles_Bridge_Madona%26St_Dominic%26Thomas.jpg/960px-Charles_Bridge_Madona%26St_Dominic%26Thomas.jpg",
+      "sha256": "1a62f09b5d5e7367b5a883c353622ad4b0be26770245dd30534c64a37c8c210a"
+    }
+  },
+  {
+    "slot": 28,
+    "name": "svaté Barbora, Markéta a Alžběta",
+    "side": "S",
+    "osm": 1326653642,
+    "centerXZ": [
+      91.55,
+      28.11
+    ],
+    "railCenter": [
+      91.55,
+      14.12,
+      25.96
+    ],
+    "deck": 12.99,
+    "pavement": 13.22,
+    "max": [
+      95.63,
+      19.08,
+      30.48
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Sv_Barbora_Marketa_Alzbeta.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Sv_Barbora_Marketa_Alzbeta.jpg/500px-Sv_Barbora_Marketa_Alzbeta.jpg",
+      "sha256": "421bd2e6bfd987cffaf723069beb905ff8958df7e1031321f30b84a180d4d088"
+    }
+  },
+  {
+    "slot": 29,
+    "name": "Madona se svatým Bernardem",
+    "side": "N",
+    "osm": 1326714464,
+    "centerXZ": [
+      122.65,
+      22.85
+    ],
+    "railCenter": [
+      122.65,
+      13.54,
+      23.4
+    ],
+    "deck": 12.4,
+    "pavement": 12.63,
+    "max": [
+      124.05,
+      17.86,
+      23.84
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Charles_Bridge_Madona%26St_Bernard.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Charles_Bridge_Madona%26St_Bernard.jpg/500px-Charles_Bridge_Madona%26St_Bernard.jpg",
+      "sha256": "539b2d208e53b159688a7dc59457a29618e94d8cf2f18c3c9ef06b17e206cc5e"
+    }
+  },
+  {
+    "slot": 30,
+    "name": "svatý Ivo",
+    "side": "S",
+    "osm": 1326652925,
+    "centerXZ": [
+      119.07,
+      34.51
+    ],
+    "railCenter": [
+      119.07,
+      13.67,
+      32.19
+    ],
+    "deck": 12.54,
+    "pavement": 12.8,
+    "max": [
+      125.53,
+      17.47,
+      36.86
+    ],
+    "photo": {
+      "page": "https://commons.wikimedia.org/wiki/File:Svat%C3%BD_Ivo.jpg",
+      "author": "Zp",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Svat%C3%BD_Ivo.jpg/500px-Svat%C3%BD_Ivo.jpg",
+      "sha256": "87cae58dc23a581c83f519046f12866d64ce7ebba7df5356e968e122903b9cb5"
+    }
+  }
+]

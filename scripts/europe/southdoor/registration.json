@@ -1,0 +1,29 @@
+{
+  "key": "independent",
+  "frame": [
+    500,
+    754
+  ],
+  "options": {
+    "camera": {
+      "eye": [
+        103.489042,
+        1.438309,
+        32.589685
+      ],
+      "target": [
+        103.715612,
+        7.417481,
+        38.485291
+      ]
+    },
+    "fov": 25.248578,
+    "roll": 0.01561254,
+    "hShift": -0.00083644,
+    "shift": -0.00012605
+  },
+  "reference": "milan/agnese/alt210.jpg",
+  "fitRMS": 1.4342,
+  "checkRMS": 2.5624,
+  "checkMax": 5.414
+}
