@@ -2,15 +2,15 @@
 
 [**已发布的单人版**](https://crisisjungle.github.io/our-home-3d/) · [**看实拍视频**](https://crisisjungle.github.io/our-home-3d/video/) · [下载原片](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home-Original.mp4)
 
-当前源码按更新的室内录像调整了陈设和玩法。公开体验和下载链接仍指向先前发布的版本。要玩本地新版，双击构建好的 `我们的家.html`，或按[开发说明](开发说明.md)重新构建。
+在线试玩和 1.1 版离线包已同步更新室内陈设、飞屋旅行、冰岛、深海与黑白代码世界。在线试玩点右上角「更多」可以看实拍或分享链接。要从源码构建，见[开发说明](开发说明.md)。
 
 第一次可以去客厅用准星对准玻璃水杯，按空格拿起，一边走一边转头，对准茶几空位再按空格。也可以去卧室阳台的唱片角放一张黑胶，坐在摇椅上听一会儿。
 
 [![客厅，白色圆几、深色沙发和飘窗](https://crisisjungle.github.io/our-home-3d/living-room.png)](https://crisisjungle.github.io/our-home-3d/)
 
-## 本地新版怎么玩
+## 新版怎么玩
 
-以下玩法适用于本地新构建的单文件网页。上方在线试玩和旧版下载包有各自的发布版本。
+在线从客厅出发，按 **T** 开飞屋，按 **G** 选冰岛或深海，按 **0** 切换代码世界。下文的独立 HTML 入口适用于解压后的离线包。
 
 **黑白代码世界**　双击 [从家出发](代码世界·从家出发.html)，看窗外的山、窗帘和纸灯逐渐变成字符。按 **0** 可以随时来回切换。也可以直接去 [冰岛徒步](代码世界·冰岛徒步.html)，或坐飞屋 [穿云越瀑](代码世界·穿云越瀑.html)。[操作说明](先读我.md#黑白代码世界)
 
@@ -35,13 +35,13 @@
 
 ## 两个人一起玩
 
-上面的公开网页是单人体验。在同一个 Wi-Fi 下，房主可以[下载离线和联机包](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home-Play.zip)，解压后在装有 Node.js 的 Mac 上双击 `联机启动.command`。在新打开的页面点「邀请朋友」，把临时链接发给另一位。结束时关闭终端窗口即可。
+上面的公开网页是单人体验。在同一个 Wi-Fi 下，房主可以[下载离线和联机包](https://github.com/crisisjungle/our-home-3d/releases/download/v1.1.0/Our-Home-Play.zip)，解压后在装有 Node.js 的 Mac 上双击 `联机启动.command`。在新打开的页面点「邀请朋友」，把临时链接发给另一位。结束时关闭终端窗口即可。
 
 ## 场景与源码
 
 用 Blender 和 Python 构建场景，Three.js 渲染，Rapier 处理刚体物理。房间比例根据两段室内视频估算，以较长的实拍为主。窗外、柜子内部和食材等结合可见细节补全。已发布网页中的视频按钮对应约 41 秒的原片。原片和浏览器播放版都收录在 Releases 中。原片已去掉微信标识和创建时间，画面和声音均未重新编码。
 
-- [下载 Blender 可编辑模型](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home.blend) · [GLB 模型](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home.glb) · [七张渲染图](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home-Previews.zip)
+- 第 1.0 版资源 · [下载 Blender 可编辑模型](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home.blend) · [GLB 模型](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home.glb) · [七张渲染图](https://github.com/crisisjungle/our-home-3d/releases/download/v1.0.0/Our-Home-Previews.zip)
 - [完整玩法](先读我.md) · [物件清单](物件清单.csv) · [交互清单](交互清单.csv) · [开发说明](开发说明.md)
 
-仓库保留模型生成脚本与网页源码。过去发布的可运行网页、联机程序和模型保存在 [Releases](https://github.com/crisisjungle/our-home-3d/releases/latest)。
+仓库保留模型生成脚本与网页源码。过去发布的可运行网页、联机程序和模型保存在 [Releases](https://github.com/crisisjungle/our-home-3d/releases)。

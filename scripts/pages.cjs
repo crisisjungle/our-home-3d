@@ -1,13 +1,27 @@
 // 将同一版离线网页用于 GitHub Pages。网页分享按钮只复制公开的单人入口。
 const fs = require('node:fs')
 const path = require('node:path')
+const {createHash} = require('node:crypto')
 const dir = process.argv[2]
 const url = new URL(process.argv[3])
 if (!dir || url.protocol !== 'https:') throw new Error('需要站点目录和 HTTPS 地址')
 const file = path.join(dir, 'index.html')
-const source = fs.readFileSync(file, 'utf8')
+let source = fs.readFileSync(file, 'utf8')
 if (!source.includes('id="model"') || !source.includes('id="invite"')) throw new Error('请使用打包好的网页')
 if (source.includes('id="localView"') && !source.includes('id="localView" type="application/json">null</script>')) throw new Error('请改用不含私人街区的公开版网页')
+// 只拆主场景的贴图。飞屋入水时会将 ocean-app 原样复制到 blob 页面，
+// 相对路径在该页面中无法解析。旧版没有分开的主场景，保留原打包方式。
+const start = source.indexOf('<script>if(!oceanEntry)')
+if (start !== -1) {
+  fs.mkdirSync(path.join(dir,'textures'), {recursive:true})
+  source = source.slice(0,start) + source.slice(start).replace(/data:image\/webp;base64,([A-Za-z0-9+/=]+)/g, (src, encoded) => {
+    const data = Buffer.from(encoded,'base64')
+    if (data.toString('ascii',0,4) !== 'RIFF' || data.toString('ascii',8,12) !== 'WEBP') throw new Error('场景贴图损坏')
+    const name = createHash('sha256').update(data).digest('hex').slice(0,20) + '.webp'
+    fs.writeFileSync(path.join(dir,'textures',name),data)
+    return './textures/' + name
+  })
+}
 const meta = `<meta name="description" content="走进我们的 3D 小家，去卧室找小黄鸭，或在窗边听一张黑胶。">
 <meta property="og:title" content="我们的家">
 <meta property="og:description" content="进来坐坐，听一张黑胶，看看窗外。">
@@ -29,6 +43,7 @@ const share = `<script>
     const t = btn.querySelector('.caption')
     if (t && t.textContent !== '分享') t.textContent = '分享'
     btn.title = '分享单人试玩链接'
+    btn.setAttribute('aria-label', '分享单人试玩链接')
     btn.setAttribute('aria-label',btn.title)
   }
   new MutationObserver(setCaption).observe(btn,{childList:true,subtree:true})
